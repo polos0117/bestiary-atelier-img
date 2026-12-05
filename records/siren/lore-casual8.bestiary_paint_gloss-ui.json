@@ -1,0 +1,66 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "siren_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "be67bfc077334b117bbda74f3c86602722dd7b95ec650406b8090e9df072b3e9",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "layer": "cropped_jacket",
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "night_rooftop",
+  "ofam": "party",
+  "item": "pt_sequin_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "behind_head",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "left",
+  "time": "night_out",
+  "event": "wear_sequin_one",
+  "season": "rainy",
+  "hair": "braid",
+  "light": "side",
+  "spot": "right_third",
+  "color": "metallic",
+  "expr": "amused",
+  "preset": "behind_head_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt"
+ },
+ "file": "siren_lore_bestiary_paint_gloss_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a city rooftop party under string lights.\nEVENT — the picture is about this instant, caught mid-way: a single sequin has come loose and stuck to her fingertip — she is holding it up to the light, watching it glint.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a long-sleeved sequin mini dress with a modest neckline and strappy heels — in a metallic finish such as champagne gold, rose gold, liquid silver or gunmetal; the outfit colour reads clearly at first glance; styled with worn slipping down off one shoulder, a short cropped jacket worn open over it and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her siren traits stay exactly as in the attached image — two translucent fin-shaped ears fanning back from the sides of her head where human ears would be, pale aqua webbing stretched between fine pearly ribs; a scatter of small pearly scales along her collarbones and over her hips, catching the light like nacre; and small translucent webbed fins flaring from the outer edge of each wrist and each ankle.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her conch harp — a small spiral shell strung with silver) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail or mermaid tail instead of legs, bird wings or feathers, gills or a fish face, extra fins, webbed fingers.",
+ "date": "2026-12-05",
+ "record": "records/siren/lore-casual8.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e992621227d3ea228cce3c896fe161201d86b5651d22832e67cc9c003e1ad1f6",
+  "ref_sha256": "be67bfc077334b117bbda74f3c86602722dd7b95ec650406b8090e9df072b3e9",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-05"
+}

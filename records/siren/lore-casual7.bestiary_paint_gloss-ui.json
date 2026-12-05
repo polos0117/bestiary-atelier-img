@@ -1,0 +1,61 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "siren_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "be67bfc077334b117bbda74f3c86602722dd7b95ec650406b8090e9df072b3e9",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "beret"
+  },
+  "era": "now",
+  "place": "ul_underpass",
+  "ofam": "subculture",
+  "item": "romantic_goth",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "top",
+  "right": "prop",
+  "left": "out",
+  "use": "cup_sip",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "commute_pm",
+  "season": "summer",
+  "hair": "tucked",
+  "light": "top",
+  "expr": "wink",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true
+ },
+ "file": "siren_lore_bestiary_paint_gloss_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an underground pedestrian passage at night — tiled walls, humming fluorescent tubes, a busker's song echoing and late commuters hurrying past.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: romantic goth — a black velvet dress with a corset belt and lace sleeves; styled with a soft beret tilted to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a close-up of her face and hair; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera directly above her, looking straight down; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she brings a cup to her lips; it is all she holds.\nGAZE: she looks into the camera.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — her long sea-teal waves fall loose over the fin-shaped ears at the sides of her head, a soft scarf hides the pearly scales at her collarbones, and long sleeves and ankle boots cover the small fins at her wrists and ankles. Her siren traits stay tucked away out of sight except one small giveaway: a glimpse of pale aqua fin webbing behind her hair. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her conch harp — a small spiral shell strung with silver) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail or mermaid tail instead of legs, bird wings or feathers, gills or a fish face, extra fins, webbed fingers.",
+ "date": "2026-12-05",
+ "record": "records/siren/lore-casual7.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "4f0350a3185a898f56d37814bb19a4f97d0d2623d36adb7e89fc7c2e98ff2c00",
+  "ref_sha256": "be67bfc077334b117bbda74f3c86602722dd7b95ec650406b8090e9df072b3e9",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-05"
+}
