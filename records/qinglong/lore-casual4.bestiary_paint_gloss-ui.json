@@ -1,0 +1,72 @@
+{
+ "atelier": "bestiary",
+ "card": "qinglong",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "qinglong_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "75fdf76db436f9657b530a8555887a065eef17ee104396e5840153af1e3d70c4",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "festival_booth",
+  "ofam": "roleplay",
+  "item": "rp_ringmaster_cape_layer",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sax_play",
+  "legs": "knees_together",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "midday",
+  "event": "wear_cape_snag",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "spot": "right_third",
+  "color": "denim",
+  "expr": "focused",
+  "preset": "side_chair_read",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "qinglong_lore_bestiary_paint_gloss_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — qinglong, the Azure Dragon of the East in Chinese myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a university festival lane of booths under bunting and paper lanterns, a stall counter with hand-drawn signs without readable text and a small stage beyond.\nEVENT — the picture is about this instant, caught mid-way: the corner of her cape has snagged on a railing as she walked past — she is unhooking it with two fingers, half turned back.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a circus ringmaster costume cut as a short fitted dress under a dramatic cape — a top hat, gold frogging and a slim baton — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her azure dragon traits stay exactly as in the attached image — two branching antler-like dragon horns of pale jade-blue swept back from her hair above her temples; small azure scales glinting high on her cheekbones and along the outer sides of her forearms; and one long azure dragon tail growing from her lower back, covered in fine overlapping scales with a pale underside and a soft silver-white mane along its ridge, curving down behind her and sweeping around her feet.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dragon pearl — a small glowing jade pearl) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout or reptile eyes, wings, claws instead of hands, extra or merged tails, a tail growing from anywhere but her lower back, a whole dragon beside her.",
+ "date": "2026-12-05",
+ "record": "records/qinglong/lore-casual4.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "chatgpt-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "0d74e5aab57fa8dfbeb0b9031aa2ef171733af9c5bdeb9ac5496e1ac8286e849",
+  "ref_sha256": "75fdf76db436f9657b530a8555887a065eef17ee104396e5840153af1e3d70c4",
+  "webp": {
+   "quality": 90
+  },
+  "source_original": "/workspace/scratch/18b76054b8cd/generated_images/exec-ba83bb82-813b-44c3-ac16-8b597e45cfcd.png",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "retries": [],
+  "observations": [
+   "Generated event focuses on cape caught on railing; no saxophone rendered."
+  ]
+ },
+ "imported": "2026-12-05"
+}
