@@ -1,0 +1,64 @@
+{
+ "atelier": "bestiary",
+ "card": "medusa",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "medusa_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "f867c47034c5cdbe83374c20c9f19835763ad342bfc88d82b43940fb311d205c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "choker",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_lore_marble_cliff",
+  "ofam": "evening",
+  "item": "one_shoulder_satin",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "hair_tuck",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "midday",
+  "event": "qt_strand_tuck",
+  "season": "spring",
+  "hair": "pinned_up",
+  "color": "denim",
+  "lifeMust": true,
+  "expr": "gentle",
+  "preset": "hair_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "medusa_lore_bestiary_paint_gloss_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — medusa, the snake-haired Gorgon of Greek myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the sunlit isles, olive groves and marble temples of archaic Greece. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a sea cliff above breaking waves, the ruined columns of a white marble temple on the headland.\nEVENT — the picture is about this instant, caught mid-way: she has just tucked a loose strand behind her ear and is still holding it there with two fingers, glancing sideways at someone just out of frame.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nOutfit: a one-shoulder satin evening dress — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with a thin velvet choker, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are the everyday dress of that land and age — the chosen outfit keeps its cut, cover and skin, but is made the way that age made clothes: woven silk, linen, cotton, wool and leather, tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a close-up of her face and hair; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her gorgon traits stay exactly as in the attached image — about a dozen slim living snakes growing from her scalp among her bronze-brown waves — slender, elegant snakes of emerald and bronze with small smooth heads and closed mouths, curling loosely around her face and over her shoulders, a few lifting gently; and a faint pattern of fine emerald scales shimmering across her shoulders and down the backs of her upper arms, fading softly into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her mirror shield — a small round silver mirror) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face or reptile eyes, a snake tail instead of legs, snakes growing from anywhere but her scalp, monstrous or open-fanged snakes, stone statues of people. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-05",
+ "record": "records/medusa/lore-casual1.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "8ddc75b2174369fa2863b1e08a76e467033fd0b1a9ae7375ac6a0d066e12487d",
+  "ref_sha256": "f867c47034c5cdbe83374c20c9f19835763ad342bfc88d82b43940fb311d205c",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-05"
+}
