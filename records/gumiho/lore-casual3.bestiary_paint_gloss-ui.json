@@ -1,0 +1,70 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "gumiho_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "6e9be037a57356cce1aef2a0d1f23922776ef16231c18afc0d9f43f27e239c74",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "acc": "shell_necklace",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_lore_mountain_shrine",
+  "ofam": "swimwear",
+  "item": "sw_rash_bikini",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "arms_crossed",
+  "left": "arms_crossed",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "season": "autumn",
+  "color": "deep",
+  "expr": "calm",
+  "preset": "crossed_wall",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "gumiho_lore_bestiary_paint_gloss_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountains and villages of Joseon Korea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a small mountain shrine in the mist — a stone lantern, a straw rope hung with paper streamers, tall cedar trees.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a cropped zip-front rash guard worn open over a sporty bikini with board-short bottoms — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and a delicate shell necklace, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are the everyday dress of that land and age — the chosen outfit keeps its cut, cover and skin, but is made the way that age made clothes: woven silk, linen, cotton, wool and leather, tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing, leaning back against a wall.\nSUPPORT: her back rests against the wall.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: her arms are folded loosely across her chest.\nGAZE: she looks into the camera.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her fox traits stay exactly as in the attached image — two upright black fox ears with ivory inner fur rising from her hair, and nine fox tails growing from her lower back, fanned out behind her at different heights like an open fan so that each of the nine tips stays separate and visible — lush, full white fox tails with pale cream tips, thick and soft, each with its own weighted curve.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her fox bead — a small glowing pearl of fox magic) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-05",
+ "record": "records/gumiho/lore-casual3.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "ChatGPT image_gen (model identifier not exposed)",
+  "by": "gpt-session",
+  "png_sha256": "ad07354e37c5820e4108a060ac11b2c5c38175a036999d2311e88b756ab224bb",
+  "ref_sha256": "6e9be037a57356cce1aef2a0d1f23922776ef16231c18afc0d9f43f27e239c74",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "dafc05f129aabd3aa3f17a64cb4da5344823e92b51b17a59dc28812bc916e178",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "normalized_size": [
+   1024,
+   1536
+  ]
+ },
+ "imported": "2026-12-05"
+}

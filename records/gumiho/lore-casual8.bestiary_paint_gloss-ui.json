@@ -1,0 +1,66 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "gumiho_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "6e9be037a57356cce1aef2a0d1f23922776ef16231c18afc0d9f43f27e239c74",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "dr_star_train",
+  "ofam": "costume",
+  "item": "cs_flamenco_corset",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "prop",
+  "left": "prop",
+  "use": "cup_wrap",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "moment": "bubbles_float",
+  "hair": "side_tail",
+  "color": "mono",
+  "expr": "half_smile",
+  "preset": "wrap_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag"
+ },
+ "file": "gumiho_lore_bestiary_paint_gloss_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a night train running across a starry sky, the carriage windows full of constellations.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nHair: her hair gathered into a loose low ponytail over one shoulder — same colour and length as the attached image.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a flamenco costume cut as a laced corset bustier with a short flared skirt — tiered ruffles and a flower in the hair — in a monochrome palette of black and charcoal with at most one white or grey accent; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a cup in both hands, wrapped around its warm sides — her own right hand curls around the right side of the cup, her own left hand curls around the left side.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her fox traits stay exactly as in the attached image — two upright black fox ears with ivory inner fur rising from her hair, and nine fox tails growing from her lower back, fanned out behind her at different heights like an open fan so that each of the nine tips stays separate and visible — lush, full white fox tails with pale cream tips, thick and soft, each with its own weighted curve.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her fox bead — a small glowing pearl of fox magic) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle.",
+ "date": "2026-12-05",
+ "record": "records/gumiho/lore-casual8.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "ChatGPT image_gen (model identifier not exposed)",
+  "by": "gpt-session",
+  "png_sha256": "61aae28e0b004e985b97c1d6ce223059c7b9f3f96bb4cdcd3b1c5315d4eb4980",
+  "ref_sha256": "6e9be037a57356cce1aef2a0d1f23922776ef16231c18afc0d9f43f27e239c74",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "6352a5f63c421bb0ca7ae090554b56463c25c31758d81d1fbd2ea5405fcf3bf9",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "normalized_size": [
+   1024,
+   1536
+  ]
+ },
+ "imported": "2026-12-05"
+}
