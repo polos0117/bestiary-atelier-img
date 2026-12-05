@@ -1,0 +1,76 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_paint_gloss",
+ "ref": "gumiho_fantasy_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "f26ecfbf5c8e17658df82a86639898037e2a22a1d6eb8e8d0c52b7a0ce5c5690",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_open_air",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "own": "fantasy",
+  "placeText": "an open-air festival stage in a fantasy market town at dusk — a painted wooden stage hung with silk curtains, lantern strings overhead, a crowd of townsfolk below with their faces turned up",
+  "ownProp": "a slim lacquered stage wand tipped with a tuft of white fur",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "gentle",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a stage-illusionist look fitted to her body — a cropped tailcoat with long split tails over a corset bodice, a short layered skirt, sheer gloves and heeled ankle boots",
+  "scene": "she is the illusionist of the evening show, raising her wand as a ring of soft blue fox-fire blooms into nine floating lanterns above the stage",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "gumiho_fantasy_bestiary_paint_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: an open-air festival stage in a fantasy market town at dusk — a painted wooden stage hung with silk curtains, lantern strings overhead, a crowd of townsfolk below with their faces turned up.\nOutfit: a stage-illusionist look fitted to her body — a cropped tailcoat with long split tails over a corset bodice, a short layered skirt, sheer gloves and heeled ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a slim lacquered stage wand tipped with a tuft of white fur up beside her face; it is all she holds.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\nScene note: she is the illusionist of the evening show, raising her wand as a ring of soft blue fox-fire blooms into nine floating lanterns above the stage\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHEAD ORNAMENT: her headpiece from the attached image (a gilded tiara rising into two tall pointed fox-ear crests) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a tall gilded staff crowned with her fox bead) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fox face or muzzle. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-05",
+ "record": "records/gumiho/fantasy-casual90.bestiary_paint_gloss-ui.json",
+ "own": {
+  "job_ko": "환술 무대 마술사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "49d3037cc210054b96f1dc15b53e841d65dbc697d7a45d874dab2dc6a16b60c1",
+  "ref_sha256": "f26ecfbf5c8e17658df82a86639898037e2a22a1d6eb8e8d0c52b7a0ce5c5690",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "e174bdadec474adfb2d9dfe5912d4e9eeaafa081bb11c8c70f905f08c7bf062d",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "resized_without_crop": true,
+  "review": {
+   "selection": "all",
+   "user_approved": true,
+   "note": "설계와 다름: 꼬리 형태 생성",
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-05"
+}
