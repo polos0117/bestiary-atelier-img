@@ -1,0 +1,73 @@
+{
+ "atelier": "bestiary",
+ "card": "medusa",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_paint_gloss",
+ "ref": "medusa_cyberpunk_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "d8ce3362feae396fcde4aefd8b15d3916a25d87db757789c93cc9272624150d9",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "acc": "anklet",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "dr_fishbowl_room",
+  "ofam": "swimwear",
+  "item": "rashguard_set",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "phone_look",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "commute_am",
+  "event": "shy_offer.lipstick",
+  "light": "two_tone",
+  "color": "denim",
+  "expr": "gentle",
+  "preset": "half_kneel_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "medusa_cyberpunk_bestiary_paint_gloss_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — medusa, the snake-haired Gorgon of Greek myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: her own bedroom filled with clear, glowing air like water, small silver fish swimming slowly past the bed.\nEVENT — the picture is about this instant, caught mid-way: she is holding out a slim chrome lipstick that glows faintly at its tip with both hands to someone just outside the frame, not quite meeting their eyes.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a long-sleeve zip rashguard over matching swim bottoms — in denim blues and indigo, with white or cream as the only second colour and a soft ombré fade into a deeper tone; the outfit colour reads clearly at first glance; styled with a textured crinkle swim fabric and a fine chain anklet, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly above, looking down at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a cluster of slim glowing fibre-optic locks clipped among her waves, each ending in a tiny snake-head light) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHEAD ORNAMENT: her headpiece from the attached image (a sleek black visor-band across her brow with a crown of slim jointed cable snakes rising from it, their tiny eyes glowing green) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a round hard-light shield projected from her gauntlet emitter) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face or reptile eyes, animal ears or a tail on her.",
+ "date": "2026-12-05",
+ "record": "records/medusa/cyberpunk-casual3.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "903f2aea5c3a7fe1888c4a26114efc39adc5b566594a3b2a8ed13abc2d11a2e5",
+  "ref_sha256": "d8ce3362feae396fcde4aefd8b15d3916a25d87db757789c93cc9272624150d9",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-05"
+}
