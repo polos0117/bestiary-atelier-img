@@ -1,0 +1,69 @@
+{
+ "atelier": "bestiary",
+ "card": "unicorn",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "unicorn_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "0488282229094f0ad8e94ca7677ac7ab0f904869a8475166b262858fa4f1da71",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "travel_airport",
+  "ofam": "roleplay",
+  "item": "rp_idol_stage_sculpt",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "event": "fan_drawing",
+  "season": "winter",
+  "light": "low_warm",
+  "depth": "flat",
+  "color": "denim",
+  "expr": "flustered",
+  "preset": "lean_in_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt"
+ },
+ "file": "unicorn_lore_bestiary_paint_gloss_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — unicorn of Western European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an airport lounge — tall windows onto the runway, sleek seats, a long bench and a departures board.\nEVENT — the picture is about this instant, caught mid-way: a fan just outside the frame has handed her a drawing of herself — only the fan's hands reach in — and she is holding it up in both hands.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a K-pop idol stage outfit cut as a sculptural structured bodice with a flared peplum and a short skirt — sparkle, sheer side panels and a small headset microphone — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her unicorn traits stay exactly as in the attached image — a single long spiral horn rising from the centre of her forehead, slender, tapering to a fine point — smooth, pearl-white ivory with a soft opalescent shimmer; two small pointed equine ears with soft white fur on either side of her head; and one long, flowing horse tail growing from her lower back and falling to her calves — silky pearl-white hair, long and full, ending in a soft curl.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her spiral horn — a small pearly spiral) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face or muzzle, more than one horn, horns anywhere but her forehead, wings, hooves instead of feet.",
+ "date": "2026-12-05",
+ "record": "records/unicorn/lore-casual4.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "768013c70233115fa84c9cbff998436f43fda3ed025d47d22bc7e9edf7200261",
+  "ref_sha256": "0488282229094f0ad8e94ca7677ac7ab0f904869a8475166b262858fa4f1da71",
+  "webp": {
+   "quality": 90
+  },
+  "source": "/workspace/scratch/7cf7d8e35caf/generated_images/exec-5b024ae4-77d4-4df4-a6a2-d5a05b52bce1.png",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "source_sha256": "768013c70233115fa84c9cbff998436f43fda3ed025d47d22bc7e9edf7200261"
+ },
+ "imported": "2026-12-05"
+}

@@ -1,0 +1,72 @@
+{
+ "atelier": "bestiary",
+ "card": "unicorn",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_paint_gloss",
+ "ref": "unicorn_lore_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "0488282229094f0ad8e94ca7677ac7ab0f904869a8475166b262858fa4f1da71",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_unicorn_castle_hall",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "dawn",
+  "season": "spring",
+  "own": "lore",
+  "placeText": "a weaving room high in a Scottish castle tower — a tall upright loom strung with a half-finished tapestry of a flowered meadow, baskets of coloured wool, a narrow arched window over the glen",
+  "ownProp": "a wooden weaving comb and a bobbin of pale wool",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "relieved",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a weaver's look fitted to her body — a low square-necked linen kirtle laced down the front, sleeves pushed up past the elbow, a short wool overskirt tucked up at the hip over a knee-length underskirt, a leather belt with small shears and a pouch",
+  "scene": "she weaves the castle tapestries, pressing a new row of pale wool into place where a white unicorn is slowly appearing among the flowers",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "unicorn_lore_bestiary_paint_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — unicorn of Western European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the misty glens, ancient forests and stone castles of medieval Scotland. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a weaving room high in a Scottish castle tower — a tall upright loom strung with a half-finished tapestry of a flowered meadow, baskets of coloured wool, a narrow arched window over the glen.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a weaver's look fitted to her body — a low square-necked linen kirtle laced down the front, sleeves pushed up past the elbow, a short wool overskirt tucked up at the hip over a knee-length underskirt, a leather belt with small shears and a pouch, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a wooden weaving comb and a bobbin of pale wool in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she weaves the castle tapestries, pressing a new row of pale wool into place where a white unicorn is slowly appearing among the flowers\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nBODY: her unicorn traits stay exactly as in the attached image — a single long spiral horn rising from the centre of her forehead, slender, tapering to a fine point — smooth, pearl-white ivory with a soft opalescent shimmer; two small pointed equine ears with soft white fur on either side of her head; and one long, flowing horse tail growing from her lower back and falling to her calves — silky pearl-white hair, long and full, ending in a soft curl.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her spiral horn — a small pearly spiral) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face or muzzle, more than one horn, horns anywhere but her forehead, wings, hooves instead of feet. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-05",
+ "record": "records/unicorn/lore-casual90.bestiary_paint_gloss-ui.json",
+ "own": {
+  "job_ko": "성의 태피스트리 직조공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "ededbe96d720a2471ab9a98ff3f590b967017118d0af1ea0dd027b9301f770c1",
+  "ref_sha256": "0488282229094f0ad8e94ca7677ac7ab0f904869a8475166b262858fa4f1da71",
+  "webp": {
+   "quality": 90
+  },
+  "source": "/workspace/scratch/7cf7d8e35caf/generated_images/exec-45d056a8-29c9-4e37-9fac-52af5201aead.png",
+  "source_size": [
+   1536,
+   1024
+  ],
+  "source_sha256": "ededbe96d720a2471ab9a98ff3f590b967017118d0af1ea0dd027b9301f770c1"
+ },
+ "imported": "2026-12-05"
+}
