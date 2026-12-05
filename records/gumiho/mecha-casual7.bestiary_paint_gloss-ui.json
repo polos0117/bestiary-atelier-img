@@ -1,0 +1,73 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_paint_gloss",
+ "ref": "gumiho_mecha_bestiary_paint_gloss_f.webp",
+ "ref_sha256": "94f097ee656e792fb388a535038d30f4bbd4349a51e439d3be3cee30741b8179",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "washed_denim",
+   "fit": "tailored",
+   "acc": "sunglasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "flower_market",
+  "ofam": "dongtan",
+  "item": "club_cutout",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "hair_tuck",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "left",
+  "time": "midday",
+  "moment": "bubbles_float",
+  "season": "rainy",
+  "hair": "hairband",
+  "light": "dappled",
+  "color": "mono",
+  "expr": "serious",
+  "preset": "hair_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true
+ },
+ "file": "gumiho_mecha_bestiary_paint_gloss_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A hand-painted anime fantasy illustration — a drawn character, not a photograph or a semi-realistic 3D render: an anime face with large, expressive eyes, a small simplified nose and clean, tapered line art, the painterly brushwork carrying her clothes, hair and the background. Fine, tapered lines around the eyelids and mouth, soft colour transitions across the cheeks, loose brushstrokes at the edges of the hair. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: an open-air flower market — rows of stalls under striped awnings, buckets of tulips, roses and sunflowers lining the lane.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: a soft hairband pushing her hair back from her face — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a club outfit — a body-hugging bodycon dress with geometric cut-outs at the waist and a low back — in a monochrome palette of black and charcoal with at most one white or grey accent; the outfit colour reads clearly at first glance; styled with soft, faded washed denim, a close, neatly tailored fit and dark oversized sunglasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's off-duty crew wear of a starship-and-colony future — the chosen outfit keeps its cut, cover and skin, but is made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand tucks hair behind her ear — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame — her far arm, on the side away from the camera.\nGAZE: her eyes are lowered.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim armoured headpiece with two pointed fox-ear sensor fins) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a curved white energy blade whose hilt holds her fox bead, a glowing vermilion-white sphere behind the guard) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nHIDING AMONG PEOPLE: she blends into an ordinary crowd and everyday work of her world — nothing in her outfit says who she is; only her two small signs (the hair item and the small accessory) give her away. The people around her notice nothing.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photorealistic or semi-realistic rendering, realistic skin pores, wrinkles or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fox face or muzzle.",
+ "date": "2026-12-05",
+ "record": "records/gumiho/mecha-casual7.bestiary_paint_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "84d9c14bffa11bb8345ac4e86c1e4d55f91099b8a0f4edf92356e5b77099a1de",
+  "ref_sha256": "94f097ee656e792fb388a535038d30f4bbd4349a51e439d3be3cee30741b8179",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "84d9c14bffa11bb8345ac4e86c1e4d55f91099b8a0f4edf92356e5b77099a1de",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "selection": "user-approved-all",
+  "retries": []
+ },
+ "imported": "2026-12-05"
+}
