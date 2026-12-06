@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "medusa",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss",
+ "ref": "medusa_steampunk_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "96d4e58a03a781b7e8e4824c217483b8585779aa03c9c50596566f5881e6109b",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "photo_studio",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "a gaslit portrait studio in a steam city — a big brass-and-mahogany bellows camera on a tripod, a painted garden backdrop, a velvet posing chair and a brass flash lamp",
+  "ownProp": "the brass shutter bulb of a big bellows camera",
+  "spot": "right_third",
+  "expr": "calm",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a photographer look fitted to her body — a cropped velvet jacket open over a low-cut corset, a short bustled skirt, lace gloves and heeled ankle boots",
+  "scene": "she is the city's portrait photographer, bending over the camera and asking her sitter to hold perfectly still — and nobody holds still for anyone quite like they do for her",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "medusa_steampunk_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — medusa, the snake-haired Gorgon of Greek myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a gaslit portrait studio in a steam city — a big brass-and-mahogany bellows camera on a tripod, a painted garden backdrop, a velvet posing chair and a brass flash lamp.\nOutfit: a photographer look fitted to her body — a cropped velvet jacket open over a low-cut corset, a short bustled skirt, lace gloves and heeled ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds the brass shutter bulb of a big bellows camera in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\nScene note: she is the city's portrait photographer, bending over the camera and asking her sitter to hold perfectly still — and nobody holds still for anyone quite like they do for her\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: smoky bronze lids, a soft warm-rose lip, rosy cheeks; skin marks: a fine green-ink serpent-and-gear tattoo coiling around her right upper arm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a brass-and-leather headband from which five slim jointed snakes of riveted copper arch over her brow, tiny green glass eyes in their heads) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a round shield of mirror-polished steel rimmed in riveted brass) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face or reptile eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-06",
+ "record": "records/medusa/steampunk-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "사진관 초상 사진사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "92dcb10d48f2a896b35f6e4e0c58c041f7cf4e9bb4eaf88b0a0e85617c775ae3",
+  "ref_sha256": "96d4e58a03a781b7e8e4824c217483b8585779aa03c9c50596566f5881e6109b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "source_path": "/workspace/scratch/93205a90ce29/generated_images/exec-cd93b2c7-52a3-4c1c-8d6b-4b2e95293d8b.png",
+  "source_sha256": "e3cad82867be0299185f6325e5791047884bfbd118b3478c172c17c80c932bdc",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "review_notes": "오른쪽 배치 대신 왼쪽에 배치됨.",
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "publication_status": "ready"
+ },
+ "imported": "2026-12-06"
+}
