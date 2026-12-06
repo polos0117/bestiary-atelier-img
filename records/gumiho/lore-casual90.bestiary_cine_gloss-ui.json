@@ -1,0 +1,72 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "gumiho_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "7c521b69dc490583c6f016c65b90d00b2c6d9f99243945f896034b6a004e91b2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_gumiho_jumak",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "own": "lore",
+  "placeText": "a roadside tavern at the foot of a mountain pass in old Joseon — a low thatched house with a wooden porch, earthenware jars of rice wine lined along the wall, a smoking iron pot on the clay stove, paper lanterns under the eaves",
+  "ownProp": "a long-handled gourd ladle over a round earthenware jar of rice wine",
+  "light": "low_warm",
+  "expr": "curious",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a tavern-keeper look fitted to her body — a short cropped jeogori jacket tied with a single ribbon over a wrapped chest band, a high-waisted wrap skirt slit at one side, an apron tied at the hip and her sleeves tied back",
+  "scene": "she runs the tavern, ladling warm rice wine from a big jar for travellers resting on the porch, smiling as if she already knows each one's secret",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "gumiho_lore_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountains and villages of Joseon Korea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a roadside tavern at the foot of a mountain pass in old Joseon — a low thatched house with a wooden porch, earthenware jars of rice wine lined along the wall, a smoking iron pot on the clay stove, paper lanterns under the eaves.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a tavern-keeper look fitted to her body — a short cropped jeogori jacket tied with a single ribbon over a wrapped chest band, a high-waisted wrap skirt slit at one side, an apron tied at the hip and her sleeves tied back, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a long-handled gourd ladle over a round earthenware jar of rice wine in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\nScene note: she runs the tavern, ladling warm rice wine from a big jar for travellers resting on the porch, smiling as if she already knows each one's secret\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: sheer pale powder, a rose-red tint only at the centre of her lips, her crimson eye corners drawn longer; skin marks: faint pale-gold fox-fire lines along one collarbone and her left forearm, flat on the skin.\n\nBODY: her fox traits stay exactly as in the attached image — two upright black fox ears with ivory inner fur rising from her hair, and nine fox tails growing from her lower back, fanned out behind her at different heights like an open fan so that each of the nine tips stays separate and visible — lush, full white fox tails with pale cream tips, thick and soft, each with its own weighted curve.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her fox bead — a small glowing pearl of fox magic) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-06",
+ "record": "records/gumiho/lore-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "고갯길 주막 주모",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "d6c1755eb5e47cd4be41d4287f1a69b255aa52d4fc9a0c1960ecb0e3b4d3d0f9",
+  "ref_sha256": "7c521b69dc490583c6f016c65b90d00b2c6d9f99243945f896034b6a004e91b2",
+  "webp": {
+   "quality": 90
+  },
+  "source_size": [
+   1254,
+   1254
+  ],
+  "source_image": "exec-7921625f-e24d-4d13-bb65-e9f8fea9439f.png",
+  "normalization": "Lanczos resize to planned dimensions; no content regeneration",
+  "retries": []
+ },
+ "imported": "2026-12-06"
+}
