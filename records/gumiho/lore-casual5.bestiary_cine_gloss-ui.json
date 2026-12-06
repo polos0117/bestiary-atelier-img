@@ -51,7 +51,7 @@
  "generation": {
   "model": "image_gen",
   "by": "gpt-session",
-  "png_sha256": "3d9beff3d6e1a80276fbc494bc679d93268ca7dc77ecb33bbcc9eb76a96caa5a",
+  "png_sha256": "7a931ef4715c7bc1e5619a5b5e84350d499b0687ef4cd0b1a8a9f157e3a87ed8",
   "ref_sha256": "7c521b69dc490583c6f016c65b90d00b2c6d9f99243945f896034b6a004e91b2",
   "webp": {
    "quality": 90
@@ -66,9 +66,19 @@
    1024,
    1536
   ],
-  "source_image": "exec-f0fccf1d-7da6-460c-bce9-74bc2c85574c.png",
+  "source_image": "exec-6b09dc0f-1105-4d23-b17f-6dc8be58116b.png",
   "normalization": "Lanczos resize to planned dimensions; no content regeneration",
-  "retries": []
+  "retries": [],
+  "corrections": [
+   {
+    "reason": "user-requested anatomy correction: three legs/shoes and twisted torso",
+    "previous_png_sha256": "3d9beff3d6e1a80276fbc494bc679d93268ca7dc77ecb33bbcc9eb76a96caa5a",
+    "prompt": "Edit the attached illustration to correct anatomy. Preserve the same adult Korean gumiho woman's identity, face, black hair and silver forelock, nine white fox tails, cinematic hand-painted finish, red-and-black Elise spider-themed lingerie cosplay with opaque coverage, autumn festival lantern stall, full body vertical 2:3 composition and lighting. Correct the erroneous THREE legs and THREE shoes to exactly TWO anatomically natural legs, TWO knees, TWO ankles, TWO feet, and TWO shoes. Remove the extra central leg and its shoe completely, reconstruct the background where they were, and connect the remaining two legs naturally to one pelvis. One natural leg on each side, weight balanced in a relaxed standing stance. Correct torso orientation: her shoulders, ribcage and pelvis all face three-quarters away toward the lantern stall on image right, showing her back and side naturally, her head turning gently toward the viewer. Do not twist the chest toward the camera independently of the hips. Keep exactly two arms: her right arm raised to touch the lantern, her left arm resting by her side. Preserve costume coverage and all other details. Complete head, hands and both feet inside the frame. No extra limbs, extra shoes, text or watermark. Output one 1024x1536 image.",
+    "source": "lore-casual5-original-anatomy-error.png",
+    "anatomy_checked": "two legs, two knees, two ankles, two feet, two shoes; aligned shoulder and pelvis orientation"
+   }
+  ]
  },
- "imported": "2026-12-06"
+ "imported": "2026-12-06",
+ "updated": "2026-12-06"
 }
