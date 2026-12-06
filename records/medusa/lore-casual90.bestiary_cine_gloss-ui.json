@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "medusa",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "medusa_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "efb54747f8e9264de30bb2cd1f3c5f53d1795a55a85eacd8e39196b58fcb9136",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_medusa_statue_garden",
+  "ofam": "workwear",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "dawn",
+  "season": "spring",
+  "own": "lore",
+  "placeText": "a sculptor's yard beside a garden of marble statues on a Greek isle — a half-carved marble figure on a wooden stand, chisels and mallets laid on a stone block, white stone dust on the ground and cypress trees behind",
+  "ownProp": "a bronze chisel and a wooden mallet",
+  "light": "back",
+  "depth": "deep",
+  "expr": "soft_smile",
+  "preset": "kneel_work",
+  "prop": "0",
+  "outfit": "a sculptor's look fitted to her body — a short ivory linen chiton pinned at one shoulder and leaving the other shoulder bare, belted high with a leather cord, the hem above the knee, and laced sandals",
+  "scene": "she carves marble statues, kneeling to tap her chisel along the folds of a stone robe — her figures are so lifelike that people swear they were once alive",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "medusa_lore_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — medusa, the snake-haired Gorgon of Greek myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the sunlit isles, olive groves and marble temples of archaic Greece. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a sculptor's yard beside a garden of marble statues on a Greek isle — a half-carved marble figure on a wooden stand, chisels and mallets laid on a stone block, white stone dust on the ground and cypress trees behind.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a sculptor's look fitted to her body — a short ivory linen chiton pinned at one shoulder and leaving the other shoulder bare, belted high with a leather cord, the hem above the knee, and laced sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a bronze chisel and a wooden mallet in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: both knees side by side on the ground, her lower legs folded straight back beneath her.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she carves marble statues, kneeling to tap her chisel along the folds of a stone robe — her figures are so lifelike that people swear they were once alive\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a fine bronze line along her lids, a soft terracotta tint on her lips; skin marks: a faint scatter of emerald scale-like shimmer at her temples and wrists, flat on the skin.\n\nBODY: her gorgon traits stay exactly as in the attached image — about a dozen slim living snakes growing from her scalp among her bronze-brown waves — slender, elegant snakes of emerald and bronze with small smooth heads and closed mouths, curling loosely around her face and over her shoulders, a few lifting gently; and a faint pattern of fine emerald scales shimmering across her shoulders and down the backs of her upper arms, fading softly into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her mirror shield — a small round silver mirror) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face or reptile eyes, a snake tail instead of legs, snakes growing from anywhere but her scalp, monstrous or open-fanged snakes, stone statues of people. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-06",
+ "record": "records/medusa/lore-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "대리석 조각가",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "240c3cf8833e130cf009893bc6fe3edd6ecaf3082c7b382a1c9238b98235d2fb",
+  "ref_sha256": "efb54747f8e9264de30bb2cd1f3c5f53d1795a55a85eacd8e39196b58fcb9136",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "2ddfc05e01d45715aeb9c8e40557d415a14af5af58abf6e33e14de7d7ab21ab1",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "normalized_size": [
+   1024,
+   1024
+  ],
+  "resized": true,
+  "retries": [],
+  "review": "Kneeling sculptor scene retained. Marble statues appear in background as requested by own-cut scene despite inherited avoid-statues line.",
+  "generation_tool": "built-in image_gen",
+  "source_file": "exec-fc7d0186-1d46-4a0a-8535-98f817eda41e.png"
+ },
+ "imported": "2026-12-06"
+}
