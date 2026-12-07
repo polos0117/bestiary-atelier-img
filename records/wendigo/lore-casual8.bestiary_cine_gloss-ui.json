@@ -1,0 +1,72 @@
+{
+ "atelier": "bestiary",
+ "card": "wendigo",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "wendigo_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "04a8e24fa798b042825cf224525430cb6f0e6d4b58cfd6de4e3c6dd554e9b01b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "baseball_diamond",
+  "ofam": "active",
+  "item": "yoga_set",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "salute",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "season": "spring",
+  "light": "side",
+  "color": "denim",
+  "situ": "sweat",
+  "expr": "soft_smile",
+  "preset": "salute_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "wendigo_lore_bestiary_cine_gloss_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — wendigo, the winter spirit of hunger from Algonquian tradition, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a sunny baseball diamond — a dirt infield with white bases, a pitcher's mound and a chain-link backstop, empty bleachers beyond.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a fitted yoga set — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric; right now — the heat of the place has left a fine sheen on her skin, her top clinging lightly at the collar and the small of her back, a few damp strands at her temples; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is raised in a crisp playful salute, fingertips together at the edge of her brow, palm angled down — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: frost-pale powder, a cool rose tint on her lips, frosted pale lashes; skin marks: faint silver-white frost-fern shimmer at her temples and wrists, flat on the skin.\n\nBODY: her wendigo traits stay exactly as in the attached image — tall branching antlers of pale, smooth bone rising from her head through her hair, wide and elegant, each tine clean and pointed; frost-pale skin with faint blue-grey frost patterns like ice ferns on a window, spreading over her shoulders, arms and collarbones but never around her eyes; long, dark, tapered nails. Eerie and beautiful — no wounds, no blood, no gore.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her bone spear — a small pale bone spearhead) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a skull face or deer face, deer ears, hooves, fur growing from her body, an emaciated or rotting body, blood, wounds, scattered bones, feather headdresses, face paint.",
+ "date": "2026-12-07",
+ "record": "records/wendigo/lore-casual8.bestiary_cine_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "8f321055c0892961629731dbce98eb33a8f1ce8e7f7e62e9604c072042ee5b0b",
+  "ref_sha256": "04a8e24fa798b042825cf224525430cb6f0e6d4b58cfd6de4e3c6dd554e9b01b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_sha256": "2079c577b272d4344466a8b8932207d72f6c708d81dc701ef51bab4bdbf5d922",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "review_notes": [
+   "Salute is at forehead rather than chest; chest-up framing slightly wider."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-07"
+}

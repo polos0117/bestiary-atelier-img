@@ -1,0 +1,73 @@
+{
+ "atelier": "bestiary",
+ "card": "wendigo",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "wendigo_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "04a8e24fa798b042825cf224525430cb6f0e6d4b58cfd6de4e3c6dd554e9b01b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "festival_booth",
+  "ofam": "costume",
+  "item": "cs_ballet_tutu_cape_layer",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "front",
+  "time": "commute_pm",
+  "season": "summer",
+  "cityWeather": "downpour",
+  "depth": "flat",
+  "color": "dusty",
+  "expr": "soft_smile",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true
+ },
+ "file": "wendigo_lore_bestiary_cine_gloss_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — wendigo, the winter spirit of hunger from Algonquian tradition, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a university festival lane of booths under bunting and paper lanterns, a stall counter with hand-drawn signs without readable text and a small stage beyond.\nSeason: high summer — hot air and strong sunlight.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nOutfit: a ballet stage costume cut as a short fitted dress under a dramatic cape — a stiff tulle layer and satin pointe shoes — in soft muted dusty tones such as dusty blue, sage, lilac or clay pink; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks up at the sky.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: frost-pale powder, a cool rose tint on her lips, frosted pale lashes; skin marks: faint silver-white frost-fern shimmer at her temples and wrists, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a deep, oversized fur hood that passes for a big winter hat hides her tall antlers, thick mittens cover her long dark nails, and a high wool scarf and a long winter coat cover the frost patterns on her skin. Her wendigo traits stay tucked away out of sight except one small giveaway: a faint frost pattern creeping out from under her sleeve. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her bone spear — a small pale bone spearhead) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a skull face or deer face, deer ears, hooves, fur growing from her body, an emaciated or rotting body, blood, wounds, scattered bones, feather headdresses, face paint.",
+ "date": "2026-12-07",
+ "record": "records/wendigo/lore-casual6.bestiary_cine_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "5027055e5a9eb3de3d6a0a7bbc3f26600bf84507de797c831553c5704c9604d7",
+  "ref_sha256": "04a8e24fa798b042825cf224525430cb6f0e6d4b58cfd6de4e3c6dd554e9b01b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_sha256": "2e4d1e42951ed74c7d5879d5244dfe1dadc3186397103c9c2b04002a980db4c1",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "review_notes": [
+   "Antlers concealed; frost face marks more visible than requested small single clue; costume omits cape.",
+   "Original (1254, 1254) preserved; proportional rescale to (1024, 1024), no crop."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-07"
+}

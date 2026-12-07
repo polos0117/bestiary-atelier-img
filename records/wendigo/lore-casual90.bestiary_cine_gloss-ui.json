@@ -1,0 +1,75 @@
+{
+ "atelier": "bestiary",
+ "card": "wendigo",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "wendigo_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "04a8e24fa798b042825cf224525430cb6f0e6d4b58cfd6de4e3c6dd554e9b01b",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_wendigo_camp_cookhouse",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "dawn",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "the cookhouse of a winter logging camp in the old northern woods — long plank tables, tin plates, a huge iron stove crowded with pans of biscuits, frost on the small windows and snow piled against the door",
+  "ownProp": "a big iron tray of fresh biscuits",
+  "light": "top",
+  "spot": "low_small",
+  "expr": "curious",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a camp-cook look fitted to her body — a cropped charcoal wool bodice laced low over a loose linen chemise slipping off one shoulder, a short layered wool skirt, a canvas apron and fur-trimmed boots",
+  "scene": "she cooks for the whole camp, lifting a tray of golden biscuits out of the oven and very obviously deciding how many she can eat before anyone arrives",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "wendigo_lore_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — wendigo, the winter spirit of hunger from Algonquian tradition, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snowbound boreal forests and frozen lakes of the old northern fur-trade frontier. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the cookhouse of a winter logging camp in the old northern woods — long plank tables, tin plates, a huge iron stove crowded with pans of biscuits, frost on the small windows and snow piled against the door.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a camp-cook look fitted to her body — a cropped charcoal wool bodice laced low over a loose linen chemise slipping off one shoulder, a short layered wool skirt, a canvas apron and fur-trimmed boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is small in the lower part of the frame, the place rising above her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a big iron tray of fresh biscuits in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\nScene note: she cooks for the whole camp, lifting a tray of golden biscuits out of the oven and very obviously deciding how many she can eat before anyone arrives\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: frost-pale powder, a cool rose tint on her lips, frosted pale lashes; skin marks: faint silver-white frost-fern shimmer at her temples and wrists, flat on the skin.\n\nBODY: her wendigo traits stay exactly as in the attached image — tall branching antlers of pale, smooth bone rising from her head through her hair, wide and elegant, each tine clean and pointed; frost-pale skin with faint blue-grey frost patterns like ice ferns on a window, spreading over her shoulders, arms and collarbones but never around her eyes; long, dark, tapered nails. Eerie and beautiful — no wounds, no blood, no gore.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her bone spear — a small pale bone spearhead) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a skull face or deer face, deer ears, hooves, fur growing from her body, an emaciated or rotting body, blood, wounds, scattered bones, feather headdresses, face paint. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/wendigo/lore-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "벌목 캠프 취사장 요리사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "ca463d7716339f7b3726252151903b838336f1df91fd9c945e72b38510913380",
+  "ref_sha256": "04a8e24fa798b042825cf224525430cb6f0e6d4b58cfd6de4e3c6dd554e9b01b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_sha256": "0f8211f6761c345c23660f742049f3124c860e3f2802fb84d5df3955745143a9",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "review_notes": [
+   "Cooking scene and profile present; subject larger than requested small environmental figure."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-07"
+}
