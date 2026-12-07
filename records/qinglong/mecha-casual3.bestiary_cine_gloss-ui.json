@@ -1,0 +1,73 @@
+{
+ "atelier": "bestiary",
+ "card": "qinglong",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss",
+ "ref": "qinglong_mecha_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "ca49b140b9f5487d7de2805020781adb308d44c4199bb589bd41667cc8281bd2",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim"
+  },
+  "era": "now",
+  "place": "dr_flower_sea",
+  "ofam": "swimwear",
+  "item": "sw_polka_highwaist",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "time": "past_midnight",
+  "event": "ql_spring_bloom",
+  "light": "side",
+  "expr": "soft_smile",
+  "preset": "floor_rear_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "comm_cuff",
+   "shell_pouch"
+  ]
+ },
+ "file": "qinglong_mecha_bestiary_cine_gloss_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — qinglong, the Azure Dragon of the East in Chinese myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a sea of luminous flowers under a violet night sky, petals drifting upward instead of falling.\nEVENT — the picture is about this instant, caught mid-way: she has just breathed softly on a bare branch and the whole tree is bursting into spring blossom at once, petals swirling around her shoulders.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a polka-dot halter bikini with ruched high-waisted bikini bottoms and a bow at the bust; styled with a glossy wet-look swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: a slim comm cuff on her wrist and a compact hard-shell sling pouch. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long segmented stabiliser of azure plates mounted on the back of her hip armour) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: almost bare and matte, a thin jade stripe decal under one eye; skin marks: glowing azure neural-link seams from her ears down to her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim armoured crown with two swept antler-shaped sensor horns of azure ceramic) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long twin-bladed beam spear with a glowing azure pearl reactor at the centre of its shaft, cradled in a coiled dragon-claw mount) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — passers-by stop and stare up at the sudden blossoms — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout or reptile eyes, animal ears or a tail on her.",
+ "date": "2026-12-07",
+ "record": "records/qinglong/mecha-casual3.bestiary_cine_gloss-ui.json",
+ "generation": {
+  "model": "ChatGPT image_gen",
+  "by": "gpt-session",
+  "png_sha256": "9aee3a85c78e42954a21d0d05727aa012a0f8055969d161c623e52ae59a2364f",
+  "ref_sha256": "ca49b140b9f5487d7de2805020781adb308d44c4199bb589bd41667cc8281bd2",
+  "webp": {
+   "quality": 90
+  },
+  "review_notes": [
+   "Subject is larger than the specified one-third scene height.",
+   "High-waisted bottom rendered with a lower waist."
+  ],
+  "original_png_sha256": "203b67c64f8a665c0d1939debbe1cbba218ba7e8167f78cb30f323be0248f0c5",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-07"
+}
