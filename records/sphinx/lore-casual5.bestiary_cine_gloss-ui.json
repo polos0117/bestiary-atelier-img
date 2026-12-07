@@ -1,0 +1,83 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "sphinx_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "33668e0c8ae33a3387178545a1616d6f6f0612596ff16e86b26979e96e53f5ce",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "escape_room",
+  "ofam": "game_cosplay",
+  "item": "gc_formal",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "summer",
+  "depth": "layered",
+  "cosplay": {
+   "source": "anime",
+   "game": "re_zero",
+   "character": "Emilia",
+   "cut": "formal",
+   "round": 1
+  },
+  "expr": "sensual",
+  "preset": "lean_in_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "sphinx_lore_bestiary_cine_gloss_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an escape room dressed as an old study — locked chests, a wall of clue cards without readable text, a dim desk lamp and a heavy wooden door.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a faithful cosplay of Emilia from Re:Zero − Starting Life in Another World — the costume's recognisable colours and parts, cut as a formal version — a long-sleeved, high-necked gown in the costume's colours with its signature trim and emblem, a slit or a hem above the knee may show the legs; the costume worn by the adult woman herself — she has her own adult face and body; it may show the legs or a little midriff, or be an ordinary swimsuit version at the beach or pool; no low neckline or cleavage focus, nothing sheer, never lingerie, a micro bikini, a bodysuit, a leotard, latex or a bunny suit; a natural, relaxed stance, no alluring pose, no situational exposure; the character's age is never shown — she is the atelier's adult woman wearing a costume-inspired outfit, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Emilia's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, worn by the adult woman herself. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: faint gold-dust shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her sphinx traits stay exactly as in the attached image — two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back.",
+ "date": "2026-12-07",
+ "record": "records/sphinx/lore-casual5.bestiary_cine_gloss-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "7f0aaa78ea90c24fecf3f167eef0d331d3b1472408bbb61f96e83569b930c621",
+  "ref_sha256": "33668e0c8ae33a3387178545a1616d6f6f0612596ff16e86b26979e96e53f5ce",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "re_zero",
+   "character": "Emilia",
+   "cut": "formal",
+   "round": 1
+  },
+  "tool": "built-in imagegen",
+  "input_reference": "sphinx_lore_bestiary_cine_gloss_f.webp",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "retries": [],
+  "review_notes": [
+   "Formal Emilia cosplay interpreted with open neckline and detached sleeves instead of the planned mostly-covered high-neck gown; no regeneration."
+  ]
+ },
+ "imported": "2026-12-07"
+}
