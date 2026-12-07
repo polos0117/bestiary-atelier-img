@@ -1,0 +1,75 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss",
+ "ref": "sphinx_mecha_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "9c7079c2b4a98e3499d48ce3c777a34f73fc5a688c9dbb5e60597a35b4c60e5e",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_spaceport",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "salute",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "past_midnight",
+  "season": "summer",
+  "own": "mecha",
+  "placeText": "an entry gate on a busy spaceport concourse — a curved scanning arch glowing amber, travellers and cargo bots waiting in line and departure light boards without readable text",
+  "ownProp": "a slim scanning wand",
+  "light": "low_warm",
+  "spot": "right_third",
+  "expr": "confident",
+  "preset": "salute_waist",
+  "prop": "0",
+  "outfit": "an inspector look fitted to her body — a cropped uniform jacket open over a sleek bodysuit top with a deep neckline, a short pleated skirt and thigh-high boots",
+  "scene": "she clears arrivals, standing at the scanning arch with one hand raised to stop the next traveller while she asks her question",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "sphinx_mecha_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: an entry gate on a busy spaceport concourse — a curved scanning arch glowing amber, travellers and cargo bots waiting in line and departure light boards without readable text.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: an inspector look fitted to her body — a cropped uniform jacket open over a sleek bodysuit top with a deep neckline, a short pleated skirt and thigh-high boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; head tilted slightly; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is raised in a crisp playful salute, fingertips together at the edge of her brow, palm angled down — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she clears arrivals, standing at the scanning arch with one hand raised to stop the next traveller while she asks her question\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: almost bare, a thin gold stripe decal beneath one eye; skin marks: glowing amber neural-link seams from her ears down to her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim armoured headpiece with two rounded lion-ear sensor housings and a striped, veil-shaped neck guard in gold and lapis) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a heavy glyph-shield) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, animal ears or a tail on her.",
+ "date": "2026-12-07",
+ "record": "records/sphinx/mecha-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "우주항 출입 심사관",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "45b1295f433c2b3fb1f974ce51e28d197837c2513ade1e2ce480f8f4aea89fe9",
+  "ref_sha256": "9c7079c2b4a98e3499d48ce3c777a34f73fc5a688c9dbb5e60597a35b4c60e5e",
+  "webp": {
+   "quality": 90
+  },
+  "generator": "built-in image_gen",
+  "original_png_sha256": "19f16eff28ad87c74b4f21eeca005505991746ffbc02a9512d6e1e2ad8c9669a",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "review_notes": [
+   "Square resized without crop; framing includes hip skirt."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-07"
+}
