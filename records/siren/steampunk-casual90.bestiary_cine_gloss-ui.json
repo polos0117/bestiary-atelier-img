@@ -1,0 +1,78 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss",
+ "ref": "siren_steampunk_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "0046bf683b0e0bc373de1862c85c2eb87e9b720eaa6d04b17ccf093becef98c7",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "travel_lookout",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "the lamp room at the top of a brass lighthouse in a steam age — a great faceted glass lens, polished brass rails, a spiral stair below and the sea stretching out under the evening sky",
+  "ownProp": "a soft polishing cloth and a brass oil can",
+  "light": "side",
+  "depth": "flat",
+  "expr": "confident",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a lighthouse keeper's look fitted to her body — a cropped teal oilskin jacket open over a low-cut corset top, short high-waisted canvas breeches, a brass-buckled belt and lace-up boots",
+  "scene": "she keeps the lighthouse, polishing the great lens before dusk so that ships find their way safely home instead of onto the rocks",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "siren_steampunk_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the lamp room at the top of a brass lighthouse in a steam age — a great faceted glass lens, polished brass rails, a spiral stair below and the sea stretching out under the evening sky.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a lighthouse keeper's look fitted to her body — a cropped teal oilskin jacket open over a low-cut corset top, short high-waisted canvas breeches, a brass-buckled belt and lace-up boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a soft polishing cloth and a brass oil can in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she keeps the lighthouse, polishing the great lens before dusk so that ships find their way safely home instead of onto the rocks\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: rosy cheeks, a soft coral lip, warm brown liner; skin marks: a small teal-ink anchor-and-shell tattoo on her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (brass diving goggles on her brow with two riveted copper fin-crests sweeping back over her ears) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a brass conch harp) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish face or gills, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/siren/steampunk-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "놋쇠 등대지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "7d9359b5505710deb0c887c1b86daa11b4e10cb444d2c61566852d9f092db0fb",
+  "ref_sha256": "0046bf683b0e0bc373de1862c85c2eb87e9b720eaa6d04b17ccf093becef98c7",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "7e763197b6441001d9cb66fdaedeaf4e2977d67560a3933b1ee7b600a8524fba",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "dimensions": [
+   1024,
+   1024
+  ],
+  "retries": [],
+  "review_notes": [
+   "Character polishes the brass oil can instead of the lighthouse lens. Looks toward the viewer rather than a neutral work gaze; crop extends below waist."
+  ],
+  "reference_source": "Selected world image 5 (gpt1); built-in imagegen with explicit referenced_image_paths",
+  "normalisation": "Aspect-preserving Lanczos resize to planned dimensions; original retained unchanged."
+ },
+ "imported": "2026-12-07"
+}
