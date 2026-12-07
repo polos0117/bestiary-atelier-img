@@ -1,0 +1,87 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss",
+ "ref": "sphinx_solarpunk_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "38e7c75215e3d0139336bd0219c49b3f65014334c28440ebb9a736f89b9ab3ce",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_wildflower_terrace",
+  "ofam": "workwear",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "prop",
+  "left": "prop",
+  "use": "book_read",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "own": "solarpunk",
+  "placeText": "a riddle maze garden on a terraced park between forest towers — low hedges and wildflower beds laid out in a spiral, slim wind turbines turning and visitors wandering the paths",
+  "ownProp": "a small trowel of white composite",
+  "light": "side",
+  "depth": "deep",
+  "expr": "serious",
+  "preset": "kneel_work",
+  "prop": "0",
+  "outfit": "a maze-gardener look fitted to her body — a cropped technical-knit wrap top, short high-waisted shorts of solar-weave fabric, a canvas tool belt and laced sandals",
+  "scene": "she designs the maze, kneeling at a turning in the path to plant the last clump of flowers that will close one of its false ways",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "sphinx_solarpunk_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: a riddle maze garden on a terraced park between forest towers — low hedges and wildflower beds laid out in a spiral, slim wind turbines turning and visitors wandering the paths.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a maze-gardener look fitted to her body — a cropped technical-knit wrap top, short high-waisted shorts of solar-weave fabric, a canvas tool belt and laced sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she reads a thin glowing e-paper slate held open in both hands — her own right hand holds the right page, her own left hand holds the left page.\nLEGS: both knees side by side on the ground, her lower legs folded straight back beneath her.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\nScene note: she designs the maze, kneeling at a turning in the path to plant the last clump of flowers that will close one of its false ways\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: dewy sun-kissed skin, a soft terracotta flush on her cheeks and lips; skin marks: a delicate gold sun-and-leaf line around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim white composite headset with two rounded lion-ear sensor shells of honey-tinted bio-resin) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a projector tablet) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-07",
+ "record": "records/sphinx/solarpunk-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "수수께끼 꽃미로 정원사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "ab2a88b4d58cf2ef108ce15e07aa74ba29bfa1e638cb6965aebe7d62f7de2f22",
+  "ref_sha256": "38e7c75215e3d0139336bd0219c49b3f65014334c28440ebb9a736f89b9ab3ce",
+  "webp": {
+   "quality": 90
+  },
+  "source_file": "exec-9aba97b9-8486-46b6-9580-ad08163d6fc6.png",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "retries": [],
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "LANCZOS resize, no cropping or regeneration"
+  },
+  "review_notes": [
+   "Maze-reading scene shows flowers and tools but no planting hand action; night scene rendered with a lighter rainy sky; original retained."
+  ]
+ },
+ "imported": "2026-12-07"
+}
