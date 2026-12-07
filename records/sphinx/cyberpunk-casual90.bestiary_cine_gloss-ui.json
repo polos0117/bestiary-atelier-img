@@ -1,0 +1,82 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss",
+ "ref": "sphinx_cyberpunk_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "52a606ce57c37d198fea692540208d42fb0ab43c147bbd378712e1678dc2fd66",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_late_office",
+  "ofam": "workwear",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "book_read",
+  "kind": "both",
+  "legs": "knees_together",
+  "gaze": "",
+  "time": "night_out",
+  "season": "autumn",
+  "own": "cyberpunk",
+  "placeText": "a corporate security floor at night — glass desks, floating screens of turning gold glyphs, a sealed vault gate glowing behind her and the city lights beyond the windows",
+  "ownProp": "a thin black glass slate",
+  "light": "dappled",
+  "spot": "left_third",
+  "expr": "confident",
+  "preset": "table_lean_use",
+  "prop": "0",
+  "outfit": "a security-consultant look fitted to her body — a cropped tailored jacket with glowing gold seams over a halter top, a short pencil skirt and high-heeled tech boots",
+  "scene": "she designs password gates, leaning over a glass desk as a lattice of gold glyphs locks itself together on the floating screen",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "sphinx_cyberpunk_bestiary_cine_gloss_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a corporate security floor at night — glass desks, floating screens of turning gold glyphs, a sealed vault gate glowing behind her and the city lights beyond the windows.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a security-consultant look fitted to her body — a cropped tailored jacket with glowing gold seams over a halter top, a short pencil skirt and high-heeled tech boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she reads a thin glowing e-paper slate held open in both hands — her own right hand holds the right page, her own left hand holds the left page.\nLEGS: knees together, feet slightly apart.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she designs password gates, leaning over a glass desk as a lattice of gold glyphs locks itself together on the floating screen\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a thin gold liner flick, a sheer rose-beige gloss, tiny gold dots at her temples; skin marks: thin gold glowing data-lines in geometric bands around her upper arms, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold visor-band across her brow with two small rounded lion-ear shells of smoked glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a data-slate) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, animal ears or a tail on her.",
+ "date": "2026-12-07",
+ "record": "records/sphinx/cyberpunk-casual90.bestiary_cine_gloss-ui.json",
+ "own": {
+  "job_ko": "비밀번호 관문 보안 컨설턴트",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "cd46a9c1e8b04215dd2c837a0d189f403bce6eaa4fe093c863a2392e0b8edb84",
+  "ref_sha256": "52a606ce57c37d198fea692540208d42fb0ab43c147bbd378712e1678dc2fd66",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "original_file": "cyberpunk-casual90-original.png",
+  "original_png_sha256": "dec9c08ce993003ab8b9baa88becf735593fc15ebd12764b3d574a0d5258abbd",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "resized_without_crop": true,
+  "review_notes": [
+   "Three-quarter face rather than strict profile. Jacket and halter reinterpreted as sleeveless tailored halter vest."
+  ],
+  "regenerated": false
+ },
+ "imported": "2026-12-07"
+}
