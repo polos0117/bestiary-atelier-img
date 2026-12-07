@@ -1,0 +1,77 @@
+{
+ "atelier": "bestiary",
+ "card": "qinglong",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss",
+ "ref": "qinglong_lore_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "44999c4cc0928e20763b14ee069191933283c0451a50b7cb9e386dd4a20e2113",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "velvet",
+   "fit": "oversized",
+   "layer": "cropped_jacket",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "night_livehouse",
+  "ofam": "subculture",
+  "item": "sc_mod",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "out",
+  "use": "mic_sing",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "spring",
+  "color": "denim",
+  "expr": "half_smile",
+  "preset": "light_check",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true
+ },
+ "file": "qinglong_lore_bestiary_cine_gloss_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — qinglong, the Azure Dragon of the East in Chinese myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a small live house with a low stage, a crowd barrier and amps.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a shift mini dress with a bold collar and go-go boots — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with rich, light-catching velvet, a relaxed oversized fit and a short cropped jacket worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame — her far arm, on the side away from the camera.\nPROP: with her own right hand she holds a microphone close to her lips; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: sheer pale powder, a soft plum-rose centre on her lips, a fine azure line at the outer eye corners; skin marks: a faint azure cloud-pattern shimmer along her collarbones, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide-brimmed hat hides her jade horns, a high scarf collar shadows the scales on her cheekbones, long sleeves cover the scales on her forearms and a long, full trench coat falls over her dragon tail. Her azure dragon traits stay tucked away out of sight except one small giveaway: a few azure scales glinting at her wrist below the cuff. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dragon pearl — a small glowing jade pearl) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout or reptile eyes, wings, claws instead of hands, extra or merged tails, a tail growing from anywhere but her lower back, a whole dragon beside her.",
+ "date": "2026-12-07",
+ "record": "records/qinglong/lore-casual7.bestiary_cine_gloss-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "fe09c7d4508cdf85a57ebbb676895286270d6e48d0529dc789f6854d111fc89d",
+  "ref_sha256": "44999c4cc0928e20763b14ee069191933283c0451a50b7cb9e386dd4a20e2113",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_file": "exec-19585f50-fef7-4c59-8b52-e0903addd383.png",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "review": "Dragon traits concealed; embellished collar styling differs from the requested mod look.",
+  "resized": false,
+  "retries": [
+   {
+    "level": "planned",
+    "result": "ok"
+   }
+  ]
+ },
+ "imported": "2026-12-07"
+}
