@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "tengu",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss",
+ "ref": "tengu_steampunk_bestiary_cine_gloss_f.webp",
+ "ref_sha256": "bcc23c90fabdda2347bfac77d1d438fe5956014f3febd89a79a5f33a1038fe14",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "hair_scarf",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wake_lake",
+  "ofam": "active",
+  "item": "ac_running_singlet",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "board_knees",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "night_out",
+  "event": "wear_run_breath",
+  "season": "autumn",
+  "cityWeather": "shower",
+  "light": "side",
+  "color": "pattern",
+  "expr": "exhausted",
+  "preset": "board_ride_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "pocket_watch",
+   "button_boots"
+  ]
+ },
+ "file": "tengu_steampunk_bestiary_cine_gloss_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — tengu, the crow-winged mountain spirit of Japanese folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a calm lake behind a little brass steam launch, its towline drawing her wooden board through a long white wake.\nEVENT — the picture is about this instant, caught mid-way: she has just pulled up at the end of her run, hands on her knees, catching her breath, a small satisfied smile as she looks back the way she came.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a lightweight running singlet with split running shorts — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric and a printed scarf tied as a headband, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean. For this outfit: sportswear is a gaslamp-era athletic kit — a fitted striped jersey or laced bodice, leg pieces as close-fitting knitted wool hose of the same length, leather gloves and laced ankle boots. Small touches of her world: a pocket watch on a fine chain clipped at her waist and buttoned heeled ankle boots. Any print or colour is rendered the way her world makes it — pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: drooping lids and brows, dull tired eyes, mouth slightly open and slack. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a folding glider rig strapped to her back) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: wind-flushed cheeks, a natural rose lip, goggle marks at her temples; skin marks: a small oxblood-ink crow-and-compass tattoo on her right forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a close leather aviator cap with brass flight goggles and two swept-back fins of black-lacquered brass feathers) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a brass war-fan) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a long red nose, a beak or a tengu mask over her face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/tengu/steampunk-casual9.bestiary_cine_gloss-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "fcd1e58a02b5d485dd60dc36aa67812bd64f19a9184f10137682c12422ed1d0f",
+  "ref_sha256": "bcc23c90fabdda2347bfac77d1d438fe5956014f3febd89a79a5f33a1038fe14",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "09bc2f389f27fdd7b4d21b6e13829e5240fb7557534be3da3b751426d91b69e4",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "review_notes": [
+   "Standing on quay with hands on knees; board lies beside her rather than ridden on water.",
+   "Athletic outfit interpreted as short gaslamp leather livery."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-07"
+}
