@@ -1,0 +1,49 @@
+{
+ "creature": "asena",
+ "ko": "아세나",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the asena, the grey she-wolf of the Göktürk founding legend of the steppe, reimagined as an adult woman — the mother of the khagans, honoured guest at the great autumn feast.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Central Asian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: heavy crimson silk brocade glows warm in firelight, gilded silver throws bright points of light, thick felt rugs stay soft and matte, and her fur shines with a warm golden edge.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long almond-shaped deep green eyes, fully open with the iris clearly visible; softly arched brows; a small nose with an upturned tip; soft, medium warm coral lips; light, warm ivory skin.\nMakeup: a soft smoky bronze liner, a warm gold sheen on her lids, a light flush on her cheeks, a warm coral tint on her lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, proud shoulders and a long stride; thick, wind-tossed warm honey-blonde hair grizzled with streaks of pale ash-silver like a wolf's winter coat, worn half-up, half-down, the top section tied back, parted in the centre with no bangs, two thin braids at her temples bound with gold rings, a small gold wolf-head bead at the end of one braid.\nSkin marks: a small dark-ink tattoo of a running wolf on her left upper arm — flat on the skin.\nShe-wolf traits, part of her own body: a pair of large upright grey wolf ears rising from the top of her head through her hair, thick-furred with pale inner fur; a long, bushy grey wolf tail growing from the base of her spine and falling to the backs of her knees, its tip darker; a soft ruff of silver-grey fur at her nape blending into her hair. Her face stays entirely human.\nPersonality: proud, watchful and fiercely loyal — cold to strangers, but she would cross the whole steppe for her own.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the wolf ears and the tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — OLD TURKIC STEPPE LEGEND\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a wrapped robe of crimson silk brocade woven with gold cloud and wolf patterns, crossed deep at the front and cinched by a wide sash of gold-embroidered black silk, a belt of gilded silver plaques with hanging chains, a light sable stole over her forearms, gold earrings with turquoise drops, soft red leather boots.\nColours: crimson and black, with gold and turquoise.\nExposure (bold): the wrap crossed in a deep plunging V with natural cleavage, the robe slipped off both shoulders to bare her shoulders and arms, the skirt split from the sash to the hip on one side so her leg shows as she stands. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: inside a great royal felt tent at an autumn feast at night: a lattice wall hung with embroidered felts, a central fire under the smoke ring, low tables of roast meat and silver bowls, guests in shadow along the walls.\nPower: a cold steppe wind whirls dry grass and fine snow around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand raising a gilded silver drinking bowl of mare's milk in a toast, the other resting on her sash; a warm, proud smile with her chin level, as if welcoming her own back home.\nLight: warm orange firelight from the central hearth below and in front of her, deep shadow at the tent walls, a thin cool moonbeam falling through the smoke ring onto her hair.\nComposition: her whole figure from the tips of her wolf ears to both feet inside the frame with clear margins, about four-fifths of the image height, the raised silver bowl, the central fire and the smoke ring of the tent roof inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, wolf or other animal. No captions, lettering, logo, watermark or frame border. Early-medieval steppe clothing, felt tents and horses only — the standard is plain cloth under a gold wolf head: no writing, emblem, modern flag or political symbol.\nAvoid: a wolf face, a muzzle or animal eyes, paws or claws, fur covering her body, a second pair of human ears, a wolf or dog beside her, crescent-and-star or national flag designs, blood or wounds, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1338,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1338
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1681
+  },
+  "seconds": 17.053,
+  "png_sha256": "78c702af75b8ec9eb5285a15a90a1926045c1d934e28c167ab5d58943232592d",
+  "prompt_sha256": "9fa781de74260f8b4bcb5c43aa54f81a601873d1652ce67caa87e2b9684e74fa",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "gpt2",
+  "summary": "Asena as the mother of the khagans presiding over a feast in a great felt tent, in a sash-cinched crimson silk robe split high, honey-blonde hair half-up with a centre part, deep green almond eyes, raising a gilded silver drinking bowl.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "asena_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

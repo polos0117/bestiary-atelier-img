@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "asena",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "asena_lore_bestiary_api25_f.webp",
+ "ref_sha256": "9848c22e105f7156064e61ea38a1a5f27096b3aebd8f7ab966f06a7badb163ae",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "layer": "boyfriend_shirt",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "spa_sauna",
+  "ofam": "swimwear",
+  "item": "sw_drape_grecian",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "wave",
+  "left": "chest_hand",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "moment": "foam_shoulder",
+  "season": "rainy",
+  "color": "tonal",
+  "shade": "tonal_green",
+  "expr": "proud",
+  "preset": "wave_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "asena_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — asena, the grey she-wolf of the Göktürk founding legend of the steppe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a wooden sauna and cold plunge with a cooling lounge.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nSmall moment: a few clumps of bath foam cling to her shoulder and collarbone.\nOutfit: a Grecian-draped one-shoulder swimsuit with fine pleats running from shoulder to hip — in layered greens — sage, olive and deep pine, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a textured crinkle swim fabric and an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is raised beside her face, waving — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests lightly on her collarbone — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a small dark-ink tattoo of a running wolf on her left upper arm, flat on the skin.\n\nBODY: her she-wolf traits stay exactly as in the attached image — a pair of large upright grey wolf ears rising from the top of her head through her hair, thick-furred with pale inner fur; a long, bushy grey wolf tail growing from the base of her spine and falling to the backs of her knees, its tip darker; a soft ruff of silver-grey fur at her nape blending into her hair. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her wolf banner — a tiny plain grey pennant charm topped with a gold wolf head) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wolf face, a muzzle or animal eyes, paws or claws, fur covering her body, a second pair of human ears, a wolf or dog beside her, crescent-and-star or national flag designs, blood or wounds.",
+ "date": "2026-12-08",
+ "record": "records/asena/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "2171f0b2177b7ea7c8fa2d85f3627ecc7b0792a1d3de081f22850f3027268e43",
+  "ref_sha256": "9848c22e105f7156064e61ea38a1a5f27096b3aebd8f7ab966f06a7badb163ae",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2117,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1253
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2460
+  },
+  "seconds": 15.786,
+  "prompt_sha256": "9aefe80ca481ed4be2b08de5d601c7619d873deda01943fb81a5004d38c5e179",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "16a3d2d6f7ef493ad8ce4fff72c6b94501718837066ee6ef24a4f837b59d9ac7"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

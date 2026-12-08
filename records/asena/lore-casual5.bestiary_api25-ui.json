@@ -1,0 +1,123 @@
+{
+ "atelier": "bestiary",
+ "card": "asena",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "asena_lore_bestiary_api25_f.webp",
+ "ref_sha256": "9848c22e105f7156064e61ea38a1a5f27096b3aebd8f7ab966f06a7badb163ae",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_asena_caravan_post",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__bunny",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "heels_dangle",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "dawn",
+  "event": "wear_stage_final_pose",
+  "season": "spring",
+  "light": "dappled",
+  "spot": "right_third",
+  "cosplay": {
+   "source": "anime",
+   "game": "bleach",
+   "character": "Rangiku Matsumoto",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__bunny",
+    "design": "roleplay.bunny",
+    "ko": "바니 코스튬",
+    "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_ears",
+     "act_stage",
+     "act_tail",
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "roleplay",
+     "item": "bunny"
+    }
+   }
+  },
+  "expr": "determined",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "asena_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — asena, the grey she-wolf of the Göktürk founding legend of the steppe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the high steppe and the Altai mountains of the early Turkic khaganate. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a caravan trading post on the old Silk Road at the edge of the steppe, camels and horses being unloaded, bolts of silk, felt and furs piled on carpets and merchants bargaining under awnings.\nEVENT — the picture is about this instant, caught mid-way: she is frozen in the final pose of the routine, one arm up, her chest rising and falling, a strand of hair stuck across her cheek.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Rangiku Matsumoto from Bleach, reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Rangiku Matsumoto's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small dark-ink tattoo of a running wolf on her left upper arm, flat on the skin.\n\nBODY: her she-wolf traits stay exactly as in the attached image — a pair of large upright grey wolf ears rising from the top of her head through her hair, thick-furred with pale inner fur; a long, bushy grey wolf tail growing from the base of her spine and falling to the backs of her knees, its tip darker; a soft ruff of silver-grey fur at her nape blending into her hair. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wolf face, a muzzle or animal eyes, paws or claws, fur covering her body, a second pair of human ears, a wolf or dog beside her, crescent-and-star or national flag designs, blood or wounds. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/asena/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "239bae48c3c89205262911ca6a90098ff39cb5aa4210aa71b4c9cd822a4e3cc5",
+  "ref_sha256": "9848c22e105f7156064e61ea38a1a5f27096b3aebd8f7ab966f06a7badb163ae",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2472,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1608
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2815
+  },
+  "seconds": 20.575,
+  "prompt_sha256": "03f3f569fe770909646520130c92c9eb598d7421c59baf18dcb666cb968ea5dc",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "16a3d2d6f7ef493ad8ce4fff72c6b94501718837066ee6ef24a4f837b59d9ac7"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "cosplay": {
+   "source": "anime",
+   "game": "bleach",
+   "character": "Rangiku Matsumoto",
+   "cut": "bunny"
+  }
+ },
+ "imported": "2026-12-08"
+}
