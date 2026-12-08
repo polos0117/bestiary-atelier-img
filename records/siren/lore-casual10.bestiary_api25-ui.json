@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual10",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "siren_lore_bestiary_api25_f.webp",
+ "ref_sha256": "0b045372679b2e7a52b8bf6691cc9c34d7df476d2e53a1ebc54f32512c22ea4c",
+ "scene": {
+  "treeV": 2,
+  "time": "past_midnight",
+  "evkind": "work_moment",
+  "ofree": true,
+  "sfree": true,
+  "recent": [
+   "the great hall of a medieval Scottish castle — holds her own object in both hands in front of her",
+   "a bridal room — carries a camera by its grip at her side",
+   "a glassy turquoise cove in the morning — standing balanced on her board",
+   "a candlelit gala dinner hall — holds a cup in both hands",
+   "a clear pool below a mossy waterfall in a wooded glen — chest-deep in the water",
+   "a ring of tall standing stones on a heather moor at dawn — standing with her back gently arched and her weight shifted onto one hip",
+   "a convention photo zone under ring lights — standing",
+   "a walled castle garden — hugs a ukulele to her chest",
+   "an all-night diner booth by the window — standing",
+   "a sunny enclosed veranda with drying racks overhead — sitting on the ground",
+   "a rocky coast path with tide pools — sitting on the ground",
+   "a small repair kiosk with a cluttered workbench — standing",
+   "a themed concept café of pastel booths — standing at a work surface",
+   "the deck of an ancient Greek galley under sail — chest-deep in the water",
+   "an outdoor court for tennis or basketball — crouching down low",
+   "a Korean jjimjilbang hall with heated floors and sleeping mats — standing",
+   "a candlelit gala dinner hall — standing"
+  ],
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "siren_lore_bestiary_api25_f_casual10.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her world and her own legend — the creature she comes from, its old tales, its places and habits — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the great hall of a medieval Scottish castle — holds her own object in both hands in front of her; a bridal room — carries a camera by its grip at her side; a glassy turquoise cove in the morning — standing balanced on her board; a candlelit gala dinner hall — holds a cup in both hands; a clear pool below a mossy waterfall in a wooded glen — chest-deep in the water; a ring of tall standing stones on a heather moor at dawn — standing with her back gently arched and her weight shifted onto one hip; a convention photo zone under ring lights — standing; a walled castle garden — hugs a ukulele to her chest; an all-night diner booth by the window — standing; a sunny enclosed veranda with drying racks overhead — sitting on the ground; a rocky coast path with tide pools — sitting on the ground; a small repair kiosk with a cluttered workbench — standing; a themed concept café of pastel booths — standing at a work surface; the deck of an ancient Greek galley under sail — chest-deep in the water; an outdoor court for tennis or basketball — crouching down low; a Korean jjimjilbang hall with heated floors and sleeping mats — standing; a candlelit gala dinner hall — standing.\nEvent (required — kind: a moment that has just happened in the middle of her work or role): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her world's own daily life, weather or festivals, from her own legend, or from her own personality (what would only happen to her, here?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face), cause and reaction both in frame, or wide; vary from the set's other events.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nTime of day (fixed): past midnight — the last lamps still burning and the streets nearly empty — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack), worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a faint nacre shimmer like wet pearl along her shoulders, flat on the skin.\n\nBODY: her siren traits stay exactly as in the attached image — two translucent fin-shaped ears fanning back from the sides of her head where human ears would be, pale aqua webbing stretched between fine pearly ribs; a scatter of small pearly scales along her collarbones and over her hips, catching the light like nacre; and small translucent webbed fins flaring from the outer edge of each wrist and each ankle.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her conch harp — a small spiral shell strung with silver) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail or mermaid tail instead of legs, bird wings or feathers, gills or a fish face, extra fins, webbed fingers.",
+ "date": "2026-12-08",
+ "record": "records/siren/lore-casual10.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "42e04a40780ef5687b91d5939c91d7f7f05c0d0a6aed942738626b5df31447eb",
+  "ref_sha256": "0b045372679b2e7a52b8bf6691cc9c34d7df476d2e53a1ebc54f32512c22ea4c",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2659,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1795
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 3002
+  },
+  "seconds": 20.138,
+  "prompt_sha256": "ce6c136495198e7042399e2a706c45038b00f10b9cd28488d1ff62e26603210d",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "560a05ca8fd270f3b5e26b0d43ded0d4080e28cd62e4c5939123b42ed34478ff"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "free_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her world and her own legend — the creature she comes from, its old tales, its places and habits — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the great hall of a medieval Scottish castle — holds her own object in both hands in front of her; a bridal room — carries a camera by its grip at her side; a glassy turquoise cove in the morning — standing balanced on her board; a candlelit gala dinner hall — holds a cup in both hands; a clear pool below a mossy waterfall in a wooded glen — chest-deep in the water; a ring of tall standing stones on a heather moor at dawn — standing with her back gently arched and her weight shifted onto one hip; a convention photo zone under ring lights — standing; a walled castle garden — hugs a ukulele to her chest; an all-night diner booth by the window — standing; a sunny enclosed veranda with drying racks overhead — sitting on the ground; a rocky coast path with tide pools — sitting on the ground; a small repair kiosk with a cluttered workbench — standing; a themed concept café of pastel booths — standing at a work surface; the deck of an ancient Greek galley under sail — chest-deep in the water; an outdoor court for tennis or basketball — crouching down low; a Korean jjimjilbang hall with heated floors and sleeping mats — standing; a candlelit gala dinner hall — standing.\nEvent (required — kind: a moment that has just happened in the middle of her work or role): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her world's own daily life, weather or festivals, from her own legend, or from her own personality (what would only happen to her, here?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face), cause and reaction both in frame, or wide; vary from the set's other events.\nPlace: a small harbour-side karaoke bar past midnight, low wooden ceiling hung with old fishing nets and glass floats, a tiny stage with a single standing microphone, a long bar crowded with weathered adult fishermen and dockworkers in knit caps, the dark harbour and moored boats beyond the steamy window\nActivity: working the late shift as the bar's resident singer, she has just begun an old sea song and it has gone too well — every sailor in the bar has risen to his feet in a daze and drifted toward the stage, beer mugs tipping and spilling forgotten on the tables, while the bartender behind her clamps both hands over his ears; she notices mid-note and breaks into a guilty little laugh\nPose: standing at the microphone stand, body turned three-quarters toward the camera, her right hand holding the microphone at her lips, her left hand raised at shoulder height with the palm out in a sheepish 'wait, stop' gesture toward the approaching crowd; weight on one leg\nFraming: three-quarter (thighs up) from the side of the small stage at her eye level, the dazed sailors crowding toward her and the ear-covering bartender both in frame\nTime of day (fixed): past midnight — the last lamps still burning and the streets nearly empty — set your scene at this time.\nOutfit: a liquid-silver chainmail halter mini dress with a deep plunging neckline and a fully open back, a high slit at one thigh, a slim pearl choker, sheer silver-grey thigh-high stockings and strappy silver heels, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a faint nacre shimmer like wet pearl along her shoulders, flat on the skin.\n\nBODY: her siren traits stay exactly as in the attached image — two translucent fin-shaped ears fanning back from the sides of her head where human ears would be, pale aqua webbing stretched between fine pearly ribs; a scatter of small pearly scales along her collarbones and over her hips, catching the light like nacre; and small translucent webbed fins flaring from the outer edge of each wrist and each ankle.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her conch harp — a small spiral shell strung with silver) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail or mermaid tail instead of legs, bird wings or feathers, gills or a fish face, extra fins, webbed fingers.",
+  "free_design": {
+   "Place": "a small harbour-side karaoke bar past midnight, low wooden ceiling hung with old fishing nets and glass floats, a tiny stage with a single standing microphone, a long bar crowded with weathered adult fishermen and dockworkers in knit caps, the dark harbour and moored boats beyond the steamy window",
+   "Activity": "working the late shift as the bar's resident singer, she has just begun an old sea song and it has gone too well — every sailor in the bar has risen to his feet in a daze and drifted toward the stage, beer mugs tipping and spilling forgotten on the tables, while the bartender behind her clamps both hands over his ears; she notices mid-note and breaks into a guilty little laugh",
+   "Pose": "standing at the microphone stand, body turned three-quarters toward the camera, her right hand holding the microphone at her lips, her left hand raised at shoulder height with the palm out in a sheepish 'wait, stop' gesture toward the approaching crowd; weight on one leg",
+   "Framing": "three-quarter (thighs up) from the side of the small stage at her eye level, the dazed sailors crowding toward her and the ear-covering bartender both in frame",
+   "Outfit": "a liquid-silver chainmail halter mini dress with a deep plunging neckline and a fully open back, a high slit at one thigh, a slim pearl choker, sheer silver-grey thigh-high stockings and strappy silver heels"
+  }
+ },
+ "imported": "2026-12-08"
+}
