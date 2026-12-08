@@ -1,0 +1,87 @@
+{
+ "atelier": "bestiary",
+ "card": "jinn",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jinn_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "2d6afbafca87ed134f5c1f90e5fae32c3f494bd061dd03fcb6dc67c36ed7612d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_rooftop_tank",
+  "ofam": "game_cosplay",
+  "item": "gc_bodysuit__lg_min_monochrome_body",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "event": "ji_smoke_story",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Razor",
+   "cut": "bodysuit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bodysuit__lg_min_monochrome_body",
+    "design": "lingerie.lg_min_monochrome_body",
+    "ko": "모노크롬 보디수트",
+    "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_min_monochrome_body"
+    }
+   }
+  },
+  "expr": "playful",
+  "preset": "kneel_clasp",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "jinn_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — jinn, the lamp-bound spirit of smokeless fire from the tales of the Thousand and One Nights, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a city rooftop at midnight beside a water tank — lit windows of the towers all around, a washing line and a cool wind.\nEVENT — the picture is about this instant, caught mid-way: she is telling a long story by lamplight to a hushed little circle of listeners, and the blue smoke from her lamp is drawing the ships and palaces of the tale in the air above them.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Razor from Genshin Impact, reinterpreted as a minimal monochrome bodysuit with a square neckline and no trim; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Razor's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: asymmetric grin with teeth just showing, one brow raised, eyes narrowed with amusement. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: faint ember-orange arabesque lines on the backs of her hands, flat on the skin.\n\nBODY: her jinn traits stay exactly as in the attached image — pale blue smoke rising in soft wisps from the crown of her hair and curling from her fingertips; a faint ember-orange glow under her skin like banked coals, brightest at her collarbones and wrists. Her legs and feet are fully human and stand on the ground; her face stays human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the listeners lean in, not wanting the story to end — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a smoke tail in place of her legs, blue, red or green skin, horns, pointed ears, a cartoon genie look, a jewelled turban, religious imagery, calligraphy.",
+ "date": "2026-12-08",
+ "record": "records/jinn/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "9866276b6d534a05403981f52682ff25b68dc9f277ffa43c5558b6911733e5e0",
+  "ref_sha256": "2d6afbafca87ed134f5c1f90e5fae32c3f494bd061dd03fcb6dc67c36ed7612d",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Razor",
+   "cut": "bodysuit"
+  }
+ },
+ "imported": "2026-12-08"
+}
