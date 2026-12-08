@@ -1,0 +1,117 @@
+{
+ "atelier": "bestiary",
+ "card": "qinglong",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "qinglong_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "2cdda5bdd5eba72b924cb19edd38233889746108ff549e93b664eb9dfd6bcb3d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_festival",
+  "ofam": "game_cosplay",
+  "item": "gc_winter__wk_shearling",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "midday",
+  "event": "fam_wk_mitten_snow",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "light": "side",
+  "depth": "deep",
+  "view": "foreground",
+  "cosplay": {
+   "source": "game",
+   "game": "final_fantasy_7",
+   "character": "Vincent Valentine",
+   "cut": "winter",
+   "round": 1,
+   "outfit": {
+    "key": "gc_winter__wk_shearling",
+    "design": "cosplay.winter.wk_shearling",
+    "ko": "오픈 무스탕 + 오프숄더 니트 미니",
+    "en": "an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "cleavage",
+     "collar"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "winter_knit",
+     "item": "wk_shearling"
+    }
+   }
+  },
+  "expr": "flustered",
+  "preset": "shelf_high_look",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "qinglong_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — qinglong, the Azure Dragon of the East in Chinese myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a festival street of lanterns, food stalls and paper decorations.\nEVENT — the picture is about this instant, caught mid-way: one mitten has just dropped into the snow — she is crouched to pick it up, shaking the snow out of it, her bare hand tucked under her arm.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Vincent Valentine from Final Fantasy VII, reinterpreted as an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Vincent Valentine's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a faint azure cloud-pattern shimmer along her collarbones, flat on the skin.\n\nBODY: her azure dragon traits stay exactly as in the attached image — two branching antler-like dragon horns of pale jade-blue swept back from her hair above her temples; small azure scales glinting high on her cheekbones and along the outer sides of her forearms; and one long azure dragon tail growing from her lower back, covered in fine overlapping scales with a pale underside and a soft silver-white mane along its ridge, curving down behind her and sweeping around her feet.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout or reptile eyes, wings, claws instead of hands, extra or merged tails, a tail growing from anywhere but her lower back, a whole dragon beside her.",
+ "date": "2026-12-08",
+ "record": "records/qinglong/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "55a636d7ef093db9b7ea89d6b895aaedeb97f8cc868e0b791bae8fc6aa84e326",
+  "ref_sha256": "2cdda5bdd5eba72b924cb19edd38233889746108ff549e93b664eb9dfd6bcb3d",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "final_fantasy_7",
+   "character": "Vincent Valentine",
+   "cut": "winter",
+   "round": 1,
+   "outfit": {
+    "key": "gc_winter__wk_shearling",
+    "design": "cosplay.winter.wk_shearling",
+    "ko": "오픈 무스탕 + 오프숄더 니트 미니",
+    "en": "an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "cleavage",
+     "collar"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "winter_knit",
+     "item": "wk_shearling"
+    }
+   }
+  },
+  "source_image": "/workspace/scratch/7ac363cabbf1/generated_images/exec-03b7baaf-e859-4ee2-a1b3-16ebeb6a0ac6.png",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "resized": false
+ },
+ "imported": "2026-12-08"
+}
