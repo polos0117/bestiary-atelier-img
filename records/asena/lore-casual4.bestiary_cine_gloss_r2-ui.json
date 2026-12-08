@@ -1,0 +1,78 @@
+{
+ "atelier": "bestiary",
+ "card": "asena",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "asena_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9226cb18c7f118916717f0d4459d99ab70be7e3035ad61562a3e7e799b2ee4e3",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dr_flower_sea",
+  "ofam": "roleplay",
+  "item": "masquerade_costume",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "hair": "half_up",
+  "color": "pattern",
+  "expr": "relieved",
+  "preset": "lean_in_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "asena_lore_bestiary_cine_gloss_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — asena, the grey she-wolf of the Göktürk founding legend of the steppe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a sea of luminous flowers under a violet night sky, petals drifting upward instead of falling.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nOutfit: a masquerade costume with a feathered eye mask, a structured bodice and a full skirt — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: wind-flushed cheeks, a fine dark line along her upper lids, a natural rose lip; skin marks: a small dark-ink tattoo of a running wolf on her left upper arm, flat on the skin.\n\nBODY: her she-wolf traits stay exactly as in the attached image — a pair of large upright grey wolf ears rising from the top of her head through her hair, thick-furred with pale inner fur; a long, bushy grey wolf tail growing from the base of her spine and falling to the backs of her knees, its tip darker; a soft ruff of silver-grey fur at her nape blending into her hair. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her wolf banner — a tiny plain grey pennant charm topped with a gold wolf head) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wolf face, a muzzle or animal eyes, paws or claws, fur covering her body, a second pair of human ears, a wolf or dog beside her, crescent-and-star or national flag designs, blood or wounds.",
+ "date": "2026-12-08",
+ "record": "records/asena/lore-casual4.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "aa3f0214d4e54469431dfd12da973ae64a707399859c4323dd171472f0609cb6",
+  "ref_sha256": "9226cb18c7f118916717f0d4459d99ab70be7e3035ad61562a3e7e799b2ee4e3",
+  "webp": {
+   "quality": 90
+  },
+  "generation_tool": "built-in imagegen",
+  "source_png_sha256": "1cd33ba516453bced67d52fc5d9317cc2e3bd0df425041caccea91123be06336",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "retries": [],
+  "resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "Lanczos, no cropping"
+  }
+ },
+ "imported": "2026-12-08"
+}
