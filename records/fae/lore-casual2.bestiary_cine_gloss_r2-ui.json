@@ -1,0 +1,91 @@
+{
+ "atelier": "bestiary",
+ "card": "fae",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "fae_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "60955cd1e361a27702c017eb32c2b2ae16c06235472d50498de3ff39c1e4c9ad",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "layer": "sheer_robe",
+   "acc": "choker",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dr_moon_lake",
+  "ofam": "lingerie",
+  "item": "lg_min_monochrome_body",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "top_off",
+  "left": "top_off",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "midday",
+  "light": "side",
+  "color": "denim",
+  "expr": "sensual",
+  "preset": "dress_top_off",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "moderate"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "fae_lore_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — aos sí, the elegant trickster fairy of the Irish and Scottish fairy mounds, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a still, shallow lake that reflects two moons, its water glowing softly, lotus lanterns floating on it.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a minimal monochrome bodysuit with a square neckline and no trim — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with worn slipping down off one shoulder, a sheer chiffon robe falling open over it and a thin velvet choker, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: crossed hands grip the hem of a loose top and lift it up over her head, her lingerie underneath.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: soft champagne eyelids, pale rose cheeks and rose beige lips; skin marks: a fine silver spiral-and-knot pattern painted along her left forearm, flat on the skin.\n\nBODY: her fairy traits stay exactly as in the attached image — two pairs of large translucent insect wings growing from her shoulder blades — long dragonfly-like upper wings and rounded moth-like lower wings, glass-thin with fine silver veins and a faint rainbow sheen, half-raised behind her; long, delicately pointed ears rising through her hair; a soft moth-dust shimmer on her shoulders and cheekbones. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her silver branch — a small silver sprig hung with apple-shaped bells) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, antennae, compound eyes or an insect-like face, feathered or bat wings, an insect body or extra limbs, wings growing from anywhere but her back.",
+ "date": "2026-12-08",
+ "record": "records/fae/lore-casual2.bestiary_cine_gloss_r2-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "1423f61d8235810a340937db302139307159694bc7c592d6d76e853f393ab65f",
+  "ref_sha256": "60955cd1e361a27702c017eb32c2b2ae16c06235472d50498de3ff39c1e4c9ad",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "moderate",
+    "result": "success"
+   }
+  ],
+  "source_size": [
+   1254,
+   1254
+  ],
+  "source_file": "exec-6301dad9-9f73-4a71-ab36-3190f9286bad.png",
+  "resized_to": [
+   1024,
+   1024
+  ]
+ },
+ "imported": "2026-12-08"
+}
