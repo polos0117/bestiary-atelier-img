@@ -1,0 +1,49 @@
+{
+ "creature": "siren",
+ "ko": "세이렌",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the siren, the sea-singer of Greek myth whose song draws sailors to the rocks, reimagined as an adult woman — a night priestess of a ruined sea temple who sings for the drowned.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mediterranean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: finely pleated silk catches long rippling highlights, polished silver ornaments throw small cold sparkles, weathered marble stays matte and pale, and the sea glitters under the moon.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; clear violet cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small, straight nose; thin soft rose lips with a defined cupid's bow; light, sun-warmed skin.\nMakeup: a smoky violet shimmer swept along her lids, a cool rosy flush high on her cheeks, a soft rose tint on her lips.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, rounded shoulders; wavy deep wine-red hair fading to coral at the ends, pinned into an elegant updo, a few strands falling at her neck, with light, wispy bangs, threaded with tiny shells and a strand of pearls, damp-looking wavy ends glistening like sea spray.\nSkin marks: a faint nacre shimmer like wet pearl along her shoulders — flat on the skin.\nSiren traits, part of her own body: two translucent fin-shaped ears fanning back from the sides of her head where human ears would be, pale aqua webbing stretched between fine pearly ribs; a scatter of small pearly scales along her collarbones and over her hips, catching the light like nacre; and small translucent webbed fins flaring from the outer edge of each wrist and each ankle.\nPersonality: warm, playful and dangerously inviting — she enjoys being listened to.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the fin ears, pearly scales and small wrist and ankle fins are the only additions — she stands on two human legs and bare feet.\n\n3. COSTUME AND EQUIPMENT — ANCIENT GREEK MYTH\nSilhouette: a robe of fine narrow pleats wrapped around the body and knotted beneath the bust, falling straight to the ankles.\nCostume: an ancient Greek pleated chiton of fine violet silk wrapped around her body and knotted beneath the bust with silver cords, a long sheer silver-grey himation scarf draped over one forearm, a silver diadem of small shells across her hair, silver ankle chains, bare feet.\nColours: deep violet and silver-grey, with polished silver.\nExposure (bold): the pleats wrapped low across the bust into a deep plunging neckline with natural cleavage, both shoulders bare above the cords, and the wrap opening at one side in a high slit to the hip that parts as she stands — no leg pushed out for it. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a ruined temple of Poseidon on a headland at night: broken white marble columns against a starry sky, a cracked marble altar strewn with shells, the moonlit sea glittering far below the cliff.\nPower: a soft ring of sea mist and foam drifts around her, catching the light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a slender double aulos pipe held loosely at her side in one hand; a slow, heavy-lidded smile that promises a secret.\nLight: cool silver moonlight from above and behind, a faint warm glow from a small oil lamp on the altar lighting her face from one side.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the broken columns on both sides and the sea below inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Ancient Greek clothing, architecture and materials only.\nAvoid: a fish tail or mermaid tail instead of legs, bird wings or feathers, gills or a fish face, extra fins, webbed fingers, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1239,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1239
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1582
+  },
+  "seconds": 23.17,
+  "png_sha256": "9e4f329fc26807c57787a3a7080eb79eb19914ac0265860ba382c9af2674d0b2",
+  "prompt_sha256": "49986095bda05e881266d2d5308c6b92919f5a39928e2f5837ba0de4a4cf7803",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "gpt2",
+  "summary": "A siren as a night priestess at a ruined temple of Poseidon in a pleated violet chiton knotted under the bust, wine-red hair in an updo, violet cat eyes, holding a double aulos by moonlight.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "siren_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
