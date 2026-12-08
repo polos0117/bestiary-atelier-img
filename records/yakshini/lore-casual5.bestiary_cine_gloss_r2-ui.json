@@ -1,0 +1,93 @@
+{
+ "atelier": "bestiary",
+ "card": "yakshini",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "yakshini_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "16f2ef47be5901feb0da9478a691c2884757731e1f0bad4d7a0a36d8f5f54475",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_lore_crossroads",
+  "ofam": "game_cosplay",
+  "item": "gc_latex__zip_catsuit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "salute",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "night_out",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "sword_art_online",
+   "character": "Sinon",
+   "cut": "latex",
+   "round": 1,
+   "outfit": {
+    "key": "gc_latex__zip_catsuit",
+    "design": "cosplay.latex.zip_catsuit",
+    "ko": "지퍼 라텍스 캣수트",
+    "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "proud",
+  "preset": "salute_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "yakshini_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the river towns and flowering groves of ancient India, from Mathura on the Yamuna to the carved stone gateways of Sanchi. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a lonely crossroads at twilight — an old milestone, a single crooked tree and the road running off into the hills.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Sinon from Sword Art Online, reinterpreted as a glossy latex catsuit with a front zipper opened to the sternum; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Sinon's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is raised in a crisp playful salute, fingertips together at the edge of her brow, palm angled down — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a delicate red-brown henna vine pattern on the backs of her hands, flat on the skin.\n\nBODY: her yakshini traits stay exactly as in the attached image — slender flowering vines growing from her hair and the tops of her shoulders, twining down her upper arms, with small glossy leaves and clusters of orange-red ashoka blossoms; faint leaf-vein patterns glowing soft green under the skin of her arms and collarbones, never on her face. Her face, hands and feet stay human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a stone-statue face, bark or leaves on her face, green or bark-textured skin, extra arms, a bare chest, roots for feet, vines growing from anywhere but her hair and shoulders, a forehead mark. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/yakshini/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "3a4fe00ec7d15f42d5f937b8e79697c5229343833a7f4278ab43c1955e3a2650",
+  "ref_sha256": "16f2ef47be5901feb0da9478a691c2884757731e1f0bad4d7a0a36d8f5f54475",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "sword_art_online",
+   "character": "Sinon",
+   "cut": "latex",
+   "round": 1,
+   "outfit": {
+    "key": "gc_latex__zip_catsuit",
+    "design": "cosplay.latex.zip_catsuit",
+    "ko": "지퍼 라텍스 캣수트",
+    "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "imported": "2026-12-08"
+}
