@@ -1,0 +1,95 @@
+{
+ "atelier": "bestiary",
+ "card": "phoenix",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "phoenix_lore_bestiary_api25_f.webp",
+ "ref_sha256": "f0060ca254e0c1bab1b0a296d4cb9c833c5e7ddaf00aaee71ca33fc28f598218",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "bakery_kitchen",
+  "ofam": "drape",
+  "item": "greek_chiton",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "commute_am",
+  "season": "winter",
+  "hair": "pinned_up",
+  "color": "pattern",
+  "expr": "",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "bag"
+ },
+ "file": "phoenix_lore_bestiary_api25_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a small bakery workroom with a floury wooden worktable and warm ovens.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nOutfit: a Greek chiton — a long draped dress pinned at both shoulders with gold brooches, a high side slit, a gold cord crossed under the bust and gold arm cuffs — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs).\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a thin dark liner, a warm copper sheen on her lids, a pale peach-beige lip; skin marks: faint gold feather-pattern lines on her shoulders, glowing warmly, flat on the skin.\n\nBODY: her phoenix traits stay exactly as in the attached image — a pair of great wings growing from her back, spread wide and high, covered in long layered feathers of crimson, scarlet and orange that brighten to living flame at their edges; a long fall of tail plumes growing from her lower back and sweeping to the ground behind her, each plume ending in a flickering flame-tip; and the ends of her curls glowing like embers, a few tiny sparks drifting from them.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her rebirth flame feather — a small feather tipped with living flame) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird beak or bird face, bird legs or talons instead of feet, feathers growing from her arms or face, more than two wings, wings growing from anywhere but her back.",
+ "date": "2026-12-08",
+ "record": "records/phoenix/lore-casual6.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "89ae3c9bc9d74493b8105a1cc86ab7472c2f5ae7704430df4d1cad53588e5cb9",
+  "ref_sha256": "f0060ca254e0c1bab1b0a296d4cb9c833c5e7ddaf00aaee71ca33fc28f598218",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2109,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1245
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2452
+  },
+  "seconds": 17.879,
+  "prompt_sha256": "657a527b5be0d612d471a0da2bc74691d51f9dbe1eb56213163fdebfa54a07d6",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "e91dd25ba92081a2ef7fc2f250c325e24192d7c4385c4ff4adca98ea2429c8c3"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}
