@@ -1,0 +1,49 @@
+{
+ "creature": "gumiho",
+ "ko": "구미호",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the gumiho, the nine-tailed fox of Korean folklore, reimagined as an adult woman — a fox spirit posing as a Goryeo palace court lady.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: layered silk gauze glows translucent at its edges, gold-thread embroidery glints, polished white jade stays cool and deep, and the white tail fur scatters soft light.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long pale violet phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small nose with a delicately pointed tip; small, bow-shaped soft pink lips; light, warm ivory skin.\nMakeup: a pale pearl powder, a soft pink-lilac shimmer on the lids, a soft pink tint on her lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, relaxed shoulders; silver-white hair with a single crimson forelock, gathered into a low chignon at the nape, with long side-swept bangs, a long red ribbon tied in it, a pearl-tipped silver hairpin.\nSkin marks: faint pale-gold fox-fire lines along one collarbone and her left forearm — flat on the skin.\nFox traits, part of her own body: two upright black fox ears with ivory inner fur rising from her hair, and nine fox tails growing from her lower back, fanned out behind her at different heights like an open fan so that each of the nine tips stays separate and visible — lush, full white fox tails with pale cream tips, thick and soft, each with its own weighted curve.\nPersonality: reserved and mischievous — she knows she is being watched.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the tails are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — KOREAN FOLKLORE\nSilhouette: layered robes and an open outer coat with long, wide trailing sleeves.\nCostume: Goryeo-era court dress — a long pale celadon silk underrobe, a layered gauze robe in soft lilac, an open outer coat of deep plum-red silk with long, wide trailing sleeves embroidered with fox-fire cloud scrolls in gold thread, a wide sash fastened with a white jade buckle, a long white silk tassel ornament hanging at her hip.\nColours: pale celadon, soft lilac and deep plum-red, with gold thread and small accents of white jade.\nExposure (bold): the layered robes cross low into a deep neckline with natural cleavage, cut open across both shoulders by design so the collars rest at her upper arms, the underrobe slit high at one side along its full length — it shows the side line of one leg as she stands, no leg pushed out for it. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a Goryeo palace courtyard at night in the first snow: red-lacquered wooden corridors under curved tiled eaves, paper lanterns glowing along the snow-dusted stone steps, a bare maple with a few last red leaves.\nPower: four small blue-white fox-fire flames float around her waist, glowing on the snow.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand lifting a half-open white silk folding fan beside her chest; a languid, knowing half-smile.\nLight: warm lantern light from the corridors on one side and cool moonlight from above, the falling snowflakes catching both.\nComposition: her whole figure from the tips of her fox ears to both feet inside the frame with clear margins, about four-fifths of the image height, the fan of tails and her long trailing sleeves fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Traditional Korean clothing, architecture and materials only.\nAvoid: extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1218,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1218
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1561
+  },
+  "seconds": 20.451,
+  "png_sha256": "282f1002b6ad177b9ae761e861f5369ec370bfb26e9d2173953bd50f189fa7d9",
+  "prompt_sha256": "5620a0465858ac3e89b52388808b838047ae2fbc00b228fc7b5605809a06c0e3",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "gpt1",
+  "summary": "A fox spirit posing as a Goryeo palace court lady in layered lilac and plum-red robes with long trailing sleeves, silver-white hair in a low chignon, pale violet phoenix eyes, on a lantern-lit palace courtyard in the first snow at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "gumiho_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

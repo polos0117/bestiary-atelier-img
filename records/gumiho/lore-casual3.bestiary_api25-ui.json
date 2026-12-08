@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "gumiho_lore_bestiary_api25_f.webp",
+ "ref_sha256": "279ba6adb451efa8c269f65d70367e311eba1683cfd75db213b846658bd27614",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "wide_hat",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "waterpark_slide",
+  "ofam": "swimwear",
+  "item": "sw_dive_mock",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "ring_lean",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "turn": "front",
+  "time": "commute_pm",
+  "season": "spring",
+  "light": "dappled",
+  "spot": "left_third",
+  "color": "earth",
+  "expr": "lip_bite",
+  "preset": "soak_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "gumiho_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the splash pool at the foot of tall twisting water slides, spray hanging in the sun and a shallow ledge to climb out on.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; light glittering off the water, dappling her skin.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a mock-neck swimsuit with long sleeves and a sculpted cut-out at the waist — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy; the outfit colour reads clearly at first glance; styled with a wide-brimmed hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: chest-deep in the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she leans her forearms over a swim ring floating in the water — her own right hand forearm over the ring, her own left hand forearm over the ring.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: faint pale-gold fox-fire lines along one collarbone and her left forearm, flat on the skin.\n\nBODY: her fox traits stay exactly as in the attached image — two upright black fox ears with ivory inner fur rising from her hair, and nine fox tails growing from her lower back, fanned out behind her at different heights like an open fan so that each of the nine tips stays separate and visible — lush, full white fox tails with pale cream tips, thick and soft, each with its own weighted curve.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her fox bead — a small glowing pearl of fox magic) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle.",
+ "date": "2026-12-08",
+ "record": "records/gumiho/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "a346b8ec2b35e624612232f88ab82c151c71504cfd629d1edc8186cf0271d4fc",
+  "ref_sha256": "279ba6adb451efa8c269f65d70367e311eba1683cfd75db213b846658bd27614",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2082,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1218
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2521
+  },
+  "seconds": 20.101,
+  "prompt_sha256": "6e0d36c26ac2bc8a761103ed6f1930f23359961ccc38c984276ad24163bd55cb",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "2d4cedd3bbab8d931eceaacdf02e2ce96e76002308746e714c02a410ceb19bd6"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}
