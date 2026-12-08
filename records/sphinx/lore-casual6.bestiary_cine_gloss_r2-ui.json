@@ -1,0 +1,59 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "sphinx_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "1e9c21de0e942690219f6e5757327581314bdbd58917d5183b13b7650f12ee88",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "pet_horse",
+  "ofam": "outdoor",
+  "item": "od_camp_set",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "natural",
+  "left": "down",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "time": "commute_am",
+  "season": "spring",
+  "cityWeather": "shower",
+  "color": "neon",
+  "expr": "soft_smile",
+  "preset": "counter_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt"
+ },
+ "file": "sphinx_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a sunny stable yard beside an open stable door, her own chestnut horse standing calmly beside her.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nOutfit: a camp-collar utility shirt with matching cargo shorts, crew socks and boots — in one fluorescent neon colour such as neon lime, hot pink or electric blue; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters away from the camera; head turned to the side; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left arm hangs relaxed at her side — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\nGAZE: her eyes are lowered.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: fine charcoal lash lines, muted olive lids, subtle beige cheeks and pale sand-beige lips; skin marks: faint gold-dust shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her sphinx traits stay exactly as in the attached image — two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her riddle tablet — a small sandstone tablet carved with plain marks) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne woman in focus with exactly one animal companion as the scene describes — a separate animal at its own natural scale, its body never merged with hers, not a second human; no other animals. Natural hands with five fingers, no text, numbers, logo or watermark.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back.",
+ "date": "2026-12-08",
+ "record": "records/sphinx/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "87855dd4c915f527a0fb7d24a689b4de0dfd36ff9b7db21051b36bebb6445d60",
+  "ref_sha256": "1e9c21de0e942690219f6e5757327581314bdbd58917d5183b13b7650f12ee88",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-08"
+}
