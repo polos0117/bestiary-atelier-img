@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "sphinx_lore_bestiary_api25_f.webp",
+ "ref_sha256": "9b74c435060ee723fd7f27b83a0a19213beaf3d8b50fede46a9302300e1f126e",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "sheer_shirt",
+   "acc": "shell_necklace",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "water_infinity",
+  "ofam": "swimwear",
+  "item": "sw_drape_knot_bikini",
+  "posture": "swim",
+  "support": "water",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "out",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "autumn",
+  "cityWeather": "windy",
+  "color": "pop",
+  "shade": "white_red",
+  "expr": "nostalgic",
+  "preset": "swim_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "sphinx_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a rooftop infinity pool with the city skyline behind it.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nOutfit: a bikini with draped cups knotted at the centre and draped bikini bottoms gathered at the hips — mostly crisp white with one bright cherry-red piece or trim and a soft ombré fade into a deeper tone; the single accent piece stands out clearly at first glance; styled with a sheer button-up shirt worn open over it and a delicate shell necklace, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: swimming breaststroke, head and shoulders above the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand stays outside the frame.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: faint gold-dust shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her sphinx traits stay exactly as in the attached image — two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her riddle tablet — a small sandstone tablet carved with plain marks) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back.",
+ "date": "2026-12-08",
+ "record": "records/sphinx/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "a90bd2ab562871c25403b3df3b629e9a7767384729508cfbfaba86c38962adce",
+  "ref_sha256": "9b74c435060ee723fd7f27b83a0a19213beaf3d8b50fede46a9302300e1f126e",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2004,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1140
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2347
+  },
+  "seconds": 20.139,
+  "prompt_sha256": "6efe548d2b92475549cc99ebc363e6d01cf545022a5aa4c7a82d256014708bba",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "be21a2fceee237ff2c62a5eab5c87cadaa58f2ca7e014f08ac316796dbc1b604"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

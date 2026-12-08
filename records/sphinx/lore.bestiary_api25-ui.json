@@ -1,0 +1,49 @@
+{
+ "creature": "sphinx",
+ "ko": "스핑크스",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the sphinx, the riddling lion-guardian of ancient Egyptian legend, reimagined as an adult woman — a priestess-scholar of the temple's House of Life who keeps every answer.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Egyptian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine pleated linen falls in crisp matte folds, a broad collar of gold and carnelian beads throws warm highlights, polished cedar scroll cases glow honey-brown, and dust motes sparkle in the shafts of sunlight.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large clear aquamarine-blue doe eyes with a soft lower lid, fully open with the iris clearly visible; thick, straight brows; a small nose with an upturned tip; small, bow-shaped soft caramel-pink lips; warm bronze-brown skin.\nMakeup: a fine kohl line with a short flick, a soft turquoise shimmer on her lids, a warm golden glow on her cheekbones, a soft caramel-pink tint on her lips.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck, a small, elegant head and poised, level shoulders; heavy, glossy deep wine-red hair with a faint copper sheen, worn half-up, half-down, the top section tied back, with light, wispy bangs, the ends threaded with gold tubes and lapis beads, two slim front locks falling past her collarbones, lying close to her face.\nSkin marks: faint gold-dust shimmer across her shoulders and collarbones — flat on the skin.\nSphinx traits, part of her own body: two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.\nPersonality: patient, regal and quietly amused — she already knows the answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the ears and tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — ANCIENT EGYPT\nSilhouette: a robe of fine narrow pleats wrapped around the body and knotted beneath the bust, falling straight to the ankles.\nCostume: an ancient Egyptian robe of fine white pleated linen wrapped around her body and knotted beneath the bust, a broad collar of gold and carnelian beads on her collarbones, a slim scribe's palette of polished wood hanging from a cord at her hip, gold cuffs on both wrists, simple papyrus sandals.\nColours: white linen and warm gold, with carnelian red.\nExposure (bold): the pleated wrap crossed low beneath the collar into a deep neckline with natural cleavage, both shoulders bare, the wrap opening in a high slit at one side to the hip that parts as she stands — no leg pushed out for it. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the inner library of an Egyptian temple's House of Life in the late afternoon: tall walls lined with niches of scroll cases, a long cedar reading table with blank papyrus rolls, carved columns with abstract spiral and star motifs, shafts of golden light falling through high clerestory windows.\nPower: fine golden sand swirls slowly around her feet like a breath of the desert.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand holding a slim reed pen lightly near her chin; a bright, curious look with her lips parted as if about to ask a question.\nLight: warm golden late-afternoon sunbeams from the high windows behind her, soft amber bounce light from the cedar and linen.\nComposition: her whole figure from the tips of her ears to both feet inside the frame with clear margins, about four-fifths of the image height, the reading table, the shafts of light and the curve of her tail inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Ancient Egyptian clothing, architecture and materials only — abstract spiral and star carvings, never readable letters or hieroglyphs.\nAvoid: a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1277,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1277
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1620
+  },
+  "seconds": 17.746,
+  "png_sha256": "a7eab43ead80fb965556b0f069a90eff2bf046423348765113f1662842e879b5",
+  "prompt_sha256": "b2c29ab793d7267d8e0f8af09507f82a0c34c3699cda6b85376f162855d5e097",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "gpt2",
+  "summary": "The sphinx as a priestess-scholar of the temple's House of Life, in a pleated white linen wrap knotted under the bust, wine-red hair worn half-up with wispy bangs, aquamarine doe eyes, holding a reed pen among scroll niches in late golden light.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "sphinx_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

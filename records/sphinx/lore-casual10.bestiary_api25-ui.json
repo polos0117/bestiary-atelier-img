@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual10",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "sphinx_lore_bestiary_api25_f.webp",
+ "ref_sha256": "9b74c435060ee723fd7f27b83a0a19213beaf3d8b50fede46a9302300e1f126e",
+ "scene": {
+  "treeV": 2,
+  "time": "midday",
+  "evkind": "breakdown",
+  "ofree": true,
+  "sfree": true,
+  "recent": [
+   "the great hall of a medieval Scottish castle — holds her own object in both hands in front of her",
+   "a street food stall at night under a tarp — holds a smartphone up at arm's length to take a selfie",
+   "a bridal room — carries a camera by its grip at her side",
+   "the corridor of a karaoke building late at night — holds a microphone close to her lips",
+   "a glassy turquoise cove in the morning — standing balanced on her board",
+   "an underground pedestrian passage at night — carries a camera by its grip at her side",
+   "a candlelit gala dinner hall — holds a cup in both hands",
+   "a sunny baseball diamond — standing",
+   "a Theban temple court before its great pylon gate — standing",
+   "a papyrus marsh in the Nile delta — perched on a ledge or edge",
+   "a rooftop infinity pool with the city skyline behind it — swimming breaststroke",
+   "the driver's seat of a small car parked on a quiet street — seated on a chair",
+   "a lit dance stage or milonga floor — carries a camera by its grip at her side",
+   "a desert crossroads where two caravan tracks meet — standing",
+   "the grand lobby and staircase of an opera house — standing with her back gently arched and her weight shifted onto one hip",
+   "the deck of a cedar barge drifting down the Nile — brings a cup to her lips",
+   "a dim jazz bar with a grand piano — standing"
+  ],
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "sphinx_lore_bestiary_api25_f_casual10.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her world and her own legend — the creature she comes from, its old tales, its places and habits — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the great hall of a medieval Scottish castle — holds her own object in both hands in front of her; a street food stall at night under a tarp — holds a smartphone up at arm's length to take a selfie; a bridal room — carries a camera by its grip at her side; the corridor of a karaoke building late at night — holds a microphone close to her lips; a glassy turquoise cove in the morning — standing balanced on her board; an underground pedestrian passage at night — carries a camera by its grip at her side; a candlelit gala dinner hall — holds a cup in both hands; a sunny baseball diamond — standing; a Theban temple court before its great pylon gate — standing; a papyrus marsh in the Nile delta — perched on a ledge or edge; a rooftop infinity pool with the city skyline behind it — swimming breaststroke; the driver's seat of a small car parked on a quiet street — seated on a chair; a lit dance stage or milonga floor — carries a camera by its grip at her side; a desert crossroads where two caravan tracks meet — standing; the grand lobby and staircase of an opera house — standing with her back gently arched and her weight shifted onto one hip; the deck of a cedar barge drifting down the Nile — brings a cup to her lips; a dim jazz bar with a grand piano — standing.\nEvent (required — kind: something has just broken down or she has lost her way — a snapped key, a slipped chain, a dead end): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her world's own daily life, weather or festivals, from her own legend, or from her own personality (what would only happen to her, here?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face), cause and reaction both in frame, or wide; vary from the set's other events.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nTime of day (fixed): midday — bright, even daylight — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack), worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: faint gold-dust shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her sphinx traits stay exactly as in the attached image — two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her riddle tablet — a small sandstone tablet carved with plain marks) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back.",
+ "date": "2026-12-08",
+ "record": "records/sphinx/lore-casual10.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "a65a2e0b79df1a29bfe4b54383ecc80a370394f2835cd3837aebb58d6605ef0c",
+  "ref_sha256": "9b74c435060ee723fd7f27b83a0a19213beaf3d8b50fede46a9302300e1f126e",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2633,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1769
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2976
+  },
+  "seconds": 16.548,
+  "prompt_sha256": "fc1235223203124ba78567e8c87aa7c70c2894a1d751c63e89e372a1b28c670c",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "be21a2fceee237ff2c62a5eab5c87cadaa58f2ca7e014f08ac316796dbc1b604"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "free_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her world and her own legend — the creature she comes from, its old tales, its places and habits — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the great hall of a medieval Scottish castle — holds her own object in both hands in front of her; a street food stall at night under a tarp — holds a smartphone up at arm's length to take a selfie; a bridal room — carries a camera by its grip at her side; the corridor of a karaoke building late at night — holds a microphone close to her lips; a glassy turquoise cove in the morning — standing balanced on her board; an underground pedestrian passage at night — carries a camera by its grip at her side; a candlelit gala dinner hall — holds a cup in both hands; a sunny baseball diamond — standing; a Theban temple court before its great pylon gate — standing; a papyrus marsh in the Nile delta — perched on a ledge or edge; a rooftop infinity pool with the city skyline behind it — swimming breaststroke; the driver's seat of a small car parked on a quiet street — seated on a chair; a lit dance stage or milonga floor — carries a camera by its grip at her side; a desert crossroads where two caravan tracks meet — standing; the grand lobby and staircase of an opera house — standing with her back gently arched and her weight shifted onto one hip; the deck of a cedar barge drifting down the Nile — brings a cup to her lips; a dim jazz bar with a grand piano — standing.\nEvent (required — kind: something has just broken down or she has lost her way — a snapped key, a slipped chain, a dead end): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her world's own daily life, weather or festivals, from her own legend, or from her own personality (what would only happen to her, here?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face), cause and reaction both in frame, or wide; vary from the set's other events.\nPlace: a tall green hedge maze in a sunny city botanical garden at midday, clipped walls of yew taller than a person, a gravel path, a small stone bench at a dead end, bright blue sky overhead\nActivity: the great keeper of riddles has walked confidently into the garden maze and hit her third dead end in a row — she stops in front of the solid green wall, hands on her map, tail lashing in irritation, while two adult visitors peeking over a gap in the hedge behind her try not to laugh\nPose: standing at the dead end facing the hedge wall, body turned three-quarters back toward the camera; her right hand holds a crumpled paper garden map raised at chest height, her left hand rests on her hip; her head turned over her shoulder toward the camera with a huffy, embarrassed pout, her tail flicking sharply\nFraming: full body at eye level from a few steps back along the gravel path, the dead-end hedge wall and the peeking visitors both in frame\nTime of day (fixed): midday — bright, even daylight — set your scene at this time.\nOutfit: a white linen cropped halter top tied at the nape with a deep plunging neckline and a bare back, high-waisted gold satin wide-leg trousers slit high at both sides, flat gold sandals, oversized sunglasses pushed up into her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: faint gold-dust shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her sphinx traits stay exactly as in the attached image — two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her riddle tablet — a small sandstone tablet carved with plain marks) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back.",
+  "free_design": {
+   "Place": "a tall green hedge maze in a sunny city botanical garden at midday, clipped walls of yew taller than a person, a gravel path, a small stone bench at a dead end, bright blue sky overhead",
+   "Activity": "the great keeper of riddles has walked confidently into the garden maze and hit her third dead end in a row — she stops in front of the solid green wall, hands on her map, tail lashing in irritation, while two adult visitors peeking over a gap in the hedge behind her try not to laugh",
+   "Pose": "standing at the dead end facing the hedge wall, body turned three-quarters back toward the camera; her right hand holds a crumpled paper garden map raised at chest height, her left hand rests on her hip; her head turned over her shoulder toward the camera with a huffy, embarrassed pout, her tail flicking sharply",
+   "Framing": "full body at eye level from a few steps back along the gravel path, the dead-end hedge wall and the peeking visitors both in frame",
+   "Outfit": "a white linen cropped halter top tied at the nape with a deep plunging neckline and a bare back, high-waisted gold satin wide-leg trousers slit high at both sides, flat gold sandals, oversized sunglasses pushed up into her hair"
+  }
+ },
+ "imported": "2026-12-08"
+}
