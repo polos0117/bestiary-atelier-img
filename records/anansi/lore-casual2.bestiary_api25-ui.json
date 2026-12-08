@@ -6,37 +6,36 @@
  "world": "lore",
  "style": "bestiary_api25",
  "ref": "anansi_lore_bestiary_api25_f.webp",
- "ref_sha256": "c9b128dd29b9ffa9efa7e8ca776250cba104cdd86aac5c5ba2b3a17229424647",
+ "ref_sha256": "7a0431d10891ef01ee11ad1696228306441b1e5da3087a5869094c52516ed611",
  "scene": {
   "treeV": 2,
   "ostyle": {
    "material": "embroidery",
-   "wear": "off_shoulder",
-   "acc": "hair_ribbon"
+   "acc": "hair_clip"
   },
   "era": "now",
-  "place": "ll_anansi_forest_falls",
+  "place": "bath_changing",
   "ofam": "lingerie",
   "item": "lg_jewel_crystal",
-  "posture": "swim",
-  "support": "water",
+  "posture": "stand",
+  "support": "none",
   "frame": "chest_up",
   "body": "front",
   "head": "with_body",
-  "camera": "high",
-  "right": "out",
-  "left": "out",
+  "camera": "eye",
+  "right": "wave",
+  "left": "chest_hand",
   "use": "",
   "legs": "",
   "gaze": "camera",
   "turn": "front",
-  "time": "commute_am",
-  "moment": "lashes_drops",
-  "season": "rainy",
-  "light": "dappled",
-  "color": "jewel",
-  "expr": "nostalgic",
-  "preset": "swim_close",
+  "time": "midday",
+  "season": "summer",
+  "light": "top",
+  "color": "pop",
+  "shade": "ivory_teal",
+  "expr": "confident",
+  "preset": "wave_chest",
   "prop": "",
   "axes": {
    "overall_intensity": "strong",
@@ -44,21 +43,17 @@
   },
   "aspect": "2:3",
   "unlocked": [],
-  "charm": "wrist",
-  "wtouch": [
-   "tassel",
-   "hair_stick"
-  ]
+  "charm": "neck"
  },
  "file": "anansi_lore_bestiary_api25_f_casual2.webp",
- "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the rainforests and market towns of the old Asante kingdom in Akan Ghana. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a waterfall in the Akan rainforest tumbling over dark rocks into a green pool, ferns and hanging vines all around.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: tiny water droplets bead on her eyelashes.\nOutfit: a lingerie set with a crystal-embroidered bralette and matching briefs — in rich jewel tones such as emerald, sapphire, amethyst or wine red; the outfit colour reads clearly at first glance; styled with tone-on-tone embroidery, worn slipping down off one shoulder and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: lingerie is that age's inner wear — a silk chest band or bodice, wrapped and tied, with embroidered edges. Small touches of her world: a knotted tassel ornament hanging from her sash and a hair stick of carved wood, jade or silver. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: swimming breaststroke, head and shoulders above the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand stays outside the frame.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bath-house changing room of wooden lockers, a long bench, a mirror counter with hair dryers and stacks of folded towels.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a lingerie set with a crystal-embroidered bralette and matching briefs — mostly ivory with one deep-teal piece or trim; the single accent piece stands out clearly at first glance; styled with tone-on-tone embroidery and a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is raised beside her face, waving — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests lightly on her collarbone — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
  "date": "2026-12-08",
  "record": "records/anansi/lore-casual2.bestiary_api25-ui.json",
  "generation": {
   "model": "gpt-image-2.5-sunburst",
   "by": "claude",
-  "png_sha256": "1f6a60e68112592855c7c7dd11871cdcc7e2e6d9243dca51bcb0d7614eceb836",
-  "ref_sha256": "c9b128dd29b9ffa9efa7e8ca776250cba104cdd86aac5c5ba2b3a17229424647",
+  "png_sha256": "25303e1bb0afdaa5573e5b435842f603c0e791cda5f1f996f4025ce6b170159d",
+  "ref_sha256": "7a0431d10891ef01ee11ad1696228306441b1e5da3087a5869094c52516ed611",
   "webp": {
    "quality": 90
   },
@@ -70,26 +65,26 @@
   ],
   "quality": "medium",
   "usage": {
-   "input_tokens": 2378,
+   "input_tokens": 2071,
    "input_tokens_details": {
     "image_tokens": 864,
-    "text_tokens": 1514
+    "text_tokens": 1207
    },
    "output_tokens": 343,
    "output_tokens_details": {
     "image_tokens": 343,
     "text_tokens": 0
    },
-   "total_tokens": 2721
+   "total_tokens": 2414
   },
-  "seconds": 18.788,
-  "prompt_sha256": "3acb9cc7a7230da4e8a6ba19eae96ffa7ea138698f0fabb359037eaf3b3aaa17",
+  "seconds": 17.024,
+  "prompt_sha256": "83f63d9cf3a9109a44cdbc266315e9e0ded2fdb1d5f4adbaccd66f190bd045b6",
   "ref_sent": {
    "size": [
     768,
     1152
    ],
-   "sha256": "83187dfa48a31ea5dad5128c9f67d41201191d3319b070afede25b6339504ca5"
+   "sha256": "5aeadf91edba04991f218762b2066963cf62914bd9ecab198a68f59572717008"
   },
   "retries": [
    {

@@ -6,89 +6,87 @@
  "world": "lore",
  "style": "bestiary_api25",
  "ref": "anansi_lore_bestiary_api25_f.webp",
- "ref_sha256": "c9b128dd29b9ffa9efa7e8ca776250cba104cdd86aac5c5ba2b3a17229424647",
+ "ref_sha256": "7a0431d10891ef01ee11ad1696228306441b1e5da3087a5869094c52516ed611",
  "scene": {
   "treeV": 2,
   "ostyle": {
-   "material": "sheer_layer",
-   "layer": "shawl",
-   "pattern": "plain"
+   "material": "embroidery",
+   "acc": "bangles"
   },
   "era": "now",
-  "place": "ll_anansi_royal_market",
-  "ofam": "bridal",
-  "item": "reception_backless",
-  "posture": "stand",
+  "place": "repair_kiosk",
+  "ofam": "traditional",
+  "item": "boubou_flow",
+  "posture": "squat",
   "support": "none",
-  "frame": "environmental",
-  "body": "back",
-  "head": "with_body",
-  "camera": "eye",
-  "right": "natural",
-  "left": "natural",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "low_shelf",
+  "left": "lap",
   "use": "",
-  "legs": "stand_relaxed",
-  "gaze": "horizon",
-  "time": "midday",
-  "season": "summer",
-  "view": "foreground",
-  "color": "neutral",
-  "situ": "strap",
-  "expr": "",
-  "preset": "stand_rear_env",
+  "legs": "squat_heels",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "key_snap",
+  "season": "spring",
+  "light": "two_tone",
+  "view": "door_frame",
+  "color": "deep",
+  "expr": "surprised",
+  "preset": "shelf_low_squat",
   "prop": "",
   "axes": {
    "overall_intensity": "strong",
-   "skin_exposure": "bold"
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
   },
-  "aspect": "3:2",
+  "aspect": "2:3",
   "unlocked": [],
-  "charm": "bag",
-  "wtouch": [
-   "fan",
-   "cloth_shoes"
-  ]
+  "charm": "belt"
  },
  "file": "anansi_lore_bestiary_api25_f_casual6.webp",
- "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the rainforests and market towns of the old Asante kingdom in Akan Ghana. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the great market of an old Asante royal town — a red-earth square crowded with stalls of yams, kola nuts and bright woven cloth under woven sun-shades, traders calling beneath a huge silk-cotton tree.\nSeason: high summer — hot air and strong sunlight.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a backless reception gown — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with a translucent chiffon overlayer and a soft shawl draped around the shoulders; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: dresses become that land's festive dress of that age — silk or fine linen with embroidered collar and hem bands, a sash or girdle and metal or jade ornaments. Small touches of her world: a folding fan tucked into her sash and soft cloth or leather shoes of that land. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a small repair kiosk with a cluttered workbench, a low stool, tools hanging on the wall and an open shutter onto the street.\nEVENT — the picture is about this instant, caught mid-way: the key has just snapped off in the lock — she is staring at the half key between her fingers, the other half still stuck in the door in front of her.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a flowing West African boubou — a wide floor-length embroidered robe with a matching head wrap — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; styled with tone-on-tone embroidery and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly above, looking down at her; she is seen through an open doorway, its frame at the edges of the image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
  "date": "2026-12-08",
  "record": "records/anansi/lore-casual6.bestiary_api25-ui.json",
  "generation": {
   "model": "gpt-image-2.5-sunburst",
   "by": "claude",
-  "png_sha256": "1bd6ed9fde78449664d1295a66f5aeffe1499ee348950a249c9a229bf332b3ca",
-  "ref_sha256": "c9b128dd29b9ffa9efa7e8ca776250cba104cdd86aac5c5ba2b3a17229424647",
+  "png_sha256": "dd7db87d3e440f0db8e7618fb7a4325875427dacb14d2fe4414354029ebf8a59",
+  "ref_sha256": "7a0431d10891ef01ee11ad1696228306441b1e5da3087a5869094c52516ed611",
   "webp": {
    "quality": 90
   },
   "tool": "tools/api-draw.cjs",
   "endpoint": "images/edits",
   "size": [
-   1536,
-   1024
+   1024,
+   1536
   ],
   "quality": "medium",
   "usage": {
-   "input_tokens": 2412,
+   "input_tokens": 2206,
    "input_tokens_details": {
     "image_tokens": 864,
-    "text_tokens": 1548
+    "text_tokens": 1342
    },
    "output_tokens": 343,
    "output_tokens_details": {
     "image_tokens": 343,
     "text_tokens": 0
    },
-   "total_tokens": 2755
+   "total_tokens": 2549
   },
-  "seconds": 19.965,
-  "prompt_sha256": "6fa52aa6754af026344f453f72a3c51421253615fca6b33faa9498c77eca827d",
+  "seconds": 23.222,
+  "prompt_sha256": "2a1e3ff9c92a93b01ae8469dc997fa5027c7704858d32a9fa9fa1886b29361d3",
   "ref_sent": {
    "size": [
     768,
     1152
    ],
-   "sha256": "83187dfa48a31ea5dad5128c9f67d41201191d3319b070afede25b6339504ca5"
+   "sha256": "5aeadf91edba04991f218762b2066963cf62914bd9ecab198a68f59572717008"
   },
   "retries": [
    {
