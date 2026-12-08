@@ -1,0 +1,48 @@
+{
+ "creature": "jinn",
+ "ko": "진",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the jinn, the lamp-bound spirit of smokeless fire from the tales of the Thousand and One Nights, reimagined as an adult woman — as she appears in the old tales of caliph-era Baghdad.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Middle Eastern adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a soft sheen on silk and gauze, warm glints on hammered brass, glassy sparks on carnelian and turquoise, translucent blue smoke and cool glazed tile.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; bright smoky turquoise eyes with a clear double-eyelid crease, fully open with the iris clearly visible; softly arched brows, a small, straight nose, a cat-like mouth with upturned corners, lips of soft rose-beige; long dark lashes; warm light-tan skin.\nMakeup: kohl smudged soft and smoky, a turquoise shimmer at the inner corners, a soft rose-beige lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft rounded shoulders and a loose, swaying ease; thick, wavy smoky black hair whose ends curl up like rising smoke, with a glowing brass-gold sheen in its depths, gathered into a low chignon at the nape, with long side-swept bangs, a fine chain of tiny brass coins across her crown.\nSkin marks: faint ember-orange arabesque lines on the backs of her hands — flat on the skin.\nJinn traits, part of her own body: pale blue smoke rising in soft wisps from the crown of her hair and curling from her fingertips; a faint ember-orange glow under her skin like banked coals, brightest at her collarbones and wrists. Her legs and feet are fully human and stand on the ground; her face stays human.\nPersonality: bold, playful and sly — she grants exactly what you said, not what you meant.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the smoke and the ember glow are the only unearthly parts.\n\n3. COSTUME AND EQUIPMENT — THOUSAND AND ONE NIGHTS\nSilhouette: a long open-fronted coat-dress closed only at the waist, over slim trousers or a long underskirt.\nCostume: an Abbasid court coat-dress — a long open-fronted robe of indigo silk brocade with wide sleeves, closed only by a brass clasp at the waist, over a short fitted saffron bodice and slim ivory gauze trousers gathered at the ankle, brass bangles and embroidered slippers; silk, gauze, brass and turquoise.\nColours: saffron silk as the dominant colour, with deep indigo and turquoise, antique gold trim and small accents of ivory pearls.\nExposure (bold): the robe open above the clasp over the short bodice with a deep neckline and natural cleavage, slipping off her bare shoulders, a bare midriff between bodice and trousers, the robe parting below the waist. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a palace rooftop of Abbasid Baghdad at night: carved cedar lattice screens, blue-and-white tile in arabesque and star patterns, hanging brass lanterns, domes across the city and the Tigris glinting under a huge moon.\nPower: threads of blue smoke spiral up from her lamp around her arms, glittering with tiny embers.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her small brass wish lamp on her open palm at chest height, a thread of blue smoke rising from its spout, her other hand lifted, smoke trailing from her fingertips, a sly, lopsided smile with a gleam of mischief in her eyes.\nLight: cool moonlight from above and warm light from her lamp, the blue smoke catching both.\nComposition: her whole figure from the wisps of smoke above her head to both feet inside the frame with clear margins, about four-fifths of the image height, the rising smoke and the lamp inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Abbasid-era clothing, architecture and materials only — a spirit of the tales, never a religious figure; arabesque and star patterns, never readable script.\nAvoid: a smoke tail in place of her legs, blue, red or green skin, horns, pointed ears, a cartoon genie look, a jewelled turban, religious imagery, calligraphy, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1308,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1308
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1651
+  },
+  "seconds": 16.972,
+  "png_sha256": "2ee2e56cf3e27972f0d5c8bf359313f78174b393ae7ee8366440e5a74d7cd52d",
+  "prompt_sha256": "2e3452a728d0260fcd060c7e4f1bb98f5b354bbfc915382f390fb816192d5771",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours2",
+  "sil": "kaftan",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "jinn_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
