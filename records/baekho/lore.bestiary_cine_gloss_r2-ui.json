@@ -1,0 +1,43 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "short_tunic",
+ "hair": "half_up",
+ "bangs": "centre",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a guardian of an ancient Goguryeo mountain pass.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte dark hemp, a subdued sheen on red silk, pale leather and polished iron glints.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; soft, gently downturned violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin pale pink lips with a defined cupid's bow; clear, fair skin with a cool undertone.\nMakeup: a thin charcoal lash line, a gentle pink cheek wash and pale pink lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, proud shoulders and a long neck; ash-brown hair with fine, tiger-stripe streaks of ivory-white running through its lengths, worn half-up, half-down, the top section tied back, parted in the centre with no bangs, bound at the crown with a deep red cord, a small gilt-bronze hairpin shaped like a tiger's claw.\nSkin marks: two faint pale-grey tiger stripes on each cheekbone — flat on the skin.\nBaekho traits, part of her own body: two rounded white tiger ears with black stripes and pale inner fur rising from her hair; one long white tiger's tail with black rings growing from her lower back, curving behind her down to her calves; faint grey-black tiger stripes along her outer forearms, blending into her skin. Her face stays entirely human.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the ears and tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — GOGURYEO KOREA\nSilhouette: a short belted tunic or jacket over bare legs and wrapped legs or sandals.\nCostume: a deep red Goguryeo wrap tunic with wide sleeves and dark hemp edging, secured with a broad white leather belt carrying small iron plaques, a short overlapping pleated lower panel, white hemp calf wraps and soft leather shoes, with a folded ash-grey cloak on one shoulder.\nColours: deep red and charcoal hemp with white leather and small polished iron details.\nExposure (bold): a low crossing neckline with natural cleavage and an open shoulder above one sleeve, the short tunic showing the thighs above the calf wraps, opaque fabric covering intimate areas. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a quiet Goguryeo mountain pass with a rough granite stairway, a small timber lookout and wind-bent red maple trees beneath high autumn clouds.\nPower: a cold west wind swirls fallen maple leaves and glinting iron dust around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, holding a straight ring-pommel sword upright at her side with its tip safely clear of the ground, her free hand loosely touching her belt; an alert protective stare with a subtle confident half-smile.\nLight: clear late-afternoon light filtered by high clouds, a warm rim along her hair and cool reflected light from granite.\nComposition: her whole figure from the tips of her rounded tiger ears to both feet inside the frame with clear margins, about four-fifths of the image height, her complete striped tail and all fabric hems fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. Goguryeo-era Korean clothing, armour, architecture and materials only — no later Joseon hanbok, no readable letters or symbols.\nAvoid: a tiger face, muzzle, whiskers or fangs, tiger paws or claws, fur covering her body, horns or dragon scales, fox ears, extra or merged tails, a tail growing from anywhere but her lower back, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a guardian of an ancient Goguryeo mountain pass.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "violet",
+  "lip": "pale pink",
+  "hair": {
+   "main": "ash-brown",
+   "accent": "ivory-white"
+  }
+ },
+ "makeup": "a thin charcoal lash line, a gentle pink cheek wash and pale pink lips",
+ "expression": "an alert protective stare with a subtle confident half-smile",
+ "file": "baekho_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "7817e6468001d9a7903bfaa7e35a028e21b99e8a0e1b90504e84f29c55cc654b",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-08"
+}
