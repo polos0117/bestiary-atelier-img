@@ -1,0 +1,127 @@
+{
+ "atelier": "bestiary",
+ "card": "yakshini",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "yakshini_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "16f2ef47be5901feb0da9478a691c2884757731e1f0bad4d7a0a36d8f5f54475",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dr_flower_sea",
+  "ofam": "homewear",
+  "item": "satin_lounge",
+  "posture": "sit_floor",
+  "support": "",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "lap",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dawn",
+  "hair": "down",
+  "color": "block",
+  "shade": "block_mint",
+  "expr": "soft_smile",
+  "preset": "",
+  "prop": "cup",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "moderate"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "ofree": true
+ },
+ "file": "yakshini_lore_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Create a non-sexual everyday fantasy illustration of the same clearly adult Indian woman in the reference image. Preserve her face, green eyes, black hair with fine gold strands, warm golden-brown skin and her flowering ashoka vines growing from her hair and shoulders. Replace the reference clothing and pose completely. She is resting in a dreamlike meadow of softly luminous flowers at dawn, with pale lilac sky and petals floating gently upward. She sits comfortably on a picnic blanket, her legs resting to one side under her skirt, both arms naturally visible; her right hand holds a small cup of tea and her left hand rests on her lap. She has a relaxed closed-mouth smile and open, attentive eyes. Clothing: an opaque mint satin camisole with a modest neckline, a lilac ankle-length satin lounge skirt, and a butter-yellow lightweight robe worn loosely over her shoulders. All fabrics are opaque; the garment drapes comfortably and covers her torso and legs. Small ashoka flower drop earrings. Frame the complete seated figure and her hands and feet with generous margins, eye-level natural perspective. One adult woman, no other people. Horizontal 3:2, 1536x1024. Cinematic semi-realistic hand-painted fantasy key art matching the reference's rendering and identity, nuanced material light, soft luminous dawn, natural anatomy and five fingers per hand. This is a quiet non-sexual leisure scene, with no seductive expression or sexualized pose, no text, logo, border or watermark.",
+ "date": "2026-12-08",
+ "record": "records/yakshini/lore-casual2.bestiary_cine_gloss_r2-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  }
+ ],
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "c79f431d7af1869a46c955b3cd0cab2a8f98b7dc32d8ba8fdb7425d2d02dacc8",
+  "ref_sha256": "16f2ef47be5901feb0da9478a691c2884757731e1f0bad4d7a0a36d8f5f54475",
+  "webp": {
+   "quality": 90
+  },
+  "actual_prompt": "Create a non-sexual everyday fantasy illustration of the same clearly adult Indian woman in the reference image. Preserve her face, green eyes, black hair with fine gold strands, warm golden-brown skin and her flowering ashoka vines growing from her hair and shoulders. Replace the reference clothing and pose completely. She is resting in a dreamlike meadow of softly luminous flowers at dawn, with pale lilac sky and petals floating gently upward. She sits comfortably on a picnic blanket, her legs resting to one side under her skirt, both arms naturally visible; her right hand holds a small cup of tea and her left hand rests on her lap. She has a relaxed closed-mouth smile and open, attentive eyes. Clothing: an opaque mint satin camisole with a modest neckline, a lilac ankle-length satin lounge skirt, and a butter-yellow lightweight robe worn loosely over her shoulders. All fabrics are opaque; the garment drapes comfortably and covers her torso and legs. Small ashoka flower drop earrings. Frame the complete seated figure and her hands and feet with generous margins, eye-level natural perspective. One adult woman, no other people. Horizontal 3:2, 1536x1024. Cinematic semi-realistic hand-painted fantasy key art matching the reference's rendering and identity, nuanced material light, soft luminous dawn, natural anatomy and five fingers per hand. This is a quiet non-sexual leisure scene, with no seductive expression or sexualized pose, no text, logo, border or watermark.",
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "moderate",
+    "result": "generated",
+    "adaptation": "opaque satin homewear, seated tea break, relaxed expression"
+   }
+  ],
+  "original_planned_scene": {
+   "treeV": 2,
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "era": "now",
+   "place": "dr_flower_sea",
+   "ofam": "lingerie",
+   "item": "lg_waist_cincher",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "chin_both",
+   "left": "chin_both",
+   "use": "",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "turn": "front",
+   "time": "dawn",
+   "hair": "down",
+   "color": "block",
+   "shade": "block_mint",
+   "expr": "lip_bite",
+   "preset": "lie_front_top",
+   "prop": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "moderate"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "charm": "ear"
+  },
+  "safe_adaptation": {
+   "place": "새벽의 빛나는 꽃밭",
+   "outfit": "민트 새틴 캐미솔 · 라일락 롱스커트 · 옅은 노랑 로브",
+   "pose": "돗자리에 앉아 오른손으로 찻잔을 들고 왼손은 무릎 위",
+   "expression": "눈을 뜬 자연스러운 미소"
+  }
+ },
+ "imported": "2026-12-08"
+}
