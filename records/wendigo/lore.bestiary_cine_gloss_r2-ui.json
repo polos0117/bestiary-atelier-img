@@ -1,0 +1,43 @@
+{
+ "creature": "wendigo",
+ "ko": "웬디고",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "sash_robe",
+ "hair": "half_up",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the wendigo, the winter spirit of hunger from Algonquian tradition, reimagined as an adult woman — a watchful wanderer beside a snow-covered cedar grove.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North American adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft light on dense wool, broken silver highlights on frost-dusted fur, a waxy sheen on tanned hide and a clean gleam on pale bone.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round pale violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; thin pale beige lips with a defined cupid's bow; fair, cool-toned skin.\nMakeup: delicate brown liner, a trace of cool pink on the cheeks and a pale beige lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long, lean limbs and a tall, still bearing; straight pale wheat-blonde hair fading to frost-white at the ends, worn half-up, half-down, the top section tied back, with light, wispy bangs, frost crystals caught in the strands, a thin braid wrapped with red wool thread at one side.\nSkin marks: faint silver-white frost-fern shimmer at her temples and wrists — flat on the skin.\nWendigo traits, part of her own body: tall branching antlers of pale, smooth bone rising from her head through her hair, wide and elegant, each tine clean and pointed; frost-pale skin with faint blue-grey frost patterns like ice ferns on a window, spreading over her shoulders, arms and collarbones but never around her eyes; long, dark, tapered nails. Eerie and beautiful — no wounds, no blood, no gore.\nPersonality: quiet, patient and unsettling — she watches the way the winter forest watches.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the antlers are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — NORTHERN WINTER LEGEND\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a frontier-era northern winter robe of smoked tan hide lined in pale wool, crossed at the waist with a broad charcoal sash, a deep grey fur collar resting around the upper arms, split robe panels and tall laced hide winter boots.\nColours: smoked tan hide and pale wool with charcoal ties and small icy-blue bead accents.\nExposure (bold): the wrap has a deep neckline with natural cleavage and bare shoulders above its low fur collar, the robe splits high over bare legs with the wrap secured at the waist. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a quiet untouched boreal cedar grove under moonlight, low snow-covered branches and a narrow frozen stream leading into the forest, hoarfrost sparkling on the banks.\nPower: a cold mist of drifting snowflakes and frost crystals circles her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a short pale-bone lantern handle held at her waist, the small plain tin lantern giving a soft warm glow; a barely tilted closed-mouth smile and a steady searching gaze.\nLight: clear silver moonlight with gentle amber lantern bounce on her hands and face, bright snow reflections and pale frost rim lighting.\nComposition: her whole figure from the tips of her branching antlers to both feet inside the frame with clear margins, about four-fifths of the image height, the branching antlers and every garment edge fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, deer or other animal. No captions, lettering, logo, watermark or frame border. Frontier-era northern winter clothing and an untouched boreal forest only — no sacred regalia, feather headdresses or ceremonial dress; the menace is cold and stillness, never gore.\nAvoid: a skull face or deer face, deer ears, hooves, fur growing from her body, an emaciated or rotting body, blood, wounds, scattered bones, feather headdresses, face paint, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "Northern winter wanderer, distinct face and clothing concept 2.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "pale violet",
+  "lip": "pale beige",
+  "hair": {
+   "main": "pale wheat-blonde",
+   "accent": "frost-white"
+  }
+ },
+ "makeup": "delicate brown liner, a trace of cool pink on the cheeks and a pale beige lip",
+ "expression": "a barely tilted closed-mouth smile and a steady searching gaze",
+ "file": "wendigo_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "05afa847a0e021d4e06eddaaf3134519639d5bb13e8791024a96aa4fe1187ff4",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-08"
+}
