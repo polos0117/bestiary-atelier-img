@@ -1,0 +1,48 @@
+{
+ "creature": "yakshini",
+ "ko": "야크시니",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, reimagined as an adult woman — as she appears in the old stone carvings and tales of ancient India.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Indian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a soft sheen on muslin and silk, warm glints on gold beads, glassy sparks on carnelian, translucent glowing petals and leaves, and grainy sandstone.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a softly squared face with a gentle, rounded jawline; long warm dark brown phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; soft, feathered brows, a small nose with a delicately pointed tip, thin light rose-pink lips with a defined cupid's bow; long dark lashes; warm golden-brown skin.\nMakeup: a fine kohl line, rose-gold shimmer on her lids, a soft rose-pink lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded shoulders and a graceful sway of the hips; long, heavy deep henna-auburn hair in soft waves, with fine strands of leaf-green running through it like new growth, pinned into an elegant updo, a few strands falling at her neck, with blunt straight bangs, small gold beads looped through her hair at the crown.\nSkin marks: a delicate red-brown henna vine pattern on the backs of her hands — flat on the skin.\nYakshini traits, part of her own body: slender flowering vines growing from her hair and the tops of her shoulders, twining down her upper arms, with small glossy leaves and clusters of orange-red ashoka blossoms; faint leaf-vein patterns glowing soft green under the skin of her arms and collarbones, never on her face. Her face, hands and feet stay human.\nPersonality: serene, generous and gently proud — wherever she rests her hand, the branches answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the vines are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — ANCIENT INDIAN TALE\nSilhouette: a short fitted top and a long low-slung skirt, a band of bare waist between.\nCostume: an ancient Indian dress of the Shunga era, as in the old carvings — a fitted silk breast band knotted at the front, a long pleated saffron muslin wrap worn low on her hips and falling to the ankles, a girdle of many strands of gold beads, a light ivory shawl looped over her arms, heavy gold ear discs, a beaded necklace, bangles and anklets; muslin, silk, gold and carnelian.\nColours: saffron and ivory muslin, burnished gold, leaf green and lotus pink, with ashoka orange-red and carnelian accents.\nExposure (bold): the silk breast band showing natural cleavage, bare shoulders and arms, a fully bare midriff down to the low-slung girdle, the wrap parted by a long front slit along one leg. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a grove of flowering ashoka trees by a carved sandstone city gateway of ancient India: curved crossbeams carved with elephants, vines and blossoms, a stone-stepped lotus pond and the timber houses of a river town.\nPower: ashoka petals drift slowly around her, fresh leaves unfurling near her hand.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, an orange-red flowering ashoka branch raised in one hand above her shoulder, her other hand at her hip, a serene, dreamy smile with softly lowered lids.\nLight: warm late-morning sun through the blossoms, dappled light on her skin and gold, a soft green glow from the veins on her arms.\nComposition: her whole figure from the blossoms crowning her hair to both feet inside the frame with clear margins, about four-fifths of the image height, the raised branch fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Ancient Indian clothing, architecture and materials only — a spirit of tales and sculpture, never a figure of worship or ritual; unlike the old carvings, her chest stays covered by the breast band; floral and animal carving only, no readable script.\nAvoid: a stone-statue face, bark or leaves on her face, green or bark-textured skin, extra arms, a bare chest, roots for feet, vines growing from anywhere but her hair and shoulders, a forehead mark, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1352,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1352
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1695
+  },
+  "seconds": 16.671,
+  "png_sha256": "13fd81ba1b60d3f481cb8507517d59172c83c95463083a46dc87f9b70d4b6210",
+  "prompt_sha256": "2ea9adf6f046534b97949d274cf3948ab59ed0015b95f6fd8e49f8d510495be6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours1",
+  "sil": "two_piece",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yakshini_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
