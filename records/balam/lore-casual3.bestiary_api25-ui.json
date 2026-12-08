@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "balam",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "balam_lore_bestiary_api25_f.webp",
+ "ref_sha256": "976f1ac95351e1f269ad660ca0cde202533a0d71a64ab11e72c380c8255c474e",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "layer": "sheer_shirt",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "beach_volleyball",
+  "ofam": "swimwear",
+  "item": "sw_drape_grecian",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "top",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "time": "commute_am",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "deep",
+  "expr": "",
+  "preset": "floor_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "balam_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — balam, the jaguar spirit of the Maya jungle night, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a beach volleyball court on soft sand, a net strung between two posts and the sea glittering beyond.\nSeason: high summer — hot air and strong sunlight.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nOutfit: a Grecian-draped one-shoulder swimsuit with fine pleats running from shoulder to hip — in deep dark tones such as midnight navy, pine green, oxblood or aubergine with a soft ombré fade into a deeper tone; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and a sheer button-up shirt worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera directly above her, looking straight down; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: legs folded together to one side, knees close together.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a fine painted pattern of small red-ochre dots along her collarbones, flat on the skin.\n\nBODY: her jaguar traits stay exactly as in the attached image — two rounded jaguar ears of golden fur with black rims and pale inner fur rising from her hair; one long jaguar tail growing from her lower back, golden fur with black rosettes, ringed black toward the tip, curving behind her to her calves; scattered black-and-gold jaguar rosettes across her shoulders, along her spine and down her waist and hips, blending softly into her skin. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her obsidian mirror — a small round mirror of polished black obsidian) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a jaguar face, muzzle or whiskers, claws or paws, a jaguar-pelt costume, a feathered headdress, extra or merged tails, a tail growing from anywhere but her lower back.",
+ "date": "2026-12-08",
+ "record": "records/balam/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "f4fee5eb5a35cd60c70b927dd424ec2f58f541b7dec696b9107ce2efe619c9f5",
+  "ref_sha256": "976f1ac95351e1f269ad660ca0cde202533a0d71a64ab11e72c380c8255c474e",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2121,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1257
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2464
+  },
+  "seconds": 25.185,
+  "prompt_sha256": "26547063dcd325e51e9b58ff691081b219e70d0b891419aa0b70658c89177b9c",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "e5bd48b5541c0fd72ba1a5470842120f779b32aaf59e0d9ad0a28ad534c66ddd"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

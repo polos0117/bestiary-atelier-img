@@ -1,0 +1,49 @@
+{
+ "creature": "balam",
+ "ko": "발람(재규어 정령)",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the balam, the jaguar spirit of the Maya jungle night, reimagined as an adult woman — the keeper of the cacao groves along the river, who takes her share before the harvest.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mexican adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine sheer cotton glows translucent where the light passes through, shell and jade beads shine softly, wet limestone and falling water glitter, and a ripe cacao pod shows a waxy golden-orange skin.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long smoky grey fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; thick, straight brows; a small, straight nose; small, bow-shaped soft peach-rose lips; warm golden-brown skin.\nMakeup: a smoky bronze liner, a soft gold shimmer on her lids, warm sun-kissed cheeks, a soft peach-rose tint on her lips.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, lithe, ready shoulders and a long, supple back; thick, glossy dark honey-gold hair with faint rosette-shaped dapples of deep bronze through its lengths, worn long and loose down her back, with parted curtain bangs, the ends wrapped with small jade beads, a few strands bound with red cotton thread.\nSkin marks: a fine painted pattern of small red-ochre dots along her collarbones — flat on the skin.\nJaguar traits, part of her own body: two rounded jaguar ears of golden fur with black rims and pale inner fur rising from her hair; one long jaguar tail growing from her lower back, golden fur with black rosettes, ringed black toward the tip, curving behind her to her calves; scattered black-and-gold jaguar rosettes across her shoulders, along her spine and down her waist and hips, blending softly into her skin. Her face stays entirely human.\nPersonality: fierce, proud and watchful — quiet in the dark, and fiercely loyal to whatever she has chosen to guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the ears and tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — CLASSIC MAYA\nSilhouette: a softly draped dress pinned at the shoulders, falling in long folds.\nCostume: a long draped dress of fine sheer turquoise cotton pinned at both shoulders with round shell brooches, gathered at the waist by a woven sash in turquoise and gold, strings of shell and jade beads around her neck and wrists, bare feet.\nColours: turquoise and cream with gold and jade.\nExposure (bold): the drape falling in a deep V between the shoulder pins with natural cleavage, bare shoulders and arms, the sides open from underarm to hip showing bare waist, the skirt parted in a high slit to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a jungle waterfall pool in golden afternoon: turquoise water falling over pale limestone terraces, cacao trees heavy with golden pods along the bank, ferns and hanging vines, sunbeams cutting through the canopy.\nPower: fireflies and mist circle slowly around her in the jungle dark.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, both hands holding a split-open ripe cacao pod at her waist, its pale seeds showing; a lazy, contented half-lidded smile, like a big cat basking in the sun.\nLight: warm golden afternoon sunbeams slanting through the canopy onto her, dappled leaf-shadow on her skin, turquoise light bouncing up from the pool.\nComposition: her whole figure from the tips of her jaguar ears to both feet inside the frame with clear margins, about four-fifths of the image height, the cacao pod, the waterfall terraces and the cacao trees inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, jaguar or other animal. No captions, lettering, logo, watermark or frame border. Classic Maya clothing, architecture and materials only — abstract step-fret and diamond patterns, never readable glyphs or letters; no ceremonial regalia.\nAvoid: a jaguar face, muzzle or whiskers, claws or paws, a jaguar-pelt costume, a feathered headdress, extra or merged tails, a tail growing from anywhere but her lower back, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1280,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1280
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  "seconds": 18.521,
+  "png_sha256": "a7d5713d0e45e25756af2d746a963c59a3f0b2647473a83ddc24821ba31681d9",
+  "prompt_sha256": "d63899c78994e60c48ab48b3621ca097008e94a97f8fa88af2db57332b61522d",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "gpt2",
+  "summary": "The balam at a jungle waterfall pool in golden afternoon light, in a shoulder-pinned draped cotton dress, long loose dark honey-gold hair with curtain bangs, smoky grey fox eyes, carrying an open cacao pod.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "balam_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

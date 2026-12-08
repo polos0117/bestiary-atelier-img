@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "balam",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "balam_lore_bestiary_api25_f.webp",
+ "ref_sha256": "976f1ac95351e1f269ad660ca0cde202533a0d71a64ab11e72c380c8255c474e",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "pearls"
+  },
+  "era": "now",
+  "place": "ul_bus_stop_rain",
+  "ofam": "bridal",
+  "item": "bridal_lace",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "shush",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "rainy",
+  "lifeMust": true,
+  "expr": "curious",
+  "preset": "shush_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true
+ },
+ "file": "balam_lore_bestiary_api25_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — balam, the jaguar spirit of the Maya jungle night, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bus stop on a rainy night — a glass shelter, a glowing light box, headlights smearing across the wet road.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a white lace bridal lingerie set with a short veil; styled with a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right index finger rests against her lips in a hush — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a fine painted pattern of small red-ochre dots along her collarbones, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide-brimmed hat hides her jaguar ears, a loose long-sleeved shirt covers the rosettes on her shoulders, and a long full skirt falls over her coiled tail. Her jaguar traits stay tucked away out of sight except one small giveaway: the black-ringed tip of her tail twitching out below the hem of her skirt. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her obsidian mirror — a small round mirror of polished black obsidian) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a jaguar face, muzzle or whiskers, claws or paws, a jaguar-pelt costume, a feathered headdress, extra or merged tails, a tail growing from anywhere but her lower back.",
+ "date": "2026-12-08",
+ "record": "records/balam/lore-casual1.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "4275a23d811c1b271430aa95bfddd3cbe9075418f1a526968dd4775733eabff3",
+  "ref_sha256": "976f1ac95351e1f269ad660ca0cde202533a0d71a64ab11e72c380c8255c474e",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2014,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1150
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2357
+  },
+  "seconds": 18.006,
+  "prompt_sha256": "26b3851c943c615532ed5ba068b594de5377b516f887dbf67cef43201ced3b93",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "e5bd48b5541c0fd72ba1a5470842120f779b32aaf59e0d9ad0a28ad534c66ddd"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "safety"
+   },
+   {
+    "n": 2,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}
