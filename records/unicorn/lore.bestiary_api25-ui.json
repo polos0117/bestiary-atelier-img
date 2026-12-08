@@ -1,0 +1,48 @@
+{
+ "creature": "unicorn",
+ "ko": "유니콘",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the unicorn of Western European legend, reimagined as an adult woman — as she appears in the medieval tales and tapestries of the enchanted forest.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Western European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a deep, soft pile on velvet, a narrow sheen on silk, a pearly gleam on the horn, cool glints on silver, and mossy, broken light on bark and stone.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; large, wide-set calm violet-blue eyes, fully open with the iris clearly visible; faint, pale brows, a short snub nose, a generous mouth whose corners lift easily, lips of pale pink; pale silver brows and long pale lashes; fair, luminous skin.\nMakeup: sheer pearl powder, a soft rose tint on her lips, silver-white lashes.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a graceful, long neck; pearl-white hair with a faint pastel iridescence where the light catches it, twisted into two buns high on her head, swept back off her forehead, crowned with a thin circlet of silver and white flowers, a single fine braid of silver thread hanging at one side.\nSkin marks: a faint pearly opal shimmer along her cheekbones and collarbones — flat on the skin.\nUnicorn traits, part of her own body: a single long spiral horn rising from the centre of her forehead, slender, tapering to a fine point — smooth, pearl-white ivory with a soft opalescent shimmer; two small pointed equine ears with soft white fur on either side of her head; and one long, flowing horse tail growing from her lower back and falling to her calves — silky pearl-white hair, long and full, ending in a soft curl.\nPersonality: proud, gentle and hard to approach — she allows herself to be seen.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the horn, ears and tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL LEGEND\nSilhouette: a fitted bodice over a long, flaring skirt.\nCostume: a late-medieval noble gown — a fitted white velvet bodice laced with silver cord, long hanging sleeves lined in deep blue silk, a flowing white silk skirt embroidered along the hem with tiny millefleur flowers, a low-slung girdle of silver links with a small pomander, soft slippers; velvet, silk, silver and pearls.\nColours: white and ivory, deep midnight blue, silver, with small accents of rose and spring green.\nExposure (bold): the laced bodice cut into a deep square neckline with natural cleavage and bare shoulders, the hanging sleeves open from the shoulder, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an enchanted medieval forest: a quiet glade with an old stone well and a clear spring, ancient oaks, a carpet of small wildflowers, a distant castle tower in the mist.\nPower: tiny motes of silver starlight drift around her horn and settle on the moss.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand resting lightly on the rim of the stone well, a calm, composed look with the faintest smile.\nLight: soft morning sunlight in slanting beams through the oak canopy, a little mist catching the light, cool reflections from the spring.\nComposition: her whole figure from the tip of her horn to both feet inside the frame with clear margins, about four-fifths of the image height, her tail fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other animal. No captions, lettering, logo, watermark or frame border. Medieval European clothing, architecture and materials only.\nAvoid: a horse face or muzzle, more than one horn, horns anywhere but her forehead, wings, hooves instead of feet, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1237,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1237
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1580
+  },
+  "seconds": 15.468,
+  "png_sha256": "825ba732ebade1291ef1b343841a5ef94840598e86e07ab4115456e963228dc2",
+  "prompt_sha256": "1b139bbe44d6f18039c75ea69931e6eefef088aa957dfa67bbc59f2873e2e5aa",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours1",
+  "sil": "fitted_gown",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "unicorn_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

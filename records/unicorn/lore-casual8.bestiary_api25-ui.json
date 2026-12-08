@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "unicorn",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "unicorn_lore_bestiary_api25_f.webp",
+ "ref_sha256": "f77b25907d7986cb6e5f6af6fd38168f90d4ece95939cc9fbf5a94f9cebf9d5a",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_scarf",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "sup_cove",
+  "ofam": "active",
+  "item": "ballet_practice",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "board_knees",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "dawn",
+  "season": "winter",
+  "light": "back",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "camel_burgundy",
+  "situ": "sheer_light",
+  "expr": "confident",
+  "preset": "board_ride",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "unicorn_lore_bestiary_api25_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — unicorn of Western European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a glassy turquoise cove in the morning, a stand-up paddleboard gliding over clear shallow water.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a ballet leotard with a short wrap skirt, tights and leg warmers — mostly camel with one burgundy piece or trim; the single accent piece stands out clearly at first glance; styled with a printed scarf tied as a headband; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nLEGS: knees softly bent, feet planted apart across the board.\nGAZE: she looks toward the far distance.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: sheer pearl powder, a soft rose tint on her lips, silver-white lashes; skin marks: a faint pearly opal shimmer along her cheekbones and collarbones, flat on the skin.\n\nBODY: her unicorn traits stay exactly as in the attached image — a single long spiral horn rising from the centre of her forehead, slender, tapering to a fine point — smooth, pearl-white ivory with a soft opalescent shimmer; two small pointed equine ears with soft white fur on either side of her head; and one long, flowing horse tail growing from her lower back and falling to her calves — silky pearl-white hair, long and full, ending in a soft curl.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her spiral horn — a small pearly spiral) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face or muzzle, more than one horn, horns anywhere but her forehead, wings, hooves instead of feet.",
+ "date": "2026-12-08",
+ "record": "records/unicorn/lore-casual8.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "ec5ea77fd29123249a3ab8833304cfc19fb9143c99292316333e676925465598",
+  "ref_sha256": "f77b25907d7986cb6e5f6af6fd38168f90d4ece95939cc9fbf5a94f9cebf9d5a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2079,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1215
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2422
+  },
+  "seconds": 18.527,
+  "prompt_sha256": "3f6ddb6a61b1057c047be3d0ad32a34b4fee8c548188981a747199f5e6b5e5d9",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "57546e841e91b88d7823c3000344d157bada98338fdc9823545fe023a0ea79da"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

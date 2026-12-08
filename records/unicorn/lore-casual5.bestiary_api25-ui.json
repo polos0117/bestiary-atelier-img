@@ -1,0 +1,122 @@
+{
+ "atelier": "bestiary",
+ "card": "unicorn",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "unicorn_lore_bestiary_api25_f.webp",
+ "ref_sha256": "f77b25907d7986cb6e5f6af6fd38168f90d4ece95939cc9fbf5a94f9cebf9d5a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_unicorn_stone_circle",
+  "ofam": "game_cosplay",
+  "item": "gc_crop_set__halter_shorts",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "low",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "pinup_knee",
+  "gaze": "camera",
+  "time": "dawn",
+  "season": "rainy",
+  "cityWeather": "drizzle",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "rurouni_kenshin",
+   "character": "Kenshin Himura",
+   "cut": "crop_set",
+   "round": 1,
+   "outfit": {
+    "key": "gc_crop_set__halter_shorts",
+    "design": "everyday.halter_shorts",
+    "ko": "홀터 탑 + 짧은 반바지",
+    "en": "a halter top and short shorts",
+    "features": [
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "everyday",
+     "item": "halter_shorts"
+    }
+   }
+  },
+  "expr": "knowing_smirk",
+  "preset": "pin_lookback_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "unicorn_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — unicorn of Western European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the misty glens, ancient forests and stone castles of medieval Scotland. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a ring of tall standing stones on a heather moor at dawn, mist lying low in the hollows and the first light touching the stones.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Kenshin Himura from Rurouni Kenshin, reinterpreted as a halter top and short shorts; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Kenshin Himura's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera slightly below, looking up at her; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on her hip — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEGS: weight on one leg, the other knee bent softly inward with that heel lifted.\nGAZE: she looks into the camera.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a faint pearly opal shimmer along her cheekbones and collarbones, flat on the skin.\n\nBODY: her unicorn traits stay exactly as in the attached image — a single long spiral horn rising from the centre of her forehead, slender, tapering to a fine point — smooth, pearl-white ivory with a soft opalescent shimmer; two small pointed equine ears with soft white fur on either side of her head; and one long, flowing horse tail growing from her lower back and falling to her calves — silky pearl-white hair, long and full, ending in a soft curl.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face or muzzle, more than one horn, horns anywhere but her forehead, wings, hooves instead of feet. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/unicorn/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "2cd6726137c384f316dd8162ab3ee9f81c734cb6585747d28f2e714bf79a0717",
+  "ref_sha256": "f77b25907d7986cb6e5f6af6fd38168f90d4ece95939cc9fbf5a94f9cebf9d5a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2478,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1614
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2821
+  },
+  "seconds": 17.819,
+  "prompt_sha256": "7ad884da839bad233984bc036898972521cba1bcf06809b329078b806aeba307",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "57546e841e91b88d7823c3000344d157bada98338fdc9823545fe023a0ea79da"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "cosplay": {
+   "source": "anime",
+   "game": "rurouni_kenshin",
+   "character": "Kenshin Himura",
+   "cut": "crop_set"
+  }
+ },
+ "imported": "2026-12-08"
+}
