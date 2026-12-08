@@ -1,0 +1,48 @@
+{
+ "creature": "huldra",
+ "ko": "훌드라",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the huldra, the alluring cow-tailed forest spirit of Norwegian and Swedish folklore, reimagined as an adult woman — as she appears in the old tales of the Norwegian mountain forests and summer farms.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scandinavian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a soft matte nap on wool, a crisp weave on linen, the papery sheen of birch bark, and dewy meadow grass.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; long clear cornflower-blue phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; brows that lift at the outer ends, a small, straight nose, a generous mouth whose corners lift easily, lips of natural rose; a few faint freckles across her nose; fair skin with a light summer flush.\nMakeup: bare-looking skin, a soft peach flush across her nose, a natural rose lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long limbs and a light, graceful bearing; very long, thick deep auburn-brown hair with a soft wave, fine strands of moss-green running through it like wild grass, worn half-up, half-down, the top section tied back, swept back off her forehead, a few harebells and buttercups tucked into her hair at the temple.\nSkin marks: faint silvery streaks like the grain of birch bark on the backs of her hands — flat on the skin.\nHuldra traits, part of her own body: a long, slender cow's tail growing from the base of her spine, covered in short, soft fawn hair and ending in a full tuft the colour of her hair, curling out from beneath her skirts and swaying behind her; her back always hidden under the shawl and her long hair. Beautiful and mischievous — nothing grim.\nPersonality: teasing, graceful and aloof — she lures you closer with a song and is gone before you reach her.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the cow's tail is the only extra part.\n\n3. COSTUME AND EQUIPMENT — NORWEGIAN FOLKLORE\nSilhouette: a long veil-mantle covering the head and shoulders and falling to the knees over a long fitted underdress.\nCostume: an 18th-century Norwegian forest wanderer's dress — a long hooded mantle of grey wool lined with moss-green linen, drawn over her head and falling down her back to the knees, over a long fitted dress of faded blue wool laced at the front, a plaited leather belt with a small birch-bark pouch, bare feet; wool, linen and leather.\nColours: faded blue as the dominant colour, with undyed cream wool and moss green and small accents of birch-bark grey.\nExposure (bold): the mantle falling open at the front, the laced dress cut into a deep neckline with natural cleavage, short sleeves over bare arms, the skirt parted by a high front slit over bare legs to the thigh, the mantle always covering her back. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a Norwegian mountain summer farm at the edge of a spruce forest: a log hut with a flowering turf roof, milk pails drying on a bench and a cowbell by the door, green slopes falling to a fjord far below, white birches and midsummer haze.\nPower: drifting pollen and spinning birch leaves circle her lazily in the evening air.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her long birch-bark lur held loosely in one hand, its flared end resting in the grass by her feet, a knowing half-smile, her eyes amused and a little cool.\nLight: the low golden light of a midsummer evening that never quite becomes night, warm on her hair and skin, cool blue-green in the spruce shadows.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the whole lur and the tuft of her tail fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, cow or other animal. No captions, lettering, logo, watermark or frame border. Everyday 18th-century Norwegian farm clothing and wild mountain forest only — no festival folk costume, bridal crowns or church dress.\nAvoid: a cow face, cow ears, horns or antlers, hooves, wounds, a second tail, festival folk costume or bridal silver, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1315,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1315
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1658
+  },
+  "seconds": 16.05,
+  "png_sha256": "dd5e77054fac0e505db6114c22462da5629ac4e517bb7d4049e3afc3129e7c00",
+  "prompt_sha256": "e50981c2a39e3493388102d936154be2ebce2ac1a25d2683f584cc69d26728dd",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours2",
+  "sil": "veil_mantle",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "huldra_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
