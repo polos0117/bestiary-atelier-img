@@ -1,0 +1,65 @@
+{
+ "atelier": "bestiary",
+ "card": "naga",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "naga_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "b110175f0a2e1728478d513385108db2f46956c4d442260c58d22b522e4cf11c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_naga_lotus_moat",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "dawn",
+  "season": "autumn",
+  "cityWeather": "windy",
+  "own": "lore",
+  "placeText": "the lotus-covered moat of an Angkor-era Khmer temple city — a sandstone causeway with serpent railings, pink lotus flowers crowding the water and sugar palms along the banks",
+  "ownProp": "a long bamboo hook",
+  "depth": "deep",
+  "expr": "calm",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a waterkeeper look fitted to her body — a short fitted breast cloth of plain sea-green silk, a long sampot hitched up and tucked high at one thigh, a gold-plaque belt and bare feet with gold anklets",
+  "scene": "she keeps the royal waterways clear, standing on a sandstone step and lifting a tangle of lotus stems out of the water with a long bamboo hook, the water curling obligingly toward her hand",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "naga_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — naga, the serpent princess of the waters from the Khmer founding legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the river banks, lotus moats and sandstone cities of the Angkor-era Khmer kingdom on the Mekong. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the lotus-covered moat of an Angkor-era Khmer temple city — a sandstone causeway with serpent railings, pink lotus flowers crowding the water and sugar palms along the banks.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a waterkeeper look fitted to her body — a short fitted breast cloth of plain sea-green silk, a long sampot hitched up and tucked high at one thigh, a gold-plaque belt and bare feet with gold anklets, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a long bamboo hook in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\nScene note: she keeps the royal waterways clear, standing on a sandstone step and lifting a tangle of lotus stems out of the water with a long bamboo hook, the water curling obligingly toward her hand\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a delicate brown lash line, muted peach cheeks and peach-beige lips; skin marks: a fine gold-ink line of tiny scale shapes along her collarbones, flat on the skin.\n\nBODY: her naga traits stay exactly as in the attached image — a fan of seven small golden serpent heads rising from the nape of her neck and spreading behind her head like a cobra's open hood — slender, gleaming golden necks and small calm heads with closed mouths; and fine golden scales shimmering over her shoulders, the backs of her upper arms and her hips, fading softly into her skin. Her hair is ordinary hair, her face fully human, and she stands on her own two legs.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her naga jewel — a small water-clear blue-green gem on a fine cord) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face, reptile eyes or a forked tongue, a snake tail or any tail, snakes in her hair, serpent heads growing from anywhere but her nape, open fangs, a tall dancer's crown, a temple statue pose. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/naga/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "왕궁 해자 물길지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "7afcdf9235eb2161cd427f7904a50687744d610628f5471a6f5e3531c286092d",
+  "ref_sha256": "b110175f0a2e1728478d513385108db2f46956c4d442260c58d22b522e4cf11c",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-08"
+}

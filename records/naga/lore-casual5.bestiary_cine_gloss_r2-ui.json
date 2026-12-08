@@ -1,0 +1,95 @@
+{
+ "atelier": "bestiary",
+ "card": "naga",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "naga_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "b110175f0a2e1728478d513385108db2f46956c4d442260c58d22b522e4cf11c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "cinema_lobby",
+  "ofam": "game_cosplay",
+  "item": "gc_street__short_jacket",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "flyer_open",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "autumn",
+  "spot": "low_small",
+  "cosplay": {
+   "source": "game",
+   "game": "the_king_of_fighters_2002",
+   "character": "Chris",
+   "cut": "street",
+   "round": 1,
+   "outfit": {
+    "key": "gc_street__short_jacket",
+    "design": "cosplay.street.short_jacket",
+    "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+    "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "half_smile",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "naga_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — naga, the serpent princess of the waters from the Khmer founding legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a cinema lobby with a popcorn counter, a carpeted floor, velvet rope posts and film posters without readable text under warm lights.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning.\nOutfit: a daring adult cosplay of Chris from The King of Fighters 2002, reinterpreted as an open cropped jacket over a bralette and a fitted micro mini skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Chris's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is small in the lower part of the frame, the place rising above her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she unfolds a folded festival flyer with bright doodles, no readable text to check the little map — her own right hand holds the right edge, her own left hand holds the left edge.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a fine gold-ink line of tiny scale shapes along her collarbones, flat on the skin.\n\nBODY: her naga traits stay exactly as in the attached image — a fan of seven small golden serpent heads rising from the nape of her neck and spreading behind her head like a cobra's open hood — slender, gleaming golden necks and small calm heads with closed mouths; and fine golden scales shimmering over her shoulders, the backs of her upper arms and her hips, fading softly into her skin. Her hair is ordinary hair, her face fully human, and she stands on her own two legs.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face, reptile eyes or a forked tongue, a snake tail or any tail, snakes in her hair, serpent heads growing from anywhere but her nape, open fangs, a tall dancer's crown, a temple statue pose.",
+ "date": "2026-12-08",
+ "record": "records/naga/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "78ebb6b0884173f2602583789dee5ed837f726561b6d049dbc1834f7a4c8b813",
+  "ref_sha256": "b110175f0a2e1728478d513385108db2f46956c4d442260c58d22b522e4cf11c",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "the_king_of_fighters_2002",
+   "character": "Chris",
+   "cut": "street",
+   "round": 1,
+   "outfit": {
+    "key": "gc_street__short_jacket",
+    "design": "cosplay.street.short_jacket",
+    "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+    "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "imported": "2026-12-08"
+}
