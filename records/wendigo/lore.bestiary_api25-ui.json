@@ -1,0 +1,48 @@
+{
+ "creature": "wendigo",
+ "ko": "웬디고",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the wendigo, the winter spirit of hunger from Algonquian tradition, reimagined as an adult woman — as she appears in the winter tales of the northern woods.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North American adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft broken highlights along fur, a dull waxy sheen on smoked hide, a matte nap on heavy wool, a smooth polished gleam on pale bone, and crisp, glittering snow.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; pale ice-blue eyes whose outer corners lift gently upward, fully open with the iris clearly visible; softly arched brows, a small button nose with a rounded tip, softly full pale cool pink lips; fair, cool-toned skin.\nMakeup: frost-pale powder, a cool rose tint on her lips, frosted pale lashes.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long, lean limbs and a tall, still bearing; straight ash-brown hair fading to frost-white at the ends, gathered into one thick braid over her shoulder, parted in the centre with no bangs, frost crystals caught in the strands, a thin braid wrapped with red wool thread at one side.\nSkin marks: faint silver-white frost-fern shimmer at her temples and wrists — flat on the skin.\nWendigo traits, part of her own body: tall branching antlers of pale, smooth bone rising from her head through her hair, wide and elegant, each tine clean and pointed; frost-pale skin with faint blue-grey frost patterns like ice ferns on a window, spreading over her shoulders, arms and collarbones but never around her eyes; long, dark, tapered nails. Eerie and beautiful — no wounds, no blood, no gore.\nPersonality: quiet, patient and unsettling — she watches the way the winter forest watches.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the antlers are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — NORTHERN WINTER LEGEND\nSilhouette: a short fitted coat or vest over a short skirt and tall boots — practical and close to the body.\nCostume: a frontier-era northern winter outfit — a short fitted coat of smoked hide with a deep collar of grey wolf fur, worn open, a fitted bodice of charcoal wool, a wide leather belt, a short layered skirt of heavy wool and hide, grey fur leg wraps, tall laced hide winter boots, a pair of wooden snowshoes strapped to her back; hide, fur and wool.\nColours: frost white and ash grey, smoked tan hide, charcoal wool, with small accents of deep red and icy blue.\nExposure (bold): the coat worn open off her bare shoulders, the wool bodice cut into a deep neckline with natural cleavage, a bare midriff above the belt, the short skirt over bare upper thighs above the fur leg wraps. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a deep winter boreal forest at dusk: tall black spruce heavy with snow, a frozen lake behind her, drifting snow and fog between the trunks, her own footprints the only tracks in the snow.\nPower: a cold mist of drifting snowflakes and frost crystals circles her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a long spear of pale, polished bone held upright in one hand, its butt planted in the snow, a faint, still smile that does not reach her eyes.\nLight: cold blue dusk with a last thin band of pale gold on the horizon; snow throws cool light up into her face and glimmers in the frost patterns on her skin.\nComposition: her whole figure from the tips of her antlers to both feet inside the frame with clear margins, about four-fifths of the image height, her antlers fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, deer or other animal. No captions, lettering, logo, watermark or frame border. Frontier-era northern winter clothing and an untouched boreal forest only — no sacred regalia, feather headdresses or ceremonial dress; the menace is cold and stillness, never gore.\nAvoid: a skull face or deer face, deer ears, hooves, fur growing from her body, an emaciated or rotting body, blood, wounds, scattered bones, feather headdresses, face paint, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1282,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1282
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  "seconds": 18.256,
+  "png_sha256": "360211af53edd0cb6ca82ddc6220c3ae49802f5e83288f3930af4b3584dcf7d8",
+  "prompt_sha256": "8dda2ac751c2c4b0327a5308f248f7e09e20939055d951b902fea8744e6a1c03",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours1",
+  "sil": "hunter",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "wendigo_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
