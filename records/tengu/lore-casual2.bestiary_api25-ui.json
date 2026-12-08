@@ -1,0 +1,97 @@
+{
+ "atelier": "bestiary",
+ "card": "tengu",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "tengu_lore_bestiary_api25_f.webp",
+ "ref_sha256": "4973c529714dc6db246f26b544ff0390849941ae5431bf3d770fddf2eebd6ea9",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "lace"
+  },
+  "era": "now",
+  "place": "home_veranda",
+  "ofam": "lingerie",
+  "item": "lg_jewel_bodychain",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "cheek",
+  "left": "lap",
+  "use": "",
+  "legs": "squat_heels",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "midday",
+  "season": "winter",
+  "light": "two_tone",
+  "color": "earth",
+  "expr": "nostalgic",
+  "preset": "squat_eye",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "tengu_lore_bestiary_api25_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — tengu, the crow-winged mountain spirit of Japanese folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a sunny enclosed veranda with drying racks overhead, floor cushions and a sliding glass door.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a satin teddy layered with a delicate jewelled body chain at the neck and waist — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy with delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right fingertips rest lightly on her cheek — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEGS: crouched on the balls of her feet, knees bent.\nGAZE: she looks into the camera.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a fine crimson line at the outer eye corners, sheer pale powder, a soft rose-beige lip; skin marks: faint grey-black feather-shadow markings along her upper arms, flat on the skin.\n\nBODY: her tengu traits stay exactly as in the attached image — a pair of large black crow wings growing from her shoulder blades, half-spread behind her, glossy feathers with a blue-black iridescent sheen and separated flight feathers at the tips; small black feathers growing along her outer forearms and at her temples, blending into her skin and hair; vivid red lacquer-like makeup sharply lining her upper eyelids and sweeping up at the outer corners. Her face and nose stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her feather fan — a small black feather fan) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a long red nose, a beak or a tengu mask over her face, a crow head, talons or bird feet, extra wings, wings growing from anywhere but her back.",
+ "date": "2026-12-08",
+ "record": "records/tengu/lore-casual2.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "d8e943052ebb4124feafae2d45e842ab991230bf77df11e557e3509d29b97992",
+  "ref_sha256": "4973c529714dc6db246f26b544ff0390849941ae5431bf3d770fddf2eebd6ea9",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2105,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1241
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2448
+  },
+  "seconds": 19.514,
+  "prompt_sha256": "4a77cf3e7ad90fe0cad110702ff6e7621ec352a7e4eca16690668d199dbf3fbb",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6574fff026a1820f6dee46aa560d218a2e9c87f62b4417f698c236b522eb8c52"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

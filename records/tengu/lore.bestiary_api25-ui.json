@@ -1,0 +1,48 @@
+{
+ "creature": "tengu",
+ "ko": "텐구",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tengu, the crow-winged mountain spirit of Japanese folklore, reimagined as an adult woman — as she appears in the old tales of the sacred mountains of Japan.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: crisp texture on hemp, a narrow sheen on silk, blue-black iridescent glints on feathers, hard gleams on black lacquer, and damp moss and cedar bark.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long almond-shaped dark amber-brown eyes, fully open with the iris clearly visible; faint, pale brows, a small nose with an upturned tip, a cat-like mouth with upturned corners, lips of soft rose-beige; pale porcelain skin.\nMakeup: a fine crimson line at the outer eye corners, sheer pale powder, a soft rose-beige lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared shoulders; deep smoke-grey hair with sharp, feather-like layered ends and a hidden underlayer of crimson, worn long and loose down her back, parted in the centre with no bangs, tied with a braided red-and-white cord, a small white paper charm-tassel at the end of the cord.\nSkin marks: faint grey-black feather-shadow markings along her upper arms — flat on the skin.\nTengu traits, part of her own body: a pair of large black crow wings growing from her shoulder blades, half-spread behind her, glossy feathers with a blue-black iridescent sheen and separated flight feathers at the tips; small black feathers growing along her outer forearms and at her temples, blending into her skin and hair; vivid red lacquer-like makeup sharply lining her upper eyelids and sweeping up at the outer corners. Her face and nose stay entirely human.\nPersonality: stern, proud and quick-tempered — she is deciding whether you are worth teaching.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the wings are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — JAPANESE FOLKLORE\nSilhouette: layered robes and an open outer coat with long, wide trailing sleeves.\nCostume: a mountain ascetic's layered robes of the Edo period — a white hemp outer robe with wide open sleeves tied back by red cords over layered crimson and indigo under-robes, a yuigesa sash with six white-and-red pompoms, a small black lacquered tokin cap on her brow, straw sandals; hemp, silk, lacquer and straw.\nColours: deep indigo as the dominant colour, with white hemp, vermilion cords and small accents of black lacquer.\nExposure (bold): the robes opened at the collar into a deep neckline with natural cleavage and slipped back off her shoulders, the under-robes parted at the front over bare legs to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an Edo-period Japanese mountain shrine: a vermilion torii and mossy stone steps among towering cedars, a misty waterfall, distant ridges above a sea of clouds.\nPower: mountain wind lifts loose black feathers and mist in a spiral around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her hauchiwa fan of glossy black feathers on a red-lacquered handle held open at shoulder height, the other hand at the knot of her sash, a cool, appraising look with one corner of her mouth lifted.\nLight: cool mountain light through cedars and mist, a low warm sunbeam catching the blue-black sheen of her feathers and the vermilion lacquer.\nComposition: her whole figure from the tips of her raised wings to both feet inside the frame with clear margins, about four-fifths of the image height, both wings fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. Traditional Japanese clothing, architecture and materials only; the small mask hangs at her hip, never on her face.\nAvoid: a long red nose, a beak or a tengu mask over her face, a crow head, talons or bird feet, extra wings, wings growing from anywhere but her back, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1244,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1244
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1587
+  },
+  "seconds": 18.174,
+  "png_sha256": "482f53b349b86cde2e186b69456bd32df60aad2ac7a924e59717ed958a308ef2",
+  "prompt_sha256": "7a2d6637c2925bb1cf450d78e436121b01ab9cbb7c2eee4186f8eaeff34abd3a",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours2",
+  "sil": "layered_robe",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tengu_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

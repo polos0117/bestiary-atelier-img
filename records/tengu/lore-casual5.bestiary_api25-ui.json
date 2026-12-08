@@ -1,0 +1,125 @@
+{
+ "atelier": "bestiary",
+ "card": "tengu",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "tengu_lore_bestiary_api25_f.webp",
+ "ref_sha256": "4973c529714dc6db246f26b544ff0390849941ae5431bf3d770fddf2eebd6ea9",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_tengu_gorge_falls",
+  "ofam": "game_cosplay",
+  "item": "gc_swim__highleg_onepiece",
+  "posture": "swim_crawl",
+  "support": "water",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "swim_arms",
+  "left": "swim_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "dawn",
+  "event": "umbrella_share",
+  "season": "summer",
+  "cityWeather": "shower",
+  "light": "side",
+  "cosplay": {
+   "source": "game",
+   "game": "street_fighter_2",
+   "character": "Cammy",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__highleg_onepiece",
+    "design": "swimwear.highleg_onepiece",
+    "ko": "하이레그 원피스",
+    "en": "a high-leg one-piece swimsuit with a high neckline",
+    "features": [
+     "allure",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "highleg_onepiece"
+    },
+    "group": "onepiece"
+   }
+  },
+  "expr": "surprised",
+  "preset": "swim_crawl_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "tengu_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — tengu, the crow-winged mountain spirit of Japanese folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the cedar-forested sacred mountains of Edo-period Japan. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a tall waterfall pouring into a cedar gorge, spray drifting over a deep green pool and mossy boulders worn smooth by the water.\nEVENT — the picture is about this instant, caught mid-way: a sudden shower — someone has just tilted their umbrella over her head; she is looking up at its canopy with pink cheeks, only the other person's arm and shoulder at the edge of the frame.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Cammy from Street Fighter II, reinterpreted as a high-leg one-piece swimsuit with a high neckline; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Cammy's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: faint grey-black feather-shadow markings along her upper arms, flat on the skin.\n\nBODY: her tengu traits stay exactly as in the attached image — a pair of large black crow wings growing from her shoulder blades, half-spread behind her, glossy feathers with a blue-black iridescent sheen and separated flight feathers at the tips; small black feathers growing along her outer forearms and at her temples, blending into her skin and hair; vivid red lacquer-like makeup sharply lining her upper eyelids and sweeping up at the outer corners. Her face and nose stay entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a long red nose, a beak or a tengu mask over her face, a crow head, talons or bird feet, extra wings, wings growing from anywhere but her back. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/tengu/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "74dfedcfbad4f9d48a09ef9cec59f5a7b772da78ccadf47000aac62115362cd6",
+  "ref_sha256": "4973c529714dc6db246f26b544ff0390849941ae5431bf3d770fddf2eebd6ea9",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2412,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1548
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2755
+  },
+  "seconds": 21.968,
+  "prompt_sha256": "e5bec3f9e5efeef9cc00e28de471e9ea41096e8db1660c85672a64737044f6bf",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6574fff026a1820f6dee46aa560d218a2e9c87f62b4417f698c236b522eb8c52"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "cosplay": {
+   "source": "game",
+   "game": "street_fighter_2",
+   "character": "Cammy",
+   "cut": "swim"
+  }
+ },
+ "imported": "2026-12-08"
+}
