@@ -1,0 +1,75 @@
+{
+ "atelier": "bestiary",
+ "card": "succubus",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "succubus_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "07dc3985fb6c7b9ca5b203c5bb9bcfdf62250af9f39cbe87f1a327e752f41d1c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "layer": "boyfriend_shirt",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dr_lantern_river",
+  "ofam": "swimwear",
+  "item": "sw_dive_mock",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "edge_brace_both",
+  "left": "edge_brace_both",
+  "use": "",
+  "legs": "dangle",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "midday",
+  "depth": "deep",
+  "color": "neutral",
+  "expr": "nostalgic",
+  "preset": "edge_env_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "succubus_lore_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — succubus, the dream-visiting demon of medieval European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a river of drifting paper lanterns that flows through the air above banks of moss and fog.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nOutfit: a mock-neck swimsuit with long sleeves and a sculpted cut-out at the waist — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands brace on the edge on either side of her hips.\nLEGS: legs dangling loosely over the edge.\nGAZE: she looks toward the far distance.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a smoky plum-brown shadow, a fine black wing, a soft rose lip; skin marks: a faint violet heart-and-thorn mark low on her left hip, flat on the skin.\n\nBODY: her succubus traits stay exactly as in the attached image — two small curved horns of glossy black rising from her hair above her temples and sweeping back; a pair of dark bat-like wings growing from her shoulder blades, half-spread behind her — slender dark ribs with smooth, deep wine-coloured membranes that glow faintly where moonlight passes through; and one slim, smooth dark tail growing from her lower back, curling down to her ankle and ending in a small, sharp arrow-shaped tip.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dream hourglass — a small hourglass of dark glass and violet sand) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demonic face, red or black skin, goat legs or hooves, large ram horns, more than two horns, a heart-shaped tail tip, lingerie, a bed or a reclining pose.",
+ "date": "2026-12-08",
+ "record": "records/succubus/lore-casual3.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "0ebd9ed0990c7b9da317f6c2071adbae85c88710642ff0a77de5f19028deefb1",
+  "ref_sha256": "07dc3985fb6c7b9ca5b203c5bb9bcfdf62250af9f39cbe87f1a327e752f41d1c",
+  "webp": {
+   "quality": 90
+  },
+  "original_size": [
+   1536,
+   1024
+  ],
+  "output_size": [
+   1536,
+   1024
+  ],
+  "resized_for_registration": false,
+  "review": {
+   "observed_difference": "Swimsuit shape differs from the planned mock-neck cutout.",
+   "action": "Preserved generated image without regeneration."
+  },
+  "tool": "built-in imagegen"
+ },
+ "imported": "2026-12-08"
+}

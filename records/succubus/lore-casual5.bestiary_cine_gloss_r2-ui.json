@@ -1,0 +1,107 @@
+{
+ "atelier": "bestiary",
+ "card": "succubus",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "succubus_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "07dc3985fb6c7b9ca5b203c5bb9bcfdf62250af9f39cbe87f1a327e752f41d1c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_succubus_apothecary",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_slit",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "time": "dawn",
+  "event": "sc_tail_catch",
+  "season": "winter",
+  "cosplay": {
+   "source": "game",
+   "game": "the_king_of_fighters_2002",
+   "character": "Terry Bogard",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "amused",
+  "preset": "shelf_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "succubus_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — succubus, the dream-visiting demon of medieval European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the cathedral towns and moonlit cloisters of medieval Europe. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: an old-town apothecary — shelves of glass jars and dried herbs, a mortar and pestle on the counter, bundles of lavender and poppy hanging from the beams.\nEVENT — the picture is about this instant, caught mid-way: a candlestick has tipped off the shelf behind her and the tip of her tail has caught it a hand's width above the floor — she glances back at it over her shoulder, pleased with herself.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nOutfit: a daring adult cosplay of Terry Bogard from The King of Fighters 2002, reinterpreted as a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Terry Bogard's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a faint violet heart-and-thorn mark low on her left hip, flat on the skin.\n\nBODY: her succubus traits stay exactly as in the attached image — two small curved horns of glossy black rising from her hair above her temples and sweeping back; a pair of dark bat-like wings growing from her shoulder blades, half-spread behind her — slender dark ribs with smooth, deep wine-coloured membranes that glow faintly where moonlight passes through; and one slim, smooth dark tail growing from her lower back, curling down to her ankle and ending in a small, sharp arrow-shaped tip.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the person beside her blinks at the candlestick hanging in mid-air — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demonic face, red or black skin, goat legs or hooves, large ram horns, more than two horns, a heart-shaped tail tip, lingerie, a bed or a reclining pose. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/succubus/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "aa43f53650f5991b97e7b33729828c0bfbb28be984b8e936d0f65ba74318e155",
+  "ref_sha256": "07dc3985fb6c7b9ca5b203c5bb9bcfdf62250af9f39cbe87f1a327e752f41d1c",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "the_king_of_fighters_2002",
+   "character": "Terry Bogard",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "original_size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "resized_for_registration": false,
+  "review": {
+   "observed_difference": "Cosplay colours and cap retained; reaching pose differs from plan.",
+   "action": "Preserved generated image without regeneration."
+  },
+  "tool": "built-in imagegen"
+ },
+ "imported": "2026-12-08"
+}
