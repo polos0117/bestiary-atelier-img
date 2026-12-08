@@ -1,0 +1,84 @@
+{
+ "atelier": "bestiary",
+ "card": "rusalka",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "rusalka_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "8095b41ae95f3c424a7cca34ae44c54bfab6e13b12374c4ca560896eaca30e1b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dr_indoor_snow",
+  "ofam": "lingerie",
+  "item": "slip_lingerie",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "cup_wrap",
+  "legs": "knees_together",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "night_out",
+  "moment": "",
+  "hair": "side_tail",
+  "light": "side",
+  "depth": "flat",
+  "color": "neutral",
+  "expr": "half_smile",
+  "preset": "",
+  "prop": "cup",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "rusalka_lore_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Use case: illustration-story.\nInput image: identity and rendering reference only. Draw the same adult Rusalka woman, in her twenties, with the same face, pearl-blonde hair, warm brown eyes, fair skin and natural body proportions. Change her clothing, posture and location completely.\nOutput: one horizontal 3:2 illustration, 1536×1024.\nScene: a warm, quiet dream-world living room at night. Soft snow falls impossibly from the ceiling, glowing beside a lit fireplace without extinguishing it. A dark window, a comfortable upholstered armchair beside it, a wool rug, a small wooden tea table and a simple ceramic teapot establish a cosy domestic room.\nActivity and pose: she sits upright in the armchair, relaxed, facing three-quarters toward the viewer. She cups a warm ceramic tea cup in both hands in front of her torso, each forearm visibly connected to its own shoulder. Her gaze rests on a snowflake melting above the tea; a small peaceful smile. Her legs rest naturally together, both feet on the rug.\nOutfit: an opaque, knee-length ivory satin nightdress with a simple square neckline and narrow straps, beneath a soft sage-green long-sleeved silk robe tied comfortably at the waist. The robe remains worn on her shoulders. Everyday nightwear, neatly arranged with chest and hips fully covered; a quiet domestic character scene.\nCharacter details: loose low ponytail over one shoulder, damp-looking pearl-blonde hair with pale mint sheen, a few small living white water lilies and green leaves in her hair, tiny suspended river droplets, delicate flat pale-green ripple marks on wrists and collarbones. Soft brown lash definition, peach blush and pale peach-beige lips. One small enamel lily charm bracelet.\nComposition: eye-level, natural 50mm perspective, environmental framing with her complete seated figure, hands and feet inside the frame and the fireplace, chair, snowfall and tea table clearly visible. A balanced scene, not a close-up. The reference's outfit, cup, pose and river background are not reused.\nStyle: cinematic semi-realistic hand-painted fantasy key art matching the reference, gently idealized anatomy, nuanced softly modeled face, luminous natural skin, restrained ivory, sage, cool midnight blue and warm amber palette. Soft fireplace light from the side and cool window light, atmospheric depth, refined satin and wool textures, controlled painterly details. No photographic rendering or plastic CGI.\nConstraints: one adult woman, two natural arms, five fingers per hand, no extra limbs. No captions, lettering, logo, watermark or frame. No mermaid tail, scales, fins, gills or horror.\n",
+ "date": "2026-12-08",
+ "record": "records/rusalka/lore-casual2.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b3aa561513dd98b021e747c677cd550691f9f2fe8ddbc5e67102c58fb8a39289",
+  "ref_sha256": "8095b41ae95f3c424a7cca34ae44c54bfab6e13b12374c4ca560896eaca30e1b",
+  "webp": {
+   "quality": 90
+  },
+  "user_requested_redesign": true,
+  "free_design": {
+   "place": "꿈의 세계 · 천장에서 눈이 내리는 거실",
+   "activity": "창가 의자에 앉아 따뜻한 차를 마신다",
+   "outfit": "아이보리 새틴 슬립과 허리를 묶은 세이지색 로브",
+   "pose": "의자에 앉아 두 손으로 찻잔을 감싼다"
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked",
+    "phase": "original_design"
+   },
+   {
+    "level": "low",
+    "result": "success",
+    "phase": "user_requested_new_design"
+   }
+  ],
+  "design_change_reason": "사용자 요청: 2번 설계 바꿔서 재작업",
+  "actual_prompt": "Use case: illustration-story.\nInput image: identity and rendering reference only. Draw the same adult Rusalka woman, in her twenties, with the same face, pearl-blonde hair, warm brown eyes, fair skin and natural body proportions. Change her clothing, posture and location completely.\nOutput: one horizontal 3:2 illustration, 1536×1024.\nScene: a warm, quiet dream-world living room at night. Soft snow falls impossibly from the ceiling, glowing beside a lit fireplace without extinguishing it. A dark window, a comfortable upholstered armchair beside it, a wool rug, a small wooden tea table and a simple ceramic teapot establish a cosy domestic room.\nActivity and pose: she sits upright in the armchair, relaxed, facing three-quarters toward the viewer. She cups a warm ceramic tea cup in both hands in front of her torso, each forearm visibly connected to its own shoulder. Her gaze rests on a snowflake melting above the tea; a small peaceful smile. Her legs rest naturally together, both feet on the rug.\nOutfit: an opaque, knee-length ivory satin nightdress with a simple square neckline and narrow straps, beneath a soft sage-green long-sleeved silk robe tied comfortably at the waist. The robe remains worn on her shoulders. Everyday nightwear, neatly arranged with chest and hips fully covered; a quiet domestic character scene.\nCharacter details: loose low ponytail over one shoulder, damp-looking pearl-blonde hair with pale mint sheen, a few small living white water lilies and green leaves in her hair, tiny suspended river droplets, delicate flat pale-green ripple marks on wrists and collarbones. Soft brown lash definition, peach blush and pale peach-beige lips. One small enamel lily charm bracelet.\nComposition: eye-level, natural 50mm perspective, environmental framing with her complete seated figure, hands and feet inside the frame and the fireplace, chair, snowfall and tea table clearly visible. A balanced scene, not a close-up. The reference's outfit, cup, pose and river background are not reused.\nStyle: cinematic semi-realistic hand-painted fantasy key art matching the reference, gently idealized anatomy, nuanced softly modeled face, luminous natural skin, restrained ivory, sage, cool midnight blue and warm amber palette. Soft fireplace light from the side and cool window light, atmospheric depth, refined satin and wool textures, controlled painterly details. No photographic rendering or plastic CGI.\nConstraints: one adult woman, two natural arms, five fingers per hand, no extra limbs. No captions, lettering, logo, watermark or frame. No mermaid tail, scales, fins, gills or horror.\n",
+  "validation_note": "사용자가 2번 개별 재설계를 요청해 front_3q 방향은 묶음 4회로 기본 분배 상한 3회를 초과함. 실제 생성 이미지 방향을 그대로 기록함."
+ },
+ "imported": "2026-12-08"
+}
