@@ -1,0 +1,49 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — the huntress who opens the king's winter hunt with the first whistling arrow.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: quilted silk with a dotted pattern stays soft and matte, lacquered horn and bronze fittings gleam with cold highlights, fresh snow sparkles blue-white, and her white fur catches the low sun in a bright rim.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a gently long oval face with a slender jaw; long silver-grey phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; thin soft petal-pink lips with a defined cupid's bow; clear, fair skin with a cool undertone.\nMakeup: sheer pale powder, a fine dark line drawn long at the outer corners, a cold-flushed touch of pink on her cheeks, a soft petal-pink tint on her lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, proud shoulders and a long neck; glossy jet-black hair with fine, tiger-stripe streaks of silver-white running through its lengths, woven into a single long braid down her back, with long side-swept bangs, bound at the crown with a deep red cord, a small gilt-bronze hairpin shaped like a tiger's claw.\nSkin marks: two faint pale-grey tiger stripes on each cheekbone — flat on the skin.\nBaekho traits, part of her own body: two rounded white tiger ears with black stripes and pale inner fur rising from her hair; one long white tiger's tail with black rings growing from her lower back, curving behind her down to her calves; faint grey-black tiger stripes along her outer forearms, blending into her skin. Her face stays entirely human.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the ears and tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — GOGURYEO KOREA\nSilhouette: a short belted tunic or jacket over bare legs and wrapped legs or sandals.\nCostume: a short wrap jacket of white silk with a black dotted pattern and wide black-edged cuffs, belted at the waist with a red sash, a short pleated underskirt of black silk, white leggings wrapped from ankle to knee with red cords, soft black leather boots, a bronze quiver on her hip, a horn bow slung across her back.\nColours: white and black with red and bronze.\nExposure (bold): the jacket crossed low in a deep V with natural cleavage and worn off both shoulders, a band of bare waist below the sash, bare thighs between the short skirt and the wrapped leggings. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a snowy mountain ridge at a winter morning: tall pines laden with snow, a frozen stream in the valley below, the far hunting camp's smoke rising, pale blue sky and drifting snow powder.\nPower: a cold west wind swirls fallen maple leaves and glinting iron dust around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand raising a long arrow with a carved bone whistle-head toward the sky, the other resting on the quiver at her hip; a keen, fierce grin with narrowed eyes, as if she has just spotted the quarry.\nLight: clear low winter sunlight from the side, cool blue shadows on the snow, a bright white rim on her ears, tail and hair.\nComposition: her whole figure from the tips of her tiger ears to both feet inside the frame with clear margins, about four-fifths of the image height, the raised whistling arrow, the snowy pines and the distant camp smoke inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. Goguryeo-era Korean clothing, armour, architecture and materials only — no later Joseon hanbok, no readable letters or symbols.\nAvoid: a tiger face, muzzle, whiskers or fangs, tiger paws or claws, fur covering her body, horns or dragon scales, fox ears, extra or merged tails, a tail growing from anywhere but her lower back, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1304,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1304
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1647
+  },
+  "seconds": 27.812,
+  "png_sha256": "7b2cac74a104ce21667f0b01e7aadca205939ee215ad1e3e9c307bdd598722f9",
+  "prompt_sha256": "b873fc189b418d7efd0dba36974ad56c4f530ba50c32ba5bdb1a4099eec71a65",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "gpt1",
+  "summary": "Baekho as the huntress of the royal winter hunt on a snowy ridge at morning, in a short belted polka-dot jacket over bare legs and wrapped leggings, jet-black hair in a single braid with side-swept bangs, silver-grey phoenix eyes, holding up a whistling arrow.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baekho_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
