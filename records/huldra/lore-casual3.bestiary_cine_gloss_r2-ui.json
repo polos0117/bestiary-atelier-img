@@ -1,0 +1,87 @@
+{
+ "atelier": "bestiary",
+ "card": "huldra",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "huldra_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "96138259919afe3cb2f992bfc3a2687ce0a44239d7a4ccf139cf2b69e80234ae",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "dr_flower_sea",
+  "ofam": "swimwear",
+  "item": "sw_polka_highwaist",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "strap",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "event": "float_pop",
+  "expr": "surprised",
+  "preset": "strap_tilt",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "huldra_lore_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — huldra, the alluring cow-tailed forest spirit of Norwegian and Swedish folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a sea of luminous flowers under a violet night sky, petals drifting upward instead of falling.\nEVENT — the picture is about this instant, caught mid-way: the inflatable float she was blowing up has just burst with a bang — scraps of it are flying and she is jerking back, cheeks still puffed.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a polka-dot halter bikini with ruched high-waisted bikini bottoms and a bow at the bust; styled with a few thin stacked bangles on one wrist, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: fine warm taupe lash shading, apricot cheeks and pale peach lips; skin marks: faint silvery streaks like the grain of birch bark on the backs of her hands, flat on the skin.\n\nBODY: her huldra traits stay exactly as in the attached image — a long, slender cow's tail growing from the base of her spine, covered in short, soft fawn hair and ending in a full tuft the colour of her hair, curling out from beneath her skirts and swaying behind her; her back always hidden under the shawl and her long hair. Beautiful and mischievous — nothing grim.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her birch-bark lur — a tiny horn of rolled birch bark) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a cow face, cow ears, horns or antlers, hooves, wounds, a second tail, festival folk costume or bridal silver.",
+ "date": "2026-12-08",
+ "record": "records/huldra/lore-casual3.bestiary_cine_gloss_r2-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  },
+  {
+   "from": "moderate",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "chatgpt-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "90dfba1ee5ab461c442bb07096effa7eb666bcb3b89cd4c21a7c7ad9748431b3",
+  "ref_sha256": "96138259919afe3cb2f992bfc3a2687ce0a44239d7a4ccf139cf2b69e80234ae",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "moderate",
+    "result": "blocked"
+   },
+   {
+    "level": "low",
+    "result": "success"
+   }
+  ]
+ },
+ "imported": "2026-12-08"
+}
