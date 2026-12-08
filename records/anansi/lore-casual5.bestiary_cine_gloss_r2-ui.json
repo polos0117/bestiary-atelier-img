@@ -6,77 +6,132 @@
  "world": "lore",
  "style": "bestiary_cine_gloss_r2",
  "ref": "anansi_lore_bestiary_cine_gloss_r2_f.webp",
- "ref_sha256": "aa0c486a862c8e0a57ea2f4ad5034f701a86433bde38b0a4d54e55834e4b8b6c",
+ "ref_sha256": "1d059dba3097443ee61fe8f5013b76344a510124212890e7868a20468e402ddd",
  "scene": {
   "treeV": 2,
   "era": "now",
-  "place": "ul_convenience_store",
+  "place": "ll_anansi_weaving_village",
   "ofam": "game_cosplay",
-  "item": "gc_festival__yukata_slit",
-  "posture": "lean_in",
+  "item": "gc_lingerie__lg_tri_bralette",
+  "posture": "stand",
   "support": "none",
-  "frame": "chest_up",
-  "body": "front",
-  "head": "tilt",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
   "camera": "eye",
   "right": "natural",
   "left": "natural",
   "use": "",
-  "legs": "",
-  "gaze": "camera",
-  "turn": "front",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
   "time": "past_midnight",
-  "season": "winter",
-  "light": "low_warm",
-  "depth": "flat",
-  "view": "glass",
-  "situ": "strap",
+  "event": "an_loom_race",
+  "season": "summer",
+  "cityWeather": "shower",
+  "spot": "left_third",
+  "depth": "layered",
   "cosplay": {
    "source": "anime",
-   "game": "hellsing",
-   "character": "Integra Hellsing",
-   "cut": "festival",
+   "game": "chainsaw_man",
+   "character": "Makima",
+   "cut": "lingerie",
    "round": 1,
    "outfit": {
-    "key": "gc_festival__yukata_slit",
-    "design": "cosplay.festival.yukata_slit",
-    "ko": "트임 유카타",
-    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "key": "gc_lingerie__lg_tri_bralette",
+    "design": "lingerie.lg_tri_bralette",
+    "ko": "삼각 브라렛 세트",
+    "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
     "features": [
-     "act_robe",
      "allure",
-     "cleavage"
+     "cleavage",
+     "strap",
+     "undies"
     ],
-    "kind": "dedicated"
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_tri_bralette"
+    }
    }
   },
-  "expr": "wistful",
-  "preset": "lean_in_close",
+  "expr": "confident",
+  "preset": "stand_rear_env",
   "prop": "",
   "axes": {
    "overall_intensity": "strong",
-   "skin_exposure": "bold"
+   "skin_exposure": "moderate",
+   "action_level": "mostly active"
   },
   "aspect": "2:3",
   "unlocked": []
  },
  "file": "anansi_lore_bestiary_cine_gloss_r2_f_casual5.webp",
- "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a 24-hour convenience store past midnight — white fridge light, rows of snacks and instant noodles, rain-streaked glass and the empty street outside.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Integra Hellsing from Hellsing, reinterpreted as a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Integra Hellsing's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; a wall or backdrop of the place close behind her; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the rainforests and market towns of the old Asante kingdom in Akan Ghana. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a weaving village of the old Akan country — narrow wooden looms in a shaded yard, long strips of bright patterned cloth drying on lines and baskets of coloured thread spools.\nEVENT — the picture is about this instant, caught mid-way: a master weaver has challenged her to a weaving race — her fingers are a blur at the loom, her strip of bright patterned cloth growing twice as fast as the rival's.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a daring adult cosplay of Makima from Chainsaw Man, reinterpreted as a lingerie set with a soft triangle bralette and matching mid-rise briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Makima's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the onlookers lean in to compare the two strips — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
  "date": "2026-12-08",
  "record": "records/anansi/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  }
+ ],
  "generation": {
-  "model": "image_gen",
-  "by": "gpt-session",
-  "png_sha256": "9ebdf26505fbe0c55e3b6bb6a9059706898364c448bb415044655395e028b9cb",
-  "ref_sha256": "aa0c486a862c8e0a57ea2f4ad5034f701a86433bde38b0a4d54e55834e4b8b6c",
+  "model": "gpt-image-2.6-sunburst",
+  "by": "claude",
+  "png_sha256": "6986174bf4cf04d14d48912891a998c72e612a6792070899664285db72813099",
+  "ref_sha256": "1d059dba3097443ee61fe8f5013b76344a510124212890e7868a20468e402ddd",
   "webp": {
    "quality": 90
   },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2430,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1566
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 3562
+  },
+  "seconds": 34.642,
+  "prompt_sha256": "65e9bdfcf607756cdb234345b83a9ad6816d72afb5fd55258f0a4dd3a49df8b1",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "4c154eebd46f37cc98788b65591e510b6ce0385d7aee0ae682978b36ae626391"
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "moderate",
+    "result": "ok"
+   }
+  ],
+  "date": "2026-12-08",
   "cosplay": {
    "source": "anime",
-   "game": "hellsing",
-   "character": "Integra Hellsing",
-   "cut": "festival"
+   "game": "chainsaw_man",
+   "character": "Makima",
+   "cut": "lingerie"
   }
  },
  "imported": "2026-12-08"

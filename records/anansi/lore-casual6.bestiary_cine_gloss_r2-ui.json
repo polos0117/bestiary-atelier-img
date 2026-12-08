@@ -6,58 +6,94 @@
  "world": "lore",
  "style": "bestiary_cine_gloss_r2",
  "ref": "anansi_lore_bestiary_cine_gloss_r2_f.webp",
- "ref_sha256": "aa0c486a862c8e0a57ea2f4ad5034f701a86433bde38b0a4d54e55834e4b8b6c",
+ "ref_sha256": "1d059dba3097443ee61fe8f5013b76344a510124212890e7868a20468e402ddd",
  "scene": {
   "treeV": 2,
   "ostyle": {
-   "wear": "wrap_side",
+   "acc": "baseball_cap",
    "pattern": "plain"
   },
   "era": "now",
-  "place": "dr_indoor_snow",
-  "ofam": "bath",
-  "item": "ba_bath_poncho",
-  "posture": "sit_floor",
+  "place": "ul_night_diner",
+  "ofam": "adventure",
+  "item": "ad_jungle",
+  "posture": "lean_rail",
   "support": "none",
-  "frame": "environmental",
-  "body": "side",
+  "frame": "three_quarter",
+  "body": "rear_3q",
   "head": "with_body",
-  "camera": "high",
-  "right": "lap",
-  "left": "floor_brace",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
   "use": "",
-  "legs": "cross_legged",
+  "legs": "stand_relaxed",
   "gaze": "horizon",
-  "turn": "left",
-  "time": "commute_am",
-  "event": "sneak_bite",
-  "light": "two_tone",
-  "view": "foreground",
-  "color": "pattern",
-  "expr": "playful",
-  "preset": "floor_horizon",
+  "time": "past_midnight",
+  "moment": "flour_cheek",
+  "season": "winter",
+  "light": "low_warm",
+  "view": "glass",
+  "color": "earth",
+  "expr": "relieved",
+  "preset": "rail_rear_3q",
   "prop": "",
   "axes": {
    "overall_intensity": "strong",
-   "skin_exposure": "bold",
-   "action_level": "mostly active"
+   "skin_exposure": "bold"
   },
-  "aspect": "3:2",
+  "aspect": "1:1",
   "unlocked": [],
-  "charm": "ear"
+  "charm": "bag",
+  "hide": true
  },
  "file": "anansi_lore_bestiary_cine_gloss_r2_f_casual6.webp",
- "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a warm living room where snow is falling softly from the ceiling while the fire still burns.\nEVENT — the picture is about this instant, caught mid-way: she is sneaking a bite of the dessert left on the counter — caught mid-bite with one finger to her lips, glancing back over her shoulder.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a hooded terry bath poncho over a matching wrap — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with wrapped and fastened at one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly above, looking down at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: asymmetric grin with teeth just showing, one brow raised, eyes narrowed with amusement. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft bronze sheen on her lids, long dark lashes, a soft rosy-pink gloss; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an all-night diner booth by the window — coloured reflections on the table, a half-finished bowl of noodles, a sleepy cook behind the counter.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nSmall moment: a light smudge of flour marks her cheek.\nOutfit: a sleeveless cargo jumpsuit cinched with a utility belt and canvas gaiters — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy; the outfit colour reads clearly at first glance; styled with a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera, her face turned away with her body too — only her cheek line and the edge of her profile show; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide wrapped cloth shawl draped over her shoulders and back folds her spider legs flat beneath it, and she keeps her hands tucked into its folds so no silk trails from her fingertips. Her anansi traits stay tucked away out of sight except one small giveaway: a single fine silver thread trailing from the edge of her shawl and catching the light. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
  "date": "2026-12-08",
  "record": "records/anansi/lore-casual6.bestiary_cine_gloss_r2-ui.json",
  "generation": {
-  "model": "image_gen",
-  "by": "gpt-session",
-  "png_sha256": "cbcf9a67098e2faeefb27a6acb357a70acb3f0cb1d4c73e3a179fed4aac1e236",
-  "ref_sha256": "aa0c486a862c8e0a57ea2f4ad5034f701a86433bde38b0a4d54e55834e4b8b6c",
+  "model": "gpt-image-2.6-sunburst",
+  "by": "claude",
+  "png_sha256": "6cf53e1cb00dddad14527693262edc038acfa8a2dd8113529d5c0da9b96092cb",
+  "ref_sha256": "1d059dba3097443ee61fe8f5013b76344a510124212890e7868a20468e402ddd",
   "webp": {
    "quality": 90
-  }
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2189,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1325
+   },
+   "output_tokens": 1449,
+   "output_tokens_details": {
+    "image_tokens": 1449,
+    "text_tokens": 0
+   },
+   "total_tokens": 3638
+  },
+  "seconds": 29.36,
+  "prompt_sha256": "cee2fbc7d28f5f79df733839dc51416471deed9f9ba37fc0118fde6f55738737",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "4c154eebd46f37cc98788b65591e510b6ce0385d7aee0ae682978b36ae626391"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
  },
  "imported": "2026-12-08"
 }

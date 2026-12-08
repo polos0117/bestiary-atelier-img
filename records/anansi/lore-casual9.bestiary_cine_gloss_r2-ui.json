@@ -6,37 +6,33 @@
  "world": "lore",
  "style": "bestiary_cine_gloss_r2",
  "ref": "anansi_lore_bestiary_cine_gloss_r2_f.webp",
- "ref_sha256": "aa0c486a862c8e0a57ea2f4ad5034f701a86433bde38b0a4d54e55834e4b8b6c",
+ "ref_sha256": "1d059dba3097443ee61fe8f5013b76344a510124212890e7868a20468e402ddd",
  "scene": {
   "treeV": 2,
-  "ostyle": {
-   "pattern": "plain"
-  },
   "era": "now",
-  "place": "night_rooftop",
-  "ofam": "winter_knit",
-  "item": "wk_knit_set",
-  "posture": "lean_rail",
-  "support": "none",
-  "frame": "waist_up",
+  "place": "stage_wedding",
+  "ofam": "bridal",
+  "item": "beaded_mini",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
   "body": "front",
-  "head": "tilt",
-  "camera": "low",
-  "right": "rail",
-  "left": "hair_tuck",
-  "use": "",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "flower_trim",
   "legs": "",
-  "gaze": "up",
+  "gaze": "",
   "turn": "front",
-  "time": "past_midnight",
-  "season": "summer",
-  "cityWeather": "downpour",
-  "light": "side",
-  "spot": "right_third",
-  "color": "denim",
-  "denier": "d40",
-  "expr": "sensual",
-  "preset": "rail_sky_low",
+  "time": "commute_am",
+  "season": "autumn",
+  "light": "back",
+  "depth": "layered",
+  "color": "neutral",
+  "situ": "sheer_light",
+  "expr": "pensive",
+  "preset": "edge_both",
   "prop": "",
   "axes": {
    "overall_intensity": "strong",
@@ -44,20 +40,56 @@
   },
   "aspect": "1:1",
   "unlocked": [],
-  "charm": "bag"
+  "charm": "neck"
  },
  "file": "anansi_lore_bestiary_cine_gloss_r2_f_casual9.webp",
- "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a city rooftop party under string lights.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a matching knit cardigan and wide knit trousers over a fitted knit top — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks up at the sky.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft bronze sheen on her lids, long dark lashes, a soft rosy-pink gloss; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bridal room, garden aisle or reception hall.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a short beaded after-party wedding dress — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she trims the stems of a few loose flower stems on the worktable — her own right hand holds small shears, her own left hand holds the stems.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip; skin marks: a fine, silvery web-like shimmer across her shoulders and collarbones, flat on the skin.\n\nBODY: her anansi traits stay exactly as in the attached image — four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her story box — a small carved wooden box tied with a silver thread) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body.",
  "date": "2026-12-08",
  "record": "records/anansi/lore-casual9.bestiary_cine_gloss_r2-ui.json",
  "generation": {
-  "model": "image_gen",
-  "by": "gpt-session",
-  "png_sha256": "a7e6efb706329bc903b6421f8da7c7a5edd90136c029ef4f7a7cd49dc14b79a6",
-  "ref_sha256": "aa0c486a862c8e0a57ea2f4ad5034f701a86433bde38b0a4d54e55834e4b8b6c",
+  "model": "gpt-image-2.6-sunburst",
+  "by": "claude",
+  "png_sha256": "4e4461e829b9a6f93c5042df947f9e75622b4a7cc81cb4f28a4691f9ba18b026",
+  "ref_sha256": "1d059dba3097443ee61fe8f5013b76344a510124212890e7868a20468e402ddd",
   "webp": {
    "quality": 90
-  }
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2143,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1279
+   },
+   "output_tokens": 1449,
+   "output_tokens_details": {
+    "image_tokens": 1449,
+    "text_tokens": 0
+   },
+   "total_tokens": 3592
+  },
+  "seconds": 27.27,
+  "prompt_sha256": "7edb3e17be81f63fe3a4c1f10b16ad9cef13c34601964ca8db590f04cd1a2657",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "4c154eebd46f37cc98788b65591e510b6ce0385d7aee0ae682978b36ae626391"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
  },
  "imported": "2026-12-08"
 }
