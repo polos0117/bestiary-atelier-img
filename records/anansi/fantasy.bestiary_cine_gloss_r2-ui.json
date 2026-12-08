@@ -1,0 +1,46 @@
+{
+ "creature": "anansi",
+ "ko": "아난시",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt-user-custom",
+ "sil": "bard",
+ "hair": "back_braid",
+ "bangs": "side",
+ "prompt": "Create one full-body vertical 2:3 (1024x1536) fantasy character illustration, a new alternative design for Anansi, the clever spider storyteller, personified as a beautiful adult Korean woman in her twenties with a warm, sun-tanned bronze complexion. The requested aesthetic is a Korean beauty with a rich natural summer tan: refined softly modeled oval face, delicate balanced features, luminous silver-grey almond eyes, softly arched brows, an elegant small nose, medium natural peach-beige lips, playful warm smile. Soft glossy blue-black curls gathered into a long braid, fine silver strands woven through the curls. Curvaceous graceful adult proportions, slender limbs and natural anatomy. Cinematic semi-realistic hand-painted fantasy key art, polished illustration rather than photography, nuanced eyes, fine controlled brushwork, luminous cinematic rim light, smooth warm bronze skin with elegant highlights and natural depth, no orange tint or harsh pores. Full human body, exactly two arms, two legs, hands with five fingers. Anansi motifs are worn equipment only: delicate gold web tiara with dark gemstone; a clearly detachable gold-and-black enamel back harness with exactly four slender articulated spider-inspired blades, two arching upward behind shoulders and two curving downward beside waist; no biological spider limbs. Black lacquered leather short fitted doublet with puff sleeves and a short burgundy shoulder cape, emerald and gold woven geometric panel accents, gold web filigree, flared short skirt and tall black gold-trimmed boots. Tasteful low neckline, bare upper thighs, securely covered intimate areas. Small carved golden story box at hip. In one raised hand she holds a spider-silk bola with exactly three tiny gold story-box weights on luminous silver strands, her other hand resting on the hip box. Standing confidently with body slightly turned and face toward viewer. High fantasy kingdom of enormous ancient trees, wooden golden story halls among roots, luminous silver web bridges, woven silk lanterns. Warm sunlight through canopy and cool silver magical threads, painterly atmospheric background. Entire figure including feet, tiara, all four harness blades and all three bola weights comfortably inside the frame, clear margins, figure about 80 percent image height, camera at chest height, natural perspective, level head. One woman only. No other people or animals, no text, captions, numbers, logo, watermark or borders. No modern items, no extra limbs or fingers, no cropped feet. Generate independently from text without referencing earlier portraits.",
+ "summary": "User-selected Korean adult face with warm bronze summer tan; fantasy Anansi alternative",
+ "makeup": "fine natural eyeliner, subtle golden cheek highlights and natural peach-beige lips",
+ "person": {
+  "people": "Korean",
+  "skin": "warm sun-tanned bronze complexion",
+  "age": "adult in her twenties",
+  "hair": {
+   "main": "deep blue-black",
+   "accent": "silver"
+  },
+  "lip": "natural peach-beige"
+ },
+ "file": "anansi_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "imported": "2026-12-08",
+ "generation": {
+  "design": "gpt-user-custom",
+  "base_design": "ours1",
+  "model": "imagegen (built-in; model identifier unavailable)",
+  "by": "gpt-session",
+  "png_sha256": "49cdfd36788899e1c3b0efe2f443665fcca954efce724b5c63da61b1e2b3c4b8",
+  "webp": {
+   "quality": 90
+  },
+  "user_override": {
+   "reason": "User requested a Korean-looking woman with tanned skin, then selected the generated trial for casual generation and upload",
+   "source_file": "exec-25a5b719-8b4c-494f-930e-428b027f46bf.png",
+   "scope": "selected fantasy world image and its casuals; original design table unchanged",
+   "generated_once": true
+  }
+ }
+}
