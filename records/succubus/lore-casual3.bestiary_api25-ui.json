@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "succubus",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "succubus_lore_bestiary_api25_f.webp",
+ "ref_sha256": "8cceb877618db1b3c5de0f7112c4d8327612b3ab9cc282ea68e2e081b1ac60bd",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "boyfriend_shirt",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "water_infinity",
+  "ofam": "swimwear",
+  "item": "sw_drape_grecian",
+  "posture": "swim",
+  "support": "water",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "out",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "moment": "lashes_drops",
+  "season": "autumn",
+  "cityWeather": "shower",
+  "hair": "wet",
+  "color": "pattern",
+  "expr": "proud",
+  "preset": "swim_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "succubus_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — succubus, the dream-visiting demon of medieval European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a rooftop infinity pool with the city skyline behind it.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nHair: her hair wet and slicked back or dripping — same colour and length as the attached image.\nSmall moment: tiny water droplets bead on her eyelashes.\nOutfit: a Grecian-draped one-shoulder swimsuit with fine pleats running from shoulder to hip — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: swimming breaststroke, head and shoulders above the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand stays outside the frame.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a smoky wine-rose shadow on her lids, a soft rose lip, long dark lashes; skin marks: a faint violet heart-and-thorn mark low on her left hip, flat on the skin.\n\nBODY: her succubus traits stay exactly as in the attached image — two small curved horns of glossy black rising from her hair above her temples and sweeping back; a pair of dark bat-like wings growing from her shoulder blades, half-spread behind her — slender dark ribs with smooth, deep wine-coloured membranes that glow faintly where moonlight passes through; and one slim, smooth dark tail growing from her lower back, curling down to her ankle and ending in a small, sharp arrow-shaped tip.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dream hourglass — a small hourglass of dark glass and violet sand) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demonic face, red or black skin, goat legs or hooves, large ram horns, more than two horns, a heart-shaped tail tip, lingerie, a bed or a reclining pose.",
+ "date": "2026-12-08",
+ "record": "records/succubus/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "0a7f1717bffc92522ca94cb06c8231564d3040da2dacf16cd9ac071bd049330f",
+  "ref_sha256": "8cceb877618db1b3c5de0f7112c4d8327612b3ab9cc282ea68e2e081b1ac60bd",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2094,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1230
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2437
+  },
+  "seconds": 19.206,
+  "prompt_sha256": "07f7c02cbfbd06dd263ed967fc8c2ed1d55ac04416534b26c9a0ccdbeebdb49a",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a3daa16ae03dd8712c0bfaca86f83dbdb31b38cd4a74f0aa66fcc14ec1f5242d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

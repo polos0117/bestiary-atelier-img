@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "succubus",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "succubus_lore_bestiary_api25_f.webp",
+ "ref_sha256": "8cceb877618db1b3c5de0f7112c4d8327612b3ab9cc282ea68e2e081b1ac60bd",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_succubus_apothecary",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "night_out",
+  "season": "rainy",
+  "own": "lore",
+  "placeText": "an apothecary in a medieval cathedral town at night — shelves of glass jars and dried herbs, bundles of lavender and poppy hanging from the beams, a mortar and pestle on the counter and moonlight on the leaded window",
+  "ownProp": "a stone mortar and pestle full of lavender",
+  "expr": "serious",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "an apothecary look fitted to her body — a black velvet bodice laced low with a deep sweetheart neckline and bare shoulders, a short layered crimson skirt, a small linen apron at the hip and soft velvet slippers",
+  "scene": "she brews sleeping draughts, grinding lavender in a stone mortar for a customer who cannot sleep, a slow knowing smile on her lips",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "succubus_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — succubus, the dream-visiting demon of medieval European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the cathedral towns and moonlit cloisters of medieval Europe. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: an apothecary in a medieval cathedral town at night — shelves of glass jars and dried herbs, bundles of lavender and poppy hanging from the beams, a mortar and pestle on the counter and moonlight on the leaded window.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nOutfit: an apothecary look fitted to her body — a black velvet bodice laced low with a deep sweetheart neckline and bare shoulders, a short layered crimson skirt, a small linen apron at the hip and soft velvet slippers, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a stone mortar and pestle full of lavender in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\nScene note: she brews sleeping draughts, grinding lavender in a stone mortar for a customer who cannot sleep, a slow knowing smile on her lips\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a smoky wine-rose shadow on her lids, a soft rose lip, long dark lashes; skin marks: a faint violet heart-and-thorn mark low on her left hip, flat on the skin.\n\nBODY: her succubus traits stay exactly as in the attached image — two small curved horns of glossy black rising from her hair above her temples and sweeping back; a pair of dark bat-like wings growing from her shoulder blades, half-spread behind her — slender dark ribs with smooth, deep wine-coloured membranes that glow faintly where moonlight passes through; and one slim, smooth dark tail growing from her lower back, curling down to her ankle and ending in a small, sharp arrow-shaped tip.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dream hourglass — a small hourglass of dark glass and violet sand) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demonic face, red or black skin, goat legs or hooves, large ram horns, more than two horns, a heart-shaped tail tip, lingerie, a bed or a reclining pose. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/succubus/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "수면 약초차 약제사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "169e40b271c78701bc7baa1eadc89d0a2d605b70ddbb10f79e222e0ab1a50684",
+  "ref_sha256": "8cceb877618db1b3c5de0f7112c4d8327612b3ab9cc282ea68e2e081b1ac60bd",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2292,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1428
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2731
+  },
+  "seconds": 20.076,
+  "prompt_sha256": "cfa22bf826b3e17f37c6d26803160ad4840a02fb388c9789f0913dba6f7aaf2f",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a3daa16ae03dd8712c0bfaca86f83dbdb31b38cd4a74f0aa66fcc14ec1f5242d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}

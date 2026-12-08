@@ -1,0 +1,117 @@
+{
+ "atelier": "bestiary",
+ "card": "succubus",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "succubus_lore_bestiary_api25_f.webp",
+ "ref_sha256": "8cceb877618db1b3c5de0f7112c4d8327612b3ab9cc282ea68e2e081b1ac60bd",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_festival",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_offshoulder",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "heels_dangle",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "commute_pm",
+  "season": "winter",
+  "light": "back",
+  "depth": "flat",
+  "situ": "strap",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Baizhu",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_offshoulder",
+    "design": "cosplay.festival.yukata_offshoulder",
+    "ko": "오프숄더 유카타",
+    "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "succubus_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — succubus, the dream-visiting demon of medieval European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a festival street of lanterns, food stalls and paper decorations.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Baizhu from Genshin Impact, reinterpreted as a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Baizhu's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — on the image's right side, since her back is to the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — on the image's left side, since her back is to the camera.\nPROP: with her own right hand she dangles a pair of strappy high-heeled shoes from two fingers by their straps; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a faint violet heart-and-thorn mark low on her left hip, flat on the skin.\n\nBODY: her succubus traits stay exactly as in the attached image — two small curved horns of glossy black rising from her hair above her temples and sweeping back; a pair of dark bat-like wings growing from her shoulder blades, half-spread behind her — slender dark ribs with smooth, deep wine-coloured membranes that glow faintly where moonlight passes through; and one slim, smooth dark tail growing from her lower back, curling down to her ankle and ending in a small, sharp arrow-shaped tip.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demonic face, red or black skin, goat legs or hooves, large ram horns, more than two horns, a heart-shaped tail tip, lingerie, a bed or a reclining pose.",
+ "date": "2026-12-08",
+ "record": "records/succubus/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "eb5c0653bf27ada2c01cac22e9376bc34902ed66bda05cc9ceef69785c56da1b",
+  "ref_sha256": "8cceb877618db1b3c5de0f7112c4d8327612b3ab9cc282ea68e2e081b1ac60bd",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2292,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1428
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2635
+  },
+  "seconds": 25.146,
+  "prompt_sha256": "73893b6f21e06f23377961b3bbeacb22f065fa11bf9b5a3d70a7fdbf151d94de",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a3daa16ae03dd8712c0bfaca86f83dbdb31b38cd4a74f0aa66fcc14ec1f5242d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Baizhu",
+   "cut": "festival"
+  }
+ },
+ "imported": "2026-12-08"
+}
