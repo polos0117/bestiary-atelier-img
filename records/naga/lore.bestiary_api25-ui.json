@@ -1,0 +1,48 @@
+{
+ "creature": "naga",
+ "ko": "나가",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the naga, the serpent princess of the waters from the Khmer founding legend, reimagined as an adult woman — as she appears in the old river tales of the Khmer kingdom.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Cambodian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a liquid sheen on silk, warm glints on hammered gold, a smooth gleam on golden scales, and warm, weathered sandstone.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; large, round deep gold eyes, fully open with the iris clearly visible; softly arched brows, a small button nose with a rounded tip, plush, heart-shaped soft rose-beige lips; warm golden-tan skin.\nMakeup: a fine gold liner drawn long, a pearly sheen on her lids, a soft rose-beige lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, graceful, sloping shoulders and a long, poised neck; glossy ink-black hair with a glossy, scale-like sheen and soft ripples of jade-green moving beneath it like light under water, gathered into one thick braid over her shoulder, swept back off her forehead, a few white jasmine buds tucked behind one ear, a single gold pin shaped like a small coiled serpent.\nSkin marks: a fine gold-ink line of tiny scale shapes along her collarbones — flat on the skin.\nNaga traits, part of her own body: a fan of seven small golden serpent heads rising from the nape of her neck and spreading behind her head like a cobra's open hood — slender, gleaming golden necks and small calm heads with closed mouths; and fine golden scales shimmering over her shoulders, the backs of her upper arms and her hips, fading softly into her skin. Her hair is ordinary hair, her face fully human, and she stands on her own two legs.\nPersonality: serene, gracious and quietly unbending — she gives generously, but the water remembers every promise.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the serpent hood and the faint scales are the only additions.\n\n3. COSTUME AND EQUIPMENT — KHMER LEGEND\nSilhouette: a robe of fine narrow pleats wrapped around the body and knotted beneath the bust, falling straight to the ankles.\nCostume: a Khmer court robe of legend — fine narrow-pleated ivory silk wrapped around her body and knotted beneath the bust with a gold cord, falling straight to the ankles, a long sea-green silk shawl trailing from one shoulder, a gold collar of small lotus plaques, gold armlets and anklets, bare feet; silk, gold and pearls.\nColours: ivory silk as the dominant colour, with lotus pink, pale gold trim and small accents of deep sea-green.\nExposure (bold): the robe wrapped low into a deep neckline with natural cleavage above the knot, bare shoulders beside the shawl, the pleated skirt opened by a long front slit over bare legs to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an Angkor-era Khmer river bank: sandstone steps descending into lotus-covered water, a stone balustrade carved as a seven-headed serpent, sugar palms and distant temple towers across the wide, still river.\nPower: river water rises around her in slow, glittering ribbons.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her naga jewel, a water-clear gem glowing pale blue-green, cupped in one palm at her waist, a calm, gracious half-smile with softly lowered lids and a steady gaze.\nLight: warm late-afternoon light over the river, rippling reflections on her skin and the golden scales of her hood.\nComposition: her whole figure from the top of her serpent hood to both feet inside the frame with clear margins, about four-fifths of the image height, the whole serpent hood fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. Angkor-era Khmer clothing, architecture and materials only — a court costume of legend, not a temple dancer's ritual dress or a sacred statue.\nAvoid: a snake face, reptile eyes or a forked tongue, a snake tail or any tail, snakes in her hair, serpent heads growing from anywhere but her nape, open fangs, a tall dancer's crown, a temple statue pose, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1285,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1285
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1628
+  },
+  "seconds": 16.701,
+  "png_sha256": "b443a6b6b3247b4ff9af7c8d614de0fb374dfa5ae7242c9360e386922fd3fdb3",
+  "prompt_sha256": "ed15543a7cc6c2490e321fc8f5b2d62e161eb359ba301bc5fe866a2af03c8871",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours2",
+  "sil": "pleated_wrap",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "naga_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}
