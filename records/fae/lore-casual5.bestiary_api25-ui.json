@@ -1,0 +1,126 @@
+{
+ "atelier": "bestiary",
+ "card": "fae",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "fae_lore_bestiary_api25_f.webp",
+ "ref_sha256": "735751f0433e8e180d39827fe46d0a342baa3496b0473d4cce854e5dc4491602",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_fae_dolmen_field",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe__night_robe",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "top",
+  "right": "floor_brace",
+  "left": "lap",
+  "use": "",
+  "legs": "legs_bent_side",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dawn",
+  "event": "wear_robe_jegi",
+  "season": "rainy",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Nami",
+   "cut": "sheer_robe",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sheer_robe__night_robe",
+    "design": "cosplay.sheer_robe.night_robe",
+    "ko": "시폰 숏 로브 + 레이스 세트",
+    "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "night_robe"
+    }
+   }
+  },
+  "expr": "focused",
+  "preset": "floor_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "fae_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — aos sí, the elegant trickster fairy of the Irish and Scottish fairy mounds, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the green fairy hills of early medieval Ireland — grassy fairy mounds, stone dolmens, lone hawthorns and rings of mushrooms in the grass. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: an ancient stone dolmen of three upright slabs and a great capstone in a field of long grass and purple foxgloves, a dry-stone wall running off over the hill.\nEVENT — the picture is about this instant, caught mid-way: she is kicking a feathered shuttlecock up with the inside of her foot, one hand holding her skirt clear, eyes on the shuttle at the top of its rise.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Nami from One Piece (post-timeskip looks), reinterpreted as an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Nami's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera directly above her, looking straight down; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a fine silver spiral-and-knot pattern painted along her left forearm, flat on the skin.\n\nBODY: her fairy traits stay exactly as in the attached image — two pairs of large translucent insect wings growing from her shoulder blades — long dragonfly-like upper wings and rounded moth-like lower wings, glass-thin with fine silver veins and a faint rainbow sheen, half-raised behind her; long, delicately pointed ears rising through her hair; a soft moth-dust shimmer on her shoulders and cheekbones. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, antennae, compound eyes or an insect-like face, feathered or bat wings, an insect body or extra limbs, wings growing from anywhere but her back. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/fae/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "8c1ee5439a79a7ff8ba468c0831cc8fedf2a2e9443ad072d6e56078d1c909c92",
+  "ref_sha256": "735751f0433e8e180d39827fe46d0a342baa3496b0473d4cce854e5dc4491602",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2452,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1588
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2795
+  },
+  "seconds": 25.213,
+  "prompt_sha256": "4d2a55a164053b795bc7e5bc3a762dde7a5291fc5a278ae6dcc38fe8b85f2dbb",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "b9d49da4600158acc96387474b3fb1b01d7884d079150f0e4d64144b1d9820bf"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Nami",
+   "cut": "sheer_robe"
+  }
+ },
+ "imported": "2026-12-08"
+}
