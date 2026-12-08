@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "qinglong",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "qinglong_lore_bestiary_api25_f.webp",
+ "ref_sha256": "b4cb025b5a3b7de62af8163413c103a045a7a53b52e06041260e45c701753f06",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_qinglong_palace_garden",
+  "ofam": "workwear",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "dawn",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "the lotus pond of a Tang palace garden — a zigzag stone bridge, a round moon gate in the white wall, weeping willows and koi gliding under the lotus leaves",
+  "ownProp": "a small lacquered bowl of koi food",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "focused",
+  "preset": "half_kneel_use",
+  "prop": "0",
+  "outfit": "a pond-keeper look fitted to her body — a short wrap jacket of light silk tied low over a silk chest band, bare shoulders, a high-waisted skirt slit high at one side and her sleeves tied back with a cord",
+  "scene": "she keeps the palace ponds, kneeling on one knee at the stone edge of the pond to scatter food for the koi as they rise in a golden swirl toward her hand",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "qinglong_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — qinglong, the Azure Dragon of the East in Chinese myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the great rivers, cloud mountains and palace gardens of ancient China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the lotus pond of a Tang palace garden — a zigzag stone bridge, a round moon gate in the white wall, weeping willows and koi gliding under the lotus leaves.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a pond-keeper look fitted to her body — a short wrap jacket of light silk tied low over a silk chest band, bare shoulders, a high-waisted skirt slit high at one side and her sleeves tied back with a cord, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a small lacquered bowl of koi food at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\nScene note: she keeps the palace ponds, kneeling on one knee at the stone edge of the pond to scatter food for the koi as they rise in a golden swirl toward her hand\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a faint azure cloud-pattern shimmer along her collarbones, flat on the skin.\n\nBODY: her azure dragon traits stay exactly as in the attached image — two branching antler-like dragon horns of pale jade-blue swept back from her hair above her temples; small azure scales glinting high on her cheekbones and along the outer sides of her forearms; and one long azure dragon tail growing from her lower back, covered in fine overlapping scales with a pale underside and a soft silver-white mane along its ridge, curving down behind her and sweeping around her feet.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dragon pearl — a small glowing jade pearl) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout or reptile eyes, wings, claws instead of hands, extra or merged tails, a tail growing from anywhere but her lower back, a whole dragon beside her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/qinglong/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "궁궐 연못지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "61f59da467707bc7f284ec9cee30c3ce816e24db6caa5a1e9198ae71f98b471d",
+  "ref_sha256": "b4cb025b5a3b7de62af8163413c103a045a7a53b52e06041260e45c701753f06",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2239,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1375
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2582
+  },
+  "seconds": 21.494,
+  "prompt_sha256": "d421830f8f07434a75db2b2ed69f727971688df05dfea5d1188d11cb5e8dff7f",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "36c6e1daa60e1777fdc20005d2b84f87e476da227f03a9bbdb32279bfbb2f34a"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}
