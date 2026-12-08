@@ -1,0 +1,71 @@
+{
+ "atelier": "bestiary",
+ "card": "gumiho",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "gumiho_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "1440c2f3b533a308cbbb36ffd6deda1b92e552b7056d6eace5c885fe74d91d46",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "quilted"
+  },
+  "era": "now",
+  "place": "dr_star_mirrors",
+  "ofam": "winter_knit",
+  "item": "wk_teddy_coat",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "chest_hand",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "event": "fam_wk_long_sleeves",
+  "color": "tonal",
+  "shade": "tonal_pink",
+  "expr": "calm",
+  "preset": "collarbone_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "gumiho_lore_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gumiho, the nine-tailed fox of Korean folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.\n\nPlace: a hall of tall mirrors that reflect only drifting stars, never the room or the people in it.\nEVENT — the picture is about this instant, caught mid-way: her knit sleeves are so long that only her fingertips show — she is holding a warm cup in both sleeve-covered hands, breathing in the steam.\nTime of day: midday — bright, even daylight.\nOutfit: a fluffy teddy coat over a fitted knit top and straight jeans — in layered pinks — blush, rose and deep berry with soft diamond quilting, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a translucent ivory base, subtle apricot blush high on her cheeks, fine warm taupe eyeliner and pale peach lips; skin marks: faint pale-gold fox-fire lines along one collarbone and her left forearm, flat on the skin.\n\nBODY: her fox traits stay exactly as in the attached image — two upright black fox ears with ivory inner fur rising from her hair, and nine fox tails growing from her lower back, fanned out behind her at different heights like an open fan so that each of the nine tips stays separate and visible — lush, full white fox tails with pale cream tips, thick and soft, each with its own weighted curve.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her fox bead — a small glowing pearl of fox magic) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle.",
+ "date": "2026-12-08",
+ "record": "records/gumiho/lore-casual8.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "c3c7858aebe09081ae7783ba3dae5127049b1e02db6269903a3143981b22702e",
+  "ref_sha256": "1440c2f3b533a308cbbb36ffd6deda1b92e552b7056d6eace5c885fe74d91d46",
+  "webp": {
+   "quality": 90
+  },
+  "original_size": [
+   1254,
+   1254
+  ],
+  "delivery_size": [
+   1024,
+   1024
+  ],
+  "resize": "Lanczos, same aspect ratio"
+ },
+ "imported": "2026-12-08"
+}
