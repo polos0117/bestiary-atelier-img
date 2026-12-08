@@ -1,0 +1,48 @@
+{
+ "creature": "medusa",
+ "ko": "메두사",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the medusa, the snake-haired Gorgon of Greek myth, reimagined as an adult woman — as she appears in the archaic myths of the Greek isles.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a soft matte drape on pleated linen, warm glints on hammered gold and bronze, a smooth gleam along the snakes' scales, and chalky, sunlit limestone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large, round emerald-green eyes, fully open with the iris clearly visible; thin, straight brows, a slim, refined nose, a cat-like mouth with upturned corners, lips of soft rose; warm olive skin.\nMakeup: a fine bronze line along her lids, a soft terracotta tint on her lips.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight shoulders and a long neck; dark bronze-brown hair in heavy, loose waves, cut long with blunt cheek-length sidelocks and a straight hem, with blunt straight bangs, bound at the brow with a thin gold fillet, a few thin bronze rings threaded on loose strands.\nSkin marks: a faint scatter of emerald scale-like shimmer at her temples and wrists — flat on the skin.\nGorgon traits, part of her own body: about a dozen slim living snakes growing from her scalp among her bronze-brown waves — slender, elegant snakes of emerald and bronze with small smooth heads and closed mouths, curling loosely around her face and over her shoulders, a few lifting gently; and a faint pattern of fine emerald scales shimmering across her shoulders and down the backs of her upper arms, fading softly into her skin.\nPersonality: cool, guarded and fiercely protective — she decides who may meet her gaze.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the hair-snakes and the faint scales are the only additions.\n\n3. COSTUME AND EQUIPMENT — ANCIENT GREEK MYTH\nSilhouette: a softly draped dress pinned at the shoulders, falling in long folds.\nCostume: archaic Greek dress — a chiton of fine pleated ivory linen pinned at each shoulder with gold fibulae, a deep emerald wool himation draped over one arm, a narrow belt of gold-thread meander pattern tied high at the waist, gold snake armlets coiled on her upper arms, laced leather sandals; linen, wool, gold and bronze.\nColours: ivory linen, deep emerald and bronze, with gold and small accents of terracotta red.\nExposure (bold): the chiton pinned loosely so it falls into a deep neckline with natural cleavage, bare shoulders and arms, the skirt open in a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an archaic Greek sea temple on a rocky island: weathered limestone columns, a stone altar with a small fire, wind-bent olive trees, the Aegean glittering far below under a clear sky.\nPower: a cool green glint flickers in her eyes, faint stone-dust drifting at her feet.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand resting on the rim of a polished round bronze shield leaning against the column beside her, a level, unblinking gaze with a faint, knowing curve of the lips.\nLight: strong late-afternoon Mediterranean sun from the side, warm on the limestone, catching the faint scales on her shoulders and glinting along the slim bodies of the snakes.\nComposition: her whole figure from the tips of her raised hair-snakes to both feet inside the frame with clear margins, about four-fifths of the image height, the coiling hair-snakes and the shield fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Archaic Greek clothing, architecture and materials only.\nAvoid: a snake face or reptile eyes, a snake tail instead of legs, snakes growing from anywhere but her scalp, monstrous or open-fanged snakes, stone statues of people, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1241,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1241
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1584
+  },
+  "seconds": 15.766,
+  "png_sha256": "ab07b373eb2264b95d26e05aa700c8be3678ad1713bd431b0abba0225b68d4ad",
+  "prompt_sha256": "cc0d133e78f62b4f0bbda536d16486e519a7bc87ac7edf463223a406149459da",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours1",
+  "sil": "draped",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "medusa_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-08"
+}

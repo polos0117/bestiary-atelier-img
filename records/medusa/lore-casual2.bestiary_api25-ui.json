@@ -1,0 +1,97 @@
+{
+ "atelier": "bestiary",
+ "card": "medusa",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "medusa_lore_bestiary_api25_f.webp",
+ "ref_sha256": "b23505531f8a4f49f94983a3e7696814381ea7472dcd835b8736bbc006d051b6",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "pattern": "lace"
+  },
+  "era": "now",
+  "place": "spa_lounge",
+  "ofam": "lingerie",
+  "item": "lg_tiered_babydoll",
+  "posture": "chair_straddle",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "backrest_both",
+  "left": "backrest_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "winter",
+  "color": "twotone",
+  "shade": "navy_white",
+  "expr": "knowing_smirk",
+  "preset": "pin_straddle",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "medusa_lore_bestiary_api25_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — medusa, the snake-haired Gorgon of Greek myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a quiet spa lounge of robes, herbal tea and dim lamps.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a babydoll slip with tiered chiffon frills from an empire waist — in two clearly contrasting colours, navy blue and crisp white with delicate tone-on-tone lace panels, each on its own piece or panel; both colours read clearly at first glance; styled with worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting astride a chair turned backwards, leaning her chest lightly toward its backrest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both forearms fold over the top of the chair back in front of her, her chin close above them.\nGAZE: she looks into the camera.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a fine bronze line along her lids, a soft terracotta tint on her lips; skin marks: a faint scatter of emerald scale-like shimmer at her temples and wrists, flat on the skin.\n\nBODY: her gorgon traits stay exactly as in the attached image — about a dozen slim living snakes growing from her scalp among her bronze-brown waves — slender, elegant snakes of emerald and bronze with small smooth heads and closed mouths, curling loosely around her face and over her shoulders, a few lifting gently; and a faint pattern of fine emerald scales shimmering across her shoulders and down the backs of her upper arms, fading softly into her skin.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her mirror shield — a small round silver mirror) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face or reptile eyes, a snake tail instead of legs, snakes growing from anywhere but her scalp, monstrous or open-fanged snakes, stone statues of people.",
+ "date": "2026-12-08",
+ "record": "records/medusa/lore-casual2.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "9b72e671df2081a0e893620ff403690f2a17de178e4b13ac73bc9b1238876b2a",
+  "ref_sha256": "b23505531f8a4f49f94983a3e7696814381ea7472dcd835b8736bbc006d051b6",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2025,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1161
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2464
+  },
+  "seconds": 20.133,
+  "prompt_sha256": "035e18e68e55b82ba15a47e49f453887a1e327d03d65a9a4fa7202081434fd96",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "3635e4e9364f91a089af6f1129c243ee62d302f675cb94408313db1fe0d673e6"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ "imported": "2026-12-08"
+}
