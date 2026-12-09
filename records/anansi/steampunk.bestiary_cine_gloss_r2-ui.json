@@ -1,0 +1,43 @@
+{
+ "creature": "anansi",
+ "ko": "아난시",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "explorer",
+ "hair": "lob",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the anansi, the clever spider storyteller of Akan folklore, reimagined as an adult woman — a traveling clockwork tale-cartographer beside a steam canal lock.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft gleams on waxed cloth, warm reflections on copper, worn leather and fine steam haze.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; soft, gently downturned violet eyes, fully open with the iris clearly visible; thin, straight brows; a small nose with an upturned tip; thin pale rose-beige lips with a defined cupid's bow; warm honey-tan skin with a lightly sun-touched glow.\nMakeup: muted taupe eyelids, a faint apricot cheek tint and pale rose-beige lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, nimble shoulders and quick hands; muted moss-green hair in soft, glossy loose waves, with a few fine strands of pale copper wound through it like spun thread, cut to a shoulder-length lob, with blunt straight bangs, a brass bobbin-shaped clasp holding the hair back at one side.\nSkin marks: a fine brass-ink spider-and-spool tattoo on her right forearm — flat on the skin.\nCreature motif, worn rather than grown: a brass spider-eye circlet with six small magnifying lenses arranged above her human eyes; a leather backpack carrying exactly four jointed brass loom-arms, two lifted and two lowered, clearly separate mechanical tools strapped to her back. Her weapon carries the third sign: a brass bobbin launcher with a box-shaped story-scroll chamber, a clockwork spindle and a fine steel net line. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick-witted, teasing and endlessly curious — she is already spinning a story about you.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: an explorer's outfit — a fitted short-sleeved field jacket, a wide belt with pouches and a compass, a short pleated skirt, gaiters and boots.\nDetails: mustard waxed canvas with forest-green seams, copper compass fittings, woven geometric belt panels, dusty rose scarf knots and leather scroll pouches.\nColours: deep forest green, mustard waxed cloth, dark leather, copper and dusty rose accents.\nExposure (bold): the jacket open over a low-cut camisole with natural cleavage, a bare midriff, the short skirt over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a steam-powered canal lock with massive riveted wheels, copper pressure pipes, a moored unmanned cargo barge carrying blank story-scroll tubes, wet brick paving and a distant iron bridge.\nPower: drifting steam and fine silver wires glinting in the air around her spindle.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her spindle launcher held downward beside her thigh while her other hand measures a taut short wire between two fingers; a mischievous half-smile with a curious sideways glance toward the viewer.\nLight: clear morning light reflected by canal water, soft copper highlights and white steam against cool brick.\nComposition: her whole figure from the tips of her four mechanical loom-arms to both feet inside the frame with clear margins, about four-fifths of the image height, all four mechanical arms and the complete wire inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, spider or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, extra eyes, fangs or mandibles on her face, spider legs growing from her own body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a traveling clockwork tale-cartographer beside a steam canal lock",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "droopy",
+  "brows": "straight_thin",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "violet",
+  "lip": "pale rose-beige",
+  "hair": {
+   "main": "muted moss-green",
+   "accent": "pale copper"
+  }
+ },
+ "makeup": "muted taupe eyelids, a faint apricot cheek tint and pale rose-beige lips",
+ "expression": "a mischievous half-smile with a curious sideways glance toward the viewer",
+ "file": "anansi_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "f6ca110a0878f068bc7a5da7e7f86a3a933093c058469da42c26be100dd271e1",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-09"
+}
