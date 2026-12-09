@@ -1,0 +1,118 @@
+{
+ "atelier": "bestiary",
+ "card": "tengu",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "tengu_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "e568518ec4f0bb4f04a9896c855109013735a0fdf098b4db99e713f58190d88d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "dr_lantern_river",
+  "ofam": "game_cosplay",
+  "item": "gc_swim__plunge_onepiece",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "water_trail",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "delicious_in_dungeon",
+   "character": "Namari",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__plunge_onepiece",
+    "design": "swimwear.plunge_onepiece",
+    "ko": "딥 플런지 원피스",
+    "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "plunge_onepiece"
+    },
+    "group": "onepiece"
+   }
+  },
+  "expr": "knowing_smirk",
+  "preset": "soak_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "tengu_fantasy_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — tengu, the crow-winged mountain spirit of Japanese folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a river of drifting paper lanterns that flows through the air above banks of moss and fog.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Namari from Delicious in Dungeon, reinterpreted as a one-piece swimsuit with a deep plunging V and a secure wide waistband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Namari's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: chest-deep in the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left fingertips trail across the water surface — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: thin glowing silver wind-rune lines along her left forearm, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a long red nose, a beak or a tengu mask over her face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/tengu/fantasy-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "a22c7b79f261e03b8de71b8f01126d0cd8cb74b59046aac49e820906ba7da517",
+  "ref_sha256": "e568518ec4f0bb4f04a9896c855109013735a0fdf098b4db99e713f58190d88d",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "delicious_in_dungeon",
+   "character": "Namari",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__plunge_onepiece",
+    "design": "swimwear.plunge_onepiece",
+    "ko": "딥 플런지 원피스",
+    "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "plunge_onepiece"
+    },
+    "group": "onepiece"
+   }
+  },
+  "retries": [],
+  "tool": "image_gen",
+  "source_png_sha256": "b8d53cdde3c1ec9b9a6e386b5677d5b649ce753ebefa5fbc540d33c25513f62b",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "qc": {
+   "reviewed": true,
+   "original_preserved": true,
+   "notes": "Swimsuit, colours and anvil motif retained; waterline is around hips rather than chest."
+  }
+ },
+ "imported": "2026-12-09"
+}
