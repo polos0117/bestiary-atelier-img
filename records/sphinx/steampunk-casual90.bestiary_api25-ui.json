@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "sphinx",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_api25",
+ "ref": "sphinx_steampunk_bestiary_api25_f.webp",
+ "ref_sha256": "be4b01cd6998f73d74de1f777a88cfdc1c49250c8bc8252fbdd7e9cbb75e331d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "tube_post",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "natural",
+  "use": "capsule_catch",
+  "kind": "hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "own": "steampunk",
+  "placeText": "a cipher room in a steam-age telegraph office — rows of brass pneumatic tubes, a clattering telegraph key, cipher wheels and paper tapes without readable marks",
+  "ownProp": "a brass pneumatic message capsule",
+  "depth": "flat",
+  "expr": "confident",
+  "preset": "sp_capsule",
+  "prop": "0",
+  "outfit": "a cipher-clerk look fitted to her body — a short fitted waistcoat over a sleeveless blouse with a deep neckline, a short pleated skirt, sleeve garters and buttoned ankle boots",
+  "scene": "she decodes messages, catching a brass capsule as it pops from the pneumatic tube, the cipher wheels set into its cap still turning",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "sphinx_steampunk_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — sphinx, the riddling lion-guardian of ancient Egyptian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a cipher room in a steam-age telegraph office — rows of brass pneumatic tubes, a clattering telegraph key, cipher wheels and paper tapes without readable marks.\nOutfit: a cipher-clerk look fitted to her body — a short fitted waistcoat over a sleeveless blouse with a deep neckline, a short pleated skirt, sleeve garters and buttoned ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; head tilted slightly; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she catches a brass pneumatic-tube capsule as it pops out of the tube; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she decodes messages, catching a brass capsule as it pops from the pneumatic tube, the cipher wheels set into its cap still turning\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — skin marks: a fine brass-ink compass-and-lion tattoo on her right shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (smoked-glass goggles pushed up on a leather strap fitted with two rounded lion-ear shells of hammered brass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a brass glyph projector built like a heavy magic lantern on a riveted pistol grip) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face or muzzle, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/sphinx/steampunk-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "기송관 전신국 암호 해독원",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "678d7b79b98723ead17f5f4e79c77dd48f50ff135113f31acf10d2845a798b14",
+  "ref_sha256": "be4b01cd6998f73d74de1f777a88cfdc1c49250c8bc8252fbdd7e9cbb75e331d",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2354,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1490
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2793
+  },
+  "seconds": 25.465,
+  "prompt_sha256": "71fff35ef9106fae4a43f0baf97b64e2979cf0894578c11594705638ddf1626f",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "2eeec3a6e374bf638ec32e53de44cb9339eed90a87f58e269497a0f8efb99229"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09"
+ },
+ "imported": "2026-12-09"
+}

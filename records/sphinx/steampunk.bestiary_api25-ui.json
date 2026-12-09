@@ -1,0 +1,49 @@
+{
+ "creature": "sphinx",
+ "ko": "스핑크스",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the sphinx, the riddling lion-guardian of ancient Egyptian legend, reimagined as an adult woman — the veiled night-guardian of the river obelisk, who stops each late wanderer with one riddle.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Egyptian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: black silk crepe drinks the light with a soft matte sheen, fine lace catches silver highlights, wet cobblestones gleam, polished jet and old gold glint, the lantern's lens glows soft violet-gold.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long grey-blue fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; thin, straight brows; a slim, refined nose; soft, medium dusty-rose lips; warm bronze-brown skin, lightly sun-touched.\nMakeup: a smoky charcoal liner, a silvery shimmer on the lids, a faint cool-rose blush, a dusty-rose lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck, a small, elegant head and level, capable shoulders; heavy, glossy ash-silver hair with a faint soft lilac sheen, worn long and loose down her back, parted in the centre with no bangs, a long braid at one side tied with a brass bead.\nSkin marks: a fine brass-ink compass-and-lion tattoo on her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a small black lace mourning hat with a short veil, pinned with a jet-and-gold lioness brooch whose two rounded ears rise above the brim; a short shoulder capelet of tawny gold-brown feathered fur like a lion's mane, and a long tasselled black silk cord hanging from the back of her waist to her ankles, ending in a gold-capped tuft. Her weapon carries the third sign: a slim gold-and-jet riddle lantern on a long chain, its body shaped like a small engraved tablet crowned with a lioness head, turning etched glass inside that casts slow rings of spiral and star shapes in violet-gold light, never letters. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient, regal and quietly amused — she already knows the answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long-sleeved Victorian mourning dress with a high lace collar and a narrow skirt to the floor.\nDetails: tiny jet beads stitched along the sleeves in a sphinx-scale pattern, a gold mourning locket, black lace gloves.\nColours: black and charcoal with old gold, accents of violet.\nExposure (bold): a keyhole cut below the collar showing natural cleavage, a long narrow slit up the front of the skirt to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a fog-bound riverside embankment of a gaslamp capital at night: a tall carved obelisk flanked by two bronze lion-sphinx statues, a row of glowing gas lamps fading into the mist, a paddle steamer's lights on the dark river, wet cobblestones.\nPower: warm lantern light and drifting sand motes glow around her projector.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the lantern hanging low from its chain in one gloved hand, the other hand resting on the paw of a bronze sphinx statue beside her; a quiet, mysterious half-smile, her gaze steady and amused.\nLight: cold blue-grey fog lit by golden gas lamps, soft violet-gold rings of lantern light, faint reflections on the wet stones.\nComposition: her whole figure from the top of her lace mourning hat to both feet inside the frame with clear margins, about four-fifths of the image height, the obelisk, the bronze sphinx statues and the line of misty gas lamps around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1295,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1295
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1638
+  },
+  "seconds": 16.959,
+  "png_sha256": "3460b0e25441d7bc6758b3d91a6cb0a56b91a7ddbc2c13fe05ee1f4e060c8e72",
+  "prompt_sha256": "1ad6c669418a088d46b343a39da291766c723ab7faaf98ecb9dc24094e9f3c57",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "gpt2",
+  "summary": "An ash-silver sphinx in a Victorian mourning gown with a riddle lantern beside a riverside obelisk on a foggy gaslit embankment at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "sphinx_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
