@@ -1,0 +1,43 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "duster",
+ "hair": "high_pony",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — the vigilant rail-yard guardian of a western steam fortress.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: ivory canvas softly scatters light, black leather has a waxy sheen, iron and brass catch warm pinpoints through the steam.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large, round jade-green eyes, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; small, bow-shaped rose-beige lips; fair skin flushed warm by the furnace.\nMakeup: soft taupe on her eyelids, pale apricot cheeks and a sheer rose-beige lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, sturdy shoulders; pale lavender hair with fine, tiger-stripe streaks of soot-black running through its lengths, tied in a high, swinging ponytail at the crown, with light, wispy bangs, a leather tie with a small brass ring at the nape.\nSkin marks: a small black-ink tiger-stripe tattoo around her right wrist — flat on the skin.\nCreature motif, worn rather than grown: a narrow iron headband bearing two rounded white-enamel tiger-ear shells and a hinged brass monocular welding lens; a white-and-black striped leather shoulder mantle secured with a brass ring clasp. Her weapon carries the third sign: a piston-driven tiger-claw gauntlet of iron and brass fitted on her right forearm, four curved steel claws and a gilded ring at the wrist. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long canvas duster coat worn open over a corset and short breeches.\nDetails: white canvas, black leather with subtle tiger-stripe tooling, iron buckles, brass ring fasteners and a small deep-red silk knot.\nColours: ivory white and charcoal black, warm brass, iron grey and small deep-red accents.\nExposure (bold): the coat open over a corset cut into a deep neckline with natural cleavage, a band of bare waist, short breeches over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a high iron railway turntable above a western ravine, stationary steam locomotives, riveted signal gantries and a distant white-tiger gate carved in stone.\nPower: furnace sparks and drifting steam swirl around her claws in a hot west wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right clawed gauntlet lowered diagonally beside her hip, her left hand resting on the brass ring clasp; a watchful gaze and a small reassuring smile.\nLight: late afternoon sunlight through railway steam, amber reflections from locomotive fireboxes.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, her entire claw gauntlet, both hands and the trailing garment fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the vigilant rail-yard guardian of a western steam fortress.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "round_large",
+  "brows": "straight_thin",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "jade-green",
+  "lip": "rose-beige",
+  "hair": {
+   "main": "pale lavender",
+   "accent": "soot-black"
+  }
+ },
+ "makeup": "soft taupe on her eyelids, pale apricot cheeks and a sheer rose-beige lip",
+ "expression": "a watchful gaze and a small reassuring smile",
+ "file": "baekho_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "chatgpt-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "72e9a0b7f73b7444bdce425d53a250d41fd918ada1e06ae6306df20c0c3302b3",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-09"
+}
