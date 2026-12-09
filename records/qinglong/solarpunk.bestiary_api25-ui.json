@@ -1,0 +1,49 @@
+{
+ "creature": "qinglong",
+ "ko": "청룡",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the qinglong, the Azure Dragon of the East in Chinese myth, reimagined as an adult woman — a field hydrologist who reads and calls the rain over the city's restored wetlands.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: mycelium leather has a soft suede finish, technical knit looks crisp, translucent bio-resin glows mint, the clear lagoon water sparkles in the sun.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; bright violet cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; softly arched brows; a small nose with an upturned tip; softly full pink lips; fair skin with a light warm glow.\nMakeup: dewy skin, a sun-kissed flush and light freckles across her nose, a glossy pink lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a tall, relaxed carriage; straight warm honey-blonde hair with a faint soft gold sheen, twisted into two buns high on her head, with blunt straight bangs, a few slim bamboo-composite pins along one side.\nSkin marks: a delicate jade vine-and-cloud line around her left upper arm — flat on the skin.\nCreature motif, worn rather than grown: a white composite headband across her buns with two small branching antler-shaped stems of jade bio-resin, tiny leaves at their tips; a long azure photovoltaic silk scarf wrapped around her arms and trailing behind her like a dragon's body, its solar-cell grid glinting like scales. Her weapon carries the third sign: a slim staff of grown bamboo composite fitted with small sensor rings, crowned with a sphere of clear solar glass holding swirling water and light, a fine mist drifting from it. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, dignified and quietly commanding — a guardian who has watched over the east for a thousand years.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sleek field-research outfit — a fitted vest with sample pockets over a sports top, a short cargo skirt and gaiters.\nDetails: leaf-shaped badges without letters, small sample vials in the vest pockets, a woven seagrass belt, a tiny jade pearl stud in each ear.\nColours: sand and white with azure, accents of jade.\nExposure (bold): the sports top showing natural cleavage and a bare midriff, the short skirt over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a timber boardwalk winding through a restored mangrove wetland of a solarpunk coastal city at bright noon: clear shallow lagoon water, slow tidal turbines, white research pods on stilts with living roofs, herons and a distant green skyline.\nPower: fine rain droplets and a faint rainbow mist swirl around her pearl.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her rain staff held out over the water, mist falling from the pearl onto the lagoon, her other hand on her hip; a bright, curious smile with lively eyes.\nLight: clear high noon sun, crisp short shadows, sparkling reflections off the lagoon.\nComposition: her whole figure from the tips of her leaf antlers to both feet inside the frame with clear margins, about four-fifths of the image height, the mangroves and research pods on one side; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dragon snout or reptile eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1250,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1250
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1593
+  },
+  "seconds": 21.49,
+  "png_sha256": "a9950702a75e32e4d0a76cb7f0391a2b23ceaa20f6e922ba7944290940e30705",
+  "prompt_sha256": "3a37d28fafdeb3a59098d773c5ce30a6a0ab164803587cfa1aded5ce158e1973",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "gpt2",
+  "summary": "A honey-blonde rain-dragon field researcher on a mangrove tidal-energy boardwalk at bright noon.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "qinglong_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
