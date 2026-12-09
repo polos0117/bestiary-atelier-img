@@ -1,0 +1,51 @@
+name: Import Asena steampunk images
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-asena-steampunk-0d906.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-asena-steampunk-0d906
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Verify and import prepared image commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          base64 --decode .github/transfers/asena-steampunk-0d906.bundle.b64 > /tmp/asena-steampunk.bundle
+          git bundle verify /tmp/asena-steampunk.bundle
+          git fetch /tmp/asena-steampunk.bundle HEAD
+          import_sha=$(git rev-parse FETCH_HEAD)
+          test "$import_sha" = de7dfaa9ff800d480bef96e2d61497c1d4d8fb50
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --ff-only origin main
+          if test -f img/asena_steampunk_bestiary_cine_gloss_r2_f.webp; then
+            python3 - <<'PY'
+          import subprocess
+          commit = 'de7dfaa9ff800d480bef96e2d61497c1d4d8fb50'
+          paths = subprocess.check_output(['git','diff-tree','--no-commit-id','--name-only','-r',commit], text=True).splitlines()
+          assert len(paths) == 26
+          for path in paths:
+              expected = subprocess.check_output(['git','rev-parse',commit+':'+path],text=True).strip()
+              actual = subprocess.check_output(['git','hash-object',path],text=True).strip()
+              assert expected == actual, path
+          print('All 26 imported files already match; preserving existing work.')
+          PY
+            exit 0
+          fi
+          git cherry-pick "$import_sha"
+          for attempt in 1 2 3 4 5; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
