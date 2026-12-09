@@ -1,0 +1,48 @@
+{
+ "creature": "phoenix",
+ "ko": "피닉스",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, reimagined as an adult woman — a flame-winged battle-priestess of a high-fantasy realm.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a round, soft face with full cheeks and a small rounded chin; long almond-shaped bright gold eyes, fully open with the iris clearly visible; brows that lift at the outer ends, a short snub nose, soft, medium soft peach lips; thick golden lashes; sun-tanned golden-beige skin with a soft golden glow, one even tone on her face and body, a subtle champagne sheen on her shoulders, collarbones and thighs.\nMakeup: a gold shimmer on her lids, a fine bronze liner, a soft peach lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, open, proud shoulders; thick pale golden-blonde hair in loose, airy curls, deepening to flame-red at the roots, cut to a shoulder-length lob, with blunt straight bangs, tiny gold flame-shaped clips scattered through the curls.\nSkin marks: thin glowing gold flame-rune lines along her left collarbone and arm — flat on the skin.\nCreature motif, worn rather than grown: a gold crown of upswept flame-feather plumes rising from her brow, a carnelian sunstone at its centre; a pair of great wing-shaped mantles of overlapping gold and crimson feather-plates mounted on the back of her pauldrons and spread out behind her, their edges glowing with flowing flame magic — armour parts, not part of her body. Her weapon carries the third sign: a great flame-feather war-fan — one huge crimson feather of living fire set on a gold handle, its broad vane edged with flame like a blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a general's long coat of scale armour split into front and back panels to the shin, a high collar and broad shoulder guards.\nDetails: crimson enamel and burnished gold with sunburst filigree, folded-wing shapes on the shoulder pieces, feather-shaped plates and scarlet-and-orange silk like tail plumes.\nColours: flame orange as the dominant colour, with ivory cloth, pale gold trim and small accents of deep crimson.\nExposure (bold): the scale coat opened at a deep neckline window with natural cleavage, the long panels split high at both sides over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a volcanic sun-temple of a high-fantasy realm: a vast stepped pyramid of red stone above a glowing river of lava, golden fire-basins along a long stair, a colossal sculpted firebird spreading its stone wings over the gate.\nPower: a halo of warm sparks and drifting flame-feathers rises around her fan.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her flame-feather war-fan held open and lowered at her side in one hand, a small, closed-lip smile, her teeth hidden.\nLight: bright sunlight from above, with warm orange light rising from the lava and her fan, a glowing rim of light along the gold.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the wing mantles and the layered capes fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird beak or bird face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1275,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1275
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  "seconds": 16.939,
+  "png_sha256": "317e4ef5c52bbfeac54376bb3e7928f892e3f33cc6c2e1c19dcf725a3bba877e",
+  "prompt_sha256": "20ce7af2e198a339c9e1b58c9f6e4afee11ee9632ec52f83daefa123617db649",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours2",
+  "sil": "general_armour",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "phoenix_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
