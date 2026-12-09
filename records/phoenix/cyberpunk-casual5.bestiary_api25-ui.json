@@ -1,0 +1,123 @@
+{
+ "atelier": "bestiary",
+ "card": "phoenix",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_api25",
+ "ref": "phoenix_cyberpunk_bestiary_api25_f.webp",
+ "ref_sha256": "5eb003c1b8a1e35518c7dc35f6dcb653f51d64b379b269d0c779e01af8d0b3cf",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_stair_market",
+  "ofam": "game_cosplay",
+  "item": "gc_cutout_dress__club_cutout",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "sax_rest",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "dawn",
+  "event": "px_cinnamon_rush",
+  "season": "spring",
+  "cityWeather": "drizzle",
+  "light": "back",
+  "spot": "left_third",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Nico Robin",
+   "cut": "cutout_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_cutout_dress__club_cutout",
+    "design": "cosplay.cutout_dress.club_cutout",
+    "ko": "기하학 컷아웃 미니",
+    "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "dongtan",
+     "item": "club_cutout"
+    }
+   }
+  },
+  "expr": "flustered",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "phoenix_cyberpunk_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a vertical street market — stacked stalls, hanging light strips, steam and crowds on the stairways.\nEVENT — the picture is about this instant, caught mid-way: she is hurrying along with an overflowing armful of cinnamon sticks and fragrant bundles, a few sticks slipping from the top as she glances back over her shoulder.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Nico Robin from One Piece (post-timeskip looks), reinterpreted as a fitted bodycon mini dress with geometric waist cut-outs and a low back; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Nico Robin's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: thin glowing orange circuit lines shaped like feathers down her left arm, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a stallholder calls after her and holds up a dropped stick — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird beak or bird face, animal ears or a tail on her.",
+ "date": "2026-12-09",
+ "record": "records/phoenix/cyberpunk-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "3d269bd219e8d42a84fd23f18ed39cd4dfec4e4886bd65d2529a6277567352f8",
+  "ref_sha256": "5eb003c1b8a1e35518c7dc35f6dcb653f51d64b379b269d0c779e01af8d0b3cf",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2395,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1531
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2738
+  },
+  "seconds": 21.521,
+  "prompt_sha256": "417e2fa842403514921eec2f8242536bc90a2d45eae31b11f562c3e32025b1f3",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a9a846dc2555cb99a66c1913f66d27c79109497dbbeba663026ffcdf718e30e4"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Nico Robin",
+   "cut": "cutout_dress"
+  }
+ },
+ "imported": "2026-12-09"
+}

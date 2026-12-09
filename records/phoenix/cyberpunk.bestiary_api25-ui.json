@@ -1,0 +1,48 @@
+{
+ "creature": "phoenix",
+ "ko": "피닉스",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, reimagined as an adult woman — a firebird street racer of a neon megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; hot magenta-red cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; softly arched brows, a small, straight nose, soft, medium glossy pale rose-beige lips; thick lashes; golden-beige tanned skin with a cool champagne sheen, one even tone on her face and body.\nMakeup: a thin dark liner with one fine flame-orange flick, a sheer rose-beige gloss, tiny magenta gems at her eye corners.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, loose, open shoulders; thick crimson-to-magenta hair in loose, airy curls, deepening to black at the roots, worn half-up, half-down, the top section tied back, swept back off her forehead, thin light-fibre strands glowing at the ends, the curls glossed to a wet-look shine.\nSkin marks: thin glowing orange circuit lines shaped like feathers down her left arm — flat on the skin.\nCreature motif, worn rather than grown: a sleek racing visor pushed up into her hair with a crest of holographic flame feathers flaring back from it; two folded wing-shaped light panels on the back of her racing jacket flare open into spread wings of orange-red holographic light. Her weapon carries the third sign: a flame-feather blade — one long curved feather-shaped blade of glowing orange plasma with a black grip, sparks trailing from its edge. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a tight halter top and a sculpted, inflated bubble mini skirt with platform heels.\nDetails: glossy black-and-red synthetic with flame-orange panels and reflective stripes, chrome buckles, red high-top footwear.\nColours: black and crimson, flame orange, chrome, with hot magenta light accents.\nExposure (bold): the halter cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, bare thighs below the bubble skirt. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a neon megacity overpass at night: a low-slung motorbike with glowing red lines parked beside her, highway lanes of light trails below, giant signs without readable text, drifting smoke and heat shimmer.\nPower: plasma embers and flame-shaped light trails streak around her blade.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her flame-feather blade held point-down in one hand at her side, a small, closed-lip smile, her teeth hidden.\nLight: red and orange neon with magenta accents, the plasma blade and the light-wings throwing warm light on the gold, her skin keeping its golden-beige tone, wet asphalt mirroring colour.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the spread light-wings fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a bird beak or bird face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1221,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1221
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1564
+  },
+  "seconds": 21.816,
+  "png_sha256": "7588c8247e0383afe57fcc9b884a4a9fdc627db1d8bf2e061be58b62527f4880",
+  "prompt_sha256": "ce07e0159eff2f937b8c81bcfe10f700793b3d1b441787707745b4dbf6cce518",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours1",
+  "sil": "bubble_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "phoenix_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
