@@ -1,0 +1,49 @@
+{
+ "creature": "siren",
+ "ko": "세이렌",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the siren, the sea-singer of Greek myth whose song draws sailors to the rocks, reimagined as an adult woman — a reef-restoration diver who sings coral back to life on the city's living reefs.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mediterranean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: bio-neoprene has a soft wet sheen, pearl bio-resin glows milky and translucent, solar glass flashes bright white, sunlit water throws shifting caustic light.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large soft violet doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; softly full rosy-mauve lips; light, sun-kissed skin.\nMakeup: dewy skin, a pearly lilac shimmer on her lids, a soft rosy blush, a rosy-mauve lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, relaxed shoulders; wavy platinum-silver hair fading to soft lilac at the ends, woven into a single long braid down her back, with light, wispy bangs, small polished sea-glass beads threaded on a few strands.\nSkin marks: a delicate bioluminescent shell-and-wave line along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a pearl-white bio-resin diving visor pushed up on her head, with two translucent lilac fin-shaped antennae curving back over her ears; slim white composite cuffs at her wrists and fin-boots with small translucent lilac bio-resin fins that catch the light like water. Her weapon carries the third sign: a conch harp of iridescent pearl bio-resin grown in a spiral shell shape, a slim solar-glass frame strung with fine glowing lilac strings, a tiny tidal turbine spinning in its base. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, playful and dangerously inviting — she enjoys being listened to.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sleek bio-neoprene one-piece suit with paneling and magnetic seams, short fin-boots.\nDetails: iridescent scale-pattern panels, pearl magnetic seam studs, a coral-sprig embroidery at the hip, a strand of tiny sea-glass beads at the zip pull.\nColours: pearl white and soft lilac with sea-glass silver.\nExposure (bold): the suit opened by a front zip into a deep neckline with natural cleavage, sleeveless, cut high at the hips over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a floating coral-restoration raft on a clear shallow sea of the near future: grids of growing coral frames under glass-clear water, solar-sail buoys, a white research vessel with a garden deck, a green island city on the horizon.\nPower: glittering droplets and tiny bioluminescent bubbles spiral around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her conch harp cradled in the crook of one arm, her other hand trailing glowing droplets from its strings; a dreamy, contented half-smile, eyes soft and bright.\nLight: bright golden morning sun low over the sea, sparkling reflections off the water, soft lilac glow from the harp.\nComposition: her whole figure from the tips of her fin antennae to both feet inside the frame with clear margins, about four-fifths of the image height, the coral frames under the water in the foreground and the research vessel on one side; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a fish face or gills, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1254,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1254
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1597
+  },
+  "seconds": 18.923,
+  "png_sha256": "f06ac97a52e8ab13481d6fb47727207a4be99f8207a1deb7e160b22e969c46c3",
+  "prompt_sha256": "81c92e631178405be55baf4577136cf423226176f43a26e43d3571e187d1cef0",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "gpt1",
+  "summary": "A silver-haired siren reef-diver on a living coral-restoration raft at golden morning, harp at her side.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "siren_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}

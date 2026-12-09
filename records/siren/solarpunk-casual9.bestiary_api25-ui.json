@@ -1,0 +1,106 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_api25",
+ "ref": "siren_solarpunk_bestiary_api25_f.webp",
+ "ref_sha256": "19f9cc773ba2aa7580155c8af24cee371ac67fcf15f019045dbee45c0cb24e15",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "pearls",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_solarpunk_harvest_plaza",
+  "ofam": "evening",
+  "item": "halter_evening",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "uke_strum",
+  "legs": "",
+  "gaze": "",
+  "turn": "front",
+  "time": "commute_pm",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "hair": "tucked",
+  "light": "dappled",
+  "spot": "left_third",
+  "color": "tonal",
+  "shade": "tonal_green",
+  "expr": "wistful",
+  "preset": "edge_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true,
+  "wtouch": [
+   "myco_sandals",
+   "leaf_cuff"
+  ]
+ },
+ "file": "siren_solarpunk_bestiary_api25_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a harvest festival in the plaza — garlands, long shared tables, solar lanterns and music.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a halter-neck evening dress tied behind the neck — in layered greens — sage, olive and deep pine, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. For this outfit: dresses are cut from flowing algae-silk or petal-layered solar-weave, with pressed-flower panels sealed in clear bio-resin and vine-like seams. Small touches of her world: mycelium-leather sandals and a cuff of pressed leaves set in clear resin. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she strums a compact clear-bodied four-string guitar lit from inside held against her chest — her own right hand strums the strings, her own left hand holds a chord on the neck.\nGAZE: one eye is set close to the eyepiece or viewfinder of what she holds, looking through it.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (slim white composite cuffs at her wrists and ankles with small translucent aqua bio-resin fins that catch the light like water) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a delicate bioluminescent shell-and-wave line along her left forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim white composite headset with two fin-shaped antennae of translucent aqua bio-resin sweeping back over her ears) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a conch harp of pearl-white bio-resin grown in a spiral shell shape) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nHIDING AMONG PEOPLE: she blends into an ordinary crowd and everyday work of her world — nothing in her outfit says who she is; only her two small signs (the hair item and the small accessory) give her away. The people around her notice nothing.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish face or gills, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-09",
+ "record": "records/siren/solarpunk-casual9.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "fec6ea64a289aa2833b5c8f41ab4a70bd7d4f54e1cf43c9a8bd3ab79faa12b87",
+  "ref_sha256": "19f9cc773ba2aa7580155c8af24cee371ac67fcf15f019045dbee45c0cb24e15",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2631,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1767
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 3070
+  },
+  "seconds": 29.813,
+  "prompt_sha256": "47b09b3a901474090d37bb4a355a93edc7d775dbc135c41fc2b030b8c5646505",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "f74a57a8619939a4aee9704e0934e37a4918a427702b08d8ae436a48f3b4e05c"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09"
+ },
+ "imported": "2026-12-09"
+}
