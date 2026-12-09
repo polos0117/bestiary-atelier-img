@@ -1,0 +1,48 @@
+{
+ "creature": "siren",
+ "ko": "세이렌",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the siren, the sea-singer of Greek myth whose song draws sailors to the rocks, reimagined as an adult woman — a siren-voiced singer of a neon megacity's underground clubs.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mediterranean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; bright violet eyes whose outer corners lift gently upward, fully open with the iris clearly visible; brows that lift at the outer ends, a slim, refined nose, small, bow-shaped glossy pale-pink lips; long lashes tipped in silver; light, cool skin.\nMakeup: chrome liner, a holographic violet highlight, a glossy pale-pink lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, rounded shoulders; wavy deep electric-blue hair fading to silver at the ends, tied in a low ponytail at the nape, with blunt straight bangs, thin light-fibre strands glowing at the ends, the ends glossed like wet vinyl.\nSkin marks: thin aqua glowing sound-wave lines across her collarbones — flat on the skin.\nCreature motif, worn rather than grown: translucent aqua headphones with fin-shaped earcups flaring back over her ears; a clear holographic choker and matching bands at her wrists and ankles, each projecting thin translucent fins of aqua light. Her weapon carries the third sign: a sonic harp — a spiral conch-shaped body of pearl-white polymer with strings of laser light rising from its mouth, faint rings of visible sound pulsing from it. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, playful and dangerously inviting — she enjoys being listened to.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a stage idol outfit — a structured corset top with glowing trim, a short tiered skirt, arm warmers and platform boots.\nDetails: translucent iridescent vinyl and glossy aqua synthetic, small glowing strips along the seams, transparent footwear with glowing soles.\nColours: aqua as the dominant colour, with pearl white and small accents of iridescent pink light.\nExposure (bold): the corset top cut into a deep neckline with natural cleavage and bare shoulders, a bare midriff, the tiered skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a flooded district of a neon megacity at night: dark canals between towers, a floating club stage with speaker stacks, hanging signs without readable text reflected in the black water.\nPower: visible aqua sound-wave rings and bubbles of light pulse out from her harp.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her sonic conch harp held against her hip in one hand, the fingers of the other on its laser strings, a soft smile with her lips just parted, as if about to sing.\nLight: aqua and magenta neon shimmering on the water, rippling reflections on her skin, the laser strings casting a cool glow.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole harp fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a fish face or gills, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1160,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1160
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1503
+  },
+  "seconds": 22.979,
+  "png_sha256": "a64b9c49e0cd9bbc457ac62ba71768dd4bbf2ad22e8c53149e34dbeb24c3b970",
+  "prompt_sha256": "dd57df6984cc5055f186d350b96c08db3eb4d6359e91066f456786486c523ebb",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours2",
+  "sil": "idol",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "siren_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
