@@ -1,0 +1,87 @@
+{
+ "atelier": "bestiary",
+ "card": "jinn",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jinn_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "eb6953dcf7175876ead553b5da0ecf9d8c2835155bed7606b05ae8d79525429f",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "sleeves_up",
+   "fit": "midi",
+   "acc": "fedora"
+  },
+  "era": "now",
+  "place": "wd_steampunk_bandstand_park",
+  "ofam": "office",
+  "item": "of_pencil_suit",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sketch_draw",
+  "legs": "",
+  "gaze": "",
+  "turn": "front",
+  "time": "commute_pm",
+  "event": "ji_lantern_sweep",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "jewel",
+  "denier": "d80",
+  "expr": "playful",
+  "preset": "edge_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "button_boots",
+   "cameo"
+  ]
+ },
+ "file": "jinn_steampunk_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — jinn, the lamp-bound spirit of smokeless fire from the tales of the Thousand and One Nights, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a city park with a brass bandstand — clipped hedges, a fountain and a clockwork carousel turning slowly.\nEVENT — the picture is about this instant, caught mid-way: on a festival night she has swept her brass lamp through the air and a whole street of hanging lanterns has lit at once, sparks leaping from one to the next above the crowd.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a tailored blazer over a silk blouse and a pencil skirt with sheer tights and pumps — in rich jewel tones such as emerald, sapphire, amethyst or wine red; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier back-seamed silk; shorts, skirts, leather and other heavy materials stay opaque; styled with sleeves pushed up to the elbows, a mid-calf length and a felt fedora worn at a slight tilt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean. For this outfit: each piece is remade as its gaslamp-city counterpart in the same cut — a top becomes a fine cotton blouse-top with a lace edge and tiny pearl buttons, trousers become tailored wool trousers with brass buttons, a jacket becomes a fitted waistcoat or a short frock jacket, with a narrow leather cincher at the waist. Small touches of her world: buttoned heeled ankle boots and a cameo choker on a velvet ribbon. Any print or colour is rendered the way her world makes it — pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: asymmetric grin with teeth just showing, one brow raised, eyes narrowed with amusement. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a lamp-shaped brass boiler strapped at the small of her back, venting soft blue-tinted steam through slim pipes at her shoulders) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: smoky kohl liner, a warm copper shimmer on her lids, a soft rose-beige lip; skin marks: a fine copper-ink arabesque tattoo curling around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a small tilted velvet pillbox hat crowned by a tiny brass oil lamp, a thread of blue steam rising from its spout) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a steam sabre) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a lamp-shaped brass boiler strapped at the small of her back, venting soft blue-tinted steam through slim pipes at her shoulders) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the crowd below looks up and cheers as the lanterns blaze — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a blue- or red-skinned cartoon genie face or pointed elf ears, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/jinn/steampunk-casual6.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "72b42f42637de38f487afbd0fdc61067a84280c804876d78f2158c9a21aa4e2d",
+  "ref_sha256": "eb6953dcf7175876ead553b5da0ecf9d8c2835155bed7606b05ae8d79525429f",
+  "webp": {
+   "quality": 90
+  },
+  "source_png": "/workspace/scratch/5f737d627feb/generated_images/exec-204c9f03-b793-4159-b3f4-78dea196c0ce.png",
+  "source_png_sha256": "b5718b52ebf7da6101563e2ac831a8eb434a2eb29f784e014793c5dac82bc21f",
+  "observations": "Lamp-lighting legend event overrides sketchbook activity and seated pose; handheld lamp appears as event prop.",
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "Lanczos resize, no crop"
+  }
+ },
+ "imported": "2026-12-09"
+}
