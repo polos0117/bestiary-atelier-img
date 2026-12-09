@@ -1,0 +1,79 @@
+name: Import Phoenix steampunk 319cc
+on:
+  push:
+    branches: ['work/phoenix-steampunk-transfer-319cc']
+    paths: ['.github/workflows/import-phoenix-319cc.yml']
+permissions:
+  contents: write
+concurrency:
+  group: import-phoenix-steampunk-319cc
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/imports/phoenix-steampunk-319cc/
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: target
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /img/phoenix_steampunk_*
+            /records/phoenix/steampunk*
+      - name: Verify and import the existing generated assets
+        shell: python
+        run: |
+          import base64, hashlib, io, json, pathlib, zipfile
+          source = pathlib.Path('source/.github/imports/phoenix-steampunk-319cc')
+          parts = sorted(source.glob('assets-*.b64'))
+          assert len(parts) == 10, len(parts)
+          data = base64.b64decode(''.join(p.read_text() for p in parts), validate=True)
+          assert hashlib.sha256(data).hexdigest() == '91d5de981b83506fd6cb67c3adabe452e849ea396869baaf70259bc5cbfa2138'
+          target = pathlib.Path('target')
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              manifest = json.loads(z.read('manifest.json'))
+              assert len(manifest) == 26
+              assert set(z.namelist()) == set(manifest) | {'manifest.json'}
+              verified = []
+              for name, digest in manifest.items():
+                  p = pathlib.PurePosixPath(name)
+                  assert not p.is_absolute() and '..' not in p.parts
+                  assert (name.startswith('img/phoenix_steampunk_bestiary_cine_gloss_r2_f') and name.endswith('.webp')) or (name.startswith('records/phoenix/steampunk') and name.endswith('.bestiary_cine_gloss_r2-ui.json'))
+                  content = z.read(name)
+                  assert hashlib.sha256(content).hexdigest() == digest, name
+                  dest = target / name
+                  if dest.exists():
+                      assert dest.read_bytes() == content, 'Existing file differs; refusing to overwrite: ' + name
+                  verified.append((dest, content))
+              for dest, content in verified:
+                  if not dest.exists():
+                      dest.parent.mkdir(parents=True, exist_ok=True)
+                      dest.write_bytes(content)
+              print('Verified all 26 files: selected world image and 12 casual images, each with its record.')
+      - name: Commit and push normally to main
+        working-directory: target
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add -- img records/phoenix
+          if ! git diff --cached --quiet; then
+            git commit -m '피닉스 스팀펑크 r2 세계컷 1번과 일상컷 12장' -m 'Import existing generated WebP assets and records; source local commit 422aa0476df1b84b880f01c1e611e3c30509a6f4. No image regeneration or existing asset removal.'
+          fi
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              git rev-parse HEAD | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          exit 1
