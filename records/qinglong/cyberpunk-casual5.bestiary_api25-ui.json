@@ -1,0 +1,124 @@
+{
+ "atelier": "bestiary",
+ "card": "qinglong",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_api25",
+ "ref": "qinglong_cyberpunk_bestiary_api25_f.webp",
+ "ref_sha256": "2da23aeaf935b65cb1349a3118a1e465da15051d081f04efe49e4c152ce67243",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "theme_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_crop_set__pt_sparkle_two",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "stretch_overhead",
+  "left": "stretch_overhead",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "event": "race_late.animal_ears",
+  "season": "spring",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "demon_slayer",
+   "character": "Zenitsu Agatsuma",
+   "cut": "crop_set",
+   "round": 1,
+   "outfit": {
+    "key": "gc_crop_set__pt_sparkle_two",
+    "design": "party.pt_sparkle_two",
+    "ko": "반짝이 크롭 투피스",
+    "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+    "features": [
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_sparkle_two"
+    }
+   }
+  },
+  "expr": "determined",
+  "preset": "pin_stretch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "qinglong_cyberpunk_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — qinglong, the Azure Dragon of the East in Chinese myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a themed concept café of pastel booths, a frilled counter with cake stands and a small photo corner of paper flowers.\nEVENT — the picture is about this instant, caught mid-way: she is very late — sprinting flat out with her headband with fluffy animal ears that softly glow at the tips clutched in one hand.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Zenitsu Agatsuma from Demon Slayer, reinterpreted as a sparkling cropped top and matching high-waisted mini skirt set with block heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Zenitsu Agatsuma's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: thin azure glowing scale-circuit lines along her neck and right arm, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — people step aside to let her through — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout or reptile eyes, animal ears or a tail on her.",
+ "date": "2026-12-09",
+ "record": "records/qinglong/cyberpunk-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "b87cd3eef175e9f5d4e9f78578c1b9630d5c0d3d1d3c7319b87761cc055e1aa0",
+  "ref_sha256": "2da23aeaf935b65cb1349a3118a1e465da15051d081f04efe49e4c152ce67243",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2366,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1502
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2709
+  },
+  "seconds": 26.482,
+  "prompt_sha256": "7730f3f16c7c7c04c0684b2db0e75a4b496864cbb5121e20e572b587c00eb6c6",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6a48324bed3814613c49244eaeabfae1967263a852958b6d08a0d8fdeae07ccd"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "cosplay": {
+   "source": "anime",
+   "game": "demon_slayer",
+   "character": "Zenitsu Agatsuma",
+   "cut": "crop_set"
+  }
+ },
+ "imported": "2026-12-09"
+}
