@@ -1,0 +1,49 @@
+{
+ "creature": "phoenix",
+ "ko": "피닉스",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, reimagined as an adult woman — the knight-commander of an order of firebird frames, keeper of the great hangar cathedral.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished black armour lacquer shines with deep mirror highlights, burnished gold filigree gleams warm, teal power conduits glow cool through smoked glass, welding sparks glitter in the air.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long teal-green fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; soft, feathered brows; a small nose with a delicately pointed tip; plush, heart-shaped soft mauve-pink lips; smooth golden-beige tanned skin, one even tone on her face and body.\nMakeup: a smoky charcoal liner softly winged, a touch of gold at the inner corners, a muted rose blush, a soft mauve-pink lip.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, open shoulders; thick glossy jet-black hair in loose, airy curls, deepening to deep teal at the roots, woven into a single long braid down her back, with parted curtain bangs, a slim sensor band at her temple, gathered at the nape in a gold ceramic clasp.\nSkin marks: glowing orange neural-link seams down her neck to her nape port — flat on the skin.\nCreature motif, worn rather than grown: a black-and-gold circlet with a tall swept crest of overlapping gold blade-feathers rising behind her head like a flame; a pair of long armoured pauldron-mantles of overlapping black-and-gold feather plates draping from her shoulders to her calves, their edges glowing teal. Her weapon carries the third sign: a tall longbow assembled from black-and-gold armour plates shaped as two long flame tail feathers, a glowing teal plasma string and a single bolt of fire nocked. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: knight-like mecha armour — a tall crested collar, a long armoured coat-tail skirt falling to the ankles at the back, gauntlets and sabatons.\nDetails: gold feather-scale filigree inlaid across the black plates, teal light lines along the seams, a small ember crystal set at the centre of the collar, order glyph engravings with no readable text.\nColours: gloss black and burnished gold, accents of teal and ember orange.\nExposure (bold): the front open by design at a deep neckline window with cleavage and at bare upper thighs below the chest plate. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a vast cathedral-like mecha hangar at night: towering gothic arches of steel, rows of giant black-and-gold knight frames standing in maintenance cradles, catwalks and cranes overhead, welding sparks falling in showers, teal floor lights leading down the central aisle.\nPower: heat shimmer and small orange flare particles stream from her bow limbs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her longbow standing upright beside her, one gauntleted hand resting on its grip, the other hand resting on her armoured hip; a calm, regal gaze with a faint, assured half-smile.\nLight: cool teal floor lights and overhead work lamps, warm orange bursts from the welding sparks, a golden rim glow from her crest.\nComposition: her whole figure from the tips of her gold blade-feather crest to both feet inside the frame with clear margins, about four-fifths of the image height, the gothic steel arches and the rows of giant knight frames around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird beak or bird face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1301,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1301
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1644
+  },
+  "seconds": 16.604,
+  "png_sha256": "0564ba63a39dae7d7e8232caaf483bf558aca01ab687535ea0b49c1e87f3be07",
+  "prompt_sha256": "bbc00845d54da98a87281af58bdbd535fcbd91100d386b31b74100d60384bf1f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "gpt2",
+  "summary": "A raven-braided phoenix knight in crested black-and-gold frame armour with a tall plasma longbow in a mecha cathedral hangar at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "phoenix_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
