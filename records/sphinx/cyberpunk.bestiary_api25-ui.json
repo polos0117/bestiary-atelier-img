@@ -1,0 +1,49 @@
+{
+ "creature": "sphinx",
+ "ko": "스핑크스",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the sphinx, the riddling lion-guardian of ancient Egyptian legend, reimagined as an adult woman — the hooded gatekeeper of the arcology's sky-port, who lets no drone pass without solving her riddle.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Egyptian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte grey techcloth with a soft woven texture, glossy pearl-white panels catching clean highlights, rose-gold hardware glinting, the slate's glass surface glowing violet.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large, round violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; small, bow-shaped candy-pink lips; cool-toned bronze-brown skin.\nMakeup: a soft lilac liner, a sparkle of rose-gold at the inner corners, a warm pink flush on her cheeks, a candy-pink gloss.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck, a small, elegant head and still, level shoulders; heavy, glossy silver-white hair with a faint soft pink sheen, tied in a high, swinging ponytail at the crown, parted in the centre with no bangs, thin light-fibre strands glowing at the ends, a slim gold cuff on one front lock.\nSkin marks: thin gold glowing data-lines in geometric bands around her upper arms — flat on the skin.\nCreature motif, worn rather than grown: the cloak's deep hood thrown back, its rim fitted with two rounded lion-ear shells of pearl-white composite lined with faint violet light; a broad layered collar of tawny-gold synthetic fur sewn to the cloak's shoulders like a lion's mane, and a long segmented tail-cable of rose-gold links hanging from her belt to her ankles, ending in a glowing violet tuft. Her weapon carries the third sign: a riddle slate — a hexagonal tablet of violet-lit glass in a pearl-white frame crowned with a small lioness head, rings of spiral and star glyphs rising from it, never letters, a hard-light shield blooming from its rim. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient, regal and quietly amused — she already knows the answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a long hooded cloak of techcloth closed at the neck and falling to the shins, parted over fitted layers.\nDetails: rose-gold circuit-line embroidery in sphinx-scale patterns along the cloak's edge, glowing violet seam lines, a small rose-gold ankh-shaped charm on a fine chain.\nColours: storm grey and pearl white with rose-gold, accents of violet.\nExposure (bold): the cloak parted over a fitted top with a deep neckline and natural cleavage, a bare midriff, short shorts over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the stepped summit of a colossal pyramid arcology at dawn: glass-and-steel terraces stepping down into a hazy megacity, sky-port landing rings with delivery drones circling, giant holographic glyph banners fading as the sun rises.\nPower: amber holo-glyphs and scrolling light patterns orbit her slate, abstract and unreadable.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the slate held out flat on one palm with its glyph rings rising, the other hand holding the edge of her cloak back from her hip; a playful, teasing smile with one eye half-closed in a wink.\nLight: soft pink-gold dawn haze, cool lingering neon from the city below, violet glow from the slate.\nComposition: her whole figure from the tips of the lion-ear shells on her thrown-back hood and her ponytail to both feet inside the frame with clear margins, about four-fifths of the image height, the stepped glass terraces and circling drones of the arcology around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a lion face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1298,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1298
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1641
+  },
+  "seconds": 18.501,
+  "png_sha256": "28882ef084fb8e04cb86b611f061c77e68dd725a0edb5e02246ee9c452d3966c",
+  "prompt_sha256": "77613f4cc0649be6b29ad727571c2cc9f76cd582225736e0b887f3442af8b728",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "gpt2",
+  "summary": "A silver-ponytailed sphinx netwalker in a hooded techcloth cloak with a glowing riddle slate atop a pyramid arcology at dawn.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "sphinx_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
