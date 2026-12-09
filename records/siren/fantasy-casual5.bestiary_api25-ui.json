@@ -1,0 +1,122 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_api25",
+ "ref": "siren_fantasy_bestiary_api25_f.webp",
+ "ref_sha256": "f64f275779bfbbd0d6e53d99476b9b80a19326044a698774914e8aa12f1b1309",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_inn_room",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__dance_crew",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "lip_touch",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "season": "spring",
+  "view": "glass",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "bleach",
+   "character": "Grimmjow Jaegerjaquez",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__dance_crew",
+    "design": "cosplay.idol.dance_crew",
+    "ko": "댄스 크롭 + 카고 미니",
+    "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+    "features": [
+     "act_stage",
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "dance_crew"
+    }
+   }
+  },
+  "expr": "wink",
+  "preset": "pin_lip",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "siren_fantasy_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: an inn room under the eaves — a quilted bed, a washbasin, her boots by the door and a window onto the night town.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nOutfit: a daring adult cosplay of Grimmjow Jaegerjaquez from Bleach, reinterpreted as a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Grimmjow Jaegerjaquez's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing, leaning back against a wall.\nSUPPORT: her back rests against the wall.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right fingertip slowly traces her lower lip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: thin glowing turquoise wave-rune lines down her right arm, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish face or gills, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/siren/fantasy-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "8b6a458ee1bf7217922a4d670865f18870cafea3ac82ac557abfe9e5f3439652",
+  "ref_sha256": "f64f275779bfbbd0d6e53d99476b9b80a19326044a698774914e8aa12f1b1309",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2431,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1567
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2774
+  },
+  "seconds": 19.8,
+  "prompt_sha256": "5f2b04e943d543c64c7418abc9809a0fe980231793772c8e193f9377c1d5ed58",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "c40bc1be9e9baf0262e411938a8a15482f2ee56790230e57e1dd8e87767c2e7b"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "cosplay": {
+   "source": "anime",
+   "game": "bleach",
+   "character": "Grimmjow Jaegerjaquez",
+   "cut": "idol"
+  }
+ },
+ "imported": "2026-12-09"
+}
