@@ -1,0 +1,48 @@
+{
+ "creature": "unicorn",
+ "ko": "유니콘",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the unicorn of Western European legend, reimagined as an adult woman — a rider-engineer of a steam-powered age.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Western European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on brass and copper, cool glass lenses, and haze where steam drifts.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long soft blue-grey phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; gracefully high-arched brows, a short snub nose, a generous mouth whose corners lift easily, lips of natural peach-pink; pale brows and long fair lashes; fair skin with rosy cheeks.\nMakeup: rosy rouge high on her cheeks, a natural peach lip, brushed brows.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck and an upright riding posture; cream-blonde hair with a faint rose-gold iridescence where the light catches it, gathered into one thick braid over her shoulder, with blunt straight bangs, tied low at the nape with a burgundy riding ribbon.\nSkin marks: a small brass-ink horse-and-spiral rider tattoo on her right forearm — flat on the skin.\nCreature motif, worn rather than grown: a brass headband across her brow carries one tall spiral antenna of polished brass and copper bands wound with fine copper wire, a tiny spark at its tip, worn like a horn-shaped instrument; her hair is gathered high into one very long, full ponytail past her knees like a horse's tail, braided with copper and silver wire and bound with brass rings. Her weapon carries the third sign: a long brass rifle whose barrel is twisted into one spiral of brass and copper bands like a unicorn horn, held upright — one straight, unbroken barrel. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, gentle and hard to approach — she allows herself to be seen.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped military dress jacket with brass epaulettes and frogging, a high collar, a short fitted skirt and tall riding boots.\nDetails: cream and tan leather with polished brass buttons, a belt of small tools and a brass pocket watch, leather gloves, a little brass horseshoe charm.\nColours: cream and tan leather, deep burgundy, brass and copper, with small accents of white.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, the short skirt over bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the stable deck of a great steam airship dock: riveted iron girders, brass mechanical horses being serviced, gauges and chains, airships moored beyond tall windows.\nPower: warm steam curls from her rifle vents, edged pale gold by the light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her spiral-barrelled rifle held upright in one hand beside her, its butt resting on the floor, a calm, composed look with the faintest smile.\nLight: shafts of sunlight through tall windows, cut by drifting steam, warm highlights on brass and leather.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, her ponytail fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a horse face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1222,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1222
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1565
+  },
+  "seconds": 17.325,
+  "png_sha256": "cb88f7d830dd20aca7d1bcf792e33f4b3122c58d1a4d026f7c55ce6016ec15c9",
+  "prompt_sha256": "593939260191182ecfa88460be3907c96fb1c08e15abef7c312743aea643e224",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours1",
+  "sil": "officer",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "unicorn_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
