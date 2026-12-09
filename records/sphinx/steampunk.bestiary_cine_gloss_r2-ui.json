@@ -1,0 +1,43 @@
+{
+ "creature": "sphinx",
+ "ko": "스핑크스",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "officer",
+ "hair": "high_pony",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the sphinx, the riddling lion-guardian of ancient Egyptian legend, reimagined as an adult woman — a royal cipher courier aboard a steam desert train.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Egyptian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft satin sheen on canvas, burnished copper edges, waxed leather and misty steam.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large, wide-set violet eyes, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; a cat-like mouth with upturned corners, lips of pale beige; warm bronze-brown skin, lightly sun-touched.\nMakeup: a fine brown lash line, muted lilac lids, sand-beige cheeks and pale beige lips.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck, a small, elegant head and level, capable shoulders; heavy, glossy deep crimson hair with a faint copper sheen, tied in a high, swinging ponytail at the crown, swept back off her forehead, a long braid at one side tied with a brass bead.\nSkin marks: a fine brass-ink compass-and-lion tattoo on her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a narrow brass diadem with rounded lion-ear medallions and smoky quartz lenses; a detachable braided leather tail-cord clipped visibly to her belt, ending in a brass tassel. Her weapon carries the third sign: a handheld copper riddle-tablet projector with rotating blank stone-pattern discs and a steam piston, projecting geometric rings without writing. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient, regal and quietly amused — she already knows the answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped military dress jacket with brass epaulettes and frogging, a high collar, a short fitted skirt and tall riding boots.\nDetails: khaki twill with lapis enamel buttons, copper braided fastenings and a tan leather dispatch belt.\nColours: khaki and soot-grey with copper trim and small lapis blue accents.\nExposure (bold): the jacket worn open over a low-cut corset with natural cleavage, the short skirt over bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the open brass observation platform of a stationary steam train at a sandstone desert terminus, copper pipes and steam drifting beneath a vaulted roof.\nPower: warm lantern light and drifting sand motes glow around her projector.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her riddle projector upright at waist level in one hand and her free hand resting on the dispatch belt; a small amused smile with calm direct eye contact.\nLight: clear morning light through the vaulted roof and warm reflections from copper pipework.\nComposition: her whole figure from the top of her diadem to both feet inside the frame with clear margins, about four-fifths of the image height, the entire belt cord and projector within the margins; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a royal cipher courier aboard a steam desert train.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "wide_set",
+  "brows": "straight_thin",
+  "nose": "button",
+  "lips": "cat_mouth",
+  "eye_color": "violet",
+  "lip": "pale beige",
+  "hair": {
+   "main": "deep crimson",
+   "accent": "copper"
+  }
+ },
+ "makeup": "a fine brown lash line, muted lilac lids, sand-beige cheeks and pale beige lips",
+ "expression": "a small amused smile with calm direct eye contact",
+ "file": "sphinx_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "2feeba10fc8e113d7ca4dc2088c61f8f8d64993b226fedf15cf83041f25c4d3c",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-09"
+}
