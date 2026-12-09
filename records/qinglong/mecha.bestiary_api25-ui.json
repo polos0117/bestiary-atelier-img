@@ -1,0 +1,48 @@
+{
+ "creature": "qinglong",
+ "ko": "청룡",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the qinglong, the Azure Dragon of the East in Chinese myth, reimagined as an adult woman — an azure dragon-type armoured pilot-frame.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a softly squared face with a gentle, rounded jawline; long pale jade-green monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; gracefully high-arched brows, a small button nose with a rounded tip, softly full pale rose lips; smooth porcelain-fair skin.\nMakeup: almost bare and matte, a thin azure stripe decal along one cheekbone.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a tall, upright carriage and straight shoulders; straight jet-black hair with a faint jade-green sheen, gathered into one thick braid over her shoulder, parted in the centre with no bangs, a slim sensor band at her temple, gathered at the nape in a white clasp with a small jade light.\nSkin marks: glowing azure neural-link seams from her ears down to her nape — flat on the skin.\nCreature motif, worn rather than grown: a slim armoured crown with two swept antler-shaped sensor horns of azure ceramic; a long segmented stabiliser of azure plates mounted on the back of her hip armour, curving down behind her to the floor like a dragon's tail — armour parts, not part of her body. Her weapon carries the third sign: a long twin-bladed beam spear with a glowing azure pearl reactor at the centre of its shaft, cradled in a coiled dragon-claw mount. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, dignified and quietly commanding — a guardian who has watched over the east for a thousand years.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a slim upper body plate over a wide flared skirt of thruster plates fanning out from the hips, armoured boots.\nDetails: azure and white enamelled plates layered like scales, silver trim, small jade-green sensor lights.\nColours: white armour as the dominant colour, with jade-green panel lines and a black undersuit, chrome trim and small accents of azure sensor light.\nExposure (bold): an underbust opening, the lower curve of her bust showing below the plate edge, no cleavage line, and bare shoulders, the thruster plates parted at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a mountainside launch catapult at dawn: a long steel rail running out of a hangar mouth cut into the cliff, signal lights along it, a sea of clouds below, a giant azure dragon-headed frame being readied behind her.\nPower: a pale azure energy spiral streams from the pearl reactor of her spear.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her beam spear held upright in one hand beside her, its lower blade just above the floor, a calm, steady gaze with closed lips and the faintest lift at one corner.\nLight: cool dawn light from the open launch mouth, warm hangar light from behind, sharp highlights on every plate edge.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole spear and the tail-stabiliser fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dragon snout or reptile eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1242,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1242
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1585
+  },
+  "seconds": 16.235,
+  "png_sha256": "a340fcf9fd3d35af6997982d957a7e5ac33a4fc9e2de1ab3b9b9970736dbdbcd",
+  "prompt_sha256": "2db2dec25feb77e982379f410244b7ec3caddc859fcabbe8abe28f55ab7b2160",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours2",
+  "sil": "thruster_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "qinglong_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
