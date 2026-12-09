@@ -1,0 +1,48 @@
+{
+ "creature": "medusa",
+ "ko": "메두사",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the medusa, the snake-haired Gorgon of Greek myth, reimagined as an adult woman — a gorgon artificer of a steam-powered age.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; soft, gently downturned smoky amber eyes, fully open with the iris clearly visible; gracefully high-arched brows, a slim, refined nose, a cat-like mouth with upturned corners, lips of natural peach; a few faint freckles across her nose; warm olive skin with a light flush.\nMakeup: a fine black liner, a soft gold wash on her lids, a natural peach lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, capable shoulders; deep ink-black hair in heavy, loose waves, cut in a shaggy, layered wolf cut to the shoulders, with parted curtain bangs, pinned back on one side with a copper snake-shaped comb.\nSkin marks: a fine green-ink serpent-and-gear tattoo coiling around her right upper arm — flat on the skin.\nCreature motif, worn rather than grown: a brass-and-leather headband from which five slim jointed snakes of riveted copper arch over her brow, tiny green glass eyes in their heads; a fitted brass gorget around her collarbones with slim copper tubes coiling over her shoulders like snakes, thin wisps of steam venting from their small snake-head valves — equipment strapped to her, not part of her body. Her weapon carries the third sign: a round shield of mirror-polished steel rimmed in riveted brass, a ring of small copper snake reliefs around its bright face and a limelight lens at its centre that can throw a blinding white flash. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: cool, guarded and fiercely protective — she decides who may meet her gaze.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: deep green leather and cream linen with brass buckles, a tool belt of brass spanners and small lenses, leather gauntlets on her forearms.\nColours: cream linen as the dominant colour, with soot-grey wool, copper trim and small accents of deep green leather straps.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a brass optics workshop of the steam age: great polished lenses and mirrors on iron stands, a vaulted iron-and-glass roof, steam pipes along the brick walls, a lighthouse lamp under assembly.\nPower: thin steam curls from her gauntlet vents, lit green from within.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her mirror shield strapped on one forearm at her side, the other hand resting on her hip, a level, unblinking gaze with a faint, knowing curve of the lips.\nLight: bright sunlight through the glass roof, split and scattered by the great lenses, drifting steam softening the shafts, warm glints on brass.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole shield fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snake face or reptile eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1238,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1238
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1581
+  },
+  "seconds": 23.018,
+  "png_sha256": "daed4c3fc46cc98d255c69f5bbfd9c35793abb6341a3a8d366ba2b2e19c07acd",
+  "prompt_sha256": "97113a152de5f127158e7e3331dae4ec94b7bb27630bf59eadd61a8b565d651f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours2",
+  "sil": "bustle_gown",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "medusa_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
