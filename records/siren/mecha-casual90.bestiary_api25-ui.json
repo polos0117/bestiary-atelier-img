@@ -1,0 +1,98 @@
+{
+ "atelier": "bestiary",
+ "card": "siren",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_api25",
+ "ref": "siren_mecha_bestiary_api25_f.webp",
+ "ref_sha256": "e798835407c24e07a7556eaacb7777b892f0ff1fa639f6ca80f5e43bb8d76a00",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "studio_sound",
+  "ofam": "workwear",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "lap",
+  "use": "sig_raise",
+  "legs": "cross_legs",
+  "gaze": "at_prop",
+  "own": "mecha",
+  "placeText": "the sonar station of a deep-sea colony — round viewports onto dark blue water with drifting jellyfish lights, curved white bulkheads and glowing sonar rings on the console",
+  "ownProp": "a slim sonar headset",
+  "view": "glass",
+  "expr": "amused",
+  "preset": "chair_cross_prop",
+  "prop": "0",
+  "outfit": "an operator look fitted to her body — a cropped pearl-white flight jacket open over a fitted sea-blue top, a short pleated skirt, thigh-high boots and fingerless gloves",
+  "scene": "she listens to the deep, sitting with her legs crossed by the console and holding a headset to one ear to catch a whale song on the sonar",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "siren_mecha_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — siren, the sea-singer of Greek myth whose song draws sailors to the rocks, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the sonar station of a deep-sea colony — round viewports onto dark blue water with drifting jellyfish lights, curved white bulkheads and glowing sonar rings on the console.\nOutfit: an operator look fitted to her body — a cropped pearl-white flight jacket open over a fitted sea-blue top, a short pleated skirt, thigh-high boots and fingerless gloves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a slim sonar headset up beside her face; it is all she holds.\nLEGS: legs crossed at the knee.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\nScene note: she listens to the deep, sitting with her legs crossed by the console and holding a headset to one ear to catch a whale song on the sonar\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: almost bare, a thin aqua sonar-stripe decal along one cheekbone; skin marks: thin glowing aqua interface seams behind her ears down to her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim armoured headpiece with two swept fin-shaped sonar crests over her ears) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a sonic cannon built like a conch harp) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish face or gills, animal ears or a tail on her.",
+ "date": "2026-12-09",
+ "record": "records/siren/mecha-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "심해 콜로니 소나 관제사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "7b5dd3f0761dbae5e3fad38d5b853ce2a75b0b6e43e37ac1462b731cb94749fd",
+  "ref_sha256": "e798835407c24e07a7556eaacb7777b892f0ff1fa639f6ca80f5e43bb8d76a00",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2308,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1444
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2747
+  },
+  "seconds": 22.931,
+  "prompt_sha256": "5396f7c071fb428eb9b1eae13298047c7b67336ca2d7b509555f284b505261d7",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "d9a1efc6efe3e193ee1b134d2947f30667c5120cb7ca64f8c354bd70cb00de63"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09"
+ },
+ "imported": "2026-12-09"
+}

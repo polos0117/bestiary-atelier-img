@@ -1,0 +1,48 @@
+{
+ "creature": "siren",
+ "ko": "세이렌",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the siren, the sea-singer of Greek myth whose song draws sailors to the rocks, reimagined as an adult woman — a sonar-class armoured pilot-frame.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mediterranean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long pale sea-blue phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thin, straight brows, a small, straight nose, soft, medium pale coral lips; long dark lashes; light, smooth skin.\nMakeup: almost bare, a thin aqua sonar-stripe decal along one cheekbone.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, level shoulders; wavy deep navy hair fading to pale aqua at the ends, cut into a chin-length bob, with long side-swept bangs, a slim sensor band at her temple, gathered at the nape in a pearl-white clasp.\nSkin marks: thin glowing aqua interface seams behind her ears down to her nape — flat on the skin.\nCreature motif, worn rather than grown: a slim armoured headpiece with two swept fin-shaped sonar crests over her ears; small translucent aqua stabiliser fins mounted on her wrist and ankle armour, flaring outward — armour parts, not part of her body. Her weapon carries the third sign: a sonic cannon built like a conch harp — a spiral shell-shaped emitter of white ceramic plating with a row of glowing aqua resonance strings across its mouth. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, playful and dangerously inviting — she enjoys being listened to.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: asymmetric armour — one massive armoured arm and shoulder block on one side, the other side slim and light, segmented leg armour.\nDetails: pearl-white and deep sea-blue enamelled plates, fin-shaped flares at the heels and forearms, small aqua sensor lights.\nColours: pearl white and deep sea-blue armour, black undersuit, with small aqua sensor lights.\nExposure (bold): the armour open by design at side openings from the underarm, the side curve of her bust showing, no cleavage line, and at bare upper thighs; the light side's upper arm bare. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the flooded launch bay of a submarine carrier: a lit dock pool, a giant sea-blue finned frame half-submerged beside her, cranes overhead, water-light rippling on the steel walls.\nPower: pale aqua sonar rings ripple outward from her cannon through the air.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her conch-harp sonic cannon held against her hip in one hand, its mouth pointed at the floor, a soft smile with her lips just parted, as if about to sing.\nLight: cold white work lights from above, turquoise light rippling up from the dock pool across the armour plates.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole sonic cannon fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a fish face or gills, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1175,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1175
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1518
+  },
+  "seconds": 17.055,
+  "png_sha256": "d5a20b21ec025f2c3179505074262f1b43c00e4270d68cb3eef855c650f4c493",
+  "prompt_sha256": "363222b23834dcf4f06e043d5f327afbeeb7bd1e92d394656f81f9073efe7add",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09",
+  "design": "ours1",
+  "sil": "asym_frame",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "siren_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-09"
+}
