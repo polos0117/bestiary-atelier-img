@@ -1,0 +1,98 @@
+{
+ "atelier": "bestiary",
+ "card": "phoenix",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_api25",
+ "ref": "phoenix_steampunk_bestiary_api25_f.webp",
+ "ref_sha256": "e991dec5dc0c0cd3d284aad1911a8623fbdd0526b923f8577b58f19c44b091e1",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "inventor_lab",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "a glassblowing workshop in a steam city — a roaring brick furnace with a glowing mouth, brass blowpipes in a rack, shelves of bright glass bottles and lamps catching the furnace light",
+  "ownProp": "a long brass blowpipe with a glowing bulb of molten glass",
+  "view": "foreground",
+  "expr": "wistful",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a glassblower look fitted to her body — a short leather work corset over a cropped sleeveless blouse, a short buckled skirt, long leather gauntlets and smoked goggles on her hair",
+  "scene": "she blows glass, turning a long blowpipe with a glowing orange bulb of molten glass at its end as it swells into a lamp shade",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "phoenix_steampunk_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a glassblowing workshop in a steam city — a roaring brick furnace with a glowing mouth, brass blowpipes in a rack, shelves of bright glass bottles and lamps catching the furnace light.\nOutfit: a glassblower look fitted to her body — a short leather work corset over a cropped sleeveless blouse, a short buckled skirt, long leather gauntlets and smoked goggles on her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a long brass blowpipe with a glowing bulb of molten glass in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\nScene note: she blows glass, turning a long blowpipe with a glowing orange bulb of molten glass at its end as it swells into a lamp shade\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — skin marks: a small copper-ink feather-and-propeller tattoo on her right forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (brass flying goggles on a leather cap-band with a crest of copper-sheet flame feathers sweeping back over her head) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a short brass flare carbine whose stock and barrel shroud are forged as one great copper flame feather) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird beak or bird face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/phoenix/steampunk-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "용광로 유리 부는 장인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "60a0280d2b6ca8fa1d1b348143f028a8d3c8aac277f204184fbcd2ecb994e2a4",
+  "ref_sha256": "e991dec5dc0c0cd3d284aad1911a8623fbdd0526b923f8577b58f19c44b091e1",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2434,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1570
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2777
+  },
+  "seconds": 20.241,
+  "prompt_sha256": "9a5d43e0f2ca095d2099dd1b04cff4e3a96314e6e2ea8a2bea2172ddc6e5bac2",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "c3f8ebc77d04d2654f8166430f12be23c35956217d2c4eecdc036176c3a83ff5"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-09"
+ },
+ "imported": "2026-12-09"
+}
