@@ -1,0 +1,48 @@
+{
+ "creature": "naga",
+ "ko": "나가",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the naga, the serpent princess of the waters from the Khmer founding legend, reimagined as an adult woman — a covenant-keeping tide-queen who seals the oaths of a sunken sea kingdom.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Cambodian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a slim V-line face with a neat pointed chin; long almond-shaped deep sea-green eyes, fully open with the iris clearly visible; gracefully high-arched brows, a slim, refined nose, plush, heart-shaped soft pearl-pink lips; warm golden-tan skin with a pearly glow.\nMakeup: a shimmer of sea-green on her lids, a fine gold liner, a soft pearl-pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, graceful, level shoulders; moonlit silver-grey hair with a glossy, scale-like sheen and soft ripples of aquamarine moving beneath it like light under water, swept over one shoulder from a deep side part, parted in the centre with no bangs, small gold scale-shaped clasps along one side.\nSkin marks: a faint glowing aquamarine wave pattern along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a golden crown whose back rises in a fan of seven small serpent heads like a cobra's open hood, a water-clear naga jewel glowing at its centre; a mantle of overlapping gold-and-sea-green scale plates over her shoulders and hips, flowing into a long train of sea-green silk that ripples like water — armour, not scales growing from her body. Her weapon carries the third sign: a tide spear — a long shaft of sea-green enamel and gold coiled with a carved serpent, its broad wave-shaped blade of clear living water curling like a breaking crest. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, gracious and quietly unbending — she gives generously, but the water remembers every promise.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: an asymmetric wrap of layered cloth panels in uneven lengths, one long trailing mantle over one shoulder, wrapped forearms and bare feet.\nDetails: sea-green enamel and gold wave filigree, scale-patterned gold links at the waist, strands of pearls, small glowing aquamarine gems at her wrists and collar.\nColours: sea-green enamel and burnished gold, pearl white, with glowing aquamarine accents.\nExposure (bold): the wrap crossed into a deep neckline with natural cleavage, one shoulder bare, the panels parting to show her legs to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the throne terrace of a sunken high-fantasy sea palace: coral-crusted columns and tiered golden roofs beneath a vast dome of held-back water, shoals of silver fish gliding past outside, a long golden serpent balustrade winding down the steps.\nPower: ribbons of glowing water and drifting bubbles spiral around her spear.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her tide spear held upright in her right hand, its curling blade above her shoulder, her left palm open beneath a floating bead of glowing water, a calm, gracious smile with softly lowered lids.\nLight: cool blue-green light filtering down through the water dome, rippling patterns of light across her armour, warm glints from glowing aquamarine lamps on the gold.\nComposition: her whole figure from the top of her serpent crown to both feet inside the frame with clear margins, about four-fifths of the image height, the whole spear and the crown fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snake face, reptile eyes or a forked tongue, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1275,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1275
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  "seconds": 22.168,
+  "png_sha256": "eb6fc6b9b862faa047a0d9ff25245e39458b6ae90d984bef2ecf7813305aa150",
+  "prompt_sha256": "3ccae78d6b23b7554bc597cb95f5c31a30eba47e4a8ddcaade554ba53cd98640",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours1",
+  "sil": "druid",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "naga_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
