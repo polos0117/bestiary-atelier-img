@@ -1,0 +1,48 @@
+{
+ "creature": "naga",
+ "ko": "나가",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the naga, the serpent princess of the waters from the Khmer founding legend, reimagined as an adult woman — the guardian pilot of an offshore tidal-power platform.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Cambodian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a smooth oval face with a gently tapered chin; large, round pale amber eyes, fully open with the iris clearly visible; softly arched brows, a small, straight nose, a generous mouth whose corners lift easily, lips of pale rose; smooth, warm golden-tan skin.\nMakeup: almost bare, a thin teal scale-pattern decal at the outer corner of one eye.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, balanced shoulders; deep ocean-blue hair with a glossy, scale-like sheen and soft ripples of pale mint moving beneath it like light under water, cut into a chin-length bob, parted in the centre with no bangs, a slim sensor band at her temple, a slim white clip with a small blue-green light above one ear.\nSkin marks: a row of small glowing blue-green neural-link dots along her collarbone — flat on the skin.\nCreature motif, worn rather than grown: a slim white armoured headpiece with a fan of seven small sensor fins rising behind her head like a cobra's hood, a blue-green crystal sensor at its centre; a back unit of two folded hydro-jet pods shaped like coiled serpents, glowing blue-green vents along their length — armour parts, not part of her body. Her weapon carries the third sign: a wave glaive — a long armoured shaft with a broad curved blade shaped like a breaking wave, a pale blue-green energy edge and a water-jet thruster at the butt. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, gracious and quietly unbending — she gives generously, but the water remembers every promise.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a rounded deep-sea mecha suit — smooth shoulder domes, a sleek chest shell and segmented limbs.\nDetails: white enamelled armour with gold edge lines layered like scales, pale sea-green joints, small blue-green sensor lights, a slim pearl-white undersuit.\nColours: pale sea-green armour as the dominant colour, with deep blue undersuit, brushed gold trim and small accents of pearl-white sensor light.\nExposure (bold): the chest shell opened by design into a deep neckline with cleavage, bare upper thighs between the hip shell and the leg segments. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an offshore tidal-power platform at dawn: a white composite deck above the open ocean, huge turbine housings rising from the waves, a railing beaded with spray, a sleek white frame docked on a lift pad behind her.\nPower: sea spray and glowing streams of water spiral up around her glaive.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her wave glaive angled forward in her right hand, its blade pointed down toward the deck, her left hand resting on a white composite railing, a calm, gracious smile with softly lowered lids.\nLight: warm peach-gold sunrise over the sea, long soft shadows across the deck, salt spray glittering and the gold edge lines of her armour shining.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole glaive fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snake face, reptile eyes or a forked tongue, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1247,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1247
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1590
+  },
+  "seconds": 16.097,
+  "png_sha256": "75f791db8603ff0199a3a84a764bd917d4bdfb99a41de3c046880de170006657",
+  "prompt_sha256": "4c8b183e303166b3dda714c81a3fb29bd4bfa76f08bc65f4d61aabdfdafc9ea9",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours2",
+  "sil": "deep_sea",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "naga_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
