@@ -1,0 +1,535 @@
+{
+ "card": "succubus",
+ "world": "cyberpunk",
+ "seed": 889958794,
+ "tree": 2,
+ "style": "bestiary_cine_gloss_r2",
+ "size": 11,
+ "required": "life:wd_cyberpunk_stair_market · hide:campus_lawn · lingerie · swimwear · roleplay · cosplay:fullmetal_alchemist/Lust/festival · situ:sleeves_up · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache",
+ "read": {
+  "otherWorlds": {},
+  "usage": {
+   "dir": "usage-cache/records",
+   "cuts": 2532
+  },
+  "pending": {
+   "roots": [
+    "bestiary-atelier/pack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "wd_cyberpunk_stair_market",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_cardigan_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "neon",
+   "denier": "d80",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "sc_dreamcatcher_tangle",
+   "time": "night_out",
+   "season": "rainy",
+   "turn": "left",
+   "charm": "neck",
+   "worn": true,
+   "wtouch": [
+    "glow_choker",
+    "clear_sling"
+   ]
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_elevator_top",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_vsign",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_sign",
+   "left": "natural",
+   "legs": "float_tucked",
+   "gaze": "camera",
+   "item": "lg_harness_body",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "lace"
+   },
+   "time": "dawn",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "right",
+   "moment": "zg_droplets",
+   "charm": "ear",
+   "wtouch": [
+    "led_cuffs",
+    "light_soles"
+   ]
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride_far",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "sw_resort_cape",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "acc": "sunglasses",
+    "pattern": "floral"
+   },
+   "event": "float_drift",
+   "time": "commute_am",
+   "hair": "half_up",
+   "light": "back",
+   "depth": "deep",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "right",
+   "charm": "wrist",
+   "wtouch": [
+    "chrome_nails",
+    "tech_gloves"
+   ]
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bookstall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "clasp_low",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "clasp_both",
+   "left": "clasp_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_uniform_inspired_cape_layer",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "front",
+   "moment": "glitter_sticker",
+   "charm": "belt",
+   "wtouch": [
+    "chrome_clips",
+    "graphic_liner"
+   ]
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "wd_cyberpunk_hover_ferry",
+   "ofam": "game_cosplay",
+   "item": "gc_festival__yukata_daily",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_chair_cross",
+   "use": "cup_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "fullmetal_alchemist",
+    "character": "Lust",
+    "cut": "festival",
+    "round": 1,
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "event": "wear_robe_fan_petal",
+   "time": "midday",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "autumn",
+   "cityWeather": "drizzle",
+   "turn": "left"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "campus_lawn",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "toast_mouth",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "club_metallic",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "hide": true,
+   "color": "neutral",
+   "ostyle": {
+    "layer": "cropped_jacket"
+   },
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "season": "summer",
+   "turn": "left",
+   "charm": "bag",
+   "wtouch": [
+    "iridescent",
+    "tech_gloves"
+   ]
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ad_sky_pirate",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "situ": "sleeves_up",
+   "time": "past_midnight",
+   "season": "winter",
+   "turn": "front",
+   "charm": "bag",
+   "wtouch": [
+    "visor",
+    "led_cuffs"
+   ]
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ekick_scooter",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_bike",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "handle_one",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "skater",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "ostyle": {
+    "material": "velvet",
+    "wear": "layer_peek",
+    "fit": "oversized",
+    "acc": "round_glasses",
+    "pattern": "check"
+   },
+   "time": "night_out",
+   "season": "autumn",
+   "cityWeather": "windy",
+   "turn": "right",
+   "charm": "wrist",
+   "worn": true,
+   "wtouch": [
+    "visor",
+    "clear_sling"
+   ]
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "aquarium_tunnel",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "camera_carry",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "sw_skate_set",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "wear": "cuffed",
+    "fit": "relaxed_wide",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "event": "wear_board_kick",
+   "time": "commute_am",
+   "light": "top",
+   "depth": "flat",
+   "season": "spring",
+   "charm": "belt",
+   "wtouch": [
+    "chrome_nails",
+    "chrome_clips"
+   ]
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a neighbourhood café with a counter and window seats — holds her own object in both hands in front of her",
+    "a small flower shop crowded with buckets of fresh cut flowers — standing close to a high shelf or line",
+    "the lounge of a brass dirigible gondola — standing at a work surface",
+    "a swordsmanship club hall of polished boards — standing",
+    "a smooth riverside promenade — standing balanced on her board",
+    "a university festival lane of booths under bunting and paper lanterns — seated on a chair",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a city park with a brass bandstand — sitting astride a chair turned backwards",
+    "a vertical street market — standing",
+    "the glass-walled passenger car of a space elevator near the top of its tether — floating weightless in mid-air with nothing beneath her",
+    "a sunny bay behind a sleek hover speedboat — standing balanced on her board",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "a hover-ferry crossing the black bay — holds a self-heating tumbler with a glowing band at chest height",
+    "a sunny campus lawn under old trees — lets go of a square of printed bread with a glowing jam stripe now held in her mouth by one bitten corner",
+    "an indoor lap pool with lane ropes — chest-deep in the water",
+    "a smooth glowing skywalk by the river — walking",
+    "an aquarium's glass walk-through tunnel with a handrail along the glass — carries a palm-sized camera drone by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "evkind": "festival",
+   "charm": "neck",
+   "wtouch": [
+    "glow_choker",
+    "light_soles"
+   ]
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_harness_body",
+   "gsitu": "free",
+   "recent": [
+    "a neighbourhood café with a counter and window seats — holds her own object in both hands in front of her",
+    "a small flower shop crowded with buckets of fresh cut flowers — standing close to a high shelf or line",
+    "the lounge of a brass dirigible gondola — standing at a work surface",
+    "a swordsmanship club hall of polished boards — standing",
+    "a smooth riverside promenade — standing balanced on her board",
+    "a university festival lane of booths under bunting and paper lanterns — seated on a chair",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a city park with a brass bandstand — sitting astride a chair turned backwards",
+    "a vertical street market — standing",
+    "the glass-walled passenger car of a space elevator near the top of its tether — floating weightless in mid-air with nothing beneath her",
+    "a sunny bay behind a sleek hover speedboat — standing balanced on her board",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "a hover-ferry crossing the black bay — holds a self-heating tumbler with a glowing band at chest height",
+    "a sunny campus lawn under old trees — lets go of a square of printed bread with a glowing jam stripe now held in her mouth by one bitten corner",
+    "an indoor lap pool with lane ropes — chest-deep in the water",
+    "a smooth glowing skywalk by the river — walking",
+    "an aquarium's glass walk-through tunnel with a handrail along the glass — carries a palm-sized camera drone by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "charm": "ear",
+   "wtouch": [
+    "iridescent",
+    "visor"
+   ]
+  }
+ ]
+}
