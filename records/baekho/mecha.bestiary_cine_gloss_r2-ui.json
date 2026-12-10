@@ -1,0 +1,44 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "thruster_skirt",
+ "hair": "lob",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a western orbital dock interceptor commander overseeing a sealed launch lock.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular reflections on white enamel and brushed metal, soft matte rubber joints, tiny red optical sensors and subdued floor reflections.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large, round muted violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; softly full light rose-beige lips; smooth fair skin.\nMakeup: soft taupe liner, a light rose-beige cheek tint and light rose-beige satin lips.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, braced shoulders; dusty pink hair with fine, tiger-stripe streaks of black running through its lengths, cut to a shoulder-length lob, with light, wispy bangs, a slim sensor band at her temple, the ends tucked into a slim white ceramic sleeve at the nape.\nSkin marks: glowing red neural-link seams from her ears down to her nape — flat on the skin.\nCreature motif, worn rather than grown: a graphite temple headset carrying two compact rounded tiger-ear sensor cases with white stripe markings; striped white gauntlet shells and articulated greaves with flush mechanical claw edges and small red sensor apertures. Her weapon carries the third sign: a long straight single-edged red beam blade in a black-and-white alloy housing with a luminous gilded ring reactor forming the pommel. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a slim upper body plate over a wide flared skirt of thruster plates fanning out from the hips, armoured boots.\nDetails: satin white ceramic, black tiger-stripe panel graphics, polished chrome edges, burnt-orange microvents and red status lights.\nColours: white ceramic and graphite-black striping, polished chrome trim, burnt-orange vents and small red sensor points.\nExposure (bold): a deep neckline window with cleavage and bare shoulders, the thruster plates parted at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an orbital fortress launch lock with a curved observation window showing the pale planet below, closed docking shutters and unoccupied maintenance platforms.\nPower: a red-gold energy wind roars off her blade in a sharp shockwave.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the ring-pommel beam blade diagonally down and away from her legs, her right hand pressing a compact wrist-control pad on her left forearm; a composed watchful gaze with lips gently closed in a tiny warm smile.\nLight: cool diffuse planetlight through the observation window and gentle amber docking lights with a clear rim on the white plates.\nComposition: her whole figure from the top of her sensor headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, her complete ring-pommel beam sword, both hands and all armour plates clearly within the image; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "백호 메카 — 궤도 요새의 추진 스커트 요격 지휘관",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "button",
+  "lips": "soft_full",
+  "eye_color": "muted violet",
+  "lip": "light rose-beige",
+  "hair": {
+   "main": "dusty pink",
+   "accent": "black"
+  }
+ },
+ "makeup": "soft taupe liner, a light rose-beige cheek tint and light rose-beige satin lips",
+ "expression": "a composed watchful gaze with lips gently closed in a tiny warm smile",
+ "file": "baekho_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b824ebe184452e674e4b72db5ada14c3f05e6be9fad7b66193a55f268c500a28",
+  "webp": {
+   "quality": 90
+  },
+  "actual_notes": "Original selected image 6 preserved. Right hand presses a control pad on the right wrist/forearm, while left hand holds the sword; requested pad position was on left forearm."
+ },
+ "imported": "2026-12-10"
+}
