@@ -1,0 +1,48 @@
+{
+ "creature": "yakshini",
+ "ko": "야크시니",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, reimagined as an adult woman — a curator of rare flowering trees in a steam-age imperial palm house.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Indian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; soft, gently downturned warm brown eyes, fully open with the iris clearly visible; brows that lift at the outer ends, a small nose with a delicately pointed tip, thin natural rose lips with a defined cupid's bow; long dark lashes and a few faint freckles; warm golden-brown skin with a light flush.\nMakeup: a soft copper shimmer on her lids, a natural rose lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded shoulders and a quiet, upright poise; long, heavy dark chocolate-brown hair in soft waves, with fine strands of moss-green running through it like new growth, tied in a high, swinging ponytail at the crown, with light, wispy bangs, a brass clip shaped like a leaf holding back one side.\nSkin marks: a fine sepia-ink botanical tattoo of an ashoka sprig on her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a brass filigree headband shaped like leafy branches, set with tiny glass-blown ashoka blossoms glowing warm orange; a brass-ribbed corset harness threaded with live flowering vines growing in small glass tubes of water, little ashoka blossoms opening at her shoulders — equipment, not part of her body. Her weapon carries the third sign: a vine whip — a long lash of braided copper wire and living green vine on a brass handle with a small pressure valve, tiny blossoms along it and steam hissing from the handle. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, generous and gently proud — wherever she rests her hand, the branches answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: olive-green velvet and tan leather with brass buttons and etched botanical buckles, a gardening tool belt with a brass mister and small shears, fingerless gloves.\nColours: olive-green velvet and tan leather, ivory lace, polished copper and brass, with ashoka orange and rose-pink accents.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a vast steam-age glasshouse: an iron-and-glass palm house with spiral stairs and catwalks, giant flowering trees in brass tubs, steam pipes misting the air, botanical specimen cases and gas lamps.\nPower: warm steam drifts around her and tiny blossoms open along the vines as she passes.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her vine whip coiled in her right hand at her side, a loose loop trailing to the floor, her left hand raising a small brass mister toward a blossom beside her, a serene, dreamy smile with softly lowered lids.\nLight: soft hazy daylight through the steamy glass roof, warm gaslight from the lamps, sparkles on the misted glass and brass.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole whip fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a carved stone-statue face, or bark or leaves on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1285,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1285
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1628
+  },
+  "seconds": 15.659,
+  "png_sha256": "d90f9fe914d76afd38f955141956e5806d80ae0de701b4e4165654cc1e17f693",
+  "prompt_sha256": "370015a3d526dcfb8049e249b1a7a37d5270c4b458f4b594f7ee2ab07ec76ad0",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours1",
+  "sil": "bustle_gown",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yakshini_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
