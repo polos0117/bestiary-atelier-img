@@ -1,0 +1,82 @@
+{
+ "atelier": "bestiary",
+ "card": "medusa",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "medusa_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "d86ca080e28f52783b5370ef393bfe860374763c66337c2d40537c9b712ecede",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "fit": "high_waist",
+   "layer": "sheer_robe",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "glamping_deck",
+  "ofam": "swimwear",
+  "item": "sw_racer_crop_bikini",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "cross_legged",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "night_out",
+  "event": "wear_ball_foot_stop",
+  "season": "spring",
+  "cityWeather": "shower",
+  "hair": "hat",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "denim",
+  "expr": "",
+  "preset": "floor_horizon",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "deck_boots",
+   "matte_flick"
+  ]
+ },
+ "file": "medusa_mecha_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — medusa, the snake-haired Gorgon of Greek myth, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a glamping deck beside a lake — a wooden platform with a canvas tent, a fire bowl, two deck chairs and a ladder down into the clear water.\nEVENT — the picture is about this instant, caught mid-way: a stray ball has come rolling toward her — she has stopped it neatly under one foot without looking down, glancing up to see who it belongs to.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: a casual hat, cap or hood that suits the outfit, her hair showing beneath it — same colour and length as the attached image.\nOutfit: a racerback crop bikini top with banded high-leg bikini bottoms — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with a textured crinkle swim fabric, a high-waisted line and a sheer chiffon robe falling open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: magnetic-soled deck boots and a clean matte finish and a thin coloured eyeliner flick. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a cluster of slim segmented sensor cables flows from the back of her crown and over her shoulders like living snakes) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: matte and almost bare, a thin emerald stripe decal across one cheekbone; skin marks: glowing green neural-link seams in a fine scale pattern at her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim armoured crown with five segmented snake-shaped sensors arching over her brow, tiny green optic eyes at their tips) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a large round reflector shield of mirror-polished silver ceramic, a stylised snake-coil relief around a central green lens that can flash a paralysing beam) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face or reptile eyes, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/medusa/mecha-casual3.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "b4ef8e5f6c4c9b4f2e064a629dff69fbc6ddbf2c9beb08094cabbf92150f573d",
+  "ref_sha256": "d86ca080e28f52783b5370ef393bfe860374763c66337c2d40537c9b712ecede",
+  "webp": {
+   "quality": 90
+  },
+  "regenerated": false,
+  "review_notes": "Preserved generated standing action stopping the ball; plan requested a seated posture.",
+  "tool": "built-in image_gen",
+  "original_source": "/workspace/scratch/95dc23720f6f/generated_images/exec-efa127d2-fb80-47cb-927e-4ec02dff1f68.png",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "original_sha256": "b4ef8e5f6c4c9b4f2e064a629dff69fbc6ddbf2c9beb08094cabbf92150f573d",
+  "resized_without_crop": false
+ },
+ "imported": "2026-12-10"
+}
