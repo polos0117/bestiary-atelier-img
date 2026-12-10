@@ -1,0 +1,48 @@
+{
+ "creature": "yakshini",
+ "ko": "야크시니",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, reimagined as an adult woman — a lotus-lake archmage keeping the moonlit water palace of a high-fantasy realm.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Indian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large deep green-brown doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows, a small nose with a delicately pointed tip, thin peach-rose lips with a defined cupid's bow; long dark lashes; warm golden-brown skin with a soft glow.\nMakeup: a soft gold shimmer on her lids, a fine kohl line, a soft peach-rose lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded shoulders and a gentle, unhurried grace; long, heavy soft blossom-pink hair in soft waves, with fine strands of gold running through it like new growth, worn long and loose down her back, with parted curtain bangs, fine gold leaf-shaped pins along one side.\nSkin marks: thin glowing green leaf-vein lines along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a gilded circlet of interlaced leaves set with carved carnelian blossoms, small living ashoka flowers opening along it; a long mantle of layered leaf-shaped silk panels and gold vine filigree trailing behind her, with flowering vines twining around her gold armlets — worn, not grown. Her weapon carries the third sign: a blossoming staff — a tall staff of living ashoka wood with a crown of gold filigree branches bursting into glowing orange-red blossoms, petals of light falling from it. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, generous and gently proud — wherever she rests her hand, the branches answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a voluminous archmage's coat-robe with wide sleeves and an upturned collar, worn open over a short fitted dress.\nDetails: burnished gold filigree shaped like vines and leaves, leaf-green enamel, ivory silk, bracers set with glowing carnelian blossom-stones.\nColours: leaf green and burnished gold, ivory silk, deep teal shadows, with ashoka orange and soft pink magic light.\nExposure (bold): the fitted dress cut into a deep neckline with natural cleavage, the coat-robe open at the front, the dress short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a high-fantasy water palace by night: white marble pavilions with carved lattice screens rising from a vast lotus lake, carved elephant-headed fountains, floating lamps of blue fire, a great flowering ashoka tree on an island.\nPower: glowing orange-red petals swirl slowly around her staff.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her blossoming staff held upright in her right hand beside her, its flowering crown above her shoulder, her left hand presenting a single glowing lotus bud on her open palm, a serene, dreamy smile with softly lowered lids.\nLight: cool blue moonlight on the marble and water, the warm orange glow of her blossoming staff lighting her face and gold.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole staff and the trailing mantle fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a carved stone-statue face, or bark or leaves on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1291,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1291
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1634
+  },
+  "seconds": 17.573,
+  "png_sha256": "9056860641bfd6734da3dd5c5daa88e6d0158158222cbbbac469ae5c5033ba3f",
+  "prompt_sha256": "de2571ed1eb1b4a8ed4a5d57fa069d5d6579385a4b9ca10b6f8f93b850c5b6ec",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours1",
+  "sil": "archmage",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yakshini_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
