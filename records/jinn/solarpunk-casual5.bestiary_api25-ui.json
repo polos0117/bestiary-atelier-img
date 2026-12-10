@@ -1,0 +1,120 @@
+{
+ "atelier": "bestiary",
+ "card": "jinn",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_api25",
+ "ref": "jinn_solarpunk_bestiary_api25_f.webp",
+ "ref_sha256": "4b714ae5d0b77de2f35aad36d8799d58c3a5b29976ea0525f218ec9090bd2abe",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_wildflower_terrace",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__sweetheart_bunny",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "worm",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "pinup_knee",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_am",
+  "event": "wear_stage_inear",
+  "season": "autumn",
+  "cityWeather": "fog",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "violet_evergarden",
+   "character": "Cattleya Baudelaire",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__sweetheart_bunny",
+    "design": "cosplay.bunny.sweetheart_bunny",
+    "ko": "스위트하트 바니",
+    "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "legwear"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "determined",
+  "preset": "worm_arch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "jinn_solarpunk_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — jinn, the lamp-bound spirit of smokeless fire from the tales of the Thousand and One Nights, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a terraced park of wildflowers between towers, slim wind turbines turning slowly.\nEVENT — the picture is about this instant, caught mid-way: her in-ear monitor has slipped out mid-step — she is pressing it back in with two fingers, still holding her expression for the crowd.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: morning fog after a cold, clear night.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nOutfit: a daring adult cosplay of Cattleya Baudelaire from Violet Evergarden, reinterpreted as a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Cattleya Baudelaire's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a fine rose-gold star-pattern line along her right collarbone, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a blue- or red-skinned cartoon genie face or pointed elf ears, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-10",
+ "record": "records/jinn/solarpunk-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "6c62a8e1f098465dbe7015f75f6bd9ca877ae6ebd321522c6d371ce02e641a06",
+  "ref_sha256": "4b714ae5d0b77de2f35aad36d8799d58c3a5b29976ea0525f218ec9090bd2abe",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2380,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1516
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2723
+  },
+  "seconds": 19.858,
+  "prompt_sha256": "f9167bb447a2cb4d1d0bde27f9c003f8c7b9ec727d741d4f50386614891c122e",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "40d35db63c7686ba1f5365476b9475f837ac7b12824ffa73db374d48aee8227c"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "cosplay": {
+   "source": "anime",
+   "game": "violet_evergarden",
+   "character": "Cattleya Baudelaire",
+   "cut": "bunny"
+  }
+ },
+ "imported": "2026-12-10"
+}

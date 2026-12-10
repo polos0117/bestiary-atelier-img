@@ -1,0 +1,49 @@
+{
+ "creature": "jinn",
+ "ko": "진",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the jinn, the lamp-bound spirit of smokeless fire from the tales of the Thousand and One Nights, reimagined as an adult woman — a solar-glider courier who flies wishes between hilltop wind farms.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Middle Eastern adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: smooth matte technical knit, glossy translucent windbreaker film catching streaks of light, brushed white composite, clear glass edges glowing in the sun.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long violet fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; soft, feathered brows; a small nose with a delicately pointed tip; a cat-like mouth with upturned corners, lips of soft coral-pink; warm light-tan skin with a sunlit glow.\nMakeup: dewy skin, a sporty coral flush across her cheeks, a soft coral-pink lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft rounded shoulders and a relaxed, easy sway; thick, wavy dusky lilac-purple hair whose ends curl up like rising smoke, with a glowing silver sheen in its depths, tied in a high, swinging ponytail at the crown, with light, wispy bangs, a fresh jasmine sprig tucked behind one ear.\nSkin marks: a fine rose-gold star-pattern line along her right collarbone — flat on the skin.\nCreature motif, worn rather than grown: a pair of white composite flight goggles pushed up on her head, a tiny lamp-spout vent at their bridge breathing a thread of mist; a slim white glider harness on her back carrying a folded wing of solar film, a lamp-shaped mist nozzle at each shoulder trailing vapour like smoke. Her weapon carries the third sign: a pair of short curved solar-glass blades on white lamp-spout hilts, mist streaming off their glowing edges. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: bold, playful and sly — she grants exactly what you said, not what you meant.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sleek one-shoulder cycling unitard to mid-thigh under a cropped windbreaker.\nDetails: reflective arabesque piping along the seams, a tiny lamp insignia on the windbreaker sleeve, a slim composite courier pouch at her hip.\nColours: white, sunflower yellow and lilac with clear glass accents.\nExposure (bold): the unitard cut into a deep neckline with natural cleavage, one shoulder bare, bare thighs below the hem. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a hilltop glider launch ramp at morning: tall white wind turbines among wildflower meadows, a launch rail of bamboo-composite running off the hill, terraced solar farms and a green valley town far below.\nPower: cool mist curls from her stole and blade into fleeting smoke-like ribbons, glittering in the sunlight.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand resting a glass blade casually on her shoulder, the other giving a two-finger salute from her brow; a breezy, crooked grin with one eyebrow up, full of mischief and speed.\nLight: fresh morning sunlight from the side with a clear blue sky and bright breezy air.\nComposition: her whole figure from the tip of her swinging ponytail to both feet inside the frame with clear margins, about four-fifths of the image height, both glass blades and the glider harness inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a blue- or red-skinned cartoon genie face or pointed elf ears, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1254,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1254
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1597
+  },
+  "seconds": 20.032,
+  "png_sha256": "2ee1793b2ad72aab58635dbe86e24e5eb137aa7bf47debbaecfb104672775e58",
+  "prompt_sha256": "e239884f01bcca3aed5bf9e2477c13567ce613212fac7e112896d49c2c6745ba",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "gpt2",
+  "summary": "A jinn glider courier on a hilltop wind-farm launch ramp at morning, in a one-shoulder cycling unitard and windbreaker with a high ponytail and twin solar-glass blades.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "jinn_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
