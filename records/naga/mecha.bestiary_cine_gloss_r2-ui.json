@@ -1,0 +1,43 @@
+{
+ "creature": "naga",
+ "ko": "나가",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "shield_binder",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the naga, the serpent princess of the waters from the Khmer founding legend, reimagined as an adult woman — a floodgate defence pilot guarding an underwater transit lock.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Cambodian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl enamel edges gleam against matte joints, gold fittings reflect cyan dock lights.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a round, soft face with full cheeks and a small rounded chin; long almond-shaped violet eyes, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; small, bow-shaped pale peach lips; smooth, warm golden-tan skin.\nMakeup: fine brown eyeliner, soft peach blush and pale peach lips.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, balanced shoulders; pearl-white hair with a glossy, scale-like sheen and soft ripples of turquoise moving beneath it like light under water, woven into a single long braid down her back, with light, wispy bangs, a slim sensor band at her temple, a slim white clip with a small blue-green light above one ear.\nSkin marks: a row of small glowing blue-green neural-link dots along her collarbone — flat on the skin.\nCreature motif, worn rather than grown: a white tiara of seven articulated cobra-hood sensor vanes surrounding a blue-green naga jewel; a compact dorsal harness carrying two circular serpent-coil hydro-thrusters with blue-green exhaust ports, mechanical equipment. Her weapon carries the third sign: a wave glaive with a white segmented shaft, a gold crescent blade and a blue-green naga jewel set into its socket. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, gracious and quietly unbending — she gives generously, but the water remembers every promise.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: two big shield binders mounted at the shoulders over slim armour and a long split plate skirt.\nDetails: pearl-white enamel, etched water-line patterns, brushed gold edging and turquoise sensor jewels.\nColours: pearl-white armour, pale gold fittings and deep teal joint seals with turquoise sensor lights.\nExposure (bold): the chest plate open by design at a deep neckline window with cleavage, the plate skirt split high at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a submerged transit lock with enormous circular gates, white composite maintenance bridges and cyan-lit water beyond reinforced glass.\nPower: bubbles and glowing streams of water spiral up around her glaive.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the wave glaive upright and her left hand holding a small lock-control sphere at waist height; a gentle closed-mouth smile and a steady welcoming gaze.\nLight: soft cyan gate lights with warm gold maintenance lamps and clear reflected water caustics.\nComposition: her whole figure from the top of her sensor tiara to both feet inside the frame with clear margins, about four-fifths of the image height, the whole glaive and shield binders fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snake face, reptile eyes or a forked tongue, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a floodgate defence pilot guarding an underwater transit lock.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "almond",
+  "brows": "straight_thin",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "violet",
+  "lip": "pale peach",
+  "hair": {
+   "main": "pearl-white",
+   "accent": "turquoise"
+  }
+ },
+ "makeup": "fine brown eyeliner, soft peach blush and pale peach lips",
+ "expression": "a gentle closed-mouth smile and a steady welcoming gaze",
+ "file": "naga_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "3dfc7f1baac778d6f8d58cb209f992aade47b12fce5d38072318780fd1e8359f",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-10"
+}
