@@ -1,0 +1,49 @@
+{
+ "creature": "tengu",
+ "ko": "텐구",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tengu, the crow-winged mountain spirit of Japanese folklore, reimagined as an adult woman — the last samurai-pilot guarding the snowbound mountain fortress gate.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: black-lacquered lamellar plates laced with crimson cord, brushed gunmetal joints, gold crest fittings, snow catching cold highlights, the war-fan's alloy edges burning red.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long golden-amber phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; brows that lift at the outer ends; a small nose with a delicately pointed tip; thin soft rose-pink lips with a defined cupid's bow; smooth pale skin.\nMakeup: almost bare and matte, a thin gold stripe decal along one cheekbone.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, braced shoulders; glossy jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep crimson, gathered into a low chignon at the nape, with blunt straight bangs, a slim sensor band at her temple, gathered at the nape in a gloss-black clasp.\nSkin marks: glowing white neural-link seams down her neck to her nape — flat on the skin.\nCreature motif, worn rather than grown: a black-lacquered kabuto-style helm crown open at the face, a tall gold maedate crest shaped like two swept crow feathers, a short lamellar neck guard behind; a long mantle of segmented black armour feathers hanging from her shoulder guards to her calves, splitting at the back into two wing-shaped trains with small red thruster lights at the tips. Her weapon carries the third sign: a bladed war-fan of interlocking black alloy feather blades on a short armoured grip bound in crimson cord, red energy running along every edge. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: stern, proud and quick-tempered — she is deciding whether you are worth teaching.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: layered lamellar-style mecha plates — big squared shoulder guards, a split plate skirt and armoured sleeves.\nDetails: crimson silk lacing between the plates, small gold feather mon engraved on the shoulder guards, a black sash with tassels, armoured tabi boots.\nColours: black lacquer and crimson with gold, accents of amber.\nExposure (bold): a deep neckline window with cleavage, the split skirt open at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the great gate of a mountain fortress at night in a snowstorm: massive timber-and-steel gate doors, tiered black roofs heavy with snow, stone lanterns glowing amber, a towering black samurai frame kneeling half-buried in snow beside the gate.\nPower: sharp white wind-shear contrails stream from her thrusters and blades.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the war-fan snapped open at her side in one hand, its red edges hissing in the snow, the other hand resting on the gate's iron studded beam; a stern, unwavering glare with lips set firm.\nLight: cold blue night and driving snow, warm amber glow of the stone lanterns, red light along the fan's edges.\nComposition: her whole figure from the tips of her gold feather crest to both feet inside the frame with clear margins, about four-fifths of the image height, the snow-laden fortress gate, stone lanterns and the kneeling black frame around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a long red nose, a beak or a tengu mask over her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1249,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1249
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1592
+  },
+  "seconds": 17.433,
+  "png_sha256": "1cead7a4978b1e304539e408770a1893559a5f7d83afac21f9cff02570b8832a",
+  "prompt_sha256": "5b7cf8d4e8daa0b4a5b2659f450fcc2517dfc51151b9aaf3042c5193938b72c5",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "gpt1",
+  "summary": "A black-haired tengu frame-samurai in lamellar mecha armour with a bladed war-fan at a snowbound mountain fortress gate at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tengu_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
