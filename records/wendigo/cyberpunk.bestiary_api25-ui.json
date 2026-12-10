@@ -1,0 +1,49 @@
+{
+ "creature": "wendigo",
+ "ko": "웬디고",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the wendigo, the winter spirit of hunger from Algonquian tradition, reimagined as an adult woman — a cryo-blade street runner who hunts across the snowbound rooftops of a neon megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North American adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: glossy white puffer nylon, matte black stretch leotard, chrome claw plating, hot-pink crystal light and snow catching neon glow.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; bright gold cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small button nose with a rounded tip; plush, heart-shaped glossy pink lips; cool, pale skin.\nMakeup: a sharp black cat liner with a tiny hot-pink flick, a rosy flush and a glossy pink lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long, slender limbs and a still bearing; straight vivid crimson-red hair fading to pale candy pink at the ends, tied in two long tails high on her head, with blunt straight bangs, thin light-fibre strands glowing at the ends, the ends frosted with a faint glitter.\nSkin marks: thin ice-blue glowing frost-circuit lines down her neck and one arm — flat on the skin.\nCreature motif, worn rather than grown: a chunky white headset with two branching LED antler prongs glowing hot pink; oversized cyber gauntlets of white armoured plates ending in long chrome claw fingertips. Her weapon carries the third sign: a collapsible chrome spear with a crystalline cryo-blade glowing hot pink and a frost-vapour vent running along the shaft. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, patient and unsettling — she watches the way the winter forest watches.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a huge oversized cropped puffer jacket over a high-cut leotard and thigh-high boots.\nDetails: hot-pink seam lights, glyph-like reflective patches, a chrome antler-shaped zip pull and a frosted choker.\nColours: snow white, matte black, hot pink, chrome silver and a crimson accent.\nExposure (bold): the leotard cut into a deep plunging neckline with natural cleavage and high at the hips over bare thighs, the puffer slipping off her shoulders. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a snowbound rooftop of a neon megacity in a blizzard at night: a row of shuttered noodle-stand kiosks, frosted air-conditioning units, steam rising from vents and giant glitching holographic billboards of glyph-like shapes towering behind.\nPower: swirls of glowing snow and violet frost glitches drift around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the spear resting across her shoulders behind her neck, both clawed gauntlets hooked over the shaft; a playful, predatory grin showing a hint of teeth.\nLight: hot-pink and cold white neon from the billboards, snowflakes glittering in the beams.\nComposition: her whole figure from the tips of her LED antler prongs to both feet inside the frame with clear margins, about four-fifths of the image height, the glitching billboards and the snowy kiosks behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, deer or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a skull face or deer face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1183,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1183
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1526
+  },
+  "seconds": 18.953,
+  "png_sha256": "54d54318bab13fbbb2488a9a5ed34eb3ad1e936637ba34a86583cc988f0a2b44",
+  "prompt_sha256": "ce95b78546c7047ec07c50122d3754fe8f90f89e101838559bc3d5b231b7f8bf",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "gpt1",
+  "summary": "A crimson-twintailed wendigo street runner in an oversized puffer and leotard with a hot-pink cryo-spear on a blizzard-swept neon rooftop at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "wendigo_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
