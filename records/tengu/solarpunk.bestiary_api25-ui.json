@@ -1,0 +1,49 @@
+{
+ "creature": "tengu",
+ "ko": "텐구",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tengu, the crow-winged mountain spirit of Japanese folklore, reimagined as an adult woman — a mountain-ascetic wind engineer who keeps the cliffside rotor shrine of a solarpunk range.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: black satin-matte engineered fabric, iridescent solar-glass feather tiles, warm gold fittings, white composite railings and dew on living moss.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long violet fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a slim, refined nose; thin soft rose lips with a defined cupid's bow; fair skin with a light sun-kissed warmth.\nMakeup: a clean matte base, a fine black winged liner, a soft rose blush and soft rose lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, relaxed shoulders; jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep crimson, worn long and loose down her back, with blunt straight bangs, a slim moss-green cord braided through one side.\nSkin marks: a delicate charcoal feather-and-leaf line around her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a small black composite tokin cap pinned at her crown, two swept-back crow-feather fins of iridescent solar glass rising from it; a long mantle of overlapping black photovoltaic feather tiles hanging from her shoulders like folded crow wings, its edges glinting gold — equipment, not part of her body. Her weapon carries the third sign: a large folding war-fan of matte black feather-shaped blades of carbon-bamboo composite on a gold hub, each blade tipped with a thin line of glowing green solar film. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: stern, proud and quick-tempered — she is deciding whether you are worth teaching.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a long sleeveless coat-dress belted at the waist and open from the hip down.\nDetails: crimson pinstripe seams, gold feather-shaped clasps, leaf-vein embossing on the belt and a small gold bell on a cord at her hip.\nColours: jet black, white composite, warm gold, crimson accents and living moss green.\nExposure (bold): the coat-dress crossed into a deep V neckline with natural cleavage, bare arms, the skirt open from the hip over bare legs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a cliffside solarpunk shrine of white composite and living cedar built into a sheer granite face at dawn: a row of tall vertical-axis wind rotors turning along the cliff edge, slim glass-decked cable bridges between terraces of moss gardens, a sea of mist far below.\nPower: swirling leaves and bright air-ribbons spiral around her wind fan.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the folding fan half-open in her right hand at her side, her left hand resting on a slim cable-bridge rail; a sharp, appraising stare, one brow slightly raised.\nLight: low golden dawn light from the side, the mist below glowing pale gold.\nComposition: her whole figure from the tips of her headpiece fins to both feet inside the frame with clear margins, about four-fifths of the image height, the row of wind rotors and the misty drop behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a long red nose, a beak or a tengu mask over her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1260,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1260
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1603
+  },
+  "seconds": 19.209,
+  "png_sha256": "e49608d55efecf342b2217b18fc658e3fecfa8e61c5c0e531cbb5f47e3148872",
+  "prompt_sha256": "315034d662b22ad628cfc0abd5b9a4c1dc6230c5b22b693ab337630c34cdb8c8",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "gpt1",
+  "summary": "A jet-black-haired tengu wind-engineer in a belted coat-dress and a mantle of solar feather tiles on a cliffside solarpunk shrine at dawn.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tengu_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
