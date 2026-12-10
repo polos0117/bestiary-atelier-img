@@ -1,0 +1,43 @@
+{
+ "creature": "phoenix",
+ "ko": "피닉스",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "shield_binder",
+ "hair": "bob",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, reimagined as an adult woman — a rebirth-core engineer overseeing a reactor restart in a polar hangar.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished ceramic armour glints at its edges, matte graphite joints absorb light, orange sensor gems shine through frosted glass.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned ice-blue eyes, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; soft, medium pale rose-beige lips; smooth golden-beige tanned skin, one even tone on her face and body.\nMakeup: fine charcoal upper eyeliner, muted beige blush and pale rose-beige satin lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, open shoulders; thick chestnut-brown hair in loose, airy curls, deepening to warm cream at the roots, cut into a chin-length bob, with long side-swept bangs, a slim sensor band at her temple, gathered at the nape in a gold ceramic clasp.\nSkin marks: glowing orange neural-link seams down her neck to her nape port — flat on the skin.\nCreature motif, worn rather than grown: a compact graphite tiara with a fan of gold flame-feather sensor tabs swept to one side; two long gold radiator-wing binders secured to an external spine rack, mechanical orange cooling channels set between rigid feather plates. Her weapon carries the third sign: a charcoal-and-gold longbow whose broad ceramic limbs resemble nested flame feathers around a bright orange light-string. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: two big shield binders mounted at the shoulders over slim armour and a long split plate skirt.\nDetails: brushed gold feather-inlaid ceramic, charcoal enamel edging, white hinge rings and tiny ember-orange diagnostic sensors.\nColours: brushed gold dominant plates, graphite joints, pearl-white trim and small ember-orange sensor accents.\nExposure (bold): the chest plate open by design at a deep neckline window with cleavage, the plate skirt split high at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a polar reactor hangar with frost along its vast windows, an orange rebirth core suspended inside concentric service rings and snow mountains beyond the glass.\nPower: heat shimmer and small orange flare particles stream from her bow limbs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her bow upright at her side, her left hand resting flat on a waist-high reactor control pedestal; a composed reassuring look with her lips gently closed.\nLight: soft blue daylight from the snowy windows and a diffuse orange glow from the suspended reactor core.\nComposition: her whole figure from the top of her sensor crown to both feet inside the frame with clear margins, about four-fifths of the image height, both mechanical wing units and the complete feather bow fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird beak or bird face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a rebirth-core engineer overseeing a reactor restart in a polar hangar.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "droopy",
+  "brows": "straight_thin",
+  "nose": "petite_straight",
+  "lips": "soft_medium",
+  "eye_color": "ice-blue",
+  "lip": "pale rose-beige",
+  "hair": {
+   "main": "chestnut-brown",
+   "accent": "warm cream"
+  }
+ },
+ "makeup": "fine charcoal upper eyeliner, muted beige blush and pale rose-beige satin lips",
+ "expression": "a composed reassuring look with her lips gently closed",
+ "file": "phoenix_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "07c36ae77e61a250ccb4070533ac4546573f018a9adc99a245f9cecfb03a4b20",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-10"
+}
