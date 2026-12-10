@@ -1,0 +1,48 @@
+{
+ "creature": "tengu",
+ "ko": "텐구",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tengu, the crow-winged mountain spirit of Japanese folklore, reimagined as an adult woman — a rooftop courier of a neon megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; soft, gently downturned white-ringed ice-blue eyes, fully open with the iris clearly visible; softly arched brows, a small nose with a delicately pointed tip, soft, medium glossy pale-pink lips; cool, pale porcelain skin.\nMakeup: graphic black liner wings, a chrome highlight, a glossy pale-pink lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, poised shoulders; neon crimson-red hair with sharp, feather-like layered ends and a hidden underlayer of white, cut into a short, tousled pixie cut, with light, wispy bangs, thin light-fibre strands glowing at the ends, the hidden underlayer flashing at the sides.\nSkin marks: thin glowing red feather-circuit lines across her shoulders — flat on the skin.\nCreature motif, worn rather than grown: a sleek black headset with two swept-back fins of glossy feather-shaped carbon, a thin red light line along each; long feather-cut black panels flare from the back of her jacket like folded crow wings, and a small red lacquered tengu mask is clipped at her hip. Her weapon carries the third sign: a fan-shaped drone array — a black handle from which seven blade-thin feather drones fan out in a half circle, each edge glowing red, ready to fly apart. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: stern, proud and quick-tempered — she is deciding whether you are worth teaching.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: an oversized sleeveless sports jersey cut short, low-slung track pants with snap buttons open down the sides, sneakers.\nDetails: matte black technical fabric with a glossy crimson cross-strap, small glowing red strips, thigh pouches, split-toe tech boots.\nColours: glossy crimson as the dominant colour, with cold white light and small accents of matte graphite.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line at the sides, a bare midriff, the snaps open to show her legs to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a neon megacity rooftop at night in the rain: antenna masts and humming vents, a torii-shaped gate of red neon over the roof edge, towers and signs without readable text glowing far below.\nPower: red light streaks and spinning wind-blades of light trail her drone array.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the handle of her drone fan held up in one hand, the feather drones spread open beside her shoulder, a cool, appraising look with one corner of her mouth lifted.\nLight: red and cold white neon from below and behind, rain catching the light, the red edges of the feather drones casting thin lines of light across her face.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the jacket panels and the whole drone fan fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a long red nose, a beak or a tengu mask over her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1218,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1218
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1561
+  },
+  "seconds": 16.473,
+  "png_sha256": "59d9b63b1ce842684dc12e24d1088a7f9f61401b905e5aed37288de5b9edd395",
+  "prompt_sha256": "a1e6b6d93e0472b0a005242eb05e196502d1c98b0a2460a98609fea82bae3ae4",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours2",
+  "sil": "jersey",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tengu_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
