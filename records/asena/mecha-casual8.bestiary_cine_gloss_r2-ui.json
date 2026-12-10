@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "asena",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "asena_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "8db99aa7734ab3f9e56322798def26f41d840d29572cef8a99e0802af7eef714",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "cuffed",
+   "acc": "bucket_hat"
+  },
+  "era": "now",
+  "place": "paraglider_sky",
+  "ofam": "outdoor",
+  "item": "od_bib_overall",
+  "posture": "sit_harness",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "lines_both",
+  "left": "lines_both",
+  "use": "",
+  "legs": "harness_dangle",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "midday",
+  "event": "chain_off",
+  "season": "autumn",
+  "spot": "low_small",
+  "depth": "deep",
+  "color": "mono",
+  "denier": "d40",
+  "expr": "determined",
+  "preset": "harness_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "worn": true,
+  "wtouch": [
+   "mag_clip",
+   "planet_pin"
+  ]
+ },
+ "file": "asena_mecha_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — asena, the grey she-wolf of the Göktürk founding legend of the steppe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: high above a green valley under a bright paraglider canopy, the lines rising from her harness.\nEVENT — the picture is about this instant, caught mid-way: the chain of her bicycle has just slipped off — she is crouched beside the bike with grease on her fingertips, threading it back onto the gear.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: rugged canvas bib overalls over a waffle-knit thermal top and lace-up boots — in a monochrome palette of black and charcoal with at most one white or grey accent; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque; styled with the hems neatly cuffed and a soft cotton bucket hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: outerwear becomes a padded flight jacket or a soft-shell deck coat with its magnetic collar folded open, patch-free sleeve panels and grip-soled deck boots. Small touches of her world: a magnetic hair clip in her ship's colour and a small colony pin shaped like a ringed planet, no letters. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a tall banner-mast rising from her back unit) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: almost bare, a thin grey wolf-stripe decal along one cheekbone; skin marks: a small glowing teal wolf-track mark on the back of her left hand, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim grey armoured headpiece with two tall pointed antenna fins swept back like a wolf's ears and a teal visor line across her brow) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rail-bow) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a tall banner-mast rising from her back unit) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wolf face, a muzzle or animal eyes, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/asena/mecha-casual8.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "17208f0f9996cc588a6f9ab07cb9d98c29a78eb7df12efc6f2217ae3a621c8ec",
+  "ref_sha256": "8db99aa7734ab3f9e56322798def26f41d840d29572cef8a99e0802af7eef714",
+  "webp": {
+   "quality": 90
+  },
+  "original_path": "/workspace/scratch/0a444b3c2a63/generated_images/exec-591bd5e9-1661-4cd3-8de8-d3f3f723de7d.png",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "actual_notes": [
+   "The slipped bicycle chain event dominates: she kneels repairing the chain on the ground beside parked paragliding equipment rather than flying in the harness."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-10"
+}
