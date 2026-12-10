@@ -1,0 +1,49 @@
+{
+ "creature": "succubus",
+ "ko": "서큐버스",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the succubus, the dream-visiting demon of medieval European legend, reimagined as an adult woman — the knight-frame guardian of a dream-research mothership drifting through deep space.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white ceramic plates, garnet chrome, brushed silver joints, ice-blue reactor glow and starlight on polished floors.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped ice-blue eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; thin soft rose lips with a defined cupid's bow; smooth, creamy skin.\nMakeup: a soft silver shimmer on her lids, a fine black liner and a soft rose lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft but level shoulders; voluminous deep crimson-red hair in soft waves, woven into a single long braid down her back, with parted curtain bangs, a slim sensor band at her temple, gathered at the nape in a wine-red clasp.\nSkin marks: glowing violet neural-link seams from her ears down her neck — flat on the skin.\nCreature motif, worn rather than grown: a white knight helm-circlet with two long curved horn crests of dark garnet chrome; two large scalloped bat-wing shield binders of white and garnet plates mounted at her shoulders, and an arrow-tipped segmented cable trailing from her hip armour. Her weapon carries the third sign: a great white scythe-lance with a garnet energy blade and a tall hourglass reactor of glowing ice-blue light in its shaft. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, teasing and unhurried — she knows exactly what you dream about.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: knight-like mecha armour — a tall crested collar, a long armoured coat-tail skirt falling to the ankles at the back, gauntlets and sabatons.\nDetails: silver filigree panel lines, garnet gem lights, glyph-like engraving and a small hourglass crest on the breastplate.\nColours: pearl white, garnet red, silver, ice blue and deep-space indigo.\nExposure (bold): the front open by design at a deep neckline window with cleavage and at bare upper thighs below the chest plate. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the cathedral-like hangar of a dream-research mothership in deep space: rows of sleeping frames in tall cradles, tall violet light panels like stained glass, a vast window onto a swirling nebula.\nPower: a slow violet glow of sand-like particles streams from her scythe reactor.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the scythe-lance held upright beside her in her right gauntlet, her left gauntlet resting on her hip plate; a calm, regal smile with knowing eyes.\nLight: cool nebula light through the great window, ice-blue reactor glow on her armour.\nComposition: her whole figure from the tips of her horn crests to both feet inside the frame with clear margins, about four-fifths of the image height, the sleeping frames in their cradles and the nebula window behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a demonic face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1172,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1172
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1515
+  },
+  "seconds": 21.943,
+  "png_sha256": "fc9b96e4075988fe2aba2d8a16fe12e3c874f4e088cd68ce344bfd6671299357",
+  "prompt_sha256": "e5cc5cc6f3b59bd2eeeee4793fe65a0fb662fbd58091fe13bdb0035b13596c5d",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "gpt2",
+  "summary": "A crimson-haired succubus knight-frame guardian in white-and-garnet mecha armour with a scythe-lance in a mothership hangar of sleeping frames before a nebula.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "succubus_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}

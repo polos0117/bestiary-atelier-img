@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "succubus",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_api25",
+ "ref": "succubus_mecha_bestiary_api25_f.webp",
+ "ref_sha256": "946eaa743539630719a8febe5716c44b6969dd68240499115e16626f2a90676c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "orbit_berth",
+  "ofam": "workwear",
+  "posture": "float_zg",
+  "support": "zero_g",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "natural",
+  "use": "book_hold",
+  "kind": "hold",
+  "legs": "",
+  "gaze": "camera",
+  "own": "mecha",
+  "placeText": "the zero-gravity cryosleep bay of a long-voyage starship — rows of frosted sleep capsules with soft violet status lights, curved white bulkheads and a wide viewport full of stars",
+  "ownProp": "a slim tablet of sleeper readings",
+  "light": "side",
+  "spot": "left_third",
+  "expr": "pout_kiss",
+  "preset": "zg_hold",
+  "prop": "0",
+  "outfit": "a bay-officer look fitted to her body — a cropped black-and-wine fitted uniform jacket open over a sleek bodysuit top with a sweetheart edge, a short pleated skirt and thigh-high boots",
+  "scene": "she watches over the sleepers, floating weightless beside a capsule with her reading tablet while the sleeper inside smiles at some pleasant dream",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "succubus_mecha_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — succubus, the dream-visiting demon of medieval European legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the zero-gravity cryosleep bay of a long-voyage starship — rows of frosted sleep capsules with soft violet status lights, curved white bulkheads and a wide viewport full of stars.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a bay-officer look fitted to her body — a cropped black-and-wine fitted uniform jacket open over a sleek bodysuit top with a sweetheart edge, a short pleated skirt and thigh-high boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: floating weightless in mid-air with nothing beneath her — her body drifts at a gentle tilt, her feet touch no floor, and loose hair and fabric drift softly around her as if underwater.\nSUPPORT: nothing holds her up — she floats free in weightlessness.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; head tilted slightly; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a thin glowing e-paper slate closed against her chest; it is all she holds.\nGAZE: she looks into the camera.\nEXPRESSION: lips pursed forward in a small kiss pout, eyes gently closed, brows relaxed.\nScene note: she watches over the sleepers, floating weightless beside a capsule with her reading tablet while the sleeper inside smiles at some pleasant dream\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — skin marks: glowing violet neural-link seams from her ears down her neck, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim black armoured headpiece with two small curved horn-shaped antenna fins) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a long armoured scythe whose shaft holds a sealed hourglass reactor of clear glass with violet light falling inside) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demonic face, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/succubus/mecha-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "장거리 항해 동면실 관리관",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "a0191315f8f7a19dd139ac4e3ad0ec5e4bbe2ffba7f5be6f762f9331b7ccc273",
+  "ref_sha256": "946eaa743539630719a8febe5716c44b6969dd68240499115e16626f2a90676c",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2292,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1428
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2731
+  },
+  "seconds": 21.057,
+  "prompt_sha256": "7f3a731c4b3d6437642ba19b1ae58921cf39908165e8cf12128fa1c56adedda2",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "c8bc5d012150736f4f2bed015018dead45b48009d4019dd782bd10de4dbd100b"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10"
+ },
+ "imported": "2026-12-10"
+}
