@@ -1,0 +1,107 @@
+{
+ "atelier": "bestiary",
+ "card": "naga",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_api25",
+ "ref": "naga_cyberpunk_bestiary_api25_f.webp",
+ "ref_sha256": "6f503cc22958d7c662b1dbf8bd4a74029a161812337613ddf9ece83f18b966de",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "pattern": "animal"
+  },
+  "era": "now",
+  "place": "wd_cyberpunk_stair_market",
+  "ofam": "gothic",
+  "item": "gt_harness_mini",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "front",
+  "time": "midday",
+  "event": "w_cy_ad_follow",
+  "season": "rainy",
+  "cityWeather": "drizzle",
+  "light": "back",
+  "depth": "flat",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_red",
+  "expr": "unimpressed",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "tech_gloves",
+   "graphic_liner"
+  ]
+ },
+ "file": "naga_cyberpunk_bestiary_api25_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — naga, the serpent princess of the waters from the Khmer founding legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a vertical street market — stacked stalls, hanging light strips, steam and crowds on the stairways.\nEVENT — the picture is about this instant, caught mid-way: a small floating ad panel has started following her along the walkway, bobbing at her shoulder — she has stopped and is shooing it off with the back of her hand, one brow raised.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fitted long-sleeve mini dress with a strappy body harness and platform boots — colour-blocked in red, navy and white with a tasteful leopard print, bold separate panels of each; every colour reads clearly at first glance; styled with worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: dresses are cut from liquid-metal satin, holographic vinyl or fine mesh, with fibre-optic seams glowing softly along the edges. Small touches of her world: fingerless techwear gloves and sharp graphic eyeliner with a small glowing dot under one eye. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: flat level brows, half-lidded deadpan eyes, mouth in a straight unmoved line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long translucent sash-cape printed with a shifting scale pattern that ripples like water, clipped at one shoulder and trailing to her ankles) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: graphic pink liner, an iridescent scale-shimmer on her cheekbones, a glossy rose-beige lip; skin marks: thin glowing teal scale-circuit lines across her collarbones, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim black headset with a fan of seven thin glowing teal light-fins rising behind her head like a cobra's hood) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a hard-light whip) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face, reptile eyes or a forked tongue, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/naga/cyberpunk-casual9.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "9d095374ac3a571d1ad3f4c970e398b563c5af86a321be3d4fa9d4007b71406c",
+  "ref_sha256": "6f503cc22958d7c662b1dbf8bd4a74029a161812337613ddf9ece83f18b966de",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2566,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1702
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 3005
+  },
+  "seconds": 20.567,
+  "prompt_sha256": "595cde75444fb8f9c8eb9c9bb91d7998610bda4d2ad42e9403e8f94d3baf6f53",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "0b15a4296f1da1317fb011953e9cbf1bc94b818373a9d8f1a8902597b982875d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10"
+ },
+ "imported": "2026-12-10"
+}
