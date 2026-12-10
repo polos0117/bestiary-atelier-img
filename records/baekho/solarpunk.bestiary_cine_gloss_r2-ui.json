@@ -1,0 +1,43 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "corset_cargo",
+ "hair": "bob",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a wind-garden infrastructure keeper on a solar transit roof.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: satin technical knit, sunlit translucent bio-resin, smooth mycelium leather and white composite.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large, round soft violet eyes, fully open with the iris clearly visible; softly arched brows; a small, straight nose; thin light rose-beige lips with a defined cupid's bow; fair skin with a light sun-warmth.\nMakeup: muted taupe eyeliner, a light pink cheek tint and light rose-beige lips.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, relaxed shoulders; chestnut brown hair with fine, tiger-stripe streaks of white running through its lengths, cut into a chin-length bob, with parted curtain bangs, a slim white band with a small green light at the nape.\nSkin marks: a delicate black stripe-and-leaf line around her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a white composite brow band with rounded tiger-ear sensor housings and fine black inlays; a white technical-knit hip sash with black stripes and a trailing flat ribbon. Her weapon carries the third sign: a straight solar-glass sword with a white composite grip and an open ring pommel enclosing a green microturbine. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a structured corset top and long cargo trousers with knee pads and boots.\nDetails: grey mycelium leather, white ceramic clasps, black stripe seam tape and translucent green resin fasteners.\nColours: soft grey and white, black stripes with leaf-green inserts and tiny deep-red details.\nExposure (bold): the corset cut into a deep neckline with natural cleavage and bare shoulders, a band of bare waist above the low-slung trousers. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a rooftop wind garden above a clean metropolitan solar transit terminal, vertical orchards, white turbine fins and curved photovoltaic canopies.\nPower: a bright west wind sweeps red leaves and glinting light in a ring around her blade.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the ring-pommel sword diagonally downward beside her leg, her right hand holding a small turbine inspection tablet at waist height; a serene closed-lip smile and a steady watchful gaze.\nLight: warm late-afternoon light with soft white reflections from the solar canopy.\nComposition: her whole figure from the top of her sensor headband to both feet inside the frame with clear margins, about four-fifths of the image height, the entire straight sword and the full striped ribbon inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a wind-garden infrastructure keeper on a solar transit roof.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "round_large",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "soft violet",
+  "lip": "light rose-beige",
+  "hair": {
+   "main": "chestnut brown",
+   "accent": "white"
+  }
+ },
+ "makeup": "muted taupe eyeliner, a light pink cheek tint and light rose-beige lips",
+ "expression": "a serene closed-lip smile and a steady watchful gaze",
+ "file": "baekho_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "a7c507ec57c336c222181e7d20af3dbf3ef9736b70c35e6dd40ee9dfeabfbc60",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-10"
+}
