@@ -1,0 +1,48 @@
+{
+ "creature": "yakshini",
+ "ko": "야크시니",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, reimagined as an adult woman — a public-garden horticulturist tending the stepwell pool gardens of a near-future city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Indian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a slim V-line face with a neat pointed chin; long warm dark brown phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; soft, feathered brows, a small nose with a delicately pointed tip, plush, heart-shaped warm rose-pink lips; light freckles across her nose; warm golden-brown skin with a sunlit glow.\nMakeup: dewy skin, a soft rose flush on her cheeks and lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, relaxed, rounded shoulders and an easy grace; long, heavy sunlit copper-red hair in soft waves, with fine strands of honey-gold running through it like new growth, worn half-up, half-down, the top section tied back, with long side-swept bangs, a fresh ashoka blossom tucked behind one ear.\nSkin marks: a delicate leaf-green vine line around her left upper arm — flat on the skin.\nCreature motif, worn rather than grown: a slim white composite circlet sprouting fresh ashoka blossoms from small bio-resin pods; a light back harness of white composite holding a living trellis of flowering vines that arches over one shoulder — equipment, not part of her body. Her weapon carries the third sign: a vine whip — a long flexible lash of braided bio-fibre threaded with living vine and small blossoms, on a handle of white grown composite. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, generous and gently proud — wherever she rests her hand, the branches answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted halter top and a long asymmetric overskirt over fitted shorts.\nDetails: leaf-green photovoltaic fabric with a fine grid of solar cells, ivory technical knit, smooth mycelium leather, a slim belt of amber-tinted bio-resin seed pods, a thin gold earpiece.\nColours: leaf green and ivory, sky blue, warm gold, with small accents of ashoka orange and lotus pink.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, bare shoulders and back, a bare midriff, the overskirt open at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a bright solarpunk city of the near future: vertical-forest towers wrapped in flowering trees, a stepwell-shaped public pool of clear water, solar-glass canopies and a footbridge through blossoming ashoka trees.\nPower: fresh petals drift on a warm breeze around her and small buds open along her whip.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her vine whip coiled loosely in her right hand at her hip, her left hand lifting a flowering ashoka sprig beside her to check its blooms, a serene, dreamy smile with softly lowered lids.\nLight: warm morning sun through the blossoms and solar-glass canopies, dappled petals of light on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole whip and the arching trellis fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a carved stone-statue face, or bark or leaves on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1319,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1319
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1662
+  },
+  "seconds": 17.378,
+  "png_sha256": "efa002217ece0286180aa60fd8c62e7ec1e470ce898d80d0f43b69f3794ace86",
+  "prompt_sha256": "9cf07c1e11319d4c82f58746fdb2fcf5fbd913a6932d08e89c552fdee6be1328",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours1",
+  "sil": "halter_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yakshini_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
