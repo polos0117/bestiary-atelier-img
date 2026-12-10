@@ -1,0 +1,49 @@
+{
+ "creature": "tengu",
+ "ko": "텐구",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tengu, the crow-winged mountain spirit of Japanese folklore, reimagined as an adult woman — the captain of a storm-riding sky-battleship, who sails straight into the thunderheads.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: navy wool with crisp gold braid, black-lacquered leather slick with rain, polished brass and riveted iron streaming wet, the war-fan's blackened-steel blades gleaming with lightning reflections.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; long emerald-green phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thick, straight brows; a slim, refined nose; thin soft rose-pink lips with a defined cupid's bow; pale skin with wind-flushed cheeks.\nMakeup: a sharp black wing liner, a faint smudge of soot at one cheekbone, a soft rose-pink lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, sturdy shoulders; glossy jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep teal, tied in a high, swinging ponytail at the crown, with long side-swept bangs, a brass-buckled leather tie at the nape.\nSkin marks: a small oxblood-ink crow-and-compass tattoo on her right forearm — flat on the skin.\nCreature motif, worn rather than grown: a tilted navy captain's tricorn edged in gold, a cluster of long black crow feathers sweeping back from its brass cockade, brass storm-goggles strapped around its crown; a long storm cloak of oiled black canvas lined with layered black feathers, split at the back into two wide wing-shaped tails held taut by thin brass ribs and snapping in the wind. Her weapon carries the third sign: a brass war-fan of overlapping blackened-steel feather blades on a riveted brass hub, a small piston snapping it open, a crackle of storm light caught between the blades. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: stern, proud and quick-tempered — she is deciding whether you are worth teaching.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped military dress jacket with brass epaulettes and frogging, a high collar, a short fitted skirt and tall riding boots.\nDetails: gold frogging in a feather-quill pattern, a brass spyglass at her belt, a row of rank pins shaped like tiny feathers, leather gauntlets.\nColours: deep navy and black with brass and gold, accents of teal.\nExposure (bold): the jacket worn open over a low-cut corset with natural cleavage, the short skirt over bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the rain-lashed upper deck of a giant iron sky-battleship flying through a thunderstorm at night: brass railings and rigging straining, huge propellers churning the clouds, lightning splitting the sky, smaller escort airships glowing in the storm.\nPower: gusts of steam and loose black feathers swirl in the wind of her fan.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the war-fan snapped open and raised high in one hand against the wind, the other hand gripping a brass rail; a fierce, exhilarated grin with narrowed eyes.\nLight: cold blue-white flashes of lightning, warm brass lamp glow on the deck, rain streaking silver.\nComposition: her whole figure from the tips of the crow feathers on her tricorn to both feet inside the frame with clear margins, about four-fifths of the image height, the straining rigging, brass railings and lightning-split clouds around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a long red nose, a beak or a tengu mask over her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1282,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1282
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  "seconds": 21.301,
+  "png_sha256": "74bd2f6d4ba1021a1330cb98ec05a1866e37a8f4384f236e01105d018c743c19",
+  "prompt_sha256": "17e9d4c41609b96838493c34e359663fc9a2049af66bdabcf4f314407d3a7d69",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "gpt1",
+  "summary": "A raven-haired tengu airship captain in an open officer's jacket with a piston war-fan on the storm-lashed deck of a sky-battleship at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tengu_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
