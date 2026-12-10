@@ -1,0 +1,72 @@
+{
+ "atelier": "bestiary",
+ "card": "rusalka",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "rusalka_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7489ef2531e63425520a314d8d4ac82b8de298c77237c590d97c27e9d439ae7a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "hair_salon",
+  "ofam": "workwear",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "rail",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "own": "cyberpunk",
+  "placeText": "a half-flooded hair salon in a neon megacity — ankle-deep rainwater over checkered tiles, aqua and pink light without readable text glowing through a steamed window, a long mirror counter lined with glass jars of green hair oil",
+  "ownProp": "a pale green wide-tooth comb",
+  "light": "low_warm",
+  "depth": "deep",
+  "expr": "amused",
+  "preset": "counter_cup",
+  "prop": "0",
+  "outfit": "a stylist look fitted to her body — a cropped sheer black mesh top over a black bandeau, a short wet-look vinyl apron-skirt and translucent heeled boots",
+  "scene": "she styles long wet hair for a living, leaning on her mirror counter between clients and turning a wide-tooth comb in her fingers as she checks its teeth against the light",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "rusalka_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — rusalka, the river and forest spirit of Slavic folklore who rises from the water in early summer, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a half-flooded hair salon in a neon megacity — ankle-deep rainwater over checkered tiles, aqua and pink light without readable text glowing through a steamed window, a long mirror counter lined with glass jars of green hair oil.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a stylist look fitted to her body — a cropped sheer black mesh top over a black bandeau, a short wet-look vinyl apron-skirt and translucent heeled boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a pale green wide-tooth comb at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\nScene note: she styles long wet hair for a living, leaning on her mirror counter between clients and turning a wide-tooth comb in her fingers as she checks its teeth against the light\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: silver lash accents, soft peach blush and glossy peach-pink lips; skin marks: thin aqua circuit lines like ripples along her neck and shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim headset crowned with holographic white water lilies that slowly open and close) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a liquid-blade sickle) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish face, gills or a greenish, ghostly face, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/rusalka/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "젖은 머리 전문 헤어 스타일리스트",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "49f63639d0a4b5bf0548b3a8b139945afefa0778d2860b0f207cf2408633f773",
+  "ref_sha256": "7489ef2531e63425520a314d8d4ac82b8de298c77237c590d97c27e9d439ae7a",
+  "webp": {
+   "quality": 90
+  },
+  "original_file": "cyberpunk-casual90.png",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "planned_aspect": "1:1",
+  "actual_aspect": "1:1",
+  "notes": "Original square 1254x1254 output resized proportionally to 1024x1024, without cropping or regeneration.",
+  "retries": []
+ },
+ "imported": "2026-12-10"
+}
