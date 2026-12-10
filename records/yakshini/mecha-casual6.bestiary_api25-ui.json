@@ -1,0 +1,105 @@
+{
+ "atelier": "bestiary",
+ "card": "yakshini",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_api25",
+ "ref": "yakshini_mecha_bestiary_api25_f.webp",
+ "ref_sha256": "3a569e61cb2e76c286ed07b55bbd7232adbb8f5e5fac329262d36f5dfe88259c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "velodrome",
+  "ofam": "active",
+  "item": "cycling_skinsuit",
+  "posture": "cycle_sprint",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "handle_both",
+  "left": "handle_both",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_am",
+  "season": "spring",
+  "light": "side",
+  "depth": "deep",
+  "color": "block",
+  "shade": "block_fuchsia",
+  "situ": "waist_tied",
+  "expr": "calm",
+  "preset": "cycle_sprint_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "metal_cuff_tail",
+   "id_tag"
+  ]
+ },
+ "file": "yakshini_mecha_bestiary_api25_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: an indoor velodrome — a steeply banked wooden track sweeping around a bright infield, empty stands rising behind.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a sleek one-piece track-cycling skinsuit with short sleeves and padded short legs, cycling shoes and fingerless gloves — colour-blocked in fuchsia, cobalt and lemon yellow, bold separate panels of each; every colour reads clearly at first glance; styled with matte, smooth performance fabric; right now — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: sportswear is a gym-deck kit — a compression layer with panel seams, a wrist-band monitor without readable text and grip-soled trainers. Small touches of her world: her hair in a sleek high ponytail held by a metal cuff and a dog-tag style ID pendant without readable text. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: racing a track bike low over the handlebar drops around the banked track — pedalling hard, back flat, elbows bent.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands hold the handlebars in front of her.\nGAZE: she looks toward the far distance.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (segmented vine-like cables of green armour running from her back unit over her shoulders and coiling down her arms, studded with small blossom-shaped emitters) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: almost bare, a thin gold leaf-shaped decal at one eye corner; skin marks: glowing green vein-like link seams down the sides of her neck, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim armoured headpiece with branching antenna crests shaped like budding ashoka twigs, tipped with small orange-red sensor lights) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a seed-staff) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (segmented vine-like cables of green armour running from her back unit over her shoulders and coiling down her arms, studded with small blossom-shaped emitters) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a carved stone-statue face, or bark or leaves on her face, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/yakshini/mecha-casual6.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "ee2764ff522ba4097064db78f545a9a051bfecb3bcfe8530808e89be442b3ffe",
+  "ref_sha256": "3a569e61cb2e76c286ed07b55bbd7232adbb8f5e5fac329262d36f5dfe88259c",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2569,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1705
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2912
+  },
+  "seconds": 21.82,
+  "prompt_sha256": "df981b6f95681c012133095f0eff8ef708c68ce2aec3498713039bae6d5e6960",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "789986b40743e9b1016fa5dcdef57583d010780b594972fc96bee8811bdd0355"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10"
+ },
+ "imported": "2026-12-10"
+}
