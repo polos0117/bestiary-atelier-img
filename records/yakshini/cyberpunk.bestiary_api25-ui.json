@@ -1,0 +1,48 @@
+{
+ "creature": "yakshini",
+ "ko": "야크시니",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yakshini, the blossoming tree spirit of ancient Indian sculpture and tale, reimagined as an adult woman — a guerrilla seed-runner reviving a forgotten sky garden above a neon megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Indian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long vivid jade-green phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thin, straight brows, a short snub nose, thin glossy peach lips with a defined cupid's bow; long dark lashes; warm golden-brown skin with a cool neon cast.\nMakeup: graphic green liner, a sheer peach gloss, tiny glowing dots along her cheekbones.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded shoulders and a light, swaying stance; long, heavy hot coral-pink hair in soft waves, with fine strands of teal running through it like new growth, swept over one shoulder from a deep side part, with parted curtain bangs, thin light-fibre strands glowing at the ends, a few braided strands threaded with tiny glowing flower beads.\nSkin marks: thin glowing green leaf-vein circuit lines along her collarbones and one arm — flat on the skin.\nCreature motif, worn rather than grown: a slim headset with a crown of glowing fibre-optic vines and tiny orange-red holo-blossoms; a cropped jacket with luminous vine-circuit embroidery and a living moss-and-flower panel across its back, its blossoms lit by tiny grow-lights. Her weapon carries the third sign: a vine whip — a long segmented lash of glowing green fibre-optic cable studded with orange holo-blossoms, on a slim chrome handle. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene, generous and gently proud — wherever she rests her hand, the branches answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a short techwear wrap coat with wide sleeves over a fitted inner layer, a wide buckled sash belt.\nDetails: glossy black technical fabric with glowing green seams, translucent pink vinyl panels, a strapped garter rig with seed capsules.\nColours: black and translucent pink, gunmetal, deep teal, with acid green and hot orange light.\nExposure (bold): the wrap crossed low into a deep neckline with natural cleavage, the hem short over bare thighs with a high slit at one side. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a neon megacity rooftop jungle at night: a forgotten sky garden run wild between towers, vines swallowing old billboards without readable text, puddles mirroring neon, a flowering tree under grow-lights.\nPower: holographic petals drift and flicker around her, dissolving into pixels.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her light-vine whip held loosely in her right hand, its glowing lash curling across the wet ground, her left hand holding a glowing seed capsule up at her side, a serene, dreamy smile with softly lowered lids.\nLight: acid green and hot orange neon through hanging vines, glowing blossoms lighting her face, rain sparkling.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole glowing lash fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a carved stone-statue face, or bark or leaves on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1241,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1241
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1584
+  },
+  "seconds": 19.579,
+  "png_sha256": "be88cdaa4c22d07db240240eae07cb3d688e4c17d2f0df08fa92117911758d91",
+  "prompt_sha256": "095bd6c137a772bb83213f1bf6939cc65bbf68dc969cb82524f2a1f049ec5fe6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-10",
+  "design": "ours1",
+  "sil": "wrap_coat",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yakshini_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-10"
+}
