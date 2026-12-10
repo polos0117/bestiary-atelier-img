@@ -1,0 +1,75 @@
+{
+ "atelier": "bestiary",
+ "card": "wendigo",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "wendigo_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "6d65c807c779e20c96873f4d62c911170df6d99d1623486ec604d9620ec14671",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "maintenance_shed",
+  "ofam": "workwear",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "own": "cyberpunk",
+  "placeText": "the cooling hall of a megacity data centre — towering server racks glowing ice-blue, frosted coolant pipes, cold vapour pooling on a grated floor and a single warning light",
+  "ownProp": "a slim diagnostic wand rimmed with frost",
+  "light": "low_warm",
+  "expr": "amused",
+  "preset": "half_kneel_use",
+  "prop": "0",
+  "outfit": "a cryo-tech look fitted to her body — a cropped quilted white jacket open over a fitted sports top, short white utility shorts, thigh straps and tall white tech boots",
+  "scene": "she keeps the servers cold, kneeling at an open coolant valve and breathing out a long plume of frost that settles the readings at once",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "wendigo_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — wendigo, the winter spirit of hunger from Algonquian tradition, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the cooling hall of a megacity data centre — towering server racks glowing ice-blue, frosted coolant pipes, cold vapour pooling on a grated floor and a single warning light.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a cryo-tech look fitted to her body — a cropped quilted white jacket open over a fitted sports top, short white utility shorts, thigh straps and tall white tech boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly above, looking down at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a slim diagnostic wand rimmed with frost at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\nScene note: she keeps the servers cold, kneeling at an open coolant valve and breathing out a long plume of frost that settles the readings at once\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: graphic violet liner, frosted silver highlight, a glossy cool-pink lip; skin marks: thin ice-blue glowing frost-circuit lines down her neck and one arm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim white headset with two tall branching antler fins of clear ice-blue acrylic, glowing along their edges) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a collapsible spear of white ceramic like polished bone) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a skull face or deer face, animal ears or a tail on her.",
+ "date": "2026-12-10",
+ "record": "records/wendigo/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "데이터센터 냉각 기술자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "e751ae62ee76ac708753fe4372d5bc3128e25fc4324416d17bc500365debb45f",
+  "ref_sha256": "6d65c807c779e20c96873f4d62c911170df6d99d1623486ec604d9620ec14671",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "source_image": {
+   "file": "exec-4b2039ae-c2a0-4697-9539-b7fef0c3fef1.png",
+   "sha256": "e751ae62ee76ac708753fe4372d5bc3128e25fc4324416d17bc500365debb45f",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "review": {
+   "status": "retained_original",
+   "notes": "One foot partly behind the crouched body rather than all feet clearly separated; retained unchanged."
+  }
+ },
+ "imported": "2026-12-10"
+}

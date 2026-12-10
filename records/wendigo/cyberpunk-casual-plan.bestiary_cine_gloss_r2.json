@@ -1,0 +1,529 @@
+{
+ "card": "wendigo",
+ "world": "cyberpunk",
+ "seed": 7312101,
+ "tree": 2,
+ "style": "bestiary_cine_gloss_r2",
+ "size": 11,
+ "required": "life:wd_cyberpunk_noodle_bar · hide:flower_shop · lingerie · swimwear · roleplay · cosplay:cowboy_bebop/Spike Spiegel/lingerie · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/73f12ec7e892/usage",
+ "read": {
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": {
+   "dir": "usage/records",
+   "cuts": 2460
+  },
+  "pending": {
+   "roots": [
+    "bestiary-atelier/pack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "wd_cyberpunk_noodle_bar",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "lipstick_apply",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ad_jungle",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "neon",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "paint_smear",
+   "time": "past_midnight",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "right",
+   "charm": "ear",
+   "worn": true,
+   "wtouch": [
+    "graphic_liner",
+    "tech_gloves"
+   ]
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "vending_alley",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_glasses",
+   "use": "glasses_slide",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "open_shirt_lingerie",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "rainy",
+   "cityWeather": "downpour",
+   "turn": "left",
+   "charm": "wrist",
+   "wtouch": [
+    "glow_choker",
+    "visor"
+   ]
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "dr_cloud_stairs",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_meditate",
+   "use": "",
+   "posture": "levitate_cross",
+   "support": "levitate",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_sarong_maxi",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "ostyle": {
+    "fit": "high_waist"
+   },
+   "event": "wear_cover_wind",
+   "time": "commute_pm",
+   "hair": "hairband",
+   "depth": "deep",
+   "turn": "front",
+   "charm": "neck",
+   "wtouch": [
+    "light_soles",
+    "led_cuffs"
+   ]
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "wd_cyberpunk_hover_ferry",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "rp_flight_attendant_bodysuit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "event": "wear_uni_pen_ear",
+   "time": "dawn",
+   "hair": "twin_tails",
+   "season": "spring",
+   "turn": "right",
+   "charm": "bag",
+   "wtouch": [
+    "chrome_nails",
+    "clear_sling"
+   ]
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "item": "gc_lingerie__lg_tri_bralette",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "sticks_rest",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "cowboy_bebop",
+    "character": "Spike Spiegel",
+    "cut": "lingerie",
+    "round": 1,
+    "outfit": {
+     "key": "gc_lingerie__lg_tri_bralette",
+     "design": "lingerie.lg_tri_bralette",
+     "ko": "삼각 브라렛 세트",
+     "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_tri_bralette"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "past_midnight",
+   "light": "top",
+   "spot": "right_third",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "left"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "ul_convenience_store",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "box_shelf",
+   "kind": "both",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_short_kaftan",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "ostyle": {
+    "material": "sheer_layer"
+   },
+   "event": "wg_empty_tray",
+   "time": "night_out",
+   "season": "summer",
+   "turn": "left",
+   "charm": "belt",
+   "wtouch": [
+    "chrome_clips",
+    "iridescent"
+   ]
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "swan_boat",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_low",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "od_rain_shell",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "material": "corduroy",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "right",
+   "charm": "neck",
+   "worn": true,
+   "wtouch": [
+    "clear_sling",
+    "light_soles"
+   ]
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "flower_shop",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "of_shirt_trousers",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "hide": true,
+   "color": "pastel",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "collar_open",
+    "acc": "square_glasses",
+    "pattern": "check"
+   },
+   "time": "commute_am",
+   "depth": "layered",
+   "season": "spring",
+   "charm": "wrist",
+   "wtouch": [
+    "glow_choker",
+    "visor"
+   ]
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "ride_droptower",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ride_bar_seat",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "emo",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket"
+   },
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "depth": "deep",
+   "season": "rainy",
+   "turn": "front",
+   "charm": "belt",
+   "wtouch": [
+    "led_cuffs",
+    "iridescent"
+   ]
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a grassy hilltop launch above a wide valley — standing",
+    "an amusement park at night — standing at a waist-high railing or sill",
+    "a gaslit theatre kerb at dusk — lifts a brass-cornered steamer trunk into the open luggage space",
+    "a clockwork bump-car hall — settles a velvet headband with little stitched animal ears onto her head",
+    "a retro bowling alley — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a self-service car wash bay — standing",
+    "inside a great clock tower — standing",
+    "a standing noodle bar under an overpass — glides a slim chrome lipstick that glows faintly at its tip slowly across her lower lip",
+    "a narrow back alley lined with glowing vending machines — slides slim AR glasses down her nose to look over them",
+    "a staircase of pale stone drifting through a sea of clouds at dusk — levitating cross-legged in calm meditation a little above the ground",
+    "a hover-ferry crossing the black bay — perched on a ledge or edge",
+    "an esports arena — rests a pair of glowing inflatable cheering sticks against her shoulder",
+    "a 24-hour convenience store past midnight — lifts a small storage box onto the shelf above her",
+    "a swan-shaped pedal pod with glowing trim on a calm park lake — seated on a chair",
+    "a small flower shop crowded with buckets of fresh cut flowers — standing",
+    "the seat of a hologram drop tower paused at the very top — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "charm": "ear",
+   "wtouch": [
+    "graphic_liner",
+    "tech_gloves"
+   ]
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_flight_attendant_bodysuit",
+   "gsitu": "free",
+   "recent": [
+    "a grassy hilltop launch above a wide valley — standing",
+    "an amusement park at night — standing at a waist-high railing or sill",
+    "a gaslit theatre kerb at dusk — lifts a brass-cornered steamer trunk into the open luggage space",
+    "a clockwork bump-car hall — settles a velvet headband with little stitched animal ears onto her head",
+    "a retro bowling alley — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a self-service car wash bay — standing",
+    "inside a great clock tower — standing",
+    "a standing noodle bar under an overpass — glides a slim chrome lipstick that glows faintly at its tip slowly across her lower lip",
+    "a narrow back alley lined with glowing vending machines — slides slim AR glasses down her nose to look over them",
+    "a staircase of pale stone drifting through a sea of clouds at dusk — levitating cross-legged in calm meditation a little above the ground",
+    "a hover-ferry crossing the black bay — perched on a ledge or edge",
+    "an esports arena — rests a pair of glowing inflatable cheering sticks against her shoulder",
+    "a 24-hour convenience store past midnight — lifts a small storage box onto the shelf above her",
+    "a swan-shaped pedal pod with glowing trim on a calm park lake — seated on a chair",
+    "a small flower shop crowded with buckets of fresh cut flowers — standing",
+    "the seat of a hologram drop tower paused at the very top — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "charm": "neck",
+   "wtouch": [
+    "chrome_nails",
+    "chrome_clips"
+   ]
+  }
+ ]
+}
