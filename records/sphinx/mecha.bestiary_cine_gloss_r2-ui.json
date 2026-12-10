@@ -1,0 +1,43 @@
+{
+ "creature": "sphinx",
+ "ko": "스핑크스",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "knight_frame",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the sphinx, the riddling lion-guardian of ancient Egyptian legend, reimagined as an adult woman — an orbital riddle-gate warden inspecting a silent star observatory.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Egyptian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: crisp highlights on white ceramic armour, brushed gold joints, matte black seals and small luminous sensor lenses.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round emerald green eyes, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; thin pale beige lips with a defined cupid's bow; smooth bronze-brown skin.\nMakeup: a fine brown lash line, soft neutral beige cheeks and sheer pale beige lips.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck, a small, elegant head and straight, level shoulders; heavy, glossy silver-white hair with a faint lapis blue sheen, woven into a single long braid down her back, with light, wispy bangs, a slim sensor band at her temple, the ends tucked into a slim gold ceramic sleeve at the nape.\nSkin marks: glowing amber neural-link seams from her ears down to her nape — flat on the skin.\nCreature motif, worn rather than grown: a low crescent sensor crown with two rounded gold lion-ear receiver pods and narrow striped cheek guards; a flexible segmented gold stabiliser attached visibly to the rear hip plate, its weighted black terminal resting behind her boots. Her weapon carries the third sign: a round white ceramic glyph-shield with concentric golden orbital rails and a short luminous cutting rim, projecting abstract star and spiral patterns without writing. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient, regal and quietly amused — she already knows the answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: knight-like mecha armour — a tall crested collar, a long armoured coat-tail skirt falling to the ankles at the back, gauntlets and sabatons.\nDetails: satin ceramic shells, lapis inlaid circuit paths, brushed gold fasteners and amber lens studs.\nColours: pearl white with lapis-blue recesses, brushed gold trim and tiny amber lights.\nExposure (bold): the front open by design at a deep neckline window with cleavage and at bare upper thighs below the chest plate. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an orbital observatory above a desert planet, curved glass revealing the planet and stars, a sealed circular riddle-gate with abstract geometric rings.\nPower: a faint amber shield-field hums in hexagons in front of her glyph-shield.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left forearm presenting the round glyph-shield beside her hip, her right hand touching a small spherical control on a waist-high rail; a faint closed-mouth smile and softly focused, composed eyes.\nLight: soft planetary dawn reflected through the glass, cool starlight on the ceramic and amber glow from the shield.\nComposition: her whole figure from the top of her sensor crown to both feet inside the frame with clear margins, about four-fifths of the image height, the entire mechanical stabiliser and shield inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "an orbital riddle-gate warden inspecting a silent star observatory.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "straight_thin",
+  "nose": "button",
+  "lips": "thin_bow",
+  "eye_color": "emerald green",
+  "lip": "pale beige",
+  "hair": {
+   "main": "silver-white",
+   "accent": "lapis blue"
+  }
+ },
+ "makeup": "a fine brown lash line, soft neutral beige cheeks and sheer pale beige lips",
+ "expression": "a faint closed-mouth smile and softly focused, composed eyes",
+ "file": "sphinx_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "71777af01d71ede69c98b60c473a4f6b3128ac400db70cfeb6e755caedb82d2a",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-10"
+}
