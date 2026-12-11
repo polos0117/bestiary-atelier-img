@@ -1,0 +1,73 @@
+{
+ "creature": "anansi",
+ "ko": "아난시",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "diver",
+ "hair": "side_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the anansi, the clever spider storyteller of Akan folklore, reimagined as an adult woman — a deep-sea salvage diver who brings sunken story boxes up from shipwrecks for a brass submarine harbour.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: rubberised canvas with a wet gloss, weathered brass with a green patina, riveted copper, thick glass portholes and bright seawater droplets on her skin.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large, round cornflower-blue eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; plush, heart-shaped soft coral lips; warm honey-tan skin with a lightly sun-touched glow.\nMakeup: a light sea-blue shimmer on her lids with a thin brown liner, a fresh flush across her nose and cheeks, a soft coral lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, nimble shoulders and quick hands; dusty rose-pink hair in soft, glossy loose waves, with a few fine strands of pale sea-silver wound through it like spun thread, gathered into one thick braid over her shoulder, with light, wispy bangs, a brass bobbin-shaped clasp holding the hair back at one side.\nSkin marks: a fine brass-ink spider-and-spool tattoo on her right forearm — flat on the skin.\nCreature motif, worn rather than grown: a brass diving-helmet visor ring worn as a crown around her head, its front set with a cluster of eight small round portholes like a spider's eyes, the glass dome itself hooked at her hip; an air-tank harness on her back of two riveted copper cylinders, with four jointed brass grappling arms folding out above and beside her shoulders like spider legs, little pistons hissing at each joint — equipment strapped to her, not part of her body. Her weapon carries the third sign: a brass harpoon gun with a coiled reel of fine steel line, a small watertight brass story box locked into its stock under a round glass window. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick-witted, teasing and endlessly curious — she is already spinning a story about you.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a brass-age diving-suit outfit — a fitted rubberised-canvas suit with a brass collar ring, riveted shoulder plates and weighted boots.\nDetails: brass collar bolts, riveted copper shoulder plates, a web pattern of brass rivets across the suit, a depth gauge and a knife strapped to her thigh, chunky weighted boots with brass toecaps.\nColours: sea-teal canvas as the dominant colour, weathered brass, with accents of copper and rose.\nExposure (bold): the suit cut open by design into a deep neckline below the brass collar with natural cleavage, cut high at the hips over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a brass submarine harbour inside a vast sea cave at dawn: a riveted submarine moored at an iron pier, chains and winches hauling a dripping salvage crate, gas lamps on the walls, sea light pouring in from the cave mouth over the green water.\nPower: drifting steam and fine silver wires glinting in the air around her spindle.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her harpoon gun resting on her right shoulder, her left hand pushing a wet strand of hair back from her face; a breathless, delighted laugh with sparkling eyes, as if she just surfaced with a treasure.\nLight: cool green sea light from the cave mouth, warm gaslight on the brass, rippling water reflections across her and the pier.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the whole harpoon gun and the four brass grappling arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, spider or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, extra eyes, fangs or mandibles on her face, spider legs growing from her own body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1339,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1339
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1682
+  },
+  "seconds": 20.34,
+  "png_sha256": "4903d564ebe99ceedd5dc197d609f28e6161d004f51c22563e2178052959434d",
+  "prompt_sha256": "afd83891c633787e1fec17860a802d7c89926aff9940706c5e514591c64a0eb6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt2",
+  "summary": "A rose-braided salvage diver in a sea-teal diving suit with a brass harpoon gun in a submarine sea-cave harbour at dawn.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "anansi_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11",
+ "summary": "A rose-braided salvage diver in a sea-teal diving suit with a brass harpoon gun in a submarine sea-cave harbour at dawn.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "round_large",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "heart",
+  "eye_color": "cornflower-blue",
+  "lip": "soft coral",
+  "hair": {
+   "main": "dusty rose-pink",
+   "accent": "pale sea-silver"
+  }
+ },
+ "makeup": "a light sea-blue shimmer on her lids with a thin brown liner, a fresh flush across her nose and cheeks, a soft coral lip",
+ "expression": "a breathless, delighted laugh with sparkling eyes, as if she just surfaced with a treasure"
+}
