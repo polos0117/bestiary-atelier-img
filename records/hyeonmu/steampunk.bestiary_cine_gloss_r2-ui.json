@@ -1,0 +1,45 @@
+{
+ "creature": "hyeonmu",
+ "ko": "현무",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "duster",
+ "hair": "high_pony",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the hyeonmu, the Black Tortoise-and-Serpent guardian of the north from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — the northern lock-gate surveyor keeping winter floodwater behind iron gates.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished brass edges catching amber lamplight, matte black rubberised canvas and cool riveted steel.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long almond-shaped muted violet eyes, fully open with the iris clearly visible; softly arched brows; a slim, refined nose; thin pink-beige lips with a defined cupid's bow; fair skin with a cold flush from the sea wind.\nMakeup: soft taupe lashes, a translucent cheek flush and a pink-beige lip.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, sturdy shoulders; sleek pale champagne-blonde hair with a deep teal gleam at its ends, like light under dark water, tied in a high, swinging ponytail at the crown, with long side-swept bangs, a leather tie wrapped with thin brass wire at the nape.\nSkin marks: a small black-ink compass-star tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a brass surveyor headband with a black hexagonal enamel plate and small folded lens; a compact tortoiseshell-patterned pressure backpack of black steel and a serpentine copper breathing tube across one shoulder. Her weapon carries the third sign: a long brass sounding harpoon with a hexagonal guard and a black steel serpent-shaped chain spool. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, patient and immovable — she listens long before she speaks, and once she has promised her protection it never wavers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long canvas duster coat worn open over a corset and short breeches.\nDetails: cream waxed canvas with black seams, sea-blue stitched hexagons and oxidised copper fasteners.\nColours: cream canvas dominant with black leather, sea-blue panels and oxidised copper trim.\nExposure (bold): the coat open over a corset cut into a deep neckline with natural cleavage, a band of bare waist, short breeches over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a sheltered iron maintenance balcony above a northern canal lock: huge riveted gates, copper pistons and frost-covered stone arches, still black water beneath a winter sunset.\nPower: cold sea spray and drifting steam swirl slowly around her harpoon.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the sounding harpoon upright with its point clear of her head, her right hand supporting a small brass pressure instrument at waist height; a composed watchful gaze with lips softly closed.\nLight: copper winter sunset reflected on the gate pistons, soft blue shadows under the arches.\nComposition: her whole figure from the top of her ponytail and headband to both feet inside the frame with clear margins, about four-fifths of the image height, the entire upright harpoon, coat tails and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tortoise, extra snake or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tortoise or snake face, a beak, scales on her face or slit snake pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the northern lock-gate surveyor keeping winter floodwater behind iron gates.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "slim",
+  "lips": "thin_bow",
+  "eye_color": "muted violet",
+  "lip": "pink-beige",
+  "hair": {
+   "main": "pale champagne-blonde",
+   "accent": "deep teal"
+  }
+ },
+ "makeup": "soft taupe lashes, a translucent cheek flush and a pink-beige lip",
+ "expression": "a composed watchful gaze with lips softly closed",
+ "file": "hyeonmu_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "d5c55f0a060bdaf7bf03fffda9924dbc4f03e9ca03e15e4f408a9f5dd6b85287",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 6,
+  "actual_notes": "Generated pressure-dial markings appear despite no-lettering constraint. Harpoon and hose hardware, coat and outfit details vary from the text design. Completed image retained without regeneration."
+ },
+ "imported": "2026-12-11"
+}
