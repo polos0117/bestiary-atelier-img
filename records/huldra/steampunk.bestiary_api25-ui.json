@@ -1,0 +1,49 @@
+{
+ "creature": "huldra",
+ "ko": "훌드라",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the huldra, the alluring cow-tailed forest spirit of Norwegian and Swedish folklore, reimagined as an adult woman — the bold deck mate of a paddle steamer plying the fjords, sounding the horn through the mist.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scandinavian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: crisp navy and white sailcloth, salt-weathered teak, gleaming polished brass, wet rope and soft red wool.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large amber-gold doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; a generous mouth whose corners lift easily, lips of soft coral; fair skin with sun-flushed cheeks.\nMakeup: wind-flushed cheeks with a scatter of freckles, a clear sheen on the lids, a soft coral lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long limbs and an easy, upright bearing; very long, thick copper-red hair with a soft wave, fine strands of sun-bleached gold running through it like wild grass, tied in a high, swinging ponytail at the crown, with blunt straight bangs, a strip of birch bark wound with a brass pin in her hair.\nSkin marks: a small moss-ink tattoo of a birch twig and a horn on her shoulder — flat on the skin.\nCreature motif, worn rather than grown: a jaunty navy sailor's cap banded with birch bark and pinned with a sprig of brass birch leaves; a long fringed leather rope-tail hanging from the back of her belt to her calves and ending in a brush of fawn horsehair, swaying as she moves, with small brass ship's bells at her belt. Her weapon carries the third sign: a brass fog-horn cannon wound in birch bark, its barrel flaring into the wide bell of a lur, a small boiler and pressure gauge at the stock venting steam. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: teasing, graceful and aloof — she lures you closer with a song and is gone before you reach her.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a sailor blouse with a broad square collar, a high-waisted short pleated skirt and laced deck boots.\nDetails: brass anchor buttons, red piping along the square collar, a knotted rope belt, small birch-leaf embroidery on the collar corners.\nColours: navy, white and brass, with red and birch-white accents.\nExposure (bold): the blouse tied up and opened low into a deep neckline with natural cleavage, a bare midriff, the pleated skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the bow deck of a great paddle steamer gliding through a misty fjord at morning: towering green cliffs with waterfalls, the giant churning paddle wheel and twin smokestacks behind her, gulls of mist, a turf-roofed village on the shore.\nPower: rings of white steam pulse out from the bell of her horn cannon.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand resting the fog-horn cannon on her shoulder, her left hand gripping the ship's rail; a cheeky, open-mouthed laugh.\nLight: soft silvery morning light through the mist with warm sun breaking over the cliffs.\nComposition: her whole figure from the top of her ponytail to both feet inside the frame with clear margins, about four-fifths of the image height, the steamer's bow, the paddle wheel and the misty fjord cliffs filling the space around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, cow or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a cow face, cow ears or a face of tree bark, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1262,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1262
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1605
+  },
+  "seconds": 18.085,
+  "png_sha256": "6268c477b0bb6ac890a568090d4ad9fe6feefb7ed470391e216aea73ca1d2699",
+  "prompt_sha256": "208ce8c9ce96eb479244237e5edb8b188185ddbfc3f959ad54325972096241f3",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt1",
+  "summary": "피오르 외륜 증기선의 갑판 항해사",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "huldra_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}

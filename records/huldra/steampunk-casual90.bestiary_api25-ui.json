@@ -1,0 +1,103 @@
+{
+ "atelier": "bestiary",
+ "card": "huldra",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_api25",
+ "ref": "huldra_steampunk_bestiary_api25_f.webp",
+ "ref_sha256": "30fe2d69b321e6d96fee03fb6940205be1cf4b24f79c6d538234ff3b5d25f451",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "street_shop",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "a cheese cellar of a steam-age dairy town — great wheels of cheese on timber racks to the ceiling, brass thermometers and a hissing humidity pipe, lantern light on whitewashed stone",
+  "ownProp": "a small brass cheese hammer",
+  "light": "top",
+  "spot": "right_third",
+  "expr": "nostalgic",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a cheesemaker look fitted to her body — a short moss-green corset dress with a sweetheart neckline, a cream linen apron, rolled stockings and laced ankle boots",
+  "scene": "she ages the town's cheeses, turning a heavy wheel on its rack and tapping it to listen, steam curling from the pipe beside her",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "huldra_steampunk_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — huldra, the alluring cow-tailed forest spirit of Norwegian and Swedish folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a cheese cellar of a steam-age dairy town — great wheels of cheese on timber racks to the ceiling, brass thermometers and a hissing humidity pipe, lantern light on whitewashed stone.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a cheesemaker look fitted to her body — a short moss-green corset dress with a sweetheart neckline, a cream linen apron, rolled stockings and laced ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a small brass cheese hammer in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\nScene note: she ages the town's cheeses, turning a heavy wheel on its rack and tapping it to listen, steam curling from the pipe beside her\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — skin marks: a small moss-ink tattoo of a birch twig and a horn on her shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a wide-brimmed felt hat banded with birch bark and pinned with a sprig of brass birch leaves) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a horn cannon) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a cow face, cow ears or a face of tree bark, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/huldra/steampunk-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "증기 낙농장 치즈 장인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "1b934411bc08bab9cac15ca7bca60bafea85f5ea5b57520facf079dd8b1a7ba4",
+  "ref_sha256": "30fe2d69b321e6d96fee03fb6940205be1cf4b24f79c6d538234ff3b5d25f451",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2418,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1554
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2857
+  },
+  "seconds": 19.51,
+  "prompt_sha256": "a04c2082b49869c8e61b3080a2a5db849599c81e350de8734e9cc1a6a50afc9c",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "7c626b02eb8b97e36e0618fa253e197063d6a39492f971d85f8c1dde480804e3"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "error 520"
+   },
+   {
+    "n": 2,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11"
+ },
+ "imported": "2026-12-11"
+}
