@@ -1,0 +1,47 @@
+{
+ "creature": "sphinx",
+ "ko": "스핑크스",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "petal_skirt",
+ "hair": "half_up",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the sphinx, the riddling lion-guardian of ancient Egyptian legend, reimagined as an adult woman — a seed-vault riddle custodian tending the climate archive in a near-future desert conservatory.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Egyptian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: satin technical knit, fine photovoltaic glass, translucent honey bio-resin, smooth mycelium leather and polished white composite.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned pale violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; soft, medium pale sand-beige lips; warm bronze-brown skin with a sunlit glow.\nMakeup: light neutral eyelid shading, a subtle beige cheek glow and pale sand-beige lips.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck, a small, elegant head and relaxed shoulders; heavy, glossy platinum blonde hair with a faint pale mint sheen, worn half-up, half-down, the top section tied back, with parted curtain bangs, small terracotta beads on a few fine braids.\nSkin marks: a delicate gold sun-and-leaf line around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim white composite brow-band with two circular lion-ear sensors of translucent amber resin on mechanical mounts; a braided white fibre cable clipped to her hip like an artificial lion tail, ending in a dark tassel. Her weapon carries the third sign: a circular handheld riddle-projector disc of white composite with layered transparent solar-glass petals and abstract revolving spiral lights, never text. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient, regal and quietly amused — she already knows the answer.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a fitted bodice and a short skirt of layered stiff petal-shaped panels flaring at the hips.\nDetails: sand-white engineered fabric with succulent-green photovoltaic petal panels, terracotta bio-resin closures and warm gold microfilament edging.\nColours: succulent green dominant with sand white, terracotta and restrained warm gold.\nExposure (bold): the bodice cut into a deep sweetheart neckline with natural cleavage and bare shoulders, the petal skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the interior of a luminous urban seed-vault conservatory with glass botanical capsules, white composite climate columns and a panoramic view of planted desert towers.\nPower: warm motes of golden light and fine sand sparkle around her disc.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand supporting the projector disc vertically against her hip, her left hand holding a sealed clear seed capsule at chest level; a gentle closed-lip smile with steady, serene eyes.\nLight: bright diffused afternoon daylight through a photovoltaic glass roof, leaf reflections and warm white archive lighting.\nComposition: her whole figure from the top of her sensor headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the full belt cord and projector disc inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face or muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a seed-vault riddle custodian tending the climate archive in a near-future desert conservatory.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "soft_medium",
+  "eye_color": "pale violet",
+  "lip": "pale sand-beige",
+  "hair": {
+   "main": "platinum blonde",
+   "accent": "pale mint"
+  }
+ },
+ "makeup": "light neutral eyelid shading, a subtle beige cheek glow and pale sand-beige lips",
+ "expression": "a gentle closed-lip smile with steady, serene eyes",
+ "file": "sphinx_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "a13aead9b3406d749d0b3c952b12f28ef2a59b7bb1276de3cdcfeeb1e72888e7",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 6,
+  "actual_notes": [
+   "Selected image keeps the white and green bodice with petal skirt, seed capsule and circular projector. Hair reads warm pale blonde; preserve the chosen reference appearance for casual images."
+  ]
+ },
+ "imported": "2026-12-11"
+}
