@@ -1,0 +1,43 @@
+{
+ "creature": "tengu",
+ "ko": "텐구",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "palazzo",
+ "hair": "lob",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tengu, the crow-winged mountain spirit of Japanese folklore, reimagined as an adult woman — a mountain canopy airflow architect surveying an elevated botanical bridge.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine photovoltaic fabric, satin technical knit, translucent bio-resin and smooth white composite.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round violet eyes, fully open with the iris clearly visible; thin, straight brows; a slim, refined nose; soft, medium light pink lips; fair skin with a light sun-kissed warmth.\nMakeup: subtle taupe eyeliner, light pink cheeks and light pink lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, relaxed shoulders; ink black hair with sharp, feather-like layered ends and a hidden underlayer of muted crimson, cut to a shoulder-length lob, with parted curtain bangs, a slim moss-green cord braided through one side.\nSkin marks: a delicate charcoal feather-and-leaf line around her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a white composite hair clip with a pair of swept black feather-shaped solar fins; a detachable back-mounted glider harness carrying two segmented crow-feather photovoltaic panel arrays, visibly attached by straps and mechanical hinges. Her weapon carries the third sign: a folding wind fan of black feather-shaped solar-glass blades with a white composite handle and a green turbine core. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: stern, proud and quick-tempered — she is deciding whether you are worth teaching.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a one-shoulder cropped top and floor-length pleated palazzo trousers of technical fabric.\nDetails: charcoal photovoltaic technical fabric, white bio-resin clasps, moss-green seam inlays and thin silver feather filigree.\nColours: charcoal and white with moss-green panels, silver clasps and tiny deep crimson details.\nExposure (bold): the one-shoulder top cut into a deep neckline with natural cleavage, a bare midriff, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an elevated botanical bridge between white mountain arcology towers, vertical orchards and slim transparent wind collectors above a misty green valley.\nPower: swirling leaves and bright air-ribbons spiral around her wind fan.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding an open black solar-feather wind fan upright beside her shoulder, her right hand holding a small white airflow sensor at waist level; a serene, attentive gaze with softly closed lips.\nLight: clear early-evening sunlight with a pale peach sky and soft reflected light from white bridge rails.\nComposition: her whole figure from the tips of her solar equipment to both feet inside the frame with clear margins, about four-fifths of the image height, both glider arrays fully contained inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a long red nose, a beak or a tengu mask over her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a mountain canopy airflow architect surveying an elevated botanical bridge.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "straight_thin",
+  "nose": "slim",
+  "lips": "soft_medium",
+  "eye_color": "violet",
+  "lip": "light pink",
+  "hair": {
+   "main": "ink black",
+   "accent": "muted crimson"
+  }
+ },
+ "makeup": "subtle taupe eyeliner, light pink cheeks and light pink lips",
+ "expression": "a serene, attentive gaze with softly closed lips",
+ "file": "tengu_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "e7ce4e2fe8d7e53ad53eb4a40158d59dfaf72637af7d63eef78d2344e061eec0",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-11"
+}
