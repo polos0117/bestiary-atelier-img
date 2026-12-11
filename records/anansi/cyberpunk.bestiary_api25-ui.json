@@ -1,0 +1,73 @@
+{
+ "creature": "anansi",
+ "ko": "아난시",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "biker",
+ "hair": "wolf_cut",
+ "bangs": "centre",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the anansi, the clever spider storyteller of Akan folklore, reimagined as an adult woman — a skyway courier who races secret stories across the city on a neon motorbike.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: scuffed black leather with a soft sheen, matte carbon fibre, brushed gunmetal, red-glowing light strips and rain droplets on her skin.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long icy-blue phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small nose with a delicately pointed tip; plush, heart-shaped soft cherry lips; smooth golden-tan skin with a cool, satin sheen.\nMakeup: a smudged charcoal liner with a red light-line at the outer corners, a soft flush on her cheekbones, a satin soft cherry lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, nimble shoulders; vivid cherry-red hair in soft, glossy loose waves, with a few fine strands of smoky silver wound through it like spun thread, cut in a shaggy, layered wolf cut to the shoulders, parted in the centre with no bangs, thin light-fibre strands glowing at the ends, a few strands clipped with small glowing cyan cuffs.\nSkin marks: thin glowing cyan circuit-lines in a web pattern across her collarbones — flat on the skin.\nCreature motif, worn rather than grown: a riding helmet hooked on her hip and, on her brow, a pair of wraparound rider goggles of smoked glass with eight tiny red lens-lights set in a row across the top like a spider's eyes; a carbon-fibre spine plate on her back with four jointed gunmetal grapple legs folding over her shoulders and down beside her waist like a spider's, red light at each joint — equipment, not part of her body. Her weapon carries the third sign: a heavy gunmetal grapple gun with a small armoured story box clamped into its stock, firing a red glowing cable that snaps open into a net. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick-witted, teasing and endlessly curious — she is already spinning a story about you.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a cropped armoured biker jacket over a leather corset, chaps-style leather trousers open at the thigh and heavy boots.\nDetails: black leather with red-glowing piping, gunmetal buckles, a web pattern quilted into the jacket, knee armour, fingerless riding gloves, a courier satchel with a red light strip.\nColours: black leather as the dominant colour, cherry red, with accents of gunmetal and icy blue.\nExposure (bold): the corset cut into a deep neckline with natural cleavage, a bare midriff, bare thighs showing through the chaps. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an elevated neon skyway at night in the rain: her sleek motorbike parked at the edge, its headlight cutting through the drizzle, glowing lane lines, towers and holo-billboards of glyph-like shapes only rising all around, traffic streaks below.\nPower: glowing cyan threads of data spin around her in a loose web, flickering with abstract, unreadable patterns.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her grapple gun held low at her side in her right hand, her left hand pushing her goggles up her brow; a cocky, crooked smirk with narrowed eyes, as if daring you to keep up.\nLight: red and blue neon from the billboards, the white headlight beam through the rain, wet reflections on the road and leather.\nComposition: her whole figure from the top of her goggles to both feet inside the frame with clear margins, about four-fifths of the image height, the whole grapple gun and the four grapple legs fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, spider or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, extra eyes, fangs or mandibles on her face, spider legs growing from her own body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1326,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1326
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1669
+  },
+  "seconds": 18.117,
+  "png_sha256": "e9719c5c75502606ecf0f8e8b8973099003bc630dee779a3aa894487671209d5",
+  "prompt_sha256": "dc7ba6023a38e0f6f3ee8c5d6707af188b9f1a790526ab30d266c1e64401fdd8",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt2",
+  "summary": "A cherry-red wolf-cut skyway courier in black biker leather with a red grapple gun beside her motorbike on a rainy neon skyway.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "anansi_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11",
+ "summary": "A cherry-red wolf-cut skyway courier in black biker leather with a red grapple gun beside her motorbike on a rainy neon skyway.",
+ "person": {
+  "face_shape": "diamond",
+  "eyes": "phoenix",
+  "brows": "high_arch",
+  "nose": "pointed",
+  "lips": "heart",
+  "eye_color": "icy-blue",
+  "lip": "soft cherry",
+  "hair": {
+   "main": "vivid cherry-red",
+   "accent": "smoky silver"
+  }
+ },
+ "makeup": "a smudged charcoal liner with a red light-line at the outer corners, a soft flush on her cheekbones, a satin soft cherry lip",
+ "expression": "a cocky, crooked smirk with narrowed eyes, as if daring you to keep up"
+}
