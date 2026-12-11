@@ -1,0 +1,49 @@
+{
+ "creature": "rusalka",
+ "ko": "루살카",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the rusalka, the river and forest spirit of Slavic folklore who rises from the water in early summer, reimagined as an adult woman — a holo-idol singer who keeps a rain-soaked rooftop pool club dancing until dawn.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Eastern European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white glossy vinyl with liquid highlights, iridescent holographic film, brushed silver chrome and glowing amber light-fibre trim.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a gently long oval face with a slender jaw; long almond-shaped warm amber-gold eyes, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; soft, medium glossy coral lips; cool, pale skin.\nMakeup: a gold glitter liner flick, a soft apricot glow on her cheeks and a glossy coral lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender shoulders and a languid bearing; long, damp-looking icy platinum-blonde hair in loose, rippling waves with a warm gold holographic sheen like river water, tied in two long tails high on her head, with blunt straight bangs, thin light-fibre strands glowing at the ends, wet-look ends threaded with tiny glowing droplet beads.\nSkin marks: thin aqua circuit lines like ripples along her neck and shoulder — flat on the skin.\nCreature motif, worn rather than grown: two hair clips shaped as chrome water-lily blossoms at the base of her tails, each with a softly glowing amber stamen; a short cropped jacket of iridescent holo-film with a collar cut like overlapping lily pads, rain beading on its surface. Her weapon carries the third sign: a liquid-blade sickle — a pearl-white handle styled like a stage microphone with a chrome water-lily guard, projecting a short curved blade of circulating golden-lit water held in a magnetic field. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: dreamy, playful and quietly dangerous — she laughs easily and wants you to dance with her until dawn.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a stage idol outfit — a structured corset top with glowing trim, a short tiered skirt, arm warmers and platform boots.\nDetails: amber light-fibre piping along the corset seams, tiny lily-pad sequins on the tiered skirt, a slim chrome choker with a droplet charm, holographic arm warmers.\nColours: pearl white and holographic iridescence as the dominant colours, with brushed silver, warm amber glow and small accents of lily white.\nExposure (bold): the corset top cut into a deep neckline with natural cleavage and bare shoulders, a bare midriff, the tiered skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a rooftop infinity-pool club of a neon megacity in warm night rain: a glass stage floating in the middle of the glowing pool, dancers' silhouettes beyond the spray, skyscrapers with glyph-like billboards without readable text, rain streaking through amber spotlights.\nPower: glowing droplets of water float upward around her through the rain.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, the liquid-blade sickle held up near her lips like a microphone in her right hand, her left hand stretched out toward the viewer as if pulling them into the dance; a wide, laughing open-mouthed smile mid-song, eyes crinkled with delight.\nLight: warm amber and gold stage spotlights cutting through the rain from above, glowing pool light rippling up from below.\nComposition: her whole figure from the top of her twin tails to both feet inside the frame with clear margins, about four-fifths of the image height, the floating glass stage and the spotlight beams in the rain; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a fish face, gills or a greenish, ghostly face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1306,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1306
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1649
+  },
+  "seconds": 19.198,
+  "png_sha256": "ecda0f523486e553a97d1579343dc3a61c3485e4200f7c53ff7a381735c51a04",
+  "prompt_sha256": "6c4c7119c8b77273f5c449a0fdfbd8b13dc69945504890ad9d660aa9f53c8e67",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt1",
+  "summary": "비 오는 옥상 수영장 클럽의 홀로 아이돌 가수",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "rusalka_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
