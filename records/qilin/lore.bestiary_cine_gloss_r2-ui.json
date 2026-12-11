@@ -1,0 +1,43 @@
+{
+ "creature": "qilin",
+ "ko": "기린",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "sash_robe",
+ "hair": "back_braid",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the qilin, the gentle auspicious beast of Chinese legend who appears only in the age of a wise ruler, reimagined as an adult woman — a keeper of auspicious seals standing at a Han mountain pass watchtower at dusk.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a pearly glow on silk, fine translucent gauze, cool white jade and luminous scale edges.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round soft violet eyes, fully open with the iris clearly visible; soft, feathered brows; a slim, refined nose; soft, medium pale rose-beige lips; porcelain-fair skin with a warm peach undertone.\nMakeup: a soft rose-beige cheek haze, fine charcoal lash shading and pale rose-beige lips.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders and a long, graceful neck; muted copper-red hair whose ends curl softly like auspicious clouds and catch an iridescent ivory-gold shimmer, woven into a single long braid down her back, swept back off her forehead, a small white jade hairpin carved with a cloud scroll.\nQilin traits, part of her own body: two small, soft branching antlers of pale ivory-gold above her temples — only a hand's height, with rounded tips, nothing like long dragon horns; small patches of iridescent jade-to-gold scales on the caps of her shoulders and the backs of her upper arms, blending into her skin; one slender lion-like tail from her lower back with a full, curling tuft at its tip, reaching her knees. Her face, legs and feet stay human.\nPersonality: gentle, warm and quietly radiant — so light of step she never bends a blade of grass.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the small antlers, the scale patches and the tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — HAN CHINA\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a Han silk cross-wrapped robe cinched with a broad ivory sash, long folded sleeve panels and a split walking skirt, narrow jade plaques on the sash, cloud-toed woven silk shoes, small gold-thread cloud patterns.\nColours: cinnabar-red silk with ivory folds, muted jade-green edging and tiny pale-gold accents.\nExposure (bold): the robe open in a deep neckline with natural cleavage, both shoulders uncovered and one high skirt slit revealing the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a Han mountain pass with a rammed-earth watchtower, a low timber gate, layered misty ridges and rose-gold auspicious clouds in the evening sky.\nPower: a soft golden mist of auspicious cloud swirls around her, pale flames flickering harmlessly at its edges.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand presenting a small unlettered white jade seal, her left hand holding a closed silk-wrapped document case at her side; a composed tender gaze and a very slight closed-lip smile.\nLight: warm rose dusk light with a soft ivory rim along her antlers and scales.\nComposition: her whole figure from the rounded antler tips to both feet inside the frame with clear margins, about four-fifths of the image height, her entire tufted tail visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, deer, horse or other animal. No captions, lettering, logo, watermark or frame border. Han-dynasty Chinese clothing, architecture and materials only — no later Tang, Ming or Qing dress, no qipao, no readable characters or symbols.\nAvoid: a deer, horse or dragon face, a muzzle, hooves, long dragon horns or tall antlers, fur on her body, wings, extra tails, a tail growing from anywhere but her lower back, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a keeper of auspicious seals standing at a Han mountain pass watchtower at dusk.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "slim",
+  "lips": "soft_medium",
+  "eye_color": "soft violet",
+  "lip": "pale rose-beige",
+  "hair": {
+   "main": "muted copper-red",
+   "accent": "ivory-gold"
+  }
+ },
+ "makeup": "a soft rose-beige cheek haze, fine charcoal lash shading and pale rose-beige lips",
+ "expression": "a composed tender gaze and a very slight closed-lip smile",
+ "file": "qilin_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "c4ba457b5c7b8d504cae4e4184b0c645275c0cc6c8883adec73d9c17cb545c9a",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-11"
+}

@@ -1,0 +1,76 @@
+{
+ "atelier": "bestiary",
+ "card": "qilin",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "qilin_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "b7feb91511b229bc6a50458e4c01a030e4dd4de711e64a7557fe9e67eaed8f59",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_qilin_market_town",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "spring",
+  "own": "lore",
+  "placeText": "a herbalist's shop on the market street of a Han county town — a timber counter under a tiled eave, drawers of dried roots and flowers, bundles of herbs hanging from the beams and a small bronze scale",
+  "ownProp": "a small bronze herb scale",
+  "light": "side",
+  "depth": "flat",
+  "expr": "amused",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "an apothecary look fitted to her body — a short ivory silk wrap top crossed low and tied at the waist, a jade-green wrapped skirt slit to the thigh, a pink sash and cloud-toed silk shoes",
+  "scene": "she weighs out a remedy for a traveller, standing at the counter with both hands busy balancing dried herbs on the small bronze scale",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "qilin_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — qilin, the gentle auspicious beast of Chinese legend who appears only in the age of a wise ruler, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the palace courts, terraced fields and misty river valleys of Han-dynasty China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a herbalist's shop on the market street of a Han county town — a timber counter under a tiled eave, drawers of dried roots and flowers, bundles of herbs hanging from the beams and a small bronze scale.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: an apothecary look fitted to her body — a short ivory silk wrap top crossed low and tied at the waist, a jade-green wrapped skirt slit to the thigh, a pink sash and cloud-toed silk shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly above, looking down at her; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a small bronze herb scale in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\nScene note: she weighs out a remedy for a traveller, standing at the counter with both hands busy balancing dried herbs on the small bronze scale\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft rose-beige cheek haze, fine charcoal lash shading and pale rose-beige lips.\n\nBODY: her qilin traits stay exactly as in the attached image — two small, soft branching antlers of pale ivory-gold above her temples — only a hand's height, with rounded tips, nothing like long dragon horns; small patches of iridescent jade-to-gold scales on the caps of her shoulders and the backs of her upper arms, blending into her skin; one slender lion-like tail from her lower back with a full, curling tuft at its tip, reaching her knees. Her face, legs and feet stay human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her jade scroll — a tiny roll of jade slips on a silk cord) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a deer, horse or dragon face, a muzzle, hooves, long dragon horns or tall antlers, fur on her body, wings, extra tails, a tail growing from anywhere but her lower back. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/qilin/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "현성 약방 주인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "85fe1c84debd3bcec371f30f1973ee3139d015df3f4761c0d569469bdd0e3676",
+  "ref_sha256": "b7feb91511b229bc6a50458e4c01a030e4dd4de711e64a7557fe9e67eaed8f59",
+  "webp": {
+   "quality": 90
+  },
+  "actual_notes": "Square original scaled without cropping; scale work retained with a steelyard-like bronze scale, upper body less forward than planned.",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "generator": "built-in image_gen",
+  "retries": []
+ },
+ "imported": "2026-12-11"
+}
