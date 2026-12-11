@@ -1,0 +1,69 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "d1c3d0b7cefa04bc64cb7ec0a6a27cee0dc0f6e3a74e5600ccbf07a926457db3",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "waist_tied",
+   "acc": "cap_backward"
+  },
+  "era": "now",
+  "place": "ul_last_train",
+  "ofam": "subculture",
+  "item": "emo",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "past_midnight",
+  "season": "summer",
+  "depth": "layered",
+  "expr": "",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true
+ },
+ "file": "vampire_lore_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the last subway train of the night — an almost empty carriage, swaying hand straps, the black window flashing with tunnel lights.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: emo — a fitted striped long-sleeve top, a studded belt, skinny jeans and checkered sneakers; styled with a shirt tied around the waist by its sleeves and a baseball cap worn backwards, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft smoky line at the outer corners, a soft pale rose lip; skin marks: a tiny star-shaped black silk beauty patch high on one cheekbone, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide-brimmed hat with a short veil and a high lace collar hide her pointed ears and moon-pale throat, gloves cover her hands, and she keeps well away from every mirror. Her vampire traits stay tucked away out of sight except one small giveaway: a thin curl of grey mist slipping out from beneath her hem along the floor. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a single silver key on a fine chain at her waist) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs or bared teeth, blood, bite marks or wounds, bat wings, horns, a tail, claws, grey corpse-like skin, sunken eyes, her reflection in the mirror, a stand-up collar cape, crosses.",
+ "date": "2026-12-11",
+ "record": "records/vampire/lore-casual8.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "77ca2a6f4ec1e6700ddb8f63c937973a99be7601b1e9cf525987ed255d4c6175",
+  "ref_sha256": "d1c3d0b7cefa04bc64cb7ec0a6a27cee0dc0f6e3a74e5600ccbf07a926457db3",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "77ca2a6f4ec1e6700ddb8f63c937973a99be7601b1e9cf525987ed255d4c6175",
+  "source_size": [
+   1536,
+   1024
+  ],
+  "retries": [],
+  "actual_notes": [
+   "The generated mist remains visible despite the hiding instruction; original retained."
+  ]
+ },
+ "imported": "2026-12-11"
+}
