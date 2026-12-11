@@ -1,0 +1,48 @@
+{
+ "creature": "fae",
+ "ko": "요정(시)",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the aos sí, the elegant trickster fairy of the Irish and Scottish fairy mounds, reimagined as an adult woman — a fairy envoy who brokers bargains at a high-fantasy border bridge.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Irish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; clear violet eyes whose outer corners lift gently upward, fully open with the iris clearly visible; thick, straight brows, a slim, refined nose, thin soft peach lips with a defined cupid's bow; fair, lightly freckled skin with a soft moonlit glow.\nMakeup: a fine gold liner, a moth-dust shimmer on her cheekbones, a soft peach lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, light shoulders; light, airy deep raven-black hair lifting as if in a breeze, threaded with gossamer strands of silver-green, cut in a shaggy, layered wolf cut to the shoulders, with blunt straight bangs, small silver leaf pins tucked along one side.\nSkin marks: thin glowing pale-green vine lines curling along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a silver circlet shaped as a fairy ring — a ring of small silver mushrooms and hawthorn blossoms set with pale-green gems around her brow; a great cape of layered gauze panels cut like dragonfly and moth wings falls from her shoulder clasps, veined with silver thread and shimmering with a faint rainbow sheen — a cloak, not wings growing from her body. Her weapon carries the third sign: a thorn rapier — a slender blade of dark polished steel shaped like one long blackthorn thorn, a guard of curling silver briars hung with a silver apple-bell that chimes when it strikes. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: playful, charming and bound by her word — she laughs easily, bargains cleverly and never forgets a promise or a slight.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: close dark layers — a short hooded mantle to the elbows, a wrapped bodice, arm wraps and a short split skirt over leggings.\nDetails: moss-green and silver enamel in leaf-and-vine filigree, a high silver collar like unfurling fern fronds, gauzy ivory panels, a belt of linked silver leaves, pale-green glamour gems at her wrists.\nColours: pale violet as the dominant colour, with ivory gauze and hawthorn pink, moonlit silver trim and small accents of moss-green leaf filigree.\nExposure (bold): the wrapped bodice cut into a deep neckline with natural cleavage, a bare midriff, the split skirt showing bare thighs above the leggings. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a high-fantasy border bridge over a misty gorge: a slender arch of white stone carved with vines, silver gate-arches overgrown with flowering hawthorn, waterfalls falling into mist below, distant towered forests.\nPower: soft violet glamour motes and drifting petals swirl in a slow ring around her feet.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her thorn rapier held point-down in her right hand at her side, her left hand holding up a single silver hawthorn blossom between two fingers as if offering terms, a sparkling, closed-lip smile with a playful glint in her eyes.\nLight: warm honey-gold afternoon sun breaking through the mist, rainbows in the waterfall spray, bright glints along the silver filigree and the rapier's edge.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole gauze cape and the full length of the rapier inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, moth or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, insect antennae, compound eyes or an insect-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1337,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1337
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1680
+  },
+  "seconds": 21.126,
+  "png_sha256": "7e351da2508716c2bb2ceb746e1b125666f70f28de1b64c3f34fc9bc4259dec0",
+  "prompt_sha256": "1def4499813b33d49efc2a8899caf6cf65c065516913581c9c48ae3831e71777",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours2",
+  "sil": "assassin",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "fae_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
