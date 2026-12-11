@@ -1,0 +1,73 @@
+{
+ "creature": "balam",
+ "ko": "발람(재규어 정령)",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "stealth_frame",
+ "hair": "pixie",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the balam, the jaguar spirit of the Maya jungle night, reimagined as an adult woman — a night-infiltration frame who stalks through the ruins of a jungle-swallowed megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mexican adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte black faceted armour with a soft satin sheen, dark gold trim, polished obsidian, glowing ice-blue light, wet leaves and moss.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; soft, gently downturned ice-blue eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; a cat-like mouth with upturned corners, lips of soft mauve; smooth golden-brown skin.\nMakeup: almost bare and matte, a thin ice-blue stripe decal at the outer corner of each eye, a soft mauve lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, lean, braced shoulders; thick, glossy glossy jet-black hair with faint rosette-shaped dapples of dark gold through its lengths, cut into a short, tousled pixie cut, with light, wispy bangs, a slim sensor band at her temple, pulled back through a black armoured clamp at the crown.\nSkin marks: glowing jade neural-link seams along her spine — flat on the skin.\nCreature motif, worn rather than grown: a sleek half-helmet hugging the back of her head with two short swept sensor fins and an obsidian monocle lens over one eye; faceted shoulder and hip plates of matte black etched with dark gold jaguar rosettes that only show when the light catches them, and retractable claw blades along both forearms. Her weapon carries the third sign: a collapsible obsidian glaive, half-extended, its broad black glass blade edged with a thin ice-blue light. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: fierce, proud and watchful — quiet in the dark, and fiercely loyal to whatever she has chosen to guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a smooth matte stealth frame of flat faceted plates fitted tight to the body, a high neck guard and narrow limbs.\nDetails: matte black faceted plates, thin dark-gold edge lines, ice-blue light slits at the joints, a jade-light gem at the sternum.\nColours: matte black as the dominant colour, dark gold, with accents of ice blue and jade.\nExposure (bold): the plates open by design at a deep neckline window with cleavage and at a bare midriff, high at the hips over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the ruins of a megacity swallowed by jungle at night: shattered skyscrapers wrapped in giant roots and vines, a toppled highway overgrown with ferns, pools of rainwater reflecting the moon, a huge black frame half-hidden in the foliage behind her.\nPower: a heat-shimmer of jade light ripples around her like the air before a pounce.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her glaive held low and angled behind her in her right hand, her left hand raised with claw blades extended in a crouched-ready guard; a quiet, predatory half-smile with steady eyes.\nLight: cold blue moonlight through the broken towers, faint ice-blue glow from her armour seams, wet reflections and deep shadows.\nComposition: her whole figure from the top of her helmet fins to both feet inside the frame with clear margins, about four-fifths of the image height, the whole glaive fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, jaguar or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a jaguar face, muzzle or whiskers, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1245,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1245
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1588
+  },
+  "seconds": 18.042,
+  "png_sha256": "a7af90dff4a7859e5f2a0ff3d7b0b72cabd6f4375f99f0c356536812c97d49f8",
+  "prompt_sha256": "30efdaac551206cb87f9e90b7342cd2a47358ed99c01ab4023492823f379c4d3",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt2",
+  "summary": "A black-pixie stealth frame with hidden gold rosettes, forearm claws and an obsidian glaive stalking jungle-swallowed city ruins at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "balam_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-11",
+ "summary": "A black-pixie stealth frame with hidden gold rosettes, forearm claws and an obsidian glaive stalking jungle-swallowed city ruins at night.",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "cat_mouth",
+  "eye_color": "ice-blue",
+  "lip": "soft mauve",
+  "hair": {
+   "main": "glossy jet-black",
+   "accent": "dark gold"
+  }
+ },
+ "makeup": "almost bare and matte, a thin ice-blue stripe decal at the outer corner of each eye, a soft mauve lip",
+ "expression": "a quiet, predatory half-smile with steady eyes"
+}
