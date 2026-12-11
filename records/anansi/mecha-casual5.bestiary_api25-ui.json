@@ -1,0 +1,141 @@
+{
+ "atelier": "bestiary",
+ "card": "anansi",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_api25",
+ "ref": "anansi_mecha_bestiary_api25_f.webp",
+ "ref_sha256": "65848f6c4a71782ee2146ab6deb86ea54d2fc3118ce1c052ad6569d81ab3337b",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_star_window",
+  "ofam": "game_cosplay",
+  "item": "gc_bodysuit__bodysuit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "low",
+  "right": "prop",
+  "left": "",
+  "use": "cap_brim",
+  "legs": "",
+  "gaze": "camera",
+  "time": "past_midnight",
+  "event": "chain_off",
+  "season": "winter",
+  "light": "side",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "solo_leveling",
+   "character": "Cha Hae-in",
+   "cut": "bodysuit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bodysuit__bodysuit",
+    "design": "lingerie.bodysuit",
+    "ko": "보디수트",
+    "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "bodysuit"
+    }
+   }
+  },
+  "expr": "focused",
+  "preset": "lookback_raise",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "anansi_mecha_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — anansi, the clever spider storyteller of Akan folklore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: an observation deck on a space colony — a huge curved window onto the stars and a blue planet.\nEVENT — the picture is about this instant, caught mid-way: the chain of her bicycle has just slipped off — she is crouched beside the bike with grease on her fingertips, threading it back onto the gear.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Cha Hae-in from Solo Leveling, reinterpreted as a lingerie bodysuit with a scooped neckline, wide straps and lace side panels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Cha Hae-in's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: glowing green neural-link seams down the back of her neck, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra eyes, fangs or mandibles on her face, spider legs growing from her own body, animal ears or a tail on her.",
+ "date": "2026-12-11",
+ "record": "records/anansi/mecha-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "a0c5adc2468d98095b8b365f3ef2fa34d8d79dd92d6611ed350a8ea58a3b364e",
+  "ref_sha256": "65848f6c4a71782ee2146ab6deb86ea54d2fc3118ce1c052ad6569d81ab3337b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2334,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1470
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2677
+  },
+  "seconds": 21.004,
+  "prompt_sha256": "43c642cf9d09dfa570f7cbe9a3ec5a916d5cd1e68a9498bf457345507d35126f",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "aaa84bb49ae6d15c36e0271f2b91b0351559768af9dde5f2b7048f41e51ed17d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "cosplay": {
+   "source": "anime",
+   "game": "solo_leveling",
+   "character": "Cha Hae-in",
+   "cut": "bodysuit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bodysuit__bodysuit",
+    "design": "lingerie.bodysuit",
+    "ko": "보디수트",
+    "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "bodysuit"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-11"
+}
