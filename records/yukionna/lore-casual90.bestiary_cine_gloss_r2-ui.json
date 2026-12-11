@@ -1,0 +1,77 @@
+{
+ "atelier": "bestiary",
+ "card": "yukionna",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "yukionna_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "152c827b9a83941563857cd839d0661c0b59bc3ca93612489f8de8a8cdf45408",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_yukionna_loom_room",
+  "ofam": "workwear",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "commute_pm",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "a quiet tatami room in a snowbound Edo farmhouse — a wooden loom with a half-woven bolt of white cloth, a paper-screened window glowing with snow light and a small charcoal brazier",
+  "ownProp": "a wooden loom shuttle",
+  "spot": "left_third",
+  "expr": "focused",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "a weaver look fitted to her body — a short white cotton kimono jacket worn open off one shoulder over a wrapped chest band, a short indigo wrapped skirt slit to the thigh and white tabi",
+  "scene": "she weaves a bolt of white cloth to sell at the post town, working at the loom with the shuttle in one hand and the other pressing the beater down",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "yukionna_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — yuki-onna, the snow woman of Japanese folk tales who appears on blizzard nights in the snow country, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snow-buried mountain villages, cedar forests and frozen rivers of the Edo-period snow country. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a quiet tatami room in a snowbound Edo farmhouse — a wooden loom with a half-woven bolt of white cloth, a paper-screened window glowing with snow light and a small charcoal brazier.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nOutfit: a weaver look fitted to her body — a short white cotton kimono jacket worn open off one shoulder over a wrapped chest band, a short indigo wrapped skirt slit to the thigh and white tabi, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a wooden loom shuttle in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\nScene note: she weaves a bolt of white cloth to sell at the post town, working at the loom with the shuttle in one hand and the other pressing the beater down\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a delicate lilac wash on the lids, a faint peach cheek tint and pale peach lips.\n\nBODY: her yuki-onna traits stay exactly as in the attached image — fine frost crystals forming along her eyelashes and on the ends of her hair; her breath a faint, pale snow-mist at her lips; her fingertips faintly translucent like clear ice up to the first knuckle; a few snowflakes hovering motionless around her. No animal parts — her face and body are entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her icicle hairpin — a small clear hairpin shaped like an icicle) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, animal ears, tails, horns, wings or fur, fangs, claws, grey or blue lifeless skin, a see-through ghostly body, missing or faded legs, a skull-like face, icicles growing from her body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/yukionna/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "설국 마을 베 짜는 직녀",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2",
+  "by": "gpt-session",
+  "png_sha256": "705966fbd98a6fb24b1735404b9d6fb58cb2e6358bfbeb71137539d6cc562adf",
+  "ref_sha256": "152c827b9a83941563857cd839d0661c0b59bc3ca93612489f8de8a8cdf45408",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "actual_notes": "Scene note takes precedence: right hand holds shuttle, left hand presses loom beater. Square original 1254x1254 downscaled without cropping.",
+  "original_file": "exec-d9c0f17d-bfa8-4ac2-a017-d0acebaed525.png",
+  "original_sha256": "1600a2ba0e9b2570618bc0d3df174b70bdccce56fea2d59d2bd56af8dd037612",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "reference_input": {
+   "file": "lore-5.png",
+   "sha256": "96f9ebe5179c2fb1cbd23b77113133774762d8dafd3a540053e48706999cdb67"
+  },
+  "source_tool": "image_gen.imagegen"
+ },
+ "imported": "2026-12-11"
+}
