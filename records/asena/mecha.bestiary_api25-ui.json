@@ -1,0 +1,48 @@
+{
+ "creature": "asena",
+ "ko": "아세나",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the asena, the grey she-wolf of the Göktürk founding legend of the steppe, reimagined as an adult woman — a long-range sniper frame holding a frozen mountain listening post.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Central Asian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large pale steel-blue doe eyes with a soft lower lid, fully open with the iris clearly visible; thick, straight brows, a short snub nose, soft, medium pale beige-pink lips; smooth, light ivory skin.\nMakeup: almost bare, a cold-flushed nose and cheeks, a pale beige-pink lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, braced shoulders; thick, wind-tossed dark teal hair grizzled with streaks of white like a wolf's winter coat, cut into a short, tousled pixie cut, with parted curtain bangs, a slim sensor band at her temple, a small grey magnetic clip above one ear.\nSkin marks: a small glowing teal wolf-track mark on the back of her left hand — flat on the skin.\nCreature motif, worn rather than grown: a slim grey armoured headpiece with two tall pointed antenna fins swept back like a wolf's ears and a teal visor line across her brow; a tall banner-mast rising from her back unit — a narrow flag of plain grey armour-cloth with a small chrome wolf head at its top, half-unfurled in the wind — armour parts, not part of her body, no writing or emblem on the cloth. Her weapon carries the third sign: a rail-bow — a long armoured bow of segmented white alloy limbs with a glowing teal rail-string that launches slim energy bolts, a wolf-fang blade folded along its grip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, watchful and fiercely loyal — cold to strangers, but she would cross the whole steppe for her own.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a long armoured coat of overlapping plates worn open over a fitted undersuit.\nDetails: gunmetal-grey and white enamelled plates, fur-textured grey shoulder padding, deep red trim lines, black joints, small teal sensor lights.\nColours: gunmetal grey and white armour, black joints, deep red trim lines, with teal sensor lights.\nExposure (bold): the coat open over the undersuit cut into a deep neckline with cleavage and a bare midriff, high at the hips over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a snow-swept frontier listening post on a mountain ridge: an iced-over launch gantry and radar dishes, a grey long-limbed frame kneeling in the snow behind her, the endless frozen steppe below under a pale sky.\nPower: a freezing wind drives snow sideways around her, teal targeting lines flickering in the air.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her rail-bow held upright in her left hand, its long limbs rising past her shoulder, her right hand resting on the ice-crusted rail of the gantry beside her, a calm, confident gaze with a faint, closed-lip smile.\nLight: pale, cold overcast daylight, snow glare from below, teal sensor lights glinting along her armour.\nComposition: her whole figure from the top of her banner-mast to both feet inside the frame with clear margins, about four-fifths of the image height, the whole rail-bow and the banner-mast fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, wolf or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a wolf face, a muzzle or animal eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1280,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1280
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  "seconds": 15.724,
+  "png_sha256": "e4b1d13060b1fcfd2f21ff7b59b2e8c2470535dc0531eaff78da4870a7604f68",
+  "prompt_sha256": "0abee602eccaad843fdc0736c989ed00b521cfebf50d6fed7f23c347e6c953da",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours1",
+  "sil": "armour_coat",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "asena_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
