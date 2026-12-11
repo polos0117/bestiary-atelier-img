@@ -1,0 +1,67 @@
+{
+ "atelier": "bestiary",
+ "card": "jujak",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jujak_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "687210fd82b50d137ebe28d588997e68b9805e343ec15b9d1cfc6d2e9e6f0b75",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "pedicab",
+  "ofam": "traditional",
+  "item": "hanbok_formal",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "out",
+  "use": "fan_raise",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "season": "spring",
+  "expr": "wistful",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "jujak_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — jujak, the Vermilion Bird guardian of the south from the Four Symbols of the Goguryeo tomb murals, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the cushioned passenger seat of a parked pedicab on a sunny old-town street, its canopy above her.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a formal Korean hanbok — short jeogori with goreum bow and white dongjeong collar over a full high-wrapped chima; not hanfu, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a close-up of her face and hair; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she lifts a folding fan open to just below her eyes; it is all she holds.\nGAZE: she looks into the camera.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a vermilion flick at the outer eye corners, a soft coral-pink lip; skin marks: two small round vermilion rouge dots on her cheeks, after the ladies of the Goguryeo murals, flat on the skin.\n\nBODY: her jujak traits stay exactly as in the attached image — a tall crest of vermilion feathers tipped with gold rising from the crown of her head through her hair like a small flame; two long, narrow, ribbon-like tail feathers of vermilion fading to gold growing from her lower back and trailing in curves behind her to the ground; and small tufts of soft vermilion down at the outer sides of her wrists. She has no wings. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her vermilion feather — a single small vermilion feather pinned in her hair) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings of any kind, a bird face, a beak, talons, feathers covering her body, fire wings, more than two tail feathers, a tail growing from anywhere but her lower back, horns, animal ears.",
+ "date": "2026-12-11",
+ "record": "records/jujak/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "7067e6e9a6f0281a27e7cb17dc47bfd782d7e9ba80a8828894ac9b75c53c6448",
+  "ref_sha256": "687210fd82b50d137ebe28d588997e68b9805e343ec15b9d1cfc6d2e9e6f0b75",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "source_path": "/workspace/scratch/0d8f19eb77af/generated_images/exec-d71cfcc3-84e0-43b2-a884-fe43fed277f5.png",
+  "source_sha256": "73ff157be170a323a6d1c75267baaef1d6d7a2430b408db7b54353f723a1b236",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "actual_notes": "Framing extends to thighs instead of face close-up; open fan is below lips rather than just below eyes; hand appears on viewer right. Revealing red-and-white wrap interpretation of hanbok differs from requested formal high chima.",
+  "resize": null
+ },
+ "imported": "2026-12-11"
+}
