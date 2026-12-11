@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "bulgasari",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "bulgasari_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "838cd2d938e3a22e8f9c52e68277dcc2e73175eec4fd4156da6c95d15fe0af37",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_guild_hall",
+  "ofam": "workwear",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "midday",
+  "season": "autumn",
+  "own": "fantasy",
+  "placeText": "a repair corner of a fantasy adventurers' guild hall — a sturdy bench of tools and rivets, dented helmets and shields waiting in a row, lanterns and banners on the stone walls",
+  "ownProp": "a dented iron helmet",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "flat",
+  "expr": "confident",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "an armourer look fitted to her body — a cropped rust-red quilted vest over a grey bandeau, short leather shorts, a belt of tools and laced boots",
+  "scene": "she mends a dented iron helmet at the guild workbench, tapping the dent back out with a small hammer",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "bulgasari_fantasy_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a repair corner of a fantasy adventurers' guild hall — a sturdy bench of tools and rivets, dented helmets and shields waiting in a row, lanterns and banners on the stone walls.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: an armourer look fitted to her body — a cropped rust-red quilted vest over a grey bandeau, short leather shorts, a belt of tools and laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a dented iron helmet in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she mends a dented iron helmet at the guild workbench, tapping the dent back out with a small hammer\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a warm peach flush on her round cheeks, a natural peach lip; skin marks: a small glowing ember-orange needle mark on the back of her left hand, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a riveted iron circlet with two small round bear-ear plates on top and fine iron needles fanned at its back like a comb) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a needle-lance) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bear or elephant face, a trunk or snout, tusks or fangs, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/bulgasari/fantasy-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "모험가 길드 장비 수선공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "02882920ed31ab9fad90491d1276fdb32ef5ceadb7994dde6803f7273f138417",
+  "ref_sha256": "838cd2d938e3a22e8f9c52e68277dcc2e73175eec4fd4156da6c95d15fe0af37",
+  "webp": {
+   "quality": 90
+  },
+  "actual_notes": "Right hand taps helmet with hammer; left hand steadies helmet on bench, following scene note rather than both hands holding helmet. Figure centered rather than right third.",
+  "source_png_sha256": "76887f24c3a5a7066303a29ac7842e29e14f5422b57aa0086e78d048fff52415",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "retries": [],
+  "generation_method": "built-in image_gen with selected world reference",
+  "normalization": "Full-frame Lanczos resize only, no crop or regeneration."
+ },
+ "imported": "2026-12-11"
+}
