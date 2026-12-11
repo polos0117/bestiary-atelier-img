@@ -1,0 +1,48 @@
+{
+ "creature": "anansi",
+ "ko": "아난시",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the anansi, the clever spider storyteller of Akan folklore, reimagined as an adult woman — a bio-silk engineer who spins the shade sails over a rainforest city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped warm brown eyes, fully open with the iris clearly visible; thick, straight brows, a slim, refined nose, a generous mouth whose corners lift easily, lips of soft peach-pink; a soft sun-kissed glow on her cheekbones; deep golden-tan skin with a sunlit glow.\nMakeup: dewy sun-kissed skin, a soft gold sheen on her lids, a soft peach-pink lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, relaxed shoulders; honey-blonde hair in soft, glossy loose waves, with a few fine strands of leaf green wound through it like spun thread, swept over one shoulder from a deep side part, swept back off her forehead, a few strands wrapped in thin green bio-fibre thread.\nSkin marks: a delicate gold web-and-leaf line around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim white headset with a small arc of round honey-tinted bio-resin lenses at one temple, like a spider's eyes; four slim white composite legs on a light back frame, two arching over her shoulders and two lowered at her waist like a spider's, lined with thin photovoltaic strips — equipment, not part of her body. Her weapon carries the third sign: a spinner reel — a white composite reel launcher that shoots weighted bio-silk lines, which spin open into a catching net. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick-witted, teasing and endlessly curious — she is already spinning a story about you.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a gardener's pinafore dress — a bib front, wide pockets and a short flared skirt over a bandeau.\nDetails: sunflower-yellow technical knit with a kente-like block pattern, white composite panels, smooth dark-green mycelium leather, a slim belt with a small bio-resin story box, a thin gold earpiece.\nColours: sunflower yellow and white, deep green, warm gold, with small accents of black.\nExposure (bold): the bib cut low at the sides over the bandeau with natural cleavage, bare shoulders and back, the skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a bright solarpunk rainforest city of the near future: towers of white composite and timber wrapped in greenery, silk-like shade sails stretched between them like webs, solar-glass canopies, a market garden of yams and cocoa trees, a clear river below.\nPower: fine glinting threads of bio-silk drift in the warm air around her, catching the sun like dew on a web.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her spinner reel held low at her right side, a bio-silk line running up toward a shade-sail anchor, her left hand lifting a small bio-resin story box into the light, a warm, closed-lip smile with bright, amused eyes.\nLight: warm tropical sun filtered through the shade sails and leaves, bright glints on the solar panels of her legs and the thread of her reel.\nComposition: her whole figure from the tips of her solar legs to both feet inside the frame with clear margins, about four-fifths of the image height, all four solar legs fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, spider or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, extra eyes, fangs or mandibles on her face, spider legs growing from her own body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1323,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1323
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1666
+  },
+  "seconds": 19.908,
+  "png_sha256": "0edf5a1798f5424d1098c664aedba5342b83152d7cb9fa1ce9eaa39f4d20a1e7",
+  "prompt_sha256": "aa1ddc2b1c31ef09bee5a9a4c8faeee7c6a514c2fe4c832bc0f8c8aec313b472",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours1",
+  "sil": "pinafore",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "anansi_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
