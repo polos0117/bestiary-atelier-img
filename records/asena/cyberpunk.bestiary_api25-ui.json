@@ -1,0 +1,48 @@
+{
+ "creature": "asena",
+ "ko": "아세나",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the asena, the grey she-wolf of the Göktürk founding legend of the steppe, reimagined as an adult woman — a bounty tracker patrolling the frozen wasteland beyond a neon megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Central Asian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large silver-ringed pale blue doe eyes with a soft lower lid, fully open with the iris clearly visible; brows that lift at the outer ends, a slim, refined nose, a cat-like mouth with upturned corners, lips of soft dusty rose; cool, light ivory skin.\nMakeup: graphic ember-orange liner flicked sharp, cool matte skin, a soft dusty-rose lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, lean, watchful shoulders; thick, wind-tossed ember-orange hair grizzled with streaks of steel-grey like a wolf's winter coat, cut to a shoulder-length lob, swept back off her forehead, thin light-fibre strands glowing at the ends, a few chrome cuffs shaped like wolf teeth on a side lock.\nSkin marks: thin glowing ember-orange circuit lines in a wolf-track pattern down one forearm — flat on the skin.\nCreature motif, worn rather than grown: a sleek black headset with two tall pointed fins like a wolf's ears, glowing ember-orange along their edges; a holographic banner of plain flickering grey light projected from a slim pole at her back, a wolf head outlined in it — no writing — and a thick grey faux-fur collar around her neck. Her weapon carries the third sign: a folding compound bow of matte black carbon, its limbs edged with ember-orange light, firing arrows of hard light from a slim quiver of glowing cartridges. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, watchful and fiercely loyal — cold to strangers, but she would cross the whole steppe for her own.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a sharp tailored suit — a cropped structured blazer, a high-waisted pencil mini skirt, sheer stockings and heels.\nDetails: matte black technical fabric and grey faux fur, ember-orange light strips, a harness of straps across her chest, tall black tech boots.\nColours: matte black and graphite, grey faux fur, cold white, with ember-orange light.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, a band of bare waist, the pencil skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the edge of a neon megacity at night where the towers give way to a frozen wasteland: a broken elevated highway, a wind-turbine field blinking red, glowing signs without readable text far behind, snow blowing across the asphalt.\nPower: glowing snow and ember-orange glitch sparks whirl around her in the wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her folding compound bow held low in her left hand, a light-arrow resting on the string, her right hand gripping a strap of the harness across her chest, a calm, confident gaze with a faint, closed-lip smile.\nLight: ember-orange and cold white light, blowing snow catching the glow, her holo-banner throwing flickering grey light over her shoulders.\nComposition: her whole figure from the top of her holo-banner to both feet inside the frame with clear margins, about four-fifths of the image height, the whole bow and the holo-banner fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, wolf or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a wolf face, a muzzle or animal eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1262,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1262
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1605
+  },
+  "seconds": 17.606,
+  "png_sha256": "528e402cab7f201d4c65da918690187e51c859f6ebe1c560c5aeff6a5370205c",
+  "prompt_sha256": "587140a1bca4099049833dbd9243595d6ed483ce141b710bafe884c48647d1c3",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours1",
+  "sil": "corp_suit",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "asena_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}

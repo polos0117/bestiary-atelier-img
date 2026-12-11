@@ -1,0 +1,98 @@
+{
+ "atelier": "bestiary",
+ "card": "asena",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_api25",
+ "ref": "asena_cyberpunk_bestiary_api25_f.webp",
+ "ref_sha256": "1cb71db5fb98d1b3ac823d6d0ba9f284d16fda97e1c732932c38927ebf32afe9",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "moto_layby",
+  "ofam": "workwear",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "own": "cyberpunk",
+  "placeText": "a roadside lay-by on a frozen elevated highway at the edge of a neon megacity at night — a heavy black courier bike parked under a flickering orange lamp, snow blowing across the asphalt and the city glowing behind",
+  "ownProp": "a sealed courier parcel",
+  "depth": "deep",
+  "expr": "confident",
+  "preset": "lean_in_low",
+  "prop": "0",
+  "outfit": "a courier-rider look fitted to her body — a cropped grey faux-fur bomber over a black sports bra, short black cargo shorts, a strap harness and tall black tech boots",
+  "scene": "she runs deliveries through the blizzard, leaning on her parked bike with a sealed parcel under one arm, brushing snow off her shoulder before the next run",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "asena_cyberpunk_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — asena, the grey she-wolf of the Göktürk founding legend of the steppe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a roadside lay-by on a frozen elevated highway at the edge of a neon megacity at night — a heavy black courier bike parked under a flickering orange lamp, snow blowing across the asphalt and the city glowing behind.\nOutfit: a courier-rider look fitted to her body — a cropped grey faux-fur bomber over a black sports bra, short black cargo shorts, a strap harness and tall black tech boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: weight on one leg, the other knee softly bent.\nGAZE: she looks into the camera.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she runs deliveries through the blizzard, leaning on her parked bike with a sealed parcel under one arm, brushing snow off her shoulder before the next run\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: graphic ember-orange liner flicked sharp, cool matte skin, a soft dusty-rose lip; skin marks: thin glowing ember-orange circuit lines in a wolf-track pattern down one forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a sleek black headset with two tall pointed fins like a wolf's ears, glowing ember-orange along their edges) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a folding compound bow of matte black carbon) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wolf face, a muzzle or animal eyes, animal ears or a tail on her.",
+ "date": "2026-12-11",
+ "record": "records/asena/cyberpunk-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "눈보라 속 바이크 택배 라이더",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": "claude",
+  "png_sha256": "f8f39fccc4ac86331b14e7cc52bff33166da5a3fa0fc6f9ecb8c558ee0167b92",
+  "ref_sha256": "1cb71db5fb98d1b3ac823d6d0ba9f284d16fda97e1c732932c38927ebf32afe9",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2245,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1381
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2588
+  },
+  "seconds": 19.423,
+  "prompt_sha256": "100862b3f8042c52a07b73ef31f3965013c4ebba2a948737a415f7ce46c17aec",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "f0ea7f82f6dc6f2a32fbc1b3f2b89dc30c9b8f76397117e377ab7ceb346d2a7f"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11"
+ },
+ "imported": "2026-12-11"
+}
