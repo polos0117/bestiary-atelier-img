@@ -1,0 +1,73 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "officer",
+ "hair": "low_pony",
+ "bangs": "centre",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — an airship marine captain who guards the western sky-lanes from the deck of an armoured airship.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished brass and blackened steel, crisp white wool with gold braid, glossy black leather, white fur with black stripes and wind-flushed skin with a soft sheen.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; vivid emerald-green cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; thick, straight brows; a small, straight nose; small, bow-shaped soft coral-red lips; fair skin flushed warm by the furnace.\nMakeup: a crisp black winged liner, a cold wind flush high on her cheeks, a satin coral-red lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, sturdy shoulders; glossy jet-black hair with fine, tiger-stripe streaks of silver-white running through its lengths, tied in a low ponytail at the nape, parted in the centre with no bangs, a leather tie with a small brass ring at the nape.\nSkin marks: a small black-ink tiger-stripe tattoo around her right wrist — flat on the skin.\nCreature motif, worn rather than grown: a white officer's peaked cap tilted on her head, its brass badge shaped as a snarling tiger's head and two small rounded tiger-ear crests of white enamel on its crown; a short white fur pelisse barred with black stripes slung over one shoulder on a brass chain, its hem trimmed with a striped tassel cord. Her weapon carries the third sign: a steam-assisted naval sabre with a straight single-edged blade of blued steel, a gilded ring at the pommel holding a tiny brass tiger's head, small pistons along the guard venting steam. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped military dress jacket with brass epaulettes and frogging, a high collar, a short fitted skirt and tall riding boots.\nDetails: white military jacket with gold frogging and brass buttons, tiger-stripe piping in black, a crimson sash, a brass spyglass and compass at her belt, black riding boots with brass spurs.\nColours: crisp white as the dominant colour, black, with accents of polished brass and crimson.\nExposure (bold): the jacket worn open over a low-cut corset with natural cleavage, the short skirt over bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the open forward deck of a great armoured airship above autumn hills at sunset: riveted brass rails, a huge gas envelope and spinning propellers overhead, rigging and signal flags, other airships as distant silhouettes in a golden sky.\nPower: furnace sparks and drifting steam swirl around her claws in a hot west wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her sabre resting on her right shoulder, her left hand on the brass deck rail; a proud, commanding half-smile with her eyes narrowed into the wind.\nLight: warm golden sunset light from the side, a cool shadow under the envelope, bright glints along the brass and the blade.\nComposition: her whole figure from the top of her cap to both feet inside the frame with clear margins, about four-fifths of the image height, the whole sabre, the pelisse and the deck rail fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1270,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1270
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1613
+  },
+  "seconds": 18.508,
+  "png_sha256": "539517265ffbb70af2d6c2afdea020fbbb7829f6fb3fc245029d2242b6bcd067",
+  "prompt_sha256": "5ce5c816d2f49071b7247be4a49fc66fd0c71c62161f21ed3ca665cd226280b9",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt1",
+  "summary": "A jet-black airship marine captain in a white officer jacket with a striped fur pelisse and ring-pommel steam sabre on an airship deck at sunset.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baekho_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11",
+ "summary": "A jet-black airship marine captain in a white officer jacket with a striped fur pelisse and ring-pommel steam sabre on an airship deck at sunset.",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "cat",
+  "brows": "straight_thick",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "vivid emerald-green",
+  "lip": "soft coral-red",
+  "hair": {
+   "main": "glossy jet-black",
+   "accent": "silver-white"
+  }
+ },
+ "makeup": "a crisp black winged liner, a cold wind flush high on her cheeks, a satin coral-red lip",
+ "expression": "a proud, commanding half-smile with her eyes narrowed into the wind"
+}
