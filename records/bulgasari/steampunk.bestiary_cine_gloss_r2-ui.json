@@ -1,0 +1,47 @@
+{
+ "creature": "bulgasari",
+ "ko": "불가사리",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "bustle_gown",
+ "hair": "lob",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, reimagined as an adult woman — the inspector of an iron reclamation station on a steam-powered canal.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: warm brass gleams against russet canvas, brushed iron and softly burnished leather.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round soft violet eyes, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; thin pale pink lips with a defined cupid's bow; warm, fair skin flushed by the furnaces.\nMakeup: soft taupe eyelids, light pink blush and pale pink lips.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded, sturdy shoulders; muted burgundy hair whose ends taper into fine, glinting pale copper tips like little bundles of iron needles, cut to a shoulder-length lob, with long side-swept bangs, a leather tie threaded with a small iron washer at the nape.\nSkin marks: a small ink tattoo of a crossed needle and hammer on her inner left wrist — flat on the skin.\nCreature motif, worn rather than grown: a narrow brass headband with two rounded riveted iron bear-ear medallions and folded magnifying lenses; a leather tool sash carrying sealed needle tubes and little chains of salvaged iron. Her weapon carries the third sign: a compact steam-driven iron hammer with a brass jaw-shaped magnet beneath its head, feeding tiny iron scraps into its piston chamber. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: cheerful, sturdy and endlessly curious — she treats every scrap of iron like a snack and every stranger like a new friend.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: needle-shaped iron embroidery, small copper gear clasps, cream piping and an iron-fragment charm chain.\nColours: soot black, cream, muted rust orange and warm copper with restrained red accents.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a canal-side iron reclamation station with brass pressure pipes, stationary cargo lifts, old anchor chains and drifting steam beneath a glass canopy.\nPower: iron filings and hissing steam spiral around her hammer like a little storm.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand resting on the upright hammer haft with its head on the ground, her right hand holding a tiny iron needle between thumb and forefinger near her waist; a calm welcoming gaze and a faint closed-lip smile.\nLight: soft overcast daylight reflected off the canal, warm copper lamps lighting the steam.\nComposition: her whole figure from the top of her metal headband to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the entire hammer clearly within the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bear or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bear or elephant face, a trunk or snout, tusks or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the inspector of an iron reclamation station on a steam-powered canal.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "straight_thin",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "soft violet",
+  "lip": "pale pink",
+  "hair": {
+   "main": "muted burgundy",
+   "accent": "pale copper"
+  }
+ },
+ "makeup": "soft taupe eyelids, light pink blush and pale pink lips",
+ "expression": "a calm welcoming gaze and a faint closed-lip smile",
+ "file": "bulgasari_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "91cbe9cf467a2fba7bb0ef7e1df5209a6a34468ba26e3cd069f7a81fa7a7fc23",
+  "webp": {
+   "quality": 90
+  },
+  "selection_number": 6,
+  "actual_notes": [
+   "Selected output retained unchanged. Headband became larger bear-ear goggles; hammer enlarged from the prompt and her hand rests on its upper grip. No anatomical bear ears."
+  ]
+ },
+ "imported": "2026-12-11"
+}
