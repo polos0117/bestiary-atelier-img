@@ -1,0 +1,69 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "haetae_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "85dc3ce951a86cf539caab336168ba414b3cb314532d58ca5c020a976b85b1d8",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_guild_hall",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "season": "summer",
+  "own": "fantasy",
+  "placeText": "the great hall of a fantasy adventurers' guild — long oak tables, a quest board of pinned sketches and maps without readable text, lanterns, shields and trophies on the stone walls",
+  "ownProp": "a small gavel crowned with a horn of white jade",
+  "spot": "right_third",
+  "expr": "pout",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "an arbiter look fitted to her body — a cropped white brocade vest laced over a jade silk bandeau, a short indigo wrap skirt, a gold-clasped sash and laced boots",
+  "scene": "she settles a dispute between two adventuring parties, standing at the head of the long table and raising her small horn-crowned gavel to call for quiet",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "haetae_fantasy_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: the great hall of a fantasy adventurers' guild — long oak tables, a quest board of pinned sketches and maps without readable text, lanterns, shields and trophies on the stone walls.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nOutfit: an arbiter look fitted to her body — a cropped white brocade vest laced over a jade silk bandeau, a short indigo wrap skirt, a gold-clasped sash and laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a small gavel crowned with a horn of white jade up beside her face; it is all she holds.\nEXPRESSION: lips pushed forward in a playful pout, cheeks a little puffed, eyes open and bright.\nScene note: she settles a dispute between two adventuring parties, standing at the head of the long table and raising her small horn-crowned gavel to call for quiet\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a soft gold shimmer on her lids, a fine brown liner, a soft coral-pink lip; skin marks: a thin glowing jade-green cloud-scroll line around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold circlet rising into a single short, curved horn crest of white jade at her brow) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a judgment mace) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/haetae/fantasy-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "모험가 길드 분쟁 조정관",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "3f64ecab526bf2c935439a2db24e053cd6f37bdae6be5647001780db29af3076",
+  "ref_sha256": "85dc3ce951a86cf539caab336168ba414b3cb314532d58ca5c020a976b85b1d8",
+  "webp": {
+   "quality": 90
+  },
+  "actual_notes": "Gavel, guild dispute and pout shown; actual layout has less empty space on left than planned.",
+  "original_file": "exec-d109a8f4-c8d5-403f-83ce-f0725c003cad.png",
+  "original_sha256": "4369883d8d3d2774e6a15ef7bf71df9373a0958cc52f8df88f2a01dc830ca224",
+  "retries": [],
+  "normalization": "Full image uniformly resized to 1024x1024; no crop or content change; original preserved."
+ },
+ "imported": "2026-12-11"
+}
