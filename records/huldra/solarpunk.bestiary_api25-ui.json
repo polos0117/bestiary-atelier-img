@@ -1,0 +1,49 @@
+{
+ "creature": "huldra",
+ "ko": "훌드라",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the huldra, the alluring cow-tailed forest spirit of Norwegian and Swedish folklore, reimagined as an adult woman — the lur soloist who opens the midsummer white-night concert on a floating stage of the fjord city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scandinavian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: luminous ivory engineered silk with a pearly sheen, sheer violet bio-organza, brushed rose-gold filigree and glowing bioluminescent threads.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; violet cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a slim, refined nose; softly full soft rose lips; fair skin with a light sun-kissed glow.\nMakeup: a soft lilac shimmer on the lids, a cool rosy flush, a soft rose lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long limbs and a relaxed, graceful bearing; very long, thick jet-black hair with a soft wave, fine strands of silver-violet running through it like wild grass, pinned into an elegant updo, a few strands falling at her neck, with long side-swept bangs, a sprig of white birch leaves tucked above one ear.\nSkin marks: a delicate sage-green birch-leaf line around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a delicate rose-gold headband wound with living moss and tiny white bio-resin birch leaves, small glowing seed pearls among them; a long, tail-like pollinator plume of sheer violet organza clipped to the back of her waist, trailing to the floor and ending in a tufted brush of fawn fibre-optic strands glowing violet at the tips — equipment, not part of her body. Her weapon carries the third sign: a long, slim lur of grown birch composite inlaid with rose-gold vines, its flared bell fitted with a sound projector that pulses rings of soft violet light. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: teasing, graceful and aloof — she lures you closer with a song and is gone before you reach her.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a floor-length column gown with a sculpted bodice and a sheer overlayer.\nDetails: rose-gold birch-leaf filigree along the bodice, a tiny glowing seed-crystal pendant, bioluminescent thread embroidery on the sheer overlayer.\nColours: ivory, violet and rose gold, with soft glowing violet accents.\nExposure (bold): the bodice cut into a deep plunging neckline with natural cleavage, bare shoulders, a long front slit to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a floating white composite concert stage on a calm fjord during the white night of midsummer: the pale glowing sky at midnight, terraced green towers of the city along the shore, an audience in boats and on the shore, floating lanterns and solar sails reflecting on the still water.\nPower: drifting pollen and birch seeds glow in the sun around her, carried on soft rings of sound.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand raising the lur to her lips, her right hand extended gracefully toward the water; a serene, enchanting smile with half-lowered lids.\nLight: soft pearly midnight-sun glow from the horizon, with warm lantern reflections on the water.\nComposition: her whole figure from the top of her raised lur to both feet inside the frame with clear margins, about four-fifths of the image height, the floating stage, the lantern-lit water and the green city shore filling the space around her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, cow or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a cow face, cow ears or a face of tree bark, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1307,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1307
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1650
+  },
+  "seconds": 17.428,
+  "png_sha256": "9d5c3a9ad7b20a387093a765b27d1a37bc6122418ebb6482cb31115a51c85a5d",
+  "prompt_sha256": "829f8264a0c5461b01641ad4ec13fee0afd3f197667ff7b50adbd3b33c8ef901",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt2",
+  "summary": "백야 하지 음악회의 뿔나팔 독주자",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "huldra_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
