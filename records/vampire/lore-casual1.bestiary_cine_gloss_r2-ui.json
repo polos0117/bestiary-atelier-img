@@ -1,0 +1,80 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "d1c3d0b7cefa04bc64cb7ec0a6a27cee0dc0f6e3a74e5600ccbf07a926457db3",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "sheer_layer",
+   "layer": "shawl",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ll_vampire_hill_town",
+  "ofam": "bridal",
+  "item": "br_mermaid",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "edge_brace_both",
+  "left": "edge_brace_both",
+  "use": "",
+  "legs": "dangle",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "past_midnight",
+  "event": "vm_dawn_race",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "hair": "hat",
+  "depth": "deep",
+  "color": "mono",
+  "lifeMust": true,
+  "expr": "determined",
+  "preset": "edge_env_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "fan",
+   "petal_lips"
+  ]
+ },
+ "file": "vampire_lore_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountain castles, walled hill towns and dark pine forests of eighteenth-century Habsburg Transylvania. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a steep cobbled lane in a walled Saxon hill town — tall pastel houses with steep tiled roofs and small dormer windows, a covered wooden stairway climbing toward a clock tower.\nEVENT — the picture is about this instant, caught mid-way: the sky is turning pale and she is hurrying home along the street, her lace parasol snapped open and her skirts gathered in one hand, racing the first ray of sun.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: a casual hat, cap or hood that suits the outfit, her hair showing beneath it — same colour and length as the attached image.\nOutfit: a mermaid wedding gown fitted to the knee with a long cathedral train — in a monochrome palette of black and charcoal with at most one white or grey accent; the outfit colour reads clearly at first glance; styled with a translucent chiffon overlayer and a soft shawl draped around the shoulders, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: dresses become that land's festive dress of that age — silk or fine linen with embroidered collar and hem bands, a sash or girdle and metal or jade ornaments. Small touches of her world: a folding fan tucked into her sash and lips tinted with a petal stain and a light powder. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft smoky line at the outer corners, a soft pale rose lip; skin marks: a tiny star-shaped black silk beauty patch high on one cheekbone, flat on the skin.\n\nBODY: her vampire traits stay exactly as in the attached image — softly pointed ears rising gently through her hair; moon-pale skin with a faint, cool pearly glow; a faint grey shadow-mist curling from her hem and pooling around her feet; she casts no reflection in mirrors or still water. Her lips stay softly closed; her face stays human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a single silver key on a fine chain at her waist) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — early bakers look up as she sweeps past — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs or bared teeth, blood, bite marks or wounds, bat wings, horns, a tail, claws, grey corpse-like skin, sunken eyes, her reflection in the mirror, a stand-up collar cape, crosses. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/vampire/lore-casual1.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "f025a87ec1257fb4a1f3ede76fc3d61cde821cd402514a18bd106d24d488ac8d",
+  "ref_sha256": "d1c3d0b7cefa04bc64cb7ec0a6a27cee0dc0f6e3a74e5600ccbf07a926457db3",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "f025a87ec1257fb4a1f3ede76fc3d61cde821cd402514a18bd106d24d488ac8d",
+  "source_size": [
+   1536,
+   1024
+  ],
+  "retries": [],
+  "actual_notes": [
+   "Dawn-running event overrides the conflicting perched side-view posture and past-midnight time."
+  ]
+ },
+ "imported": "2026-12-11"
+}

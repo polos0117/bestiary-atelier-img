@@ -1,0 +1,74 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "d1c3d0b7cefa04bc64cb7ec0a6a27cee0dc0f6e3a74e5600ccbf07a926457db3",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_vampire_wine_cellar",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "night_out",
+  "season": "winter",
+  "own": "lore",
+  "placeText": "the vaulted wine cellar beneath a Transylvanian mountain castle — great oak casks along the stone walls, candles in iron sconces and rows of dusty bottles on wooden racks",
+  "ownProp": "a dusty bottle of red wine",
+  "spot": "left_third",
+  "view": "foreground",
+  "expr": "calm",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a castle-mistress look fitted to her body — a black silk damask bodice laced low with a deep square neckline, bare shoulders, a garnet-red silk skirt slit to the thigh and a silver key at her waist",
+  "scene": "she chooses the wine for tonight's table, standing by the high rack and holding a dusty bottle up to the candlelight to judge its colour",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "vampire_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountain castles, walled hill towns and dark pine forests of eighteenth-century Habsburg Transylvania. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the vaulted wine cellar beneath a Transylvanian mountain castle — great oak casks along the stone walls, candles in iron sconces and rows of dusty bottles on wooden racks.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a castle-mistress look fitted to her body — a black silk damask bodice laced low with a deep square neckline, bare shoulders, a garnet-red silk skirt slit to the thigh and a silver key at her waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a dusty bottle of red wine up beside her face; it is all she holds.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\nScene note: she chooses the wine for tonight's table, standing by the high rack and holding a dusty bottle up to the candlelight to judge its colour\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft smoky line at the outer corners, a soft pale rose lip; skin marks: a tiny star-shaped black silk beauty patch high on one cheekbone, flat on the skin.\n\nBODY: her vampire traits stay exactly as in the attached image — softly pointed ears rising gently through her hair; moon-pale skin with a faint, cool pearly glow; a faint grey shadow-mist curling from her hem and pooling around her feet; she casts no reflection in mirrors or still water. Her lips stay softly closed; her face stays human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a single silver key on a fine chain at her waist) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs or bared teeth, blood, bite marks or wounds, bat wings, horns, a tail, claws, grey corpse-like skin, sunken eyes, her reflection in the mirror, a stand-up collar cape, crosses. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/vampire/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "성 포도주 저장고 주인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "8faf0542200b857e3511dcd57716c0683761936601c188a6f0f72e711bc013a4",
+  "ref_sha256": "d1c3d0b7cefa04bc64cb7ec0a6a27cee0dc0f6e3a74e5600ccbf07a926457db3",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "d6724efb031c56e72782b0428d52ff33a66eca71d7b41e50eb815863a9b5f64f",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "retries": [],
+  "actual_notes": [
+   "Resized the entire original to planned output size without cropping."
+  ]
+ },
+ "imported": "2026-12-11"
+}
