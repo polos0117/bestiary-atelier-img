@@ -1,0 +1,68 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4f188363a046e41f03af0541167ab19f8499835ae51830d9ed3114c864166217",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_royal_library",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "hip",
+  "use": "sig_hold",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "time": "midday",
+  "season": "summer",
+  "own": "fantasy",
+  "placeText": "the royal academy library of a high-fantasy kingdom after dark — towering carved shelves, rolling ladders, floating pale lanterns and moonlight through tall arched windows",
+  "ownProp": "an old leather-bound volume",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "layered",
+  "expr": "serious",
+  "preset": "stand_hold_full",
+  "prop": "0",
+  "outfit": "a night-librarian look fitted to her body — a black velvet corset bodice with a deep neckline, bare shoulders, a short garnet skirt and long black gloves",
+  "scene": "she keeps the library through the night, standing at the tall shelves with an old leather-bound volume in her hand",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "vampire_fantasy_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: the royal academy library of a high-fantasy kingdom after dark — towering carved shelves, rolling ladders, floating pale lanterns and moonlight through tall arched windows.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a night-librarian look fitted to her body — a black velvet corset bodice with a deep neckline, bare shoulders, a short garnet skirt and long black gloves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds an old leather-bound volume at chest height; it is all she holds.\nLEGS: weight on one leg, the other knee softly bent.\nGAZE: she looks into the camera.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\nScene note: she keeps the library through the night, standing at the tall shelves with an old leather-bound volume in her hand\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a soft smoky liner, a silver shimmer at the inner corners, a soft rose lip; skin marks: a tiny silver crescent-moon mark beneath her right eye, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a fine silver tiara of thorned rose vines set with small garnets) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a sword cane) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs, bared teeth, red at her lips, red-rimmed or sunken eyes, a corpse-like face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/vampire/fantasy-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "왕립 학원 도서관 밤 사서",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "afb1febb27c0e40b3c5eff073e4370acdcff8dc3363dc32dfe07f3d548dc4382",
+  "ref_sha256": "4f188363a046e41f03af0541167ab19f8499835ae51830d9ed3114c864166217",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "a764d9f5cd7a2fffbdd74b6e8571450bd41e32a1cc5c4bfab6db18dc9f33d588",
+  "actual_notes": "The library, volume and gloved hands are visible. Generated daylight follows the planned midday line, which conflicts with the night-librarian location prose; no regeneration."
+ },
+ "imported": "2026-12-11"
+}
