@@ -1,0 +1,43 @@
+{
+ "creature": "phoenix",
+ "ko": "피닉스",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "light_gown",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes, reimagined as an adult woman — a rooftop seed-vault custodian guiding the renewal of a vertical forest.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined North African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine photovoltaic mesh catching warm light, translucent amber bio-resin with luminous edges, smooth mycelium leather and satin white composite.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped clear violet eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped pale beige lips; sun-kissed golden-beige skin with a sunlit glow, one even tone on her face and body.\nMakeup: fine brown lash definition, softly luminous apricot cheeks and pale beige lips.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, relaxed, open shoulders; thick ivory-blonde hair in loose, airy curls, deepening to copper at the roots, woven into a single long braid down her back, with light, wispy bangs, a single small orange feather clipped behind one ear.\nSkin marks: a delicate gold feather-and-sun line around her right upper arm — flat on the skin.\nCreature motif, worn rather than grown: a white composite crescent circlet carrying three curved orange solar-glass feather blades; a detachable shoulder mantle of narrow overlapping terracotta photovoltaic feather panels attached visibly to a collar. Her weapon carries the third sign: a white composite staff with a circular bio-resin frame holding one luminous orange feather, a symbol of regenerative sunlight. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a floor-length column gown with a sculpted bodice and a sheer overlayer.\nDetails: white engineered satin-knit, laser-etched feather veins on translucent solar film, leaf-green bio-resin clasps and seed capsules.\nColours: bright white with terracotta panels, warm gold trim and small flame-orange and leaf-green accents.\nExposure (bold): the bodice cut into a deep plunging neckline with natural cleavage, bare shoulders, a long front slit to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a near-future rooftop seed archive above a vertical forest city, transparent seed towers and white automated growing terraces overlooking planted skybridges.\nPower: warm golden sunmotes and glowing feather-shaped sparks spiral around her staff.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her feather staff upright beside her and her left palm cupping a closed translucent seed capsule at waist height; a serene closed-mouth expression with quietly hopeful eyes.\nLight: clear late-afternoon light through solar louvers, warm feather reflections and soft green light from the gardens.\nComposition: her whole figure from the top of her solar headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, all solar-feather equipment fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird beak or bird face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a rooftop seed-vault custodian guiding the renewal of a vertical forest.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "clear violet",
+  "lip": "pale beige",
+  "hair": {
+   "main": "ivory-blonde",
+   "accent": "copper"
+  }
+ },
+ "makeup": "fine brown lash definition, softly luminous apricot cheeks and pale beige lips",
+ "expression": "a serene closed-mouth expression with quietly hopeful eyes",
+ "file": "phoenix_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "gpt-image-2",
+  "by": "gpt-session",
+  "png_sha256": "5ed95376fa1f34357a2208f4aeeba3f080449db07ab50a5c4a11b1767f602908",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-11"
+}
