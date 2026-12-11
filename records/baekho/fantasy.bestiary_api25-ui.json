@@ -1,0 +1,73 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "valkyrie",
+ "hair": "high_pony",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a sky-cavalry captain who holds the snowbound western pass of a mountain kingdom.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished white steel with a cold mirror gleam, black enamel stripes, thick white fur, deep crimson wool, frost crystals and wind-flushed skin with a soft sheen.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; long vivid emerald-green fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; thick, straight brows; a small, straight nose; small, bow-shaped soft petal-rose lips; fair skin with a cool, pearly glow.\nMakeup: a sharp black winged liner, a cold-flushed blush high on her cheeks, a soft petal-rose lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, proud shoulders; glossy jet-black hair with fine, tiger-stripe streaks of bright silver-white running through its lengths, tied in a high, swinging ponytail at the crown, with blunt straight bangs, a thin silver ring around one front lock.\nSkin marks: thin glowing pale-blue tiger-stripe lines along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a winged white steel helm-crown sitting back on her head, its brow plate shaped like a stylised tiger's head with two small rounded ear-crests and black enamel stripes; a long cloak of white fur barred with black stripes fastened at her shoulder guards with tiger-head clasps, its hem ending in a long striped tail-like tassel that streams in the wind — a cloak, not part of her body. Her weapon carries the third sign: a long straight single-edged sword of pale steel with a great gilded ring at the pommel holding a small roaring white tiger's head, frost-blue light running along the edge. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short armoured corselet with sculpted shoulder guards, a pleated metal-strip skirt, greaves and a long cloak.\nDetails: white steel plates etched with black tiger stripes and gold edging, a crimson sash at the waist, fur trim on the greaves, a jade bead on a cord at her throat.\nColours: white steel as the dominant colour, black, with accents of crimson and gold.\nExposure (bold): the corselet cut into a deep neckline with natural cleavage, bare shoulders, the strip skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a snowbound mountain pass at dawn: jagged white peaks, a frozen stone watchtower with a beacon fire, a sea of clouds below, the first pink light on the snow and a sky streaked with fading aurora.\nPower: a cold west wind of glittering silver-blue light swirls fallen red leaves around her blade.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her ring-pommel sword raised high in her right hand with its tip toward the sky, her left hand gripping the edge of her streaming cloak; a fierce, confident smile with her chin lifted and eyes blazing.\nLight: cold pink-gold dawn light from the side, pale blue snow bounce, a warm flicker from the beacon fire and bright glints on the steel.\nComposition: her whole figure from the top of her ponytail to both feet inside the frame with clear margins, about four-fifths of the image height, the whole raised sword and the streaming cloak fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1290,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1290
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1633
+  },
+  "seconds": 19.809,
+  "png_sha256": "d5f71937095c0af3d2080a4b9818b62f17c0b6ddfa5646a95cb67f3bcf782b0a",
+  "prompt_sha256": "3db7b5ee5f82880a88ad4df3ddffe95e7ce0d80d2d7f810b35a8be1d358c787f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt1",
+  "summary": "A jet-black ponytailed sky-cavalry captain in white steel valkyrie armour with a striped fur cloak and ring-pommel sword on a snowbound mountain pass at dawn.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baekho_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-11",
+ "summary": "A jet-black ponytailed sky-cavalry captain in white steel valkyrie armour with a striped fur cloak and ring-pommel sword on a snowbound mountain pass at dawn.",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "fox",
+  "brows": "straight_thick",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "vivid emerald-green",
+  "lip": "soft petal-rose",
+  "hair": {
+   "main": "glossy jet-black",
+   "accent": "bright silver-white"
+  }
+ },
+ "makeup": "a sharp black winged liner, a cold-flushed blush high on her cheeks, a soft petal-rose lip",
+ "expression": "a fierce, confident smile with her chin lifted and eyes blazing"
+}
