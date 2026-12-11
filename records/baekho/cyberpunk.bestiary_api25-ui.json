@@ -1,0 +1,73 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "racer",
+ "hair": "wolf_cut",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a street racer who rules the underground drift circuit beneath the western district.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: glossy white racing leather, carbon fibre, hot-pink and white light strips, chrome and a sweat-glossed sheen on her skin.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large ruby-red doe eyes with a soft lower lid, fully open with the iris clearly visible; softly arched brows; a small nose with an upturned tip; a cat-like mouth with upturned corners, lips of glossy pink; cool, pale ivory skin.\nMakeup: a winged hot-pink liner, tiny chrome dots along her cheekbones, a glossy pink lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, braced shoulders; hot pink hair with fine, tiger-stripe streaks of white running through its lengths, cut in a shaggy, layered wolf cut to the shoulders, with blunt straight bangs, thin light-fibre strands glowing at the ends, a white clip shaped like a tiger's claw at one temple.\nSkin marks: thin glowing ice-blue tiger-stripe circuit lines across her shoulders — flat on the skin.\nCreature motif, worn rather than grown: a pair of white racing headphones around her neck and up on her head a band with two small rounded tiger-ear fins of white carbon striped in black, pink light at their edges; the sleeves of her racing suit tied at her waist, white with black tiger-stripe panels, and white racing gloves with small glowing pink claw-tips at the knuckles. Her weapon carries the third sign: a short straight single-edged blade of white ceramic with a hot-pink light edge, a gilded ring at the pommel holding a tiny glowing tiger head, worn on her hip in a carbon holster. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a racing suit with the top half unzipped and tied at the waist by its sleeves, a bandeau beneath, racing boots.\nDetails: white racing leather with black tiger-stripe panels and hot-pink light piping, sponsor-style patches of glyph-like shapes only, a chrome zip pulled low, chunky white racing boots.\nColours: white as the dominant colour, black, with accents of hot pink and chrome.\nExposure (bold): the bandeau showing natural cleavage and a bare midriff, the suit's upper half tied at her hips. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an underground drift circuit in a vast concrete car park beneath the neon city at night: tyre smoke, a sleek white race car with pink underglow parked behind her, a cheering crowd behind barriers, holo-screens of glyph-like shapes only.\nPower: cold white light streaks and rain droplets whip around her blade in a sharp gust.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, leaning back against the hood of her car, her right hand twirling her car key on one finger, her left hand on her hip; a wild, confident grin with a playful wink.\nLight: hot pink underglow from below, white floodlights cutting through the tyre smoke, neon reflections on the wet concrete.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the whole front of the car and her blade at her hip fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1280,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1280
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  "seconds": 18.997,
+  "png_sha256": "f28cfd51b60ac4d8b1770ffd02fd75385b63a470dc93aaaf285aa3431d1fdbf1",
+  "prompt_sha256": "b54199bf4f33871bb1b4eae5a95ae168d9aea8a1331c76b9c8a81c7856d6db1a",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "gpt2",
+  "summary": "A hot-pink wolf-cut street racer in a white racing suit tied at the waist, leaning on her race car at an underground drift circuit.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baekho_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11",
+ "summary": "A hot-pink wolf-cut street racer in a white racing suit tied at the waist, leaning on her race car at an underground drift circuit.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "doe",
+  "brows": "soft_arch",
+  "nose": "upturned",
+  "lips": "cat_mouth",
+  "eye_color": "ruby-red",
+  "lip": "glossy pink",
+  "hair": {
+   "main": "hot pink",
+   "accent": "white"
+  }
+ },
+ "makeup": "a winged hot-pink liner, tiny chrome dots along her cheekbones, a glossy pink lip",
+ "expression": "a wild, confident grin with a playful wink"
+}
