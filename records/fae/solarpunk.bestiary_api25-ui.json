@@ -1,0 +1,48 @@
+{
+ "creature": "fae",
+ "ko": "요정(시)",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the aos sí, the elegant trickster fairy of the Irish and Scottish fairy mounds, reimagined as an adult woman — a bloom-season choreographer who times the flowering of a solarpunk garden district.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Irish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long clear leaf-green fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; thin, straight brows, a slim, refined nose, small, bow-shaped petal pink lips; fair skin with sun-kissed freckles.\nMakeup: dewy skin, soft pink cheeks, a petal-pink lip and a touch of gold shimmer on her lids.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, easy shoulders; light, airy fresh spring-green hair lifting as if in a breeze, threaded with gossamer strands of hawthorn-blossom pink, pinned into an elegant updo, a few strands falling at her neck, with parted curtain bangs, a few small fresh blossoms tucked behind one ear.\nSkin marks: a delicate silver vine-and-blossom line around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim white headset with a ring of small pink bio-resin mushroom caps circling it like a fairy ring; a light wing pack on her back — two pairs of translucent photovoltaic panels shaped like dragonfly and moth wings, veined with fine silver circuits and glinting with solar cells, half-raised — equipment, not part of her body. Her weapon carries the third sign: a bell wand — a slim white composite wand tipped with a branch of solar-glass apple-bells that chime and glow soft green-white. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: playful, charming and bound by her word — she laughs easily, bargains cleverly and never forgets a promise or a slight.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a fitted bodice and a short skirt of layered stiff petal-shaped panels flaring at the hips.\nDetails: crisp white technical knit with blossom-pink translucent bio-resin trims, a short sheer overlayer with a fine photovoltaic grid, a slim belt of seed-pod pouches and small sensors, a thin silver earpiece.\nColours: crisp white and blossom pink, leaf green, brushed silver, with accents of sunny yellow.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, bare shoulders, the petal skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a bright solarpunk garden district of the near future: white composite towers wrapped in flowering vines, a circle of mushroom-shaped solar canopies over a meadow plaza, pollinator gardens in full bloom, a clear canal and sky bridges.\nPower: drifting blossom petals and bright pollen-like motes of light spiral around her wand.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her bell wand raised lightly in her right hand at shoulder height, its solar-glass bells catching the sun, her left hand lifting a single pink blossom between her fingertips, a sparkling, closed-lip smile with a playful glint in her eyes.\nLight: clear late-morning sun through translucent solar canopies, soft dappled shade and bright glints on her wing panels.\nComposition: her whole figure from the tips of her wing pack to both feet inside the frame with clear margins, about four-fifths of the image height, both pairs of wing panels fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, moth or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, insect antennae, compound eyes or an insect-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1324,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1324
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1667
+  },
+  "seconds": 21.697,
+  "png_sha256": "1769c0c4ac903a59a5501df4ad2108468ea23900e4d348f531c0401198d34ffd",
+  "prompt_sha256": "f50b7971bf341d00065afdd66931d7685e417eccdfca316852a32d297869b354",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours1",
+  "sil": "petal_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "fae_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
