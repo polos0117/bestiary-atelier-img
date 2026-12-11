@@ -1,0 +1,48 @@
+{
+ "creature": "balam",
+ "ko": "발람(재규어 정령)",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the balam, the jaguar spirit of the Maya jungle night, reimagined as an adult woman — a river-steamer pilot guarding a jungle river landing.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mexican adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large, round bright amber eyes, fully open with the iris clearly visible; thick, straight brows, a slim, refined nose, soft, medium natural rose-beige lips; warm golden-brown skin, lightly sun-touched.\nMakeup: a fine black liner, a jade shimmer at the outer corners, a natural rose-beige lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, lean, ready shoulders; thick, glossy dark espresso-black hair with faint rosette-shaped dapples of bronze through its lengths, woven into a single long braid down her back, swept back off her forehead, a small brass ring and a jade bead on one front lock.\nSkin marks: a small brass-ink jaguar-rosette tattoo on her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a leather scout's cap with night goggles of polished obsidian glass in brass rims pushed up on the brim; a wide sash of golden suede printed with black jaguar rosettes, knotted at her hip with a carved jade disc, its tasselled ends swinging to her knees. Her weapon carries the third sign: a jade javelin — a brass-hafted javelin with a long, leaf-shaped point of polished jade, launched from a spring-loaded atlatl gauntlet of riveted brass on her forearm. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: fierce, proud and watchful — quiet in the dark, and fiercely loyal to whatever she has chosen to guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cycling outfit — a cropped jacket with puffed sleeves, wide gathered bloomers to the knee and lace-up boots.\nDetails: tan canvas and golden suede with brass buckles, a wide belt of brass compasses, pouches and jade charms, laced jungle boots.\nColours: jade green as the dominant colour, with black rosette suede, copper trim and small accents of tan leather straps.\nExposure (bold): the jacket open over a low-cut blouse with natural cleavage, a band of bare waist, the bloomers cut short and gathered over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the deck of a stern-wheel river steamer moored at a jungle landing: a brass wheelhouse, stacked crates and coiled ropes, hanging oil lamps, a towering stepped ruin glimpsed across the dark river.\nPower: warm steam and drifting jungle mist curl around her like a prowling shadow.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her jade javelin held upright in her left hand, its brass haft resting on the deck, the atlatl gauntlet on her right forearm, her right hand resting on the brass deck rail, a calm, attentive gaze with a faint, closed-lip smile.\nLight: deep blue twilight over the river, warm amber oil-lamp glow on brass and suede, pale mist lying on the water.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole javelin, gauntlet and sash fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, jaguar or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a jaguar face, muzzle or whiskers, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1244,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1244
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1587
+  },
+  "seconds": 18.123,
+  "png_sha256": "0462b1c77b093751ee34ba8e2202e1f24ffef553fa34af9653db5305ca94998c",
+  "prompt_sha256": "0a0a56803627b2855a8bf4126bffb68a98348d246cd4c31b62201f93f4ad1932",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours2",
+  "sil": "bloomers",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "balam_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
