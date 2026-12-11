@@ -1,0 +1,48 @@
+{
+ "creature": "fae",
+ "ko": "요정(시)",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the aos sí, the elegant trickster fairy of the Irish and Scottish fairy mounds, reimagined as an adult woman — the clockwork-garden horologist of a steam-age glasshouse conservatory.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Irish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long bright violet-blue phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; softly arched brows, a slim, refined nose, a generous mouth whose corners lift easily, lips of natural pink; a few faint freckles across her nose; pale, cream-fair skin with a rosy flush.\nMakeup: a fine black liner flick, a lavender shimmer on her lids, a natural pink lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slight, lifted shoulders; light, airy pale mint-green hair lifting as if in a breeze, threaded with gossamer strands of pewter-silver, cut into a chin-length bob, with blunt straight bangs, pinned up on one side with a silver comb shaped like a moth.\nSkin marks: a small silver-ink moth tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a small lavender silk top hat tilted on her head, its brim ringed by a fairy ring of small silver clockwork mushrooms; a clockwork wing harness strapped to her back — two pairs of translucent wings of oiled silk stretched over fine silver ribs, cut like dragonfly and moth wings and fanned by a ticking spring motor — equipment, not part of her body. Her weapon carries the third sign: a bell-staff — a tall silver walking staff topped with a branch of silver apple-bells on small geared stems that ring a sleeping chime when she taps the floor. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: playful, charming and bound by her word — she laughs easily, bargains cleverly and never forgets a promise or a slight.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a rigid tutu of layered brass leaves standing out from the hips, a corset bodice and laced ballet boots.\nDetails: lavender-grey silk and black lace with silver clockwork filigree, lace trims, mother-of-pearl buttons, a belt of silver watch-chains and glass vials of glowing dust, lace gloves.\nColours: lavender grey and black lace, polished silver, with accents of moss green and pearl white.\nExposure (bold): the corset bodice cut into a deep sweetheart neckline with natural cleavage and bare shoulders, bare thighs below the tutu. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a steam-age glasshouse conservatory: tall iron-ribbed glass vaults, beds of silver clockwork flowers turning on brass stems, potted hawthorn trees, a small steam fountain, hanging glass lanterns.\nPower: glowing moth-shaped motes of light flutter out of her staff's chime and fade into the fountain's steam.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her bell-staff held upright beside her in her right hand, her left hand lifting a small glass vial of glowing dust from her belt, a sparkling, closed-lip smile with a playful glint in her eyes.\nLight: pale grey-gold afternoon daylight through the misted glass, soft and even, catching the silver clockwork petals and the oiled-silk wings.\nComposition: her whole figure from the tips of her clockwork wings to both feet inside the frame with clear margins, about four-fifths of the image height, both clockwork wings and the whole staff fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, moth or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, insect antennae, compound eyes or an insect-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1285,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1285
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1628
+  },
+  "seconds": 17.474,
+  "png_sha256": "1df08f1573e6c7e9c50f327670cc5baea569e2a9166f768f3b490d26c602f294",
+  "prompt_sha256": "2a7e79fc36fcaf0331a29b19eb335ea3821b28ad2ea7291ab8b51dd068edba00",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours1",
+  "sil": "brass_tutu",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "fae_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
