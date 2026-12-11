@@ -55,7 +55,7 @@
  "generation": {
   "model": "gpt-image-2.5-sunburst",
   "by": null,
-  "png_sha256": "47e0e0ab2adbd84030d2fceaa81f6a5ad897e773997fac854b4f3cc9c6230c9b",
+  "png_sha256": "b8c41f3964d7cb1576331a5ab5d2a47b28dfec120a0e8e871ccbd55cfca37bd7",
   "ref_sha256": "31f5a4dff56a9f1ba21974005b360e7af68385d4805c7016a19e7de0f104ea67",
   "webp": {
    "quality": 90
@@ -80,7 +80,7 @@
    },
    "total_tokens": 3136
   },
-  "seconds": 23.805,
+  "seconds": 23.724,
   "prompt_sha256": "5db176321c9f408a3279818eba26e7ca7d47b81c84f0f9b2fca85a20a588290f",
   "ref_sent": {
    "size": [
@@ -92,6 +92,11 @@
   "retries": [
    {
     "n": 1,
+    "status": "redo",
+    "reason": "neck twisted too far (user)"
+   },
+   {
+    "n": 2,
     "status": "ok"
    }
   ],
