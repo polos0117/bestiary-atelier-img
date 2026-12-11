@@ -1,0 +1,43 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "sash_robe",
+ "hair": "updo",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — a protector of the palace archives who balances truth with mercy.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: cool reflections on celadon, luminous silk folds, warm gold embroidery and soft jade polish.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large violet doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin rose-beige lips with a defined cupid's bow; clear, fair skin with a warm ivory undertone.\nMakeup: a soft taupe lash line, a delicate apricot cheek tint and rose-beige lips.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, poised shoulders and a long neck; thick deep teal-blue hair in soft, mane-like curls, with a few curling locks of silver-white framing her face, pinned into an elegant updo, a few strands falling at her neck, swept back off her forehead, a small white jade hair ornament shaped like a seated haetae.\nHaetae traits, part of her own body: one short, smooth horn of pale grey-green ivory curving back from the crown of her head; two soft, rounded lion ears with tufted tips nestled in her curls; one slender lion's tail growing from her lower back, ending in a full curling tuft of her hair colour and curving behind her to her calves; a few small jade-green scale patterns on her outer forearms, blending into her skin. Her face stays entirely human.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the horn, ears, tail and forearm scales are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — JOSEON KOREA\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a Joseon silk wrap robe with snow-white water-cloud embroidery, a broad jade-green sash, red silk ties and traditional silk shoes, the robe arranged loosely around the shoulders.\nColours: muted vermilion silk with ivory embroidered clouds, jade sash and aged gold fittings.\nExposure (bold): both shoulders bare above a deep crossed neckline with natural cleavage, a high side opening in the wrapped skirt showing one thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the covered wooden veranda of a Joseon palace archive in late autumn, closed paper lattice doors, stone steps and crimson maple leaves in the courtyard.\nPower: a cool mist of water droplets swirls around her, quenching drifting embers.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand presenting a round white jade judgment seal without writing, her left hand cradling a closed indigo silk scroll case; a thoughtful steady gaze with softly relaxed closed lips.\nLight: low autumn sunlight passing through maple leaves, warm reflected light under the painted eaves.\nComposition: her whole figure from the tip of her single horn to both feet inside the frame with clear margins, about four-fifths of the image height, her complete tail and all held objects within the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Joseon-era Korean clothing, architecture and materials only — no Goguryeo armour, no modern objects, no readable letters or symbols.\nAvoid: a lion face, muzzle, whiskers or fangs, paws or claws, fur covering her body, more than one horn, antlers, fox or tiger ears, extra tails, a tail growing from anywhere but her lower back, a statue-like body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a protector of the palace archives who balances truth with mercy.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "doe",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "violet",
+  "lip": "rose-beige",
+  "hair": {
+   "main": "deep teal-blue",
+   "accent": "silver-white"
+  }
+ },
+ "makeup": "a soft taupe lash line, a delicate apricot cheek tint and rose-beige lips",
+ "expression": "a thoughtful steady gaze with softly relaxed closed lips",
+ "file": "haetae_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "ae7513e7558e8efd1ea6da2c357c2f4725346f159ffa18e1f0085ce45a302e70",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-11"
+}
