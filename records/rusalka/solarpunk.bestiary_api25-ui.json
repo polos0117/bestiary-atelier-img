@@ -1,0 +1,48 @@
+{
+ "creature": "rusalka",
+ "ko": "루살카",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the rusalka, the river and forest spirit of Slavic folklore who rises from the water in early summer, reimagined as an adult woman — a water-quality engineer tending the lily wetland terraces of a near-future river city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Eastern European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; clear green-blue eyes whose outer corners lift gently upward, fully open with the iris clearly visible; faint, pale brows, a slim, refined nose, thin soft rosy pink lips with a defined cupid's bow; fair skin with a light sun-kissed warmth.\nMakeup: dewy skin, a soft rosy lip, a touch of iridescent shimmer at her eyes.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender shoulders and a relaxed, flowing bearing; long, damp-looking soft ink-black hair in loose, rippling waves with a pale willow-green sheen like river water, worn long and loose down her back, with blunt straight bangs, a thin willow-green cord braided through one side.\nSkin marks: a delicate willow-leaf and ripple line around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim white headset with living white water lilies growing in a clear bio-resin cup above one ear; a long translucent bio-resin comb in her hair, its teeth etched like willow leaves and glowing faintly green, and a slim water-filter pack on her back with clear tubes of sparkling river water. Her weapon carries the third sign: a willow whip — a long braided lash of grown willow fibre and clear tubing pulsing with sparkling water, on a white composite handle with a soft green status light. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: dreamy, playful and quietly dangerous — she laughs easily and wants you to dance with her until dawn.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a one-shoulder cropped top and floor-length pleated palazzo trousers of technical fabric.\nDetails: willow-green technical knit, clear water-resistant bio-resin panels, smooth white mycelium leather, a thin silver earpiece.\nColours: willow green and bright white, clear water blue, with small accents of water-lily pink and sunny yellow.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, a bare midriff, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a bright solarpunk river city of the near future: a restored river winding between white composite towers draped in willows and vertical gardens, wetland terraces full of water lilies, clean water stairs where people sit, a solar ferry gliding past.\nPower: sparkling droplets and willow leaves spiral lazily around her whip in the sun.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her willow whip coiled loosely in her right hand at her side, her left hand lifting a clear sample tube of sparkling river water, a soft, dreamy smile, her eyes shining and inviting.\nLight: soft early-summer sun, rippling water reflections dancing over her skin, dappled willow shade.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole whip fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a fish face, gills or a greenish, ghostly face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1316,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1316
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1659
+  },
+  "seconds": 17.777,
+  "png_sha256": "3694e5eaacc4a4c565e4ec25eed6339a660cac94d25d92ce63bd1fecadde6206",
+  "prompt_sha256": "bb215ba615e2446efe1fa274a739c46c94fe1d44dd13e59fc05adba4eafcdbf8",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-11",
+  "design": "ours1",
+  "sil": "palazzo",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "rusalka_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-11"
+}
