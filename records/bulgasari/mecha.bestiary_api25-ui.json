@@ -1,0 +1,48 @@
+{
+ "creature": "bulgasari",
+ "ko": "불가사리",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, reimagined as an adult woman — a junior armourer patching frame plating in a carrier hangar.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; soft, gently downturned pale steel-blue eyes, fully open with the iris clearly visible; thin, straight brows, a small nose with an upturned tip, a cat-like mouth with upturned corners, lips of soft rose; smooth, warm fair skin.\nMakeup: a clean matte finish, a tiny rust-orange dot decal at one cheekbone, a soft rose lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded, braced shoulders; pale steel-grey hair whose ends taper into fine, glinting rust-orange tips like little bundles of iron needles, cut into a chin-length bob, with long side-swept bangs, a slim sensor band at her temple, the needle-fine ends gathered in a short charcoal ceramic sleeve at the nape.\nSkin marks: a small glowing amber link-port mark on the back of her neck — flat on the skin.\nCreature motif, worn rather than grown: a slim armoured headpiece with two small round bear-ear sensor domes; armoured shoulder plates edged in rows of fine needle-like antenna spines, and chunky armoured boots — armour parts, not part of her body. Her weapon carries the third sign: a grapple-claw — a huge armoured forge-tong claw fitted over her right forearm, its magnetic jaws built to snatch and crush scrap metal, a small glowing furnace core at the wrist where the scraps are fed. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: cheerful, sturdy and endlessly curious — she treats every scrap of iron like a snack and every stranger like a new friend.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: light, slender armour with long pointed heel-like leg armour and slim blade fins on the forearms, built for flight.\nDetails: rust-orange enamelled plates with charcoal inlays, gunmetal joints, scuffed hazard-stripe panels without text, small amber warning lights.\nColours: charcoal armour as the dominant colour, with rust-orange inlays and cream undersuit, chrome trim and small accents of teal sensor light.\nExposure (bold): side openings from the underarm, the side curve of her bust showing, no cleavage line, a bare midriff between the chest and hip plates, bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a busy carrier hangar on the night shift: rows of frames in gantries under repair, welding sparks raining from scaffolds, stacks of fresh armour plates, cables snaking across the deck.\nPower: a soft shower of welding sparks drifts down around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding a hand welding torch down at her side, her right forearm resting the grapple-claw on a stack of fresh armour plates beside her, bright, calm eyes with a small, contented closed-lip smile.\nLight: cool blue-white overhead floodlights, flickering welding sparks, a warm orange glow from a cutting torch nearby.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole grapple-claw and both arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bear or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bear or elephant face, a trunk or snout, tusks or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1295,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1295
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1638
+  },
+  "seconds": 15.988,
+  "png_sha256": "ce10088326aa2223ae8c1e3dd7ccfc29d6c0fb4b48a87314be8cecad6b6c42df",
+  "prompt_sha256": "bdf4daa7703bda0959a2f023c708634b6817dc81db49ce12884156793f68aa6d",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "aerial",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "bulgasari_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
