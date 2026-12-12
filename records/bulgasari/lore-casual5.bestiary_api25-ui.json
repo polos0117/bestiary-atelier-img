@@ -1,0 +1,177 @@
+{
+ "atelier": "bestiary",
+ "card": "bulgasari",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "bulgasari_lore_bestiary_api25_f.webp",
+ "ref_sha256": "f2cc2a3ab3490d7e7d41050e1e79b4f517498a992d1dbba391f25f3a4c6ab139",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "waterpark_slide",
+  "ofam": "game_cosplay",
+  "item": "gc_swim__halter_bikini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "reach",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "summer",
+  "cityWeather": "downpour",
+  "light": "side",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Gamora",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__halter_bikini",
+    "design": "swimwear.halter_bikini",
+    "ko": "홀터 비키니",
+    "en": "a halter bikini with a neck tie and an underbust band",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "halter_bikini"
+    },
+    "group": "bikini"
+   }
+  },
+  "expr": "pensive",
+  "preset": "reach_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "bulgasari_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the splash pool at the foot of tall twisting water slides, spray hanging in the sun and a shallow ledge to climb out on.\nSeason: high summer — hot air and strong sunlight.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Gamora from Avengers: Endgame, reinterpreted as a halter bikini with a neck tie and an underbust band; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Gamora's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand reaches gently toward the camera — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a few faint iron-grey freckles across her nose, flat on the skin.\n\nBODY: her bulgasari traits stay exactly as in the attached image — two small, round bear ears of soft dark-grey fur rising from her hair; hair tips glinting like fine iron needles; one short ox-like tail growing from her lower back, smooth grey-brown with a full tuft at its end, reaching her knees; faint iron-grey speckles across her knuckles, blending into her skin. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bear or elephant face, a trunk or snout, tusks or fangs, paws or claws, fur covering her body, horns, fox or tiger ears, a long tail, extra tails, a tail growing from anywhere but her lower back, metal growing from her skin, a monstrous body.",
+ "date": "2026-12-12",
+ "record": "records/bulgasari/lore-casual5.bestiary_api25-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  },
+  {
+   "from": "moderate",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "82ebdb9f82fe8e328edffacae920030636b217a69ede3268f342f16b0b17adcd",
+  "ref_sha256": "f2cc2a3ab3490d7e7d41050e1e79b4f517498a992d1dbba391f25f3a4c6ab139",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2155,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1291
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2498
+  },
+  "seconds": 17.46,
+  "prompt_sha256": "6730915f6f2654f45dbe05e65af23a576b2c0799885e0a1c408b08e35dfa452e",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "812d30d8b66c39376dbfa0591da0137a5321120cdcbadb123c3fa332985ffb2a"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "blocked",
+    "exposure": "bold"
+   },
+   {
+    "n": 2,
+    "status": "blocked",
+    "exposure": "bold"
+   },
+   {
+    "n": 3,
+    "status": "blocked",
+    "exposure": "moderate",
+    "note": "lower 5=moderate"
+   },
+   {
+    "n": 4,
+    "status": "blocked",
+    "exposure": "moderate"
+   },
+   {
+    "n": 5,
+    "status": "ok",
+    "exposure": "low",
+    "note": "lower 5=low"
+   }
+  ],
+  "date": "2026-12-12",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Gamora",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__halter_bikini",
+    "design": "swimwear.halter_bikini",
+    "ko": "홀터 비키니",
+    "en": "a halter bikini with a neck tie and an underbust band",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "halter_bikini"
+    },
+    "group": "bikini"
+   }
+  }
+ },
+ "imported": "2026-12-12"
+}

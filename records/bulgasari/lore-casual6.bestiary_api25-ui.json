@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "bulgasari",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "bulgasari_lore_bestiary_api25_f.webp",
+ "ref_sha256": "f2cc2a3ab3490d7e7d41050e1e79b4f517498a992d1dbba391f25f3a4c6ab139",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "layer": "waist_tied",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wake_lake",
+  "ofam": "active",
+  "item": "ski_suit",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "board_knees",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "night_out",
+  "moment": "sand_legs",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "color": "neutral",
+  "expr": "soft_smile",
+  "preset": "board_ride_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "bulgasari_lore_bestiary_api25_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a calm lake behind a tow boat, a long white wake curling behind it and pines along the shore.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nSmall moment: a dusting of pale sand clings to her knees and calves.\nOutfit: a sleek fitted one-piece ski suit with goggles pushed up on her head — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric and a shirt tied around the waist by its sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nLEGS: knees softly bent, feet planted apart across the board.\nGAZE: she looks toward the far distance.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a rosy flush on her cheeks, a soft peach lip; skin marks: a few faint iron-grey freckles across her nose, flat on the skin.\n\nBODY: her bulgasari traits stay exactly as in the attached image — two small, round bear ears of soft dark-grey fur rising from her hair; hair tips glinting like fine iron needles; one short ox-like tail growing from her lower back, smooth grey-brown with a full tuft at its end, reaching her knees; faint iron-grey speckles across her knuckles, blending into her skin. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a tiny iron needle charm — one fine iron needle threaded on a red cord) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bear or elephant face, a trunk or snout, tusks or fangs, paws or claws, fur covering her body, horns, fox or tiger ears, a long tail, extra tails, a tail growing from anywhere but her lower back, metal growing from her skin, a monstrous body.",
+ "date": "2026-12-12",
+ "record": "records/bulgasari/lore-casual6.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "c00f92f4fdb399fefda5a69be1b468fe2445a8eae705bdb246feda83c174ecfb",
+  "ref_sha256": "f2cc2a3ab3490d7e7d41050e1e79b4f517498a992d1dbba391f25f3a4c6ab139",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2079,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1215
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2422
+  },
+  "seconds": 16.888,
+  "prompt_sha256": "b329664e775933db47fa871d75c5999ee40a90967f2ca26b62324da0b336d9fa",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "812d30d8b66c39376dbfa0591da0137a5321120cdcbadb123c3fa332985ffb2a"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}
