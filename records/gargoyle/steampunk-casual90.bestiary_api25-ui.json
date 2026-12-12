@@ -1,0 +1,102 @@
+{
+ "atelier": "bestiary",
+ "card": "gargoyle",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_api25",
+ "ref": "gargoyle_steampunk_bestiary_api25_f.webp",
+ "ref_sha256": "5fac46cd748dd232d2bfd28aa3615e8416dd560692fe36fb7da983d944d83412",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_steampunk_clock_rooftops",
+  "ofam": "workwear",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "dawn",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "own": "steampunk",
+  "placeText": "the copper roofs of a steam-age clock-tower city at dawn — gutters and cast-lead rain-spouts, brass chimney cowls, wet slates and airship lights fading in the mist",
+  "ownProp": "a cast-lead rain-spout and a brass wrench",
+  "spot": "left_third",
+  "view": "foreground",
+  "expr": "wistful",
+  "preset": "half_kneel_use",
+  "prop": "0",
+  "outfit": "a roofer's look fitted to her body — a cropped grey oilcloth vest over a cream shirt knotted at the midriff, short high-waisted canvas shorts, a tool belt and laced boots",
+  "scene": "she bolts a new cast-lead rain-spout onto a gutter, half-kneeling on the roof ridge and turning the brass wrench",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "gargoyle_steampunk_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — gargoyle, the stone rain-spout guardian of the Gothic cathedrals of medieval France, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the copper roofs of a steam-age clock-tower city at dawn — gutters and cast-lead rain-spouts, brass chimney cowls, wet slates and airship lights fading in the mist.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a roofer's look fitted to her body — a cropped grey oilcloth vest over a cream shirt knotted at the midriff, short high-waisted canvas shorts, a tool belt and laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a cast-lead rain-spout and a brass wrench at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\nScene note: she bolts a new cast-lead rain-spout onto a gutter, half-kneeling on the roof ridge and turning the brass wrench\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a cool flush, a fine grey liner, a natural rose lip; skin marks: a small grey-ink stone-arch tattoo on the inside of her right wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a cast-lead helmet with a pushed-up brass visor and two short stub-horn finials at the brow) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a steam mallet) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a monster face, fangs, a snout or grey stone skin on her face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-12",
+ "record": "records/gargoyle/steampunk-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "시계탑 지붕 빗물관 수리공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "4b5c20e2b58fb4f676eae27f90994ce8e3d4d8347697ba326e8b553a5de31367",
+  "ref_sha256": "5fac46cd748dd232d2bfd28aa3615e8416dd560692fe36fb7da983d944d83412",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2503,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1639
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2846
+  },
+  "seconds": 19.768,
+  "prompt_sha256": "d8c8c343dc36ded2017e4aa0b6acf4c90c3e427c99219ee3cd67eff2908f31cf",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "ca4e647a2c7f853fa107a4d226f218a0f5824fe7a13bc37731ed1fd4909eb687"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}
