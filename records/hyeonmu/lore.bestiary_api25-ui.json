@@ -1,0 +1,73 @@
+{
+ "creature": "hyeonmu",
+ "ko": "현무",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "trailing_train",
+ "hair": "updo",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the hyeonmu, the Black Tortoise-and-Serpent guardian of the north from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — the keeper of the Goguryeo royal ice-house, who guards the winter's ice through the summer heat.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine silk with a soft liquid sheen, glossy black lacquer, cool polished jade, blocks of river ice glistening with meltwater in the lantern light.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long deep violet monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; brows that lift at the outer ends; a small button nose with a rounded tip; softly full soft rose lips; clear, fair skin with a cool porcelain undertone.\nMakeup: a faint plum shadow on the lids, a cool pale rose flush, a soft rose lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, steady shoulders and a long neck; sleek deep plum-wine hair with a dark jade gleam at its ends, like light under dark water, pinned into an elegant updo, a few strands falling at her neck, swept back off her forehead, bound low at the nape with a black cord, a long black-lacquered hairpin topped with a tiny bronze tortoise.\nSkin marks: seven tiny dark beauty marks in the shape of the Big Dipper below her right collarbone — flat on the skin.\nHyeonmu traits, part of her own body: dark, glossy hexagonal tortoiseshell plates growing over the tops of both shoulders and down her upper back like natural armour, blending into her skin at their edges; and her serpent companion — one slender, glossy black snake, alive and calm, coiled around her left forearm and up over her shoulder. Her face stays entirely human.\nPersonality: quiet, patient and immovable — she listens long before she speaks, and once she has promised her protection it never wavers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the shoulder and back plates are the only extra parts; the snake is a small living companion, not part of her.\n\n3. COSTUME AND EQUIPMENT — GOGURYEO KOREA\nSilhouette: a long fitted outer robe or gown whose skirt sweeps back into a long train pooling on the floor behind her.\nCostume: a long fitted Goguryeo outer robe of deep plum silk wrapped left over right with broad black collar and cuff bands dotted in white, its skirt sweeping back into a long train over a pleated underskirt of pale jade, a wide black sash knotted at the front, a jade pendant and a ring of bronze ice-house keys at her waist.\nColours: deep plum and black, pale jade green, with small accents of white and bronze.\nExposure (bold): the robe's collar opened wide off both shoulders into a deep neckline with natural cleavage, the sleeves cut short at the elbow, the front of the robe parted in a high slit over one bare thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the entrance of a Goguryeo royal stone ice-house dug into a grassy hillside on a midsummer night: a heavy stone door swung open onto steps leading down into cold darkness, mist pouring out, great blocks of river ice stacked inside on straw, lanterns and fireflies over the summer grass.\nPower: a slow, cold mist rises from the dark river and circles her with drifting snow.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding up a paper lantern on a pole at the open stone door, her left hand resting on the cold door edge as frost-mist curls around her fingers; a gentle, knowing half-smile with softly lowered eyes.\nLight: warm golden lantern light on her face, cold blue mist glowing from the ice-house doorway, soft summer moonlight on the hillside.\nComposition: her whole figure from the top of her updo to both feet inside the frame with clear margins, about four-fifths of the image height, the open stone door of the ice-house with the mist pouring out; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tortoise, extra snake or other animal. No captions, lettering, logo, watermark or frame border. Goguryeo-era Korean clothing, armour, architecture and materials only — no later Joseon hanbok, no readable letters or symbols.\nAvoid: a tortoise or snake face, a beak, slit pupils, scales on her face, a shell covering her back or chest, more than one snake, a tail, horns, animal ears, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1371,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1371
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1714
+  },
+  "seconds": 17.081,
+  "png_sha256": "ee1b2eeb2a9a43dae00b6f77599df84b2a35a1433c7840a17c9486dc937da118",
+  "prompt_sha256": "76980648bf965635d33bd6f9a51ea71adf86fa875ab4c64a7d38a08d6fa78a34",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "gpt2",
+  "summary": "Hyeonmu as the keeper of the Goguryeo royal ice-house, opening its stone door on a midsummer night of lanterns.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "hyeonmu_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-12",
+ "summary": "Hyeonmu as the keeper of the Goguryeo royal ice-house, opening its stone door on a midsummer night of lanterns.",
+ "person": {
+  "face_shape": "diamond",
+  "eyes": "monolid",
+  "brows": "lifted",
+  "nose": "button",
+  "lips": "soft_full",
+  "eye_color": "deep violet",
+  "lip": "soft rose",
+  "hair": {
+   "main": "deep plum-wine",
+   "accent": "dark jade"
+  }
+ },
+ "makeup": "a faint plum shadow on the lids, a cool pale rose flush, a soft rose lip",
+ "expression": "a gentle, knowing half-smile with softly lowered eyes"
+}
