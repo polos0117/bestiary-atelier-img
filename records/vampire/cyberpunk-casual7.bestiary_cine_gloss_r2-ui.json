@@ -1,0 +1,76 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "32450ee9b13c8b9a5b43a71d548482066595ba72deb74d05aca65fe972caac61",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "ribbed",
+   "fit": "cropped",
+   "layer": "waist_tied",
+   "acc": "sun_visor"
+  },
+  "era": "now",
+  "place": "soccer_pitch",
+  "ofam": "active",
+  "item": "ac_running_singlet",
+  "posture": "jog",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "low",
+  "right": "jog_arms",
+  "left": "jog_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "time": "night_out",
+  "event": "wear_run_dog",
+  "season": "rainy",
+  "expr": "amused",
+  "preset": "jog_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "led_cuffs",
+   "chrome_clips"
+  ],
+  "wcol": true
+ },
+ "file": "vampire_cyberpunk_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a light-court pitch — glowing lines on dark turf, a goal outlined in light.\nEVENT — the picture is about this instant, caught mid-way: a dog has fallen into step beside her on the path, matching her pace exactly — she is glancing down at it mid-stride, the corner of her mouth lifting.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a lightweight running singlet with split running shorts; styled with close-fitting ribbed fabric, a slightly cropped cut, a shirt tied around the waist by its sleeves and a sporty sun visor, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — pearl-white as the dominant colour, with matte black, brushed steel trim and small accents of garnet-red. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: sportswear is a compression set with heat-map colour panels, a glowing heart-rate stripe and a wrist-band display without readable text. Small touches of her world: LED ear cuffs and tiny chrome hair clips in a row. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long black coat-cape of light-swallowing fabric lined in glowing garnet, small misters at its hem trailing a faint grey vapour) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a fine silver liner flick, a pearl shimmer, a soft peach lip; skin marks: a fine glowing garnet circuit line tracing her collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim black visor-band with a thin garnet light line and a small chrome rose at one temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a cane-blade) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a long black coat-cape of light-swallowing fabric lined in glowing garnet, small misters at its hem trailing a faint grey vapour) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs, bared teeth, red at her lips, red-rimmed or sunken eyes, a corpse-like face, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/vampire/cyberpunk-casual7.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "045c6fc3b218c86427b79018c36db29e2e06f6678cfdc0e2998c03732c267942",
+  "ref_sha256": "32450ee9b13c8b9a5b43a71d548482066595ba72deb74d05aca65fe972caac61",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "retries": [],
+  "actual_notes": "Walking beside a large dog rather than jogging, character fills more than one third of frame; front three-quarter view instead of rear. Glowing pitch and separate dog visible.",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "original_png_sha256": "62e5159f4f6dc56a978e0840e1274bfcef54f88329b395944cc880fe8d83ffa1"
+ },
+ "imported": "2026-12-12"
+}
