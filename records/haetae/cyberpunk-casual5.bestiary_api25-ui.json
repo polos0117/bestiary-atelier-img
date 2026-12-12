@@ -1,0 +1,130 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_api25",
+ "ref": "haetae_cyberpunk_bestiary_api25_f.webp",
+ "ref_sha256": "2b07a64af1e58c161b7228f3dbea6bf34eeb29d791a038d1a694f38ff4cfd20a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "dr_sky_library",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_slit",
+  "posture": "levitate",
+  "support": "levitate",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "float_drift",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "light": "back",
+  "depth": "layered",
+  "situ": "sheer_light",
+  "cosplay": {
+   "source": "game",
+   "game": "tales_weaver",
+   "character": "Isaac Ducastel",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "lip_bite",
+  "preset": "mg_lev",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "haetae_cyberpunk_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a library whose shelves rise into the sky and curve overhead, books drifting slowly between them like birds.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Isaac Ducastel from TalesWeaver, reinterpreted as a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Isaac Ducastel's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: levitating a hand's breadth above the ground, held up by a soft magical glow beneath her, her hair and clothes stirring gently.\nSUPPORT: a soft glow of magic holds her up — nothing else supports her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: legs drifting loosely apart behind her, toes softly pointed.\nGAZE: she looks into the camera.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: thin glowing teal circuit lines in a cloud-scroll pattern along her collarbone, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/haetae/cyberpunk-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "b0d8db1cb83cee67aa03ec1f149c806e50e1711a4fe1ccfb89f84352516fb486",
+  "ref_sha256": "2b07a64af1e58c161b7228f3dbea6bf34eeb29d791a038d1a694f38ff4cfd20a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2256,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1392
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2599
+  },
+  "seconds": 18.013,
+  "prompt_sha256": "59bb16b1cb6a84ca7d63e11286c40b2ce75b794d27a7f80746b2d41814e11a0b",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6e7105c6cacbaedb007abeee2bf65cf3f6793e98528325a07ede1298804292f8"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "cosplay": {
+   "source": "game",
+   "game": "tales_weaver",
+   "character": "Isaac Ducastel",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "imported": "2026-12-12"
+}

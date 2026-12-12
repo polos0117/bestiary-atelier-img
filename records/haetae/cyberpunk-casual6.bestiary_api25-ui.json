@@ -1,0 +1,123 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_api25",
+ "ref": "haetae_cyberpunk_bestiary_api25_f.webp",
+ "ref_sha256": "2b07a64af1e58c161b7228f3dbea6bf34eeb29d791a038d1a694f38ff4cfd20a",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "fit": "oversized",
+   "layer": "waist_tied",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dojang",
+  "ofam": "active",
+  "item": "tkd_dobok",
+  "posture": "tkd_kick",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "fight_guard",
+  "left": "fight_guard",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "sp_tkd_pad",
+  "season": "summer",
+  "light": "top",
+  "spot": "right_third",
+  "view": "foreground",
+  "expr": "confident",
+  "preset": "tkd_kick_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "moderate",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "worn": true,
+  "wtouch": [
+   "iridescent",
+   "led_cuffs"
+  ]
+ },
+ "file": "haetae_cyberpunk_bestiary_api25_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a neon-lit dojang — glossy foam mats, a mirror wall flickering with sparring stats and pads on chrome hooks.\nEVENT — the picture is about this instant, caught mid-way: her spinning kick has just slapped the kick pad with a crack — she is landing light on the mat, guard back up, a proud grin.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a white taekwondo dobok — a V-neck wrap top with a black-trimmed collar tied with a black belt, over loose white trousers, barefoot; styled with matte, smooth performance fabric, a relaxed oversized fit and a shirt tied around the waist by its sleeves, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: sportswear is a compression set with heat-map colour panels, a glowing heart-rate stripe and a wrist-band display without readable text. Small touches of her world: iridescent highlighter on her cheekbones and LED ear cuffs. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a short jade-green tech cape with a thick, shaggy collar of curled synthetic fibre like a lion's mane, clasped at the chest) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a silver graphic liner along the lower lashes, a soft chrome highlight, a glossy peach-pink lip; skin marks: thin glowing teal circuit lines in a cloud-scroll pattern along her collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim white headset with a single short, horn-shaped antenna fin at the brow, a thin cyan light line along it) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a verdict baton) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a short jade-green tech cape with a thick, shaggy collar of curled synthetic fibre like a lion's mane, clasped at the chest) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the partner holding the pad has been knocked back a step — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/haetae/cyberpunk-casual6.bestiary_api25-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "58c53c5032b45bfa30274a7a1529afdcd3f187bb98dd517dffca460279a28445",
+  "ref_sha256": "2b07a64af1e58c161b7228f3dbea6bf34eeb29d791a038d1a694f38ff4cfd20a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2640,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1776
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2983
+  },
+  "seconds": 19.689,
+  "prompt_sha256": "b6da19cd7a914f4d9dd8121f838909a7c549895a80af0db14fd89d84eeab3994",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6e7105c6cacbaedb007abeee2bf65cf3f6793e98528325a07ede1298804292f8"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "redo",
+    "reason": "첫 그림에서 도복 아랫단이 갈라져 사타구니가 드러나 다시 그림"
+   },
+   {
+    "n": 2,
+    "status": "redo",
+    "reason": "다시 그린 그림도 바지 옆이 엉덩이까지 트여 노출을 bold → moderate 로 낮춰 다시 그림"
+   },
+   {
+    "n": 3,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}
