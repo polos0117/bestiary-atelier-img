@@ -1,0 +1,48 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — a fire-warden mage who keeps the great library of a fantasy capital safe from flame.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large deep teal-green doe eyes with a soft lower lid, fully open with the iris clearly visible; faint, pale brows, a small nose with an upturned tip, a cat-like mouth with upturned corners, lips of soft coral-pink; fair skin with a soft, pearly glow.\nMakeup: a soft gold shimmer on her lids, a fine brown liner, a soft coral-pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, proud shoulders; thick silver-white hair in soft, mane-like curls, with a few curling locks of deep teal framing her face, gathered into a low chignon at the nape, with blunt straight bangs, a thin gold cuff shaped like a curled cloud on one front lock.\nSkin marks: a thin glowing jade-green cloud-scroll line around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim gold circlet rising into a single short, curved horn crest of white jade at her brow; a heavy mantle of jade-green silk whose shoulders are edged in thick, curling fringe like a lion's mane, clasped in gold — a mantle, not part of her body. Her weapon carries the third sign: a judgment mace — a tall ceremonial mace-sceptre of gold and white enamel whose head is one smooth, curved horn of white jade ringed with pale-blue water-stones, a faint cool mist curling from its tip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a single-shoulder armour piece and a leather harness over a short skirt of hanging leather strips, sandals laced to the knee.\nDetails: white-enamelled steel edged in gold, curling cloud reliefs on the shoulder pieces, a heavy jade-green silk sash, a gold breast badge bearing a single-horned beast, red cords at the joints, small pale-blue water-stones at her wrists.\nColours: deep indigo as the dominant colour, with white enamel and jade green, antique gold trim and small accents of deep red.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, a bare midriff, the strip skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the great library of a fantasy capital at night: towering shelves of bound books with spines bearing no readable text, spiral stairs, brass lamps, a ring of floating water-orbs hanging under the vaulted ceiling to guard against fire.\nPower: slow rings of glittering water droplets drift around her in the lamplight.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the judgment mace lowered at her side, its jade horn near her knee, her right hand raised palm-up beneath a slowly turning orb of clear water, a calm, level gaze with a faint, composed closed-lip smile.\nLight: warm, low lamplight among the shelves and the cool blue glow of the floating water-orbs, soft highlights on her enamel.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the mantle and the whole mace fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1324,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1324
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1667
+  },
+  "seconds": 16.641,
+  "png_sha256": "cf663dfffd87a85bf5abd13aa71d52bfd4bd447e491441534fc7bfdcffec55f7",
+  "prompt_sha256": "13e67df4d663db5695e6350f27d5b7c9eaff153aac3e693346f01221c8356581",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "gladiator",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "haetae_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
