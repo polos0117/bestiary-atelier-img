@@ -1,0 +1,83 @@
+{
+ "atelier": "bestiary",
+ "card": "baishe",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "baishe_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "5172e7b9f17672ebfe06e062a4ca6088d660ad3409a365d32619731b4672d815",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "layer": "sheer_robe",
+   "pattern": "animal"
+  },
+  "era": "now",
+  "place": "beach_club",
+  "ofam": "swimwear",
+  "item": "sw_dive_longsleeve",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "ring_lean",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "turn": "front",
+  "time": "commute_pm",
+  "season": "autumn",
+  "hair": "wet",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "block",
+  "shade": "block_mustard",
+  "expr": "soft_smile",
+  "preset": "soak_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wdet": true
+ },
+ "file": "baishe_lore_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — baishe, Bai Suzhen the White Snake Lady of the Legend of the White Snake, set by the West Lake of Song-dynasty Hangzhou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a beach club of white daybeds and parasols on the sand, a cocktail bar under a thatched roof and the sea beyond.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; light glittering off the water, dappling her skin.\nHair: her hair wet and slicked back or dripping — same colour and length as the attached image.\nOutfit: a long-sleeve high-neck dive swimsuit with a large oval cut-out across the back — colour-blocked in mustard, rust and cream with a tasteful leopard print, bold separate panels of each; every colour reads clearly at first glance; styled with a glossy wet-look swim fabric and a sheer chiffon robe falling open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: chest-deep in the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she leans her forearms over a swim ring floating in the water — her own right hand forearm over the ring, her own left hand forearm over the ring.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: clear dewy skin, a faint lavender shimmer on the lids, a sheer rose lip.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her white snake traits stay exactly as in the attached image — fine pearly-white snake scales, small as sequins, shimmering along the sides of her neck below her ears and over the backs of her hands and wrists, fading smoothly into her skin; and pale eyes with narrow vertical slit pupils like a snake's. No scales on her face.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her white snake hairpin — a slim silver hairpin with a small white snake coiled around it) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face, scales on her face, fangs, a forked tongue, a snake tail or snake body, yellow eyes, horns, animal ears, wings, a live snake.",
+ "date": "2026-12-12",
+ "record": "records/baishe/lore-casual3.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "d151a7d3d8f7034df85092dcae9a6147a068563f39af88a986aa1f6b59309c22",
+  "ref_sha256": "5172e7b9f17672ebfe06e062a4ca6088d660ad3409a365d32619731b4672d815",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "original_png_sha256": "5eb116c3ff82390076cd44dbb938b7986ce8eb80f63f78054edf71f010ca1964",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "processing": {
+   "output_size": [
+    1024,
+    1024
+   ],
+   "operation": "proportional resize, full image preserved; no crop"
+  },
+  "observed_deviations": [
+   "The high neck is opened into a keyhole neckline; sleeves are detached at the shoulders; the hair is not slicked back."
+  ]
+ },
+ "imported": "2026-12-12"
+}

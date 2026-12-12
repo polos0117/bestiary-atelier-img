@@ -1,0 +1,76 @@
+{
+ "atelier": "bestiary",
+ "card": "baishe",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "baishe_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "5172e7b9f17672ebfe06e062a4ca6088d660ad3409a365d32619731b4672d815",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "bowling_lane",
+  "ofam": "roleplay",
+  "item": "adult_nurse",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "worm",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "past_midnight",
+  "event": "shelf_avalanche",
+  "season": "spring",
+  "depth": "deep",
+  "expr": "determined",
+  "preset": "pin_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag"
+ },
+ "file": "baishe_lore_bestiary_cine_gloss_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — baishe, Bai Suzhen the White Snake Lady of the Legend of the White Snake, set by the West Lake of Song-dynasty Hangzhou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a retro bowling alley — polished wooden lanes, white pins at the far end and a ball return beside a curved bench.\nEVENT — the picture is about this instant, caught mid-way: a tower of boxes on the top shelf has started to topple — she has thrown both arms up to hold it back, one knee braced, a few boxes already sliding past her shoulders.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a retro nurse-style party costume — a fitted white button-front dress with short puffed sleeves and a folded cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: clear dewy skin, a faint lavender shimmer on the lids, a sheer rose lip.\n\nBODY: her white snake traits stay exactly as in the attached image — fine pearly-white snake scales, small as sequins, shimmering along the sides of her neck below her ears and over the backs of her hands and wrists, fading smoothly into her skin; and pale eyes with narrow vertical slit pupils like a snake's. No scales on her face.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her white snake hairpin — a slim silver hairpin with a small white snake coiled around it) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snake face, scales on her face, fangs, a forked tongue, a snake tail or snake body, yellow eyes, horns, animal ears, wings, a live snake.",
+ "date": "2026-12-12",
+ "record": "records/baishe/lore-casual4.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "3f2f4664956c8816d13cd538e9f49218f72e46f63feb3462c3ec0b3fe5fc7700",
+  "ref_sha256": "5172e7b9f17672ebfe06e062a4ca6088d660ad3409a365d32619731b4672d815",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "original_png_sha256": "97b42d4c3659b61007bd686fedc096233f3e111b529252463a5cd5773678268f",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "processing": {
+   "output_size": [
+    1024,
+    1024
+   ],
+   "operation": "proportional resize, full image preserved; no crop"
+  },
+  "observed_deviations": [
+   "A nurse cap with a red cross motif is visible; both hands reach for falling boxes."
+  ]
+ },
+ "imported": "2026-12-12"
+}
