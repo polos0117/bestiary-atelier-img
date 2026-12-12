@@ -1,0 +1,113 @@
+{
+ "atelier": "bestiary",
+ "card": "jujak",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jujak_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "a5c483d6668503912a79603e50d41adc9e049457a69f1159e84330210773a06c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "pc_bang",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__dance_crew",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "lap",
+  "use": "pc_turn",
+  "legs": "cross_legs",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "night_out",
+  "event": "wear_stage_heel_back",
+  "season": "rainy",
+  "light": "top",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "solo_leveling",
+   "character": "Cha Hae-in",
+   "cut": "idol",
+   "round": 2,
+   "outfit": {
+    "key": "gc_idol__dance_crew",
+    "design": "cosplay.idol.dance_crew",
+    "ko": "댄스 크롭 + 카고 미니",
+    "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+    "features": [
+     "act_stage",
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "dance_crew"
+    }
+   }
+  },
+  "expr": "flustered",
+  "preset": "side_chair_cross",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "jujak_cyberpunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — jujak, the Vermilion Bird guardian of the south from the Four Symbols of the Goguryeo tomb murals, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a PC-bang gaming booth — a padded gaming chair before twin glowing monitors and a backlit keyboard, rows of booths behind her in neon-blue light.\nEVENT — the picture is about this instant, caught mid-way: backstage she is hopping on one foot, pulling a shoe back on, the stage light spilling through the gap in the curtain beside her.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Cha Hae-in from Solo Leveling, reinterpreted as a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Cha Hae-in's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: thin glowing vermilion feather-line circuits along her collarbones, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face, a beak, feathers on her face or round bird eyes, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/jujak/cyberpunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "b2b4c27405c99d522d2bbb1ae1c21a4015cd6998154e027832ca36caa3f70edd",
+  "ref_sha256": "a5c483d6668503912a79603e50d41adc9e049457a69f1159e84330210773a06c",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "solo_leveling",
+   "character": "Cha Hae-in",
+   "cut": "idol",
+   "round": 2,
+   "outfit": {
+    "key": "gc_idol__dance_crew",
+    "design": "cosplay.idol.dance_crew",
+    "ko": "댄스 크롭 + 카고 미니",
+    "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+    "features": [
+     "act_stage",
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "dance_crew"
+    }
+   }
+  },
+  "actual_notes": "Heel adjustment event takes priority over seated gaming pose; standing forward bend, raised knee and both hands at boot; no visor on head. Preserved original.",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "original_sha256": "778f7551b5ba112eae13bc2ef45faed741ed7c4bb828cdc1396c6697931b9adc",
+  "retries": []
+ },
+ "imported": "2026-12-12"
+}
