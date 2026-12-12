@@ -1,0 +1,48 @@
+{
+ "creature": "bulgasari",
+ "ko": "불가사리",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, reimagined as an adult woman — a riveter on the girders of a half-built steam-age iron bridge.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long clear blue-grey monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; faint, pale brows, a slim, refined nose, small, bow-shaped warm peach lips; a smudge of soot on the tip of her nose; warm, fair skin flushed by the furnaces.\nMakeup: a light dusting of iron filings like glitter on her cheekbones, a fine dark liner, a warm peach lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, rounded, sturdy shoulders; warm copper-brown hair whose ends taper into fine, glinting soot-black tips like little bundles of iron needles, tied in a high, swinging ponytail at the crown, with light, wispy bangs, a leather tie threaded with a small iron washer at the nape.\nSkin marks: a small ink tattoo of a crossed needle and hammer on her inner left wrist — flat on the skin.\nCreature motif, worn rather than grown: brass goggles on a leather cap fitted with two small round bear-ear shells of riveted iron; a heavy leather apron-skirt hung all over with small tools, needles and iron scraps on hooks, clinking as she moves. Her weapon carries the third sign: a steam-forge hammer — a short-hafted sledgehammer with a heavy iron head driven by a brass piston, steam venting from its sides, a small round bear's head cast on its cheek. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: cheerful, sturdy and endlessly curious — she treats every scrap of iron like a snack and every stranger like a new friend.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped bolero over a corset, a low-slung double holster belt, leather chaps over short shorts and tall boots.\nDetails: rust-orange canvas and soot-black leather with brass rivets, patched knee pads, a belt of spanners and tongs, a tiny brass bear-head badge, iron-filing smudges on the cloth.\nColours: soot-black leather as the dominant colour, with rust-orange canvas and cream shirting, iron trim and small accents of deep red.\nExposure (bold): the corset cut into a deep neckline with natural cleavage, a bare midriff, the chaps open at the thigh over short shorts. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the half-built span of a great iron suspension bridge over a misty river: riveted girders and cables, brass steam winches, small rivet furnaces glowing on the scaffold, the city skyline in fog.\nPower: red-hot rivet sparks and drifting fog swirl around her hammer.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand swinging the steam-forge hammer up onto her shoulder, her left hand gripping a riveted girder beside her, bright, calm eyes with a small, contented closed-lip smile.\nLight: pale pink dawn light through the river fog, the red glow of the rivet furnaces, cool highlights on wet iron.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole hammer and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bear or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bear or elephant face, a trunk or snout, tusks or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1316,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1316
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1659
+  },
+  "seconds": 19.226,
+  "png_sha256": "3ada495b5c0573b91d41bfe92320603708dc87287343302c2dd6645d5ef9e174",
+  "prompt_sha256": "15189bf7e53569691d2e087a9e39297fc466741d9d6ff2545472fe0a3567a3aa",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "gunslinger",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "bulgasari_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
