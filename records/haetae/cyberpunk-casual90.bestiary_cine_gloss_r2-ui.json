@@ -1,0 +1,77 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "haetae_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f9bb7d8a840a562aea7f87c9c240501ee19301a83e432eeafe53e1428e2a5cb1",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_late_office",
+  "ofam": "workwear",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "summer",
+  "own": "cyberpunk",
+  "placeText": "a late-night investigations office high in a neon megacity — glass desk partitions, glowing screens of shapes and graphs without readable text, rain on the window and neon towers beyond",
+  "ownProp": "a slim white stylus shaped like a curved horn",
+  "expr": "proud",
+  "preset": "desk_work",
+  "prop": "0",
+  "outfit": "an investigator look fitted to her body — a cropped jade-green tech jacket over a black bandeau, short black tailored shorts and heeled ankle boots",
+  "scene": "she reviews a fraud claim at her desk late at night, turning the horn-shaped stylus between both hands as she studies a holographic replay of the scene",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "haetae_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a late-night investigations office high in a neon megacity — glass desk partitions, glowing screens of shapes and graphs without readable text, rain on the window and neon towers beyond.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: an investigator look fitted to her body — a cropped jade-green tech jacket over a black bandeau, short black tailored shorts and heeled ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a slim white stylus shaped like a curved horn in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\nScene note: she reviews a fraud claim at her desk late at night, turning the horn-shaped stylus between both hands as she studies a holographic replay of the scene\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a silver graphic liner along the lower lashes, a soft chrome highlight, a glossy peach-pink lip; skin marks: thin glowing teal circuit lines in a cloud-scroll pattern along her collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim white headset with a single short, horn-shaped antenna fin at the brow, a thin cyan light line along it) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a verdict baton) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/haetae/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "보험 사기 조사관",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "c56e536a49d2d30606e9962092f7ddb247c5b010d6c17fa09caf227c593a2fca",
+  "ref_sha256": "f9bb7d8a840a562aea7f87c9c240501ee19301a83e432eeafe53e1428e2a5cb1",
+  "webp": {
+   "quality": 90
+  },
+  "original_file": "cyberpunk-casual90-original.png",
+  "original_png_sha256": "e21d980be4b071f9eba5a28e1ab68158d8275c1c52605c6670e13b85647f2926",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "actual_notes": "Investigator desk replay and both hands holding horn-shaped stylus retained. Outfit rendered as open jade jacket and black top; image is square as planned.",
+  "retries": [],
+  "completed_without_regeneration": true,
+  "normalization": "Full frame resized with Lanczos; no cropping or content edits."
+ },
+ "imported": "2026-12-12"
+}
