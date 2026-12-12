@@ -1,0 +1,73 @@
+{
+ "creature": "yukionna",
+ "ko": "유키온나",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "brass_tutu",
+ "hair": "updo",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yuki-onna, the snow woman of Japanese folk tales who appears on blizzard nights in the snow country, reimagined as an adult woman — the prima ballerina of a clockwork theatre whose every performance makes real snow fall on the stage.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: layered polished brass leaves gleam with warm mirror highlights, white satin shines softly, glass and crystal sparkle, gaslight glows amber on lacquered wood.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a gently long oval face with a slender jaw; long almond-shaped soft jade-green eyes, fully open with the iris clearly visible; softly arched brows; a small, straight nose; a cat-like mouth with upturned corners, lips of soft pink; pale, cool ivory skin with a faint rosy chill at the cheeks.\nMakeup: a pale champagne shimmer on the lids, a soft pink flush on her cheeks, a sheer soft pink lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, sloping shoulders; very long, straight, silky warm honey-blonde hair whose very ends fade to icy pale blue, pinned into an elegant updo, a few strands falling at her neck, with parted curtain bangs, a black ribbon with a small steel snowflake clasp at the nape.\nCreature motif, worn rather than grown: a small tiara of brass clockwork gears set with clear ice-crystal snowflakes, one tiny gear slowly turning; a pair of fine brass filigree arm cuffs at her upper arms, each with a tiny wind-up key and a frosted crystal. Her weapon carries the third sign: a slender brass conductor's baton tipped with a long clear icicle like an icicle hairpin, threaded with fine brass wire and glowing faintly blue. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, cool and melancholy — distant as falling snow, she keeps every promise and expects you to keep yours.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a rigid tutu of layered brass leaves standing out from the hips, a corset bodice and laced ballet boots.\nDetails: snowflake-etched brass leaves, tiny crystal beads along the corset edge, white satin ribbons on the ballet boots.\nColours: polished brass and ivory white, soft pale blue, with small accents of rose.\nExposure (bold): the corset bodice cut into a deep sweetheart neckline with natural cleavage and bare shoulders, bare thighs below the tutu. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the stage of an opulent steam-age clockwork theatre at night: a giant glass dome like a snow globe built over the stage, brass gears and pistons turning in the wings, real snow falling inside the dome, red velvet tiers of the audience glowing in gaslight beyond the glass.\nPower: freezing mist curls from her umbrella in slow spirals, frost creeping across the brass around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raising the icicle baton overhead as snow swirls from its tip, her left arm extended gracefully to the side, standing on one pointe; a radiant, joyful smile with her eyes bright, lost in the dance.\nLight: a warm golden spotlight from above, cool blue light inside the snow-globe dome, amber gaslight glow from the audience tiers.\nComposition: her whole figure from the tip of her raised icicle baton to both feet inside the frame with clear margins, about four-fifths of the image height, the glass snow-globe dome and the turning brass gears in the wings; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a pale ghostly mask-like face, grey lifeless skin, blue lips or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1235,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1235
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1578
+  },
+  "seconds": 18.666,
+  "png_sha256": "ac4b5782914964dda830738f8b007f7dc5c119da2b320cda8840a2ce2c9982c4",
+  "prompt_sha256": "a1dc7d03e481181e9298c01892eff1db586c902d9a015a54e4d3193c34d3f85d",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "gpt2",
+  "summary": "Yuki-onna as the prima ballerina of a clockwork theatre, dancing inside a giant mechanical snow-globe stage.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yukionna_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12",
+ "summary": "Yuki-onna as the prima ballerina of a clockwork theatre, dancing inside a giant mechanical snow-globe stage.",
+ "person": {
+  "face_shape": "long",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "cat_mouth",
+  "eye_color": "soft jade-green",
+  "lip": "soft pink",
+  "hair": {
+   "main": "warm honey-blonde",
+   "accent": "icy pale blue"
+  }
+ },
+ "makeup": "a pale champagne shimmer on the lids, a soft pink flush on her cheeks, a sheer soft pink lip",
+ "expression": "a radiant, joyful smile with her eyes bright, lost in the dance"
+}
