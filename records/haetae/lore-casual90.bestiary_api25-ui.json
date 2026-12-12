@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "haetae_lore_bestiary_api25_f.webp",
+ "ref_sha256": "7d0bd5d7a3fa3e1503f078707d068044d28e84ad7d84ae38ae4a3f54bca23095",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_haetae_fire_jars",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "summer",
+  "own": "lore",
+  "placeText": "the raised stone terrace of a Joseon palace hall — great bronze water vats set out against fire, red pillars, painted eaves and the still water mirroring the sky",
+  "ownProp": "a long-handled bamboo skimming net",
+  "depth": "deep",
+  "expr": "pout",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a palace attendant look fitted to her body — a very short jade-green jeogori left open off the shoulders over a high-tied chest band, a short wrap skirt of deep indigo ramie slit to the thigh and soft cloth shoes",
+  "scene": "she tends the palace fire-warding vats, standing at a great bronze vat and skimming fallen petals from its still water with a long-handled bamboo net",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "haetae_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the royal palaces and walled capital of Joseon-era Hanyang. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the raised stone terrace of a Joseon palace hall — great bronze water vats set out against fire, red pillars, painted eaves and the still water mirroring the sky.\nSeason: high summer — a hot, close night, the air still warm from the day.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a palace attendant look fitted to her body — a very short jade-green jeogori left open off the shoulders over a high-tied chest band, a short wrap skirt of deep indigo ramie slit to the thigh and soft cloth shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a long-handled bamboo skimming net in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: lips pushed forward in a playful pout, cheeks a little puffed, eyes open and bright.\nScene note: she tends the palace fire-warding vats, standing at a great bronze vat and skimming fallen petals from its still water with a long-handled bamboo net\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a light peach flush, a fine dark line at the outer eye corners, a soft rose lip.\n\nBODY: her haetae traits stay exactly as in the attached image — one short, smooth horn of pale grey-green ivory curving back from the crown of her head; two soft, rounded lion ears with tufted tips nestled in her curls; one slender lion's tail growing from her lower back, ending in a full curling tuft of her hair colour and curving behind her to her calves; a few small jade-green scale patterns on her outer forearms, blending into her skin. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a small single-horn charm — a tiny carved horn of pale jade on a red cord) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, paws or claws, fur covering her body, more than one horn, antlers, fox or tiger ears, extra tails, a tail growing from anywhere but her lower back, a statue-like body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-12",
+ "record": "records/haetae/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "궁궐 드므지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "4fc679a571c9e65ac670983452e9b9592f2059de6ce19e1bc0983ed0aa5b1703",
+  "ref_sha256": "7d0bd5d7a3fa3e1503f078707d068044d28e84ad7d84ae38ae4a3f54bca23095",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2332,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1468
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2675
+  },
+  "seconds": 16.643,
+  "prompt_sha256": "246c1461a0bb338c6d32a7edc07df267d6303bfadad049bd94b4f228eb4eeebe",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "d8dd5a01527f8b31356b8f10a6cc865f21b82a4b21aaa6716fa88478969d50b0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}

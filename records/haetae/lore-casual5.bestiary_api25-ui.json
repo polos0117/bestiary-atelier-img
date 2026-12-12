@@ -1,0 +1,140 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "haetae_lore_bestiary_api25_f.webp",
+ "ref_sha256": "7d0bd5d7a3fa3e1503f078707d068044d28e84ad7d84ae38ae4a3f54bca23095",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "boardgame_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_lingerie__velvet_set",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "strap_slip",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "season": "summer",
+  "spot": "right_third",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "chainsaw_man",
+   "character": "Kishibe",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__velvet_set",
+    "design": "lingerie.velvet_set",
+    "ko": "벨벳 세트",
+    "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "velvet_set"
+    }
+   }
+  },
+  "expr": "sensual",
+  "preset": "pin_strap",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "haetae_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a board-game café — tall shelves stacked with game boxes, a wooden table spread with cards and dice under a warm pendant lamp.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nOutfit: a daring adult cosplay of Kishibe from Chainsaw Man, reinterpreted as a deep-coloured velvet bralette and high-waisted bottoms; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Kishibe's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right finger hooks a shoulder strap and eases it down off her shoulder — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her haetae traits stay exactly as in the attached image — one short, smooth horn of pale grey-green ivory curving back from the crown of her head; two soft, rounded lion ears with tufted tips nestled in her curls; one slender lion's tail growing from her lower back, ending in a full curling tuft of her hair colour and curving behind her to her calves; a few small jade-green scale patterns on her outer forearms, blending into her skin. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, paws or claws, fur covering her body, more than one horn, antlers, fox or tiger ears, extra tails, a tail growing from anywhere but her lower back, a statue-like body.",
+ "date": "2026-12-12",
+ "record": "records/haetae/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "f40ac3e1a54cbb26e3bc20970755013605c4ba5039adfa3ff58d5e90da1a9475",
+  "ref_sha256": "7d0bd5d7a3fa3e1503f078707d068044d28e84ad7d84ae38ae4a3f54bca23095",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2273,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1409
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2616
+  },
+  "seconds": 17.199,
+  "prompt_sha256": "7cc32544015ef339724d51900a423fac6fbff2557d6d38d783d6890db09414df",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "d8dd5a01527f8b31356b8f10a6cc865f21b82a4b21aaa6716fa88478969d50b0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "cosplay": {
+   "source": "anime",
+   "game": "chainsaw_man",
+   "character": "Kishibe",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__velvet_set",
+    "design": "lingerie.velvet_set",
+    "ko": "벨벳 세트",
+    "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "velvet_set"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-12"
+}

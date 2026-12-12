@@ -1,0 +1,96 @@
+{
+ "atelier": "bestiary",
+ "card": "haetae",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "haetae_lore_bestiary_api25_f.webp",
+ "ref_sha256": "7d0bd5d7a3fa3e1503f078707d068044d28e84ad7d84ae38ae4a3f54bca23095",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "travel_airport",
+  "ofam": "roleplay",
+  "item": "rp_teacher_cape_layer",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "camera_carry",
+  "kind": "hold",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "commute_pm",
+  "season": "winter",
+  "spot": "low_small",
+  "color": "dusty",
+  "expr": "",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "bag"
+ },
+ "file": "haetae_lore_bestiary_api25_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an airport lounge — tall windows onto the runway, sleek seats, a long bench and a departures board.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nOutfit: a teacher-inspired costume cut as a short fitted dress under a dramatic cape — reading glasses, a pleated detail and a book prop — in soft muted dusty tones such as dusty blue, sage, lilac or clay pink; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is small in the lower part of the frame, the place rising above her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — on the image's right side, since her back is to the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — on the image's left side, since her back is to the camera.\nPROP: with her own right hand she carries a camera by its grip at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a light peach flush, a fine dark line at the outer eye corners, a soft rose lip.\n\nBODY: her haetae traits stay exactly as in the attached image — one short, smooth horn of pale grey-green ivory curving back from the crown of her head; two soft, rounded lion ears with tufted tips nestled in her curls; one slender lion's tail growing from her lower back, ending in a full curling tuft of her hair colour and curving behind her to her calves; a few small jade-green scale patterns on her outer forearms, blending into her skin. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a small single-horn charm — a tiny carved horn of pale jade on a red cord) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion face, muzzle, whiskers or fangs, paws or claws, fur covering her body, more than one horn, antlers, fox or tiger ears, extra tails, a tail growing from anywhere but her lower back, a statue-like body.",
+ "date": "2026-12-12",
+ "record": "records/haetae/lore-casual4.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "0c905f2fade29d506e280dd22cc648788e24c922126db864209a2e9a1f6086c7",
+  "ref_sha256": "7d0bd5d7a3fa3e1503f078707d068044d28e84ad7d84ae38ae4a3f54bca23095",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2157,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1293
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2500
+  },
+  "seconds": 17.385,
+  "prompt_sha256": "87839f8e1a9a6491b742755634f05299ca8063b42b0d806f9f471861af0bd5fa",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "d8dd5a01527f8b31356b8f10a6cc865f21b82a4b21aaa6716fa88478969d50b0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}
