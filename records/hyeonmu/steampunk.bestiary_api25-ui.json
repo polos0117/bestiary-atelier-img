@@ -1,0 +1,48 @@
+{
+ "creature": "hyeonmu",
+ "ko": "현무",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the hyeonmu, the Black Tortoise-and-Serpent guardian of the north from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — the night keeper of a lighthouse on a frozen northern headland.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; soft, gently downturned warm dark brown eyes, fully open with the iris clearly visible; brows that lift at the outer ends, a short snub nose, soft, medium pale coral-pink lips; a faint smudge of grease along one cheekbone; fair skin with a cold flush from the sea wind.\nMakeup: a warm shimmer on her lids, a soft brown liner, a pale coral-pink lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, sturdy shoulders; sleek dark walnut-brown hair with a pale steel-grey gleam at its ends, like light under dark water, gathered into one thick braid over her shoulder, with blunt straight bangs, a leather tie wrapped with thin brass wire at the nape.\nSkin marks: a small black-ink compass-star tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a riveted brass diving cap pushed back on her head, a round glass port at its front and a hexagonal black-enamelled plate at the brow; a short cape of black leather quilted in hexagonal tortoiseshell panels over her shoulders, and a coiled black-steel air hose wound around her left arm like a snake, ending in a brass snake-head valve at her wrist. Her weapon carries the third sign: a steam harpoon — a short brass pressure gun with a black-iron hooked head and a coiled chain line, venting steam at the breech. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, patient and immovable — she listens long before she speaks, and once she has promised her protection it never wavers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a riveted iron breastplate and broad pauldrons over a bustled skirt, heavy boots — a solid armoured industrial shape.\nDetails: black oilskin and cream canvas with brass rivets, a hexagonal-quilted leather harness, a deep sea-blue sash, small pressure gauges on her belt, tall laced diving boots.\nColours: deep sea-blue oilskin as the dominant colour, with black leather, iron trim and small accents of cream piping.\nExposure (bold): the breastplate opened at a deep neckline with natural cleavage, the bustled skirt cut short at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the lamp gallery of a steam-age lighthouse on a frozen northern headland: a great brass-and-glass lens turning behind her, iron railings rimed with frost, a black sea and ice floes far below, stars over the north.\nPower: frost crystals and pale steam drift around her in the sweep of the beam.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her steam harpoon resting upright against her right shoulder, her right hand on its grip, her left hand raising a brass storm lantern by its ring, a calm, still gaze with a faint, serene closed-lip smile.\nLight: deep blue polar night, the warm golden sweep of the lighthouse beam behind her, frost glittering on the rail.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole harpoon and both arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tortoise, extra snake or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tortoise or snake face, a beak, scales on her face or slit snake pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1309,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1309
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1652
+  },
+  "seconds": 16.507,
+  "png_sha256": "3e121890fb9953617fa00ce14d259a195eebba76ba80941fff7592e3067828da",
+  "prompt_sha256": "96f34f1f7a84dcee012395d96a522a37c21f8fa1b7bf9fa3d955375d08f2b767",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "ironclad",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "hyeonmu_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
