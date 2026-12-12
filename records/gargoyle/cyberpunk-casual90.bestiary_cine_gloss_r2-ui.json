@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "gargoyle",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "gargoyle_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "a88edc3975217d33b6968ff1ee147712149e4bb8b6085a8172bc87069b990b4a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "maintenance_shed",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "own": "cyberpunk",
+  "placeText": "a flood-pump station beneath a neon megacity — huge concrete pillars, roaring drain channels, big valve wheels and pump housings lit with glyph-like panels without readable text",
+  "ownProp": "a big valve wheel",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "confident",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a drain-engineer look fitted to her body — a cropped concrete-grey waterproof jacket over a fitted bandeau, short utility shorts, a moss-green harness and tall rubber-soled boots",
+  "scene": "she checks the pressure on a flood pump, standing at the housing and turning a big valve wheel with both hands",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "gargoyle_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — gargoyle, the stone rain-spout guardian of the Gothic cathedrals of medieval France, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a flood-pump station beneath a neon megacity — huge concrete pillars, roaring drain channels, big valve wheels and pump housings lit with glyph-like panels without readable text.\nOutfit: a drain-engineer look fitted to her body — a cropped concrete-grey waterproof jacket over a fitted bandeau, short utility shorts, a moss-green harness and tall rubber-soled boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a big valve wheel in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she checks the pressure on a flood pump, standing at the housing and turning a big valve wheel with both hands\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a fine grey liner flick, a soft chrome highlight, a glossy blush-pink lip; skin marks: thin glowing rain-blue circuit lines like veins in stone across her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim matte-grey headset with two small stub-horn antennae) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a spout cannon) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a monster face, fangs, a snout or grey stone skin on her face, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/gargoyle/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "홍수 배수 펌프장 기사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "d032ef1386d9ea113f10ea5e3ba35b9f589f424824aaf7f2fa60115c5d3e12fc",
+  "ref_sha256": "a88edc3975217d33b6968ff1ee147712149e4bb8b6085a8172bc87069b990b4a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "retries": [
+   {
+    "level": "bold",
+    "result": "completed",
+    "tool": "image_gen"
+   }
+  ],
+  "source_original": "/workspace/scratch/8f37896584e0/generated_images/exec-2486490e-b4c6-4072-a8ed-9df3de7ba3bd.png",
+  "source_size": [
+   1536,
+   1024
+  ],
+  "source_sha256": "d032ef1386d9ea113f10ea5e3ba35b9f589f424824aaf7f2fa60115c5d3e12fc",
+  "size_conversion": "none",
+  "actual_notes": "Valve wheel turning with both hands, side view and environmental framing retained; background adults generated."
+ },
+ "imported": "2026-12-12"
+}
