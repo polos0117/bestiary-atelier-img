@@ -1,0 +1,48 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — a waterworks engineer tending the great pumping station of a steam-age city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; bright clear grey-green eyes with a clear double-eyelid crease, fully open with the iris clearly visible; thin, straight brows, a short snub nose, a cat-like mouth with upturned corners, lips of warm peach; a faint smudge of soot on one cheek; fair skin flushed warm by the heat.\nMakeup: a dusting of soot at one temple, a light brown liner, a warm peach lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, sturdy shoulders; thick deep chestnut-brown hair in soft, mane-like curls, with a few curling locks of pale jade framing her face, worn long and loose down her back, with long side-swept bangs, a leather tie wrapped with thin copper wire at the nape.\nSkin marks: a small ink tattoo of a curling water wave on her inner right wrist — flat on the skin.\nCreature motif, worn rather than grown: a polished brass fire-helmet with a single short, curved horn crest at its brow and a leather neck-flap; a heavy short mantle of jade-green waxed canvas over one shoulder, its collar trimmed with a thick curled fringe like a lion's mane — a mantle, not part of her body. Her weapon carries the third sign: a brass fire-lance — a long brass nozzle-lance fed by a coiled copper hose from a pressure tank at her hip, its nozzle cast as the head of a single-horned beast, breathing a fine cool spray. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long canvas duster coat worn open over a corset and short breeches.\nDetails: jade-green waxed canvas and black leather with brass buckles, a quilted fire-proof collar, curling cloud-scroll tooling on the leather, a polished brass badge of a single-horned beast at the breast, a coiled copper hose at her hip.\nColours: black leather as the dominant colour, with jade-green canvas and cream linen, copper trim and small accents of slate grey.\nExposure (bold): the coat open over a corset cut into a deep neckline with natural cleavage, a band of bare waist, short breeches over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the great pumping station of a steam-age city: a cathedral-like hall of green-painted iron beams, huge brass beam engines rocking, polished pipes and valve wheels, tall arched windows.\nPower: a fine cool spray and drifting steam curl in a slow ring around her lance.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand resting the brass fire-lance on her shoulder, her left hand turning a large brass valve wheel on the pipe beside her, a calm, level gaze with a faint, composed closed-lip smile.\nLight: bright midday sun slanting through the tall arched windows, dust and steam glowing gold, warm glints on brass.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole fire-lance and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1292,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1292
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1635
+  },
+  "seconds": 15.2,
+  "png_sha256": "aaf41af62b31b901dec8ac43bc354ddd1a61a7b81480f0db9ef69e4f31b91584",
+  "prompt_sha256": "90fe33dfb8ebcba34ca2563b71233c76bbb60e5c3466094194cb56cfe93e62e2",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "duster",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "haetae_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
