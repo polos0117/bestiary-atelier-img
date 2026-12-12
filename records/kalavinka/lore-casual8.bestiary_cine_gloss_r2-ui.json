@@ -1,0 +1,69 @@
+{
+ "atelier": "bestiary",
+ "card": "kalavinka",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kalavinka_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "511e2d5149566bcd6370aeb560853c580fde0561a00964e23a3f9214d60a6290",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "sheer_shirt",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "yacht_helm",
+  "ofam": "resort",
+  "item": "rs_halter_romper",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "hair_tuck",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "midday",
+  "season": "autumn",
+  "light": "side",
+  "color": "pastel",
+  "expr": "confident",
+  "preset": "hair_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "kalavinka_lore_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kalavinka, the sweet-voiced human-faced songbird carved with spread wings and a curling plumed tail on Unified Silla roof tiles, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the helm of a white sailing yacht heeling gently on a blue sea, the wheel in front of her and taut sails above.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a halter-neck romper with a tie waist and woven sandals — in a soft pastel palette such as powder pink, baby blue, mint or lavender; the outfit colour reads clearly at first glance; styled with a sheer button-up shirt worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand tucks hair behind her ear — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame — her far arm, on the side away from the camera.\nGAZE: her eyes are lowered.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: delicate ivory eyeshadow, a muted apricot cheek tint and pale peach lips.\n\nBODY: her kalavinka traits stay exactly as in the attached image — a pair of wings growing from her shoulder blades, raised and spread like the carved wings on Silla roof tiles — rounded wings of layered celadon-green and ivory feathers with pale lilac-grey tips; and long tail plumes growing from her lower back, slender ivory and celadon plumes sweeping down behind her to the ground and curling up at their ends in scrolls like carved cloud patterns. Her face, arms and legs stay human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her end-tile pendant — a small round grey roof-tile charm with a winged figure in relief) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, feathers on her face, bird eyes, bird legs or talons, a feather crest, more than two wings, ribbon-like tail feathers, flames, a halo.",
+ "date": "2026-12-12",
+ "record": "records/kalavinka/lore-casual8.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "18e3d0213f9aaec66140037dffcbab352672e5837dacbbca0f1984e3f483e69c",
+  "ref_sha256": "511e2d5149566bcd6370aeb560853c580fde0561a00964e23a3f9214d60a6290",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "source_png_sha256": "18e3d0213f9aaec66140037dffcbab352672e5837dacbbca0f1984e3f483e69c",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "actual_notes": "Close-up with sailing yacht and modern riverside city in background; romper lower portion outside frame.",
+  "regenerated": false
+ },
+ "imported": "2026-12-12"
+}
