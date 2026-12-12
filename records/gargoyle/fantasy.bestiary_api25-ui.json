@@ -1,0 +1,48 @@
+{
+ "creature": "gargoyle",
+ "ko": "가고일",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the gargoyle, the stone rain-spout guardian of the Gothic cathedrals of medieval France, reimagined as an adult woman — a bell-tower warden who keeps the night bells of a high-fantasy cathedral city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Western European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long deep violet-grey fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; soft, feathered brows, a short snub nose, a cat-like mouth with upturned corners, lips of soft rose; pale, cool ivory skin.\nMakeup: a fine charcoal liner, a soft grey shimmer on her lids, a soft rose lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, softly sloping shoulders; cool ash-grey hair with a hidden underlayer of deep violet showing at the nape and the ends, cut into a short, tousled pixie cut, swept back off her forehead, a thin iron ring set with a tiny grey stone around one front lock.\nSkin marks: thin glowing rain-blue vein lines tracing like cracks in stone along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a circlet of weathered grey stone with two small carved stone horn finials at the temples; a short mantle of overlapping grey slate scales cut in the shape of folded bat wings, moss in its seams, clasped at her shoulders — a garment, not part of her body. Her weapon carries the third sign: a mason's war-hammer — a long dark oak haft bound in iron with a squared granite head carved as a gargoyle rain-spout, a thin stream of glowing rainwater pouring from its open mouth. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: watchful, patient and quietly protective — still as stone by day, gently curious once dusk falls.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short armoured corselet with sculpted shoulder guards, a pleated metal-strip skirt, greaves and a long cloak.\nDetails: dark iron and weathered grey stone-scale plates, carved spout-head reliefs on the shoulder pieces, a midnight-violet sash, moss-green cord lacing, small rain-blue rune-stones set at her wrists.\nColours: slate grey and bone white, midnight violet, lichen green, dark iron, with small accents of rain-blue rune light.\nExposure (bold): the corselet cut into a deep neckline with natural cleavage, bare shoulders, the strip skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the open belfry of a high-fantasy cathedral at night: great bronze bells hanging on dark oak beams, tall pointed arches open to the sky, a city of slender spires and glowing windows far below, a full moon in drifting cloud.\nPower: a cold night wind swirls raindrops and fine glowing stone dust around her hammer.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand resting her mason's war-hammer head-down on the stone beside her, her left hand holding the end of a thick bell-rope, a calm, watchful gaze with a faint, closed-lip smile.\nLight: silver moonlight through the arches, cool rain-blue rune light from her wrists, a faint warm glow rising from the city.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole war-hammer and the stone-scale mantle fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a monster face, fangs, a snout or grey stone skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1292,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1292
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1635
+  },
+  "seconds": 16.134,
+  "png_sha256": "ec359898a99741785b519b813a353a8200c4b77847d335783aa57a689a1e2ac3",
+  "prompt_sha256": "868e2a034fe840d0534b2bbf12376822a17367e74616aeab6a71d3e621df80e2",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "valkyrie",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "gargoyle_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
