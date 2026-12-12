@@ -1,0 +1,48 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — an internal-affairs auditor working the glass-walled top floor of a corporate megatower.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; cool grey cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; faint, pale brows, a slim, refined nose, a cat-like mouth with upturned corners, lips of glossy peach-pink; cool, pale ivory skin.\nMakeup: a silver graphic liner along the lower lashes, a soft chrome highlight, a glossy peach-pink lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, composed shoulders; thick pale mint-white hair in soft, mane-like curls, with a few curling locks of blue-black framing her face, cut long with blunt cheek-length sidelocks and a straight hem, swept back off her forehead, thin light-fibre strands glowing at the ends, a slim white clip shaped like a curved horn at one temple.\nSkin marks: thin glowing teal circuit lines in a cloud-scroll pattern along her collarbone — flat on the skin.\nCreature motif, worn rather than grown: a slim white headset with a single short, horn-shaped antenna fin at the brow, a thin cyan light line along it; a short jade-green tech cape with a thick, shaggy collar of curled synthetic fibre like a lion's mane, clasped at the chest — a cape, not part of her body. Her weapon carries the third sign: a verdict baton — a white collapsible baton tipped with one curved horn of cyan hard light that scans whoever it points at. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a cropped armoured biker jacket over a leather corset, chaps-style leather trousers open at the thigh and heavy boots.\nDetails: glossy jade-green technical fabric with black panels, a white strap harness, thin cyan light lines along the seams, a small holographic badge of a single-horned beast at the shoulder, armoured knee pads and tall tech boots.\nColours: black as the dominant colour, with jade green and white straps and small accents of deep red light.\nExposure (bold): the corset cut into a deep neckline with natural cleavage, a bare midriff, bare thighs showing through the chaps. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the glass-walled top floor of a corporate megatower: a long polished black conference table, floor-to-ceiling windows over a sea of towers, a floating holographic ledger of shapes and graphs without readable text.\nPower: faint cyan scan-lines and drifting motes of light sweep slowly around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the collapsed verdict baton along her forearm, her right hand lifted with two fingers touching the thin lens over one eye, a calm, level gaze with a faint, composed closed-lip smile.\nLight: cold blue-grey dawn light through the windows, the city lights fading below, a soft cyan reflection from the holographic ledger.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole baton fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a lion face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1274,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1274
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1617
+  },
+  "seconds": 14.56,
+  "png_sha256": "69384b17c1838ffaecc89167504da29286d8d6d33891b4c8e95d700305b5a867",
+  "prompt_sha256": "3a546ff82f611f74216abf95c6e595a5b5e86a19e4d482e1dec5fe4f2c298ff7",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "biker",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "haetae_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
