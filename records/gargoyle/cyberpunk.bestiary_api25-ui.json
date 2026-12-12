@@ -1,0 +1,73 @@
+{
+ "creature": "gargoyle",
+ "ko": "가고일",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "qipao",
+ "hair": "double_buns",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the gargoyle, the stone rain-spout guardian of the Gothic cathedrals of medieval France, reimagined as an adult woman — a rooftop rain-harvest keeper who tends the humming water towers above a neon night market.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Western European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: wet silk brocade glints in thin sharp highlights, brushed chrome stays cool and soft, carbon fibre shows a fine woven sheen, rainwater beads and flashes with reflected neon.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long amber-gold fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small nose with a delicately pointed tip; softly full warm coral lips; cool, pale ivory skin.\nMakeup: a warm copper liner swept up at the outer corners, a peach flush high on her cheeks, a glossy warm coral lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, quiet shoulders; deep copper-red hair with a hidden underlayer of electric teal showing at the nape and the ends, twisted into two buns high on her head, with parted curtain bangs, thin light-fibre strands glowing at the ends, a matte grey clip shaped like a tiny stone spout at one temple.\nSkin marks: thin glowing rain-blue circuit lines like veins in stone across her left shoulder — flat on the skin.\nCreature motif, worn rather than grown: a pair of brushed-chrome hair sticks through her buns, each capped with a tiny crouching spout-faced guardian whose mouth drips a thread of light; carbon-fibre shoulder guards shaped like folded stone wings, their edges veined with thin rain-blue light. Her weapon carries the third sign: a compact chrome hydro-cannon slung low, its muzzle a snarling rain-spout gargoyle head, rainwater spraying from its open jaws. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: watchful, patient and quietly protective — still as stone by day, gently curious once dusk falls.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a high-collared sleeveless qipao mini dress with deep side slits and long fingerless gloves.\nDetails: slate-grey silk brocade woven with a fine Gothic tracery pattern, frog closures of chrome, a slim belt of rain-gauge charms, fingerless gloves with a stone-grain print.\nColours: slate grey and brushed chrome, deep copper, with small accents of electric teal and rain-blue.\nExposure (bold): a keyhole cut-out below the collar showing natural cleavage, bare shoulders, side slits to the hip over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a rooftop of humming water towers and rain-catch tanks above a neon night market at night: steam rising from the stalls far below, tangled cables, glyph-lit signs without readable text on surrounding towers, heavy rain sheeting across the skyline.\nPower: rain droplets and fine spray whip around her cannon in a sharp gust.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand resting the hydro-cannon against her hip, her left hand cupped out to catch the falling rain; a bright, teasing half-smile with one brow lifted.\nLight: hot magenta and teal neon from below lighting her through the rain, a cool silver rim light from the stormy sky.\nComposition: her whole figure from the top of her hair buns to both feet inside the frame with clear margins, about four-fifths of the image height, a dripping water tower and the neon market glow far below; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a monster face, fangs, a snout or grey stone skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1251,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1251
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1594
+  },
+  "seconds": 16.037,
+  "png_sha256": "db24b2295aa68f6fb7a73ffa1cb04f2b554bb19b4040a97788113c4bfe5ed53c",
+  "prompt_sha256": "56cd7e05e5f96d949d9f210821907299f4f08b2111b363430ccab5c7b973b30a",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "gpt1",
+  "summary": "Gargoyle as a rooftop rain-harvest keeper who tends the water towers above a neon night market.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "gargoyle_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12",
+ "summary": "Gargoyle as a rooftop rain-harvest keeper who tends the water towers above a neon night market.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "fox",
+  "brows": "high_arch",
+  "nose": "pointed",
+  "lips": "soft_full",
+  "eye_color": "amber-gold",
+  "lip": "warm coral",
+  "hair": {
+   "main": "deep copper-red",
+   "accent": "electric teal"
+  }
+ },
+ "makeup": "a warm copper liner swept up at the outer corners, a peach flush high on her cheeks, a glossy warm coral lip",
+ "expression": "a bright, teasing half-smile with one brow lifted"
+}
