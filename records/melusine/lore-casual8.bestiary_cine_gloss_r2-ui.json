@@ -1,0 +1,78 @@
+{
+ "atelier": "bestiary",
+ "card": "melusine",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "melusine_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "22a9cbcca2db7a76ee845134325cc766e6c9eaed1dd2595ffb874143bec2447e",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "leather",
+   "wear": "half_tuck",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "playground",
+  "ofam": "everyday",
+  "item": "halter_shorts",
+  "posture": "slide_sit",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "slide_edges",
+  "left": "slide_edges",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "summer",
+  "cityWeather": "downpour",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "navy_yellow",
+  "expr": "relieved",
+  "preset": "slide_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt"
+ },
+ "file": "melusine_lore_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a neighbourhood playground in the late afternoon — swings, a slide, a seesaw and a climbing frame over soft rubber ground, benches around the edge.\nPeople: no one else is in the scene — the playground is empty around her; no children or other people anywhere.\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nSeason: high summer — hot air and strong sunlight.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a halter top and short shorts — mostly navy with one sunflower-yellow piece or trim; the single accent piece stands out clearly at first glance; styled with supple matte leather and the top half-tucked at the front, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting at the top of a playground slide, legs stretched down it, about to push off.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands rest on the side rails of the slide beside her hips.\nGAZE: she looks into the camera.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a dewy, bare glow, a soft pearl shimmer on her lids, a pale peach lip; skin marks: a tiny crescent of pearly, scale-like freckles just below her left collarbone, flat on the skin.\n\nBODY: her melusine traits stay exactly as in the attached image — a long serpent's tail growing from the base of her spine beneath her skirts, sliding out from under the back of her hem and looping across the ground behind her — smooth sea-green scales shading to silver beneath; and a pair of slender dragon wings folded close behind her shoulders — translucent pale sea-green membrane over fine silver ribs. She stands on her own two legs, and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her winged-serpent brooch — a small silver serpent with folded wings coiled around a drop of clear crystal) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a serpent face, slit pupils, scales on her face, a serpent or fish body in place of her legs, a forked tongue, horns, animal ears, feathered wings, extra wings or tails.",
+ "date": "2026-12-12",
+ "record": "records/melusine/lore-casual8.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "c6ce70eff7d746533520ee0337efe3f75def525d66656e02a13f8e2ad8669d40",
+  "ref_sha256": "22a9cbcca2db7a76ee845134325cc766e6c9eaed1dd2595ffb874143bec2447e",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "c6ce70eff7d746533520ee0337efe3f75def525d66656e02a13f8e2ad8669d40",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "review": {
+   "status": "preserved_as_generated",
+   "notes": [
+    "The output is a sleeveless high-neck halter with shorts; original retained."
+   ],
+   "regenerated": false
+  },
+  "retries": []
+ },
+ "imported": "2026-12-12"
+}
