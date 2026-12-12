@@ -1,0 +1,43 @@
+{
+ "creature": "yukionna",
+ "ko": "유키온나",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "aerial",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yuki-onna, the snow woman of Japanese folk tales who appears on blizzard nights in the snow country, reimagined as an adult woman — a rescue-frame navigator above a glacial crevasse.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl ceramic highlights, frosted transparent polymer and softly reflective titanium joints.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped pale teal eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped rose-beige lips; smooth, pale porcelain skin.\nMakeup: soft taupe eyeliner, a pale peach cheek tint and rose-beige lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, level shoulders; very long, straight, silky misty lavender-purple hair whose very ends fade to pale silver, woven into a single long braid down her back, with light, wispy bangs, a slim sensor band at her temple, the ends tucked into a slim white ceramic sleeve.\nSkin marks: glowing ice-blue neural-link seams behind her ears — flat on the skin.\nCreature motif, worn rather than grown: a pearl titanium temple comb bearing three slender icicle sensor prongs; a rigid crescent cooling rack behind her shoulders with short ceramic heat exchanger blades breathing fine frost. Her weapon carries the third sign: a circular folding umbrella-shield of translucent ice-blue radial plates on a pearl shaft with a short icicle blade at its tip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, cool and melancholy — distant as falling snow, she keeps every promise and expects you to keep yours.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: light, slender armour with long pointed heel-like leg armour and slim blade fins on the forearms, built for flight.\nDetails: pearl ceramic surfaces, translucent teal cooling channels, silver clasps and etched snow-crystal motifs.\nColours: pearl white and muted teal, silver fittings and tiny lavender sensor lights.\nExposure (bold): a deep neckline window with cleavage, a bare midriff between the chest and hip plates, bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a high rescue platform spanning a luminous glacial crevasse, angular docking cranes and suspended ice dust beyond the transparent safety wall.\nPower: a freezing wind of glittering ice particles roars out from her shield.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the folded umbrella-shield diagonally down beside her leg, her left hand lightly touching a waist-mounted rescue beacon; a composed closed-mouth expression with quietly attentive eyes.\nLight: soft glacial daylight rising through the ice beneath her, a narrow white rim along her armour.\nComposition: her whole figure from the tip of her icicle headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the entire umbrella-shield fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a pale ghostly mask-like face, grey lifeless skin, blue lips or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "유키온나 메카 — 빙하 구조 플랫폼의 보라색 땋은 머리 경장 프레임.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "pale teal",
+  "lip": "rose-beige",
+  "hair": {
+   "main": "misty lavender-purple",
+   "accent": "pale silver"
+  }
+ },
+ "makeup": "soft taupe eyeliner, a pale peach cheek tint and rose-beige lips",
+ "expression": "a composed closed-mouth expression with quietly attentive eyes",
+ "file": "yukionna_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "3427152da4768142026a6d195e1280c9021e19c1fed5a0657d8e632822e223a8",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-12"
+}
