@@ -1,0 +1,48 @@
+{
+ "creature": "bulgasari",
+ "ko": "불가사리",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the bulgasari, the iron-eating beast of late Goryeo folklore who grew from a grain of rice into a giant by swallowing needles and scrap iron, reimagined as an adult woman — a needle peddler wandering the market lanes of late Goryeo Songdo.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a crisp weave on hemp, a soft sheen on ramie, dull glints on hand-forged iron, worn leather, and soft highlights along short fur.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; bright warm dark brown eyes with a clear double-eyelid crease, fully open with the iris clearly visible; thin, straight brows, a small nose with an upturned tip, small, bow-shaped soft peach lips; a tiny beauty mark on her chin; warm, fair skin with a rosy flush.\nMakeup: a rosy flush on her cheeks, a soft peach lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, small, rounded shoulders; soft charcoal-black hair whose ends taper into fine, glinting iron-grey tips like little bundles of iron needles, cut long with blunt cheek-length sidelocks and a straight hem, with long side-swept bangs, a plain iron hairpin bent into a tiny loop at one end.\nSkin marks: a few faint iron-grey freckles across her nose — flat on the skin.\nBulgasari traits, part of her own body: two small, round bear ears of soft dark-grey fur rising from her hair; hair tips glinting like fine iron needles; one short ox-like tail growing from her lower back, smooth grey-brown with a full tuft at its end, reaching her knees; faint iron-grey speckles across her knuckles, blending into her skin. Her face stays entirely human.\nPersonality: cheerful, sturdy and endlessly curious — she treats every scrap of iron like a snack and every stranger like a new friend.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the ears, the tail and the knuckle speckles are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — LATE GORYEO KOREA\nSilhouette: a short wide-sleeved jacket over a short pleated divided skirt above the knee, the legs wrapped below.\nCostume: late Goryeo working dress — a short undyed hemp jacket with wide sleeves and a rust-red collar band, a soot-black sash, a short pleated divided skirt of indigo hemp, white hemp wrappings on her calves, straw sandals; hemp, ramie, iron and leather.\nColours: undyed hemp beige and indigo, rust red, soot black, dark iron, with small accents of celadon green.\nExposure (bold): the short jacket crossed low into a deep neckline with natural cleavage, the wide sleeves slipped back off both shoulders, a bare band of midriff above the sash, the pleated divided skirt short over bare thighs above the leg wrappings. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a bustling market lane of late Goryeo Songdo in spring: low tiled and thatched roofs, stalls of iron pots, ploughshares and sewing needles under hemp awnings, stacked celadon bowls, a green mountain behind the town.\nPower: tiny glinting iron filings and needles orbit around her as if drawn by a magnet.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a giant iron needle as long as her arm propped on her shoulder, its eye glinting, her left hand holding up a small cloth roll of sewing needles fanned open, bright, calm eyes with a small, contented closed-lip smile.\nLight: warm late-morning spring sun dappled through the hemp awnings, small bright glints on iron.\nComposition: her whole figure from the tips of her bear ears to both feet inside the frame with clear margins, about four-fifths of the image height, the tufted tail and the whole needle inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bear or other animal. No captions, lettering, logo, watermark or frame border. late Goryeo-era Korean clothing, architecture and materials only — no Joseon hanbok, no modern objects, no readable letters or symbols.\nAvoid: a bear or elephant face, a trunk or snout, tusks or fangs, paws or claws, fur covering her body, horns, fox or tiger ears, a long tail, extra tails, a tail growing from anywhere but her lower back, metal growing from her skin, a monstrous body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1373,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1373
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1716
+  },
+  "seconds": 17.634,
+  "png_sha256": "740aeb8eaee72374bd44d73206ce03f47fdc1dc1699ae2ebb7a74755c3e41eb7",
+  "prompt_sha256": "a6bfab5a7b9cb555d70f660b52501c1735c0cfe13075eda88a49d7cdc922ab67",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "pleated_divided",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "bulgasari_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
