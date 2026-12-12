@@ -1,0 +1,43 @@
+{
+ "creature": "valkyrie",
+ "ko": "발키리",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "bustle_gown",
+ "hair": "updo",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the valkyrie, a swan-winged chooser of the brave from the Norse Eddas, reimagined as an adult woman — a cartographer of storm routes aboard a brass observatory ship.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scandinavian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft satin lustre on canvas, warm brass reflections and misted leather.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned warm brown eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; thin rose beige lips with a defined cupid's bow; fair skin flushed pink by the high wind.\nMakeup: fine brown lash definition, soft beige blush and a rose beige lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, steady shoulders; chestnut brown hair with a few thin temple braids streaked in ivory, pinned into an elegant updo, a few strands falling at her neck, with parted curtain bangs, a leather tie with a small brass wing charm at the nape.\nSkin marks: a small black-ink swan-feather tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a narrow brass circlet with two small enamel swan-wing vanes; a compact white canvas rescue glider folded on a visibly buckled brass backpack frame. Her weapon carries the third sign: a straight ash-and-brass boarding spear with white enamel swan-wing fins beside its steel point. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: steady, honourable and bright-hearted — she measures courage at a glance and never forgets a brave face.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: pearl canvas embroidery, blue leather edging, feather-shaped brass buttons and ivory enamel clasps.\nColours: ivory canvas, moss green leather, storm blue trim and tiny signal red accents.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the open observation deck of a steam observatory ship with a giant brass armillary sphere, map drawers and distant fjord cliffs.\nPower: sea spray and loose white feathers whirl around her spear in the storm wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the spear upright and her right hand holding a rolled parchment chart; a serene watchful gaze with a slight closed-lip smile.\nLight: soft pearl daylight after rain with warm reflections from polished brass.\nComposition: her whole figure from the top of her circlet to both feet inside the frame with clear margins, about four-fifths of the image height, the folded glider, entire spear and both hands fully contained; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse, swan or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak, feathers on her face or a bird-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a cartographer of storm routes aboard a brass observatory ship",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "warm brown",
+  "lip": "rose beige",
+  "hair": {
+   "main": "chestnut brown",
+   "accent": "ivory"
+  }
+ },
+ "makeup": "fine brown lash definition, soft beige blush and a rose beige lip",
+ "expression": "a serene watchful gaze with a slight closed-lip smile",
+ "file": "valkyrie_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b9269d283d440e365af0bf9f5f669bad9062481f1663efee8a0ac181646b6eef",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-12"
+}
