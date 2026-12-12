@@ -1,0 +1,48 @@
+{
+ "creature": "gargoyle",
+ "ko": "가고일",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the gargoyle, the stone rain-spout guardian of the Gothic cathedrals of medieval France, reimagined as an adult woman — a night-watch guardian of a Gothic cathedral roof, awake from dusk.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Western European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a dry, weathered grain on limestone, velvety moss, a dull sheen on lead, a soft nap on wool, warm glints on iron, and jewel-coloured stained-glass light.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; bright pale moss-green eyes with a clear double-eyelid crease, fully open with the iris clearly visible; soft, feathered brows, a small button nose with a rounded tip, plush, heart-shaped pale rose lips; a small beauty mark on her right cheekbone; pale porcelain skin with a cool undertone.\nMakeup: a soft grey line at the upper lashes, a pale rose tint on her lips.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, softly sloping shoulders and a long neck; soft charcoal-black hair with a hidden underlayer of moss-green showing at the nape and the ends, cut into a chin-length bob, with parted curtain bangs, held back from her face by a thin band of pale linen, a small carved stone bead tied at the end of one lock.\nSkin marks: a faint grey stone-vein pattern curling from her left collarbone toward her shoulder — flat on the skin.\nGargoyle traits, part of her own body: a pair of folded bat-like wings of weathered grey stone growing from her shoulder blades — carved stone ribs and rigid, rain-worn stone membranes with moss and lichen in their folds, closed behind her like a statue's, never leathery; two small, blunt grey stone horns rising from her hair above her temples; soft patches of granite-like grey texture on her shoulder tops and outer forearms, fading smoothly into her skin. Her face stays entirely human.\nPersonality: watchful, patient and quietly protective — still as stone by day, gently curious once dusk falls.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two stone wings and two small horns are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — GOTHIC FRANCE\nSilhouette: a long underdress beneath a sleeveless overgown cut deeply open at both sides.\nCostume: 13th-century French dress after the cathedral sculptures — a long fitted underdress of dove-grey wool, a sleeveless surcoat of deep blue wool lined with grey fur, a narrow belt with a mason's pouch and an iron chisel, soft pointed shoes; wool, linen, fur, leather and iron.\nColours: dove-grey wool and weathered limestone cream, deep cathedral blue, moss green, pierced iron, with small accents of stained-glass ruby red.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, its sleeves removed to bare her shoulders and stone-patched forearms, the surcoat's deep side openings showing the bare curve of her waist, the long skirt slit at the front to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the high roof gallery of a Gothic cathedral at dusk: pinnacles and flying buttresses, carved rain-spouts jutting over the drop, a great rose window glowing below, steep medieval roofs and a river beyond.\nPower: fine rain and slow drifts of pale stone dust swirl around her in the dusk wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a stonemason's wooden mallet loosely at her side, her left hand raising a small pierced iron lantern by its ring, a calm, watchful gaze with a faint, closed-lip smile.\nLight: violet dusk deepening into night, a last orange glow on the pinnacles, the warm light of her lantern on her face and hands.\nComposition: her whole figure from the tips of her horns and folded wings to both feet inside the frame with clear margins, about four-fifths of the image height, both folded wings fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. 13th-century French Gothic clothing, architecture and materials only — no later dress, no readable letters or inscriptions.\nAvoid: a monster face, fangs, claws, a snout, stone skin on her face, cracked stone on her body, leathery bat wings, a tail, more than two horns, readable inscriptions, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1352,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1352
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1695
+  },
+  "seconds": 16.757,
+  "png_sha256": "13f1d88b430f8816860d186e93084bfe9aed2a755dcb28cc9b0c67f4f6a67a26",
+  "prompt_sha256": "48df77188009d232bc7299f642471fe6508d0005a642e33482cad39066355e85",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "sideless_surcoat",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "gargoyle_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
