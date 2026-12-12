@@ -1,0 +1,73 @@
+{
+ "creature": "yukionna",
+ "ko": "유키온나",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "layered_robe",
+ "hair": "half_up",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yuki-onna, the snow woman of Japanese folk tales who appears on blizzard nights in the snow country, reimagined as an adult woman — the spirit of a frozen mountain lake who appears on its ice under the winter moon.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: layered silk holds a soft pearly sheen, white floss-silk wadding glows faintly, frost glitters like crushed glass on every fold, the lake ice gleams cold and glassy.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long almond-shaped pale ice-violet eyes, fully open with the iris clearly visible; gracefully high-arched brows; a slim, refined nose; small, bow-shaped pale pink lips; pale, snow-white skin with a cool, faintly luminous undertone.\nMakeup: a faint lilac frost on the lids, a cool pale pink touch high on her cheeks, a soft pale pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, sloping shoulders and a long, graceful neck; very long, straight, silky soft lavender hair whose very ends fade to icy white, worn half-up, half-down, the top section tied back, with blunt straight bangs, a long hairpin of clear crystal shaped like an icicle.\nYuki-onna traits, part of her own body: fine frost crystals forming along her eyelashes and on the ends of her hair; her breath a faint, pale snow-mist at her lips; her fingertips faintly translucent like clear ice up to the first knuckle; a few snowflakes hovering motionless around her. No animal parts — her face and body are entirely human.\nPersonality: quiet, cool and melancholy — distant as falling snow, she keeps every promise and expects you to keep yours.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; no extra body parts — the frost, the snow-mist and her icy fingertips are her only signs.\n\n3. COSTUME AND EQUIPMENT — EDO JAPAN\nSilhouette: layered robes and an open outer coat with long, wide trailing sleeves.\nCostume: several trailing layers of Edo kimono robes in white, palest lavender and ice blue, the outer robe padded with white floss silk and embroidered with tiny silver snowflakes, tied with a soft white obi knotted at the front, white tabi and lacquered geta dusted with frost.\nColours: snow white and palest lavender, ice blue, with small accents of silver.\nExposure (bold): the layered collars slipping wide off both shoulders into a deep neckline with natural cleavage, the obi tied loose and low, the robes parting at the front in a high slit over one bare thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the frozen surface of a mountain lake in the Edo snow country on a still winter night: smooth black ice dusted with snow, snow-laden pines and cedars around the shore, a tiny thatched fisherman's shelter on the far bank, jagged white peaks under a huge full moon.\nPower: a blizzard of fine snow spirals around her, the air glittering with drifting frost.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand held out low, palm down, frost spreading in delicate patterns across the ice beneath it, her left hand gathering the trailing edge of her outer robe; a serene, softly amused smile with half-lowered eyes.\nLight: cold silver moonlight from above, a faint blue glow reflected up from the ice, glittering frost catching the light.\nComposition: her whole figure from the top of her crystal hairpin to both feet inside the frame with clear margins, about four-fifths of the image height, the moonlit peaks and the snow-laden pines around the frozen lake; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Edo-period Japanese snow-country clothing, architecture and materials only — no modern kimono prints, no Meiji or later dress, no readable characters or symbols.\nAvoid: animal ears, tails, horns, wings or fur, fangs, claws, grey or blue lifeless skin, a see-through ghostly body, missing or faded legs, a skull-like face, icicles growing from her body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1280,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1280
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  "seconds": 15.454,
+  "png_sha256": "71d566f44602793343d62a4819f7e0f93ca0edf355ffb9f6fad063a79eac85ec",
+  "prompt_sha256": "0c005028fc4ea2ea70a63df6126d0681250242a091c381f2ca9dd10b2a360ce4",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "gpt1",
+  "summary": "Yuki-onna as the spirit of a frozen mountain lake, standing on its moonlit ice among the snowbound peaks of the Edo snow country.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yukionna_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-12",
+ "summary": "Yuki-onna as the spirit of a frozen mountain lake, standing on its moonlit ice among the snowbound peaks of the Edo snow country.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "almond",
+  "brows": "high_arch",
+  "nose": "slim",
+  "lips": "small_bow",
+  "eye_color": "pale ice-violet",
+  "lip": "pale pink",
+  "hair": {
+   "main": "soft lavender",
+   "accent": "icy white"
+  }
+ },
+ "makeup": "a faint lilac frost on the lids, a cool pale pink touch high on her cheeks, a soft pale pink lip",
+ "expression": "a serene, softly amused smile with half-lowered eyes"
+}
