@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "df0ed6e51793ab18da3b22e0a03bb981330cf578d4de7562353a087889065df6",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_solarpunk_green_flat",
+  "ofam": "costume",
+  "item": "cs_ballet_tutu_jumpsuit",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "top",
+  "right": "chin_table",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "window",
+  "turn": "right",
+  "time": "past_midnight",
+  "event": "vm_bat_guest",
+  "season": "autumn",
+  "spot": "right_third",
+  "color": "pastel",
+  "lifeMust": true,
+  "expr": "calm",
+  "preset": "chin_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "resin_earrings",
+   "myco_sandals"
+  ]
+ },
+ "file": "vampire_solarpunk_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: her apartment — a living wall, pale wood and a big window onto the greened towers.\nEVENT — the picture is about this instant, caught mid-way: a small bat has flown in and settled upside down on her raised finger, and she regards it with grave, polite interest.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a ballet stage costume cut as a fitted jumpsuit — a stiff tulle layer and satin pointe shoes — in a soft pastel palette such as powder pink, baby blue, mint or lavender; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. Small touches of her world: earrings of clear bio-resin with a pressed flower inside and mycelium-leather sandals. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long sheer cape of black solar mesh lined in garnet, falling behind her like a soft shadow) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: soft taupe eyelids, pearl blush and pale rose-beige lips; skin marks: a delicate fine-line rose-vine tattoo around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver circlet of grown rose stems with a single garnet-red bloom of bio-resin at one temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a sword cane) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a long sheer cape of black solar mesh lined in garnet, falling behind her like a soft shadow) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a passer-by freezes mid-step at the sight — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs, bared teeth, red at her lips, red-rimmed or sunken eyes, a corpse-like face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-12",
+ "record": "records/vampire/solarpunk-casual1.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "69b4c672d8517aface559425e5020cbb64ad27f49a0d50c8ba947e1753da2820",
+  "ref_sha256": "df0ed6e51793ab18da3b22e0a03bb981330cf578d4de7562353a087889065df6",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "c515dad9428d2eaf06cc38becd7bd2ded6bc98b90736b191dc6181c5beb3c20f",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "output_size": [
+   1024,
+   1024
+  ],
+  "resize": "whole-frame proportional downscale without crop",
+  "actual_notes": "Generated standing full figure from above rather than seated three-quarter; upside-down bat event retained. A background adult appears. Original preserved.",
+  "retries": []
+ },
+ "imported": "2026-12-12"
+}
