@@ -1,0 +1,107 @@
+{
+ "atelier": "bestiary",
+ "card": "qilin",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_api25",
+ "ref": "qilin_solarpunk_bestiary_api25_f.webp",
+ "ref_sha256": "4505b71cd4f396d29a109caf63fb4609823018db1f1693079a8aa7af85e9588f",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "waist_tied",
+   "acc": "sport_sunglasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "travel_ranch",
+  "ofam": "active",
+  "item": "yoga_set",
+  "posture": "yoga_tree",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "yoga_arms",
+  "left": "yoga_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "front",
+  "time": "midday",
+  "event": "wear_yoga_wobble",
+  "season": "rainy",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "pattern",
+  "expr": "determined",
+  "preset": "yoga_tree_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "wtouch": [
+   "dewy",
+   "seed_bracelet"
+  ]
+ },
+ "file": "qilin_solarpunk_bestiary_api25_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — qilin, the gentle auspicious beast of Chinese legend who appears only in the age of a wise ruler, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a sunny ranch — a weathered wooden fence, hay bales and horses grazing in the distance.\nEVENT — the picture is about this instant, caught mid-way: she is holding a one-legged balance pose and has just started to wobble — arms out wide, her raised foot hovering, a small determined frown.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fitted yoga set — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a shirt tied around the waist by its sleeves and wraparound sport sunglasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. For this outfit: sportswear is recycled-fibre compression knit with leaf-vein ventilation lines and mycelium-leather trims. Small touches of her world: dewy natural makeup with a soft green eyeliner and a seed-bead bracelet. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a short cape of iridescent solar-cell scales shimmering jade to gold over her shoulders) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: dewy skin, a soft rose flush, a soft rose lip; skin marks: a delicate gold cloud-and-leaf line around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim band of white bio-resin with two small branching antler sprigs of clear jade-green solar glass, short with rounded tips) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a scroll-staff) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a deer, horse or dragon face, a muzzle or snout, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-12",
+ "record": "records/qilin/solarpunk-casual6.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "d728d8bb2af0359a7a88324e597f0e15e224d40e8ffd47e6dbb5e5612d10ddf2",
+  "ref_sha256": "4505b71cd4f396d29a109caf63fb4609823018db1f1693079a8aa7af85e9588f",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2616,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1752
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2959
+  },
+  "seconds": 19.582,
+  "prompt_sha256": "bd1aae3f5d24a6e5ad0ea0d942738141043546396eecbd72d1164903ac3f1230",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "0ac67b68c0d9d4f3ae4f30a8a9307b95d7dad1f9f3db6b3de37b51d088d39748"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}
