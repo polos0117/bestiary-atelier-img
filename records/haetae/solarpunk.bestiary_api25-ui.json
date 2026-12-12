@@ -1,0 +1,48 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — a community mediator of a solarpunk neighbourhood council.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long pale sea-green monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; softly arched brows, a small nose with a delicately pointed tip, small, bow-shaped soft coral lips; a few light freckles across her cheeks; fair skin with a light sun-warmth.\nMakeup: a light sun-peach flush, a clear gloss on the lids, a soft coral lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, relaxed shoulders; thick light ash-brown hair in soft, mane-like curls, with a few curling locks of sage-green framing her face, woven into a single long braid down her back, with light, wispy bangs, a slim white band with a small blue light at the nape.\nSkin marks: a delicate water-drop line tattoo around her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a slim white headband with a single short, curved horn crest of clear bio-resin at the brow; a short shoulder cape of white technical knit with a thick curled-fringe collar like a lion's mane. Her weapon carries the third sign: a mist rod — a slim rod of white grown composite crowned with one smooth, curved horn of clear bio-resin, breathing a cool, fine water mist that quenches embers. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a long, light open overcoat over a fitted bandeau and wide-leg cropped trousers slit along the outer leg.\nDetails: jade-green technical knit with a fine cloud-scroll weave, smooth white mycelium leather, a slim water flask of clear bio-resin at her hip, a forearm guard with a soft blue status light, a thin earpiece.\nColours: soft stone grey as the dominant colour, with jade green and white and small accents of warm terracotta.\nExposure (bold): the bandeau showing natural cleavage and a bare midriff, the overcoat open, the trouser slits running to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the council circle of a solarpunk neighbourhood: a round open-air amphitheatre of pale timber terraces under a living canopy of trees, solar lanterns, a round table of grown wood at its centre.\nPower: a soft, cool mist drifts around her ankles, glowing faintly in the lantern light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the mist rod lowered at her side, her right hand resting open-palmed on the back of a woven chair beside her, a calm, level gaze with a faint, composed closed-lip smile.\nLight: soft violet evening twilight, warm solar lanterns glowing gold among the leaves.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole rod fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1301,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1301
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1644
+  },
+  "seconds": 16.237,
+  "png_sha256": "25c17a796d2e3a974f3d90128dbea428f614a310bfc49b9c20356f9427840e8b",
+  "prompt_sha256": "82bc5acf0df0df76add54c427705e922d3159e1769e43272ad30b62770569ed6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours2",
+  "sil": "overcoat",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "haetae_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
