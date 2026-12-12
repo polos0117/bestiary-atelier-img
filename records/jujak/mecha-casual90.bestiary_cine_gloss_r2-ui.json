@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "jujak",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jujak_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "6c996c00def837834c1a69c34d9d17a9a608353d3416a1a13a96fad52392014c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_ring_cafe",
+  "ofam": "workwear",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "rail",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "dawn",
+  "season": "rainy",
+  "own": "mecha",
+  "placeText": "a café on the shopping ring of a space colony — a curved white counter, a gleaming espresso machine, potted palms and the curve of the colony rising beyond the window",
+  "ownProp": "a steaming coffee cup",
+  "expr": "relieved",
+  "preset": "counter_cup",
+  "prop": "0",
+  "outfit": "a barista look fitted to her body — a cropped white high-collar vest over a vermilion sleeveless top, short black shorts, a short apron and white boots",
+  "scene": "she serves the morning shift, standing at the counter with a steaming coffee cup in her hand as she slides it toward a customer",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "jujak_mecha_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — jujak, the Vermilion Bird guardian of the south from the Four Symbols of the Goguryeo tomb murals, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a café on the shopping ring of a space colony — a curved white counter, a gleaming espresso machine, potted palms and the curve of the colony rising beyond the window.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nOutfit: a barista look fitted to her body — a cropped white high-collar vest over a vermilion sleeveless top, short black shorts, a short apron and white boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly above, looking down at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a steaming coffee cup at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she serves the morning shift, standing at the counter with a steaming coffee cup in her hand as she slides it toward a customer\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: almost bare and matte, a thin vermilion feather decal at one cheekbone; skin marks: glowing orange neural-link seams from behind her ears to her collarbones, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a helmet-band with a tall swept-back crest fin of vermilion alloy feathers) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of ribbon whips) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face, a beak, feathers on her face or round bird eyes, animal ears or a tail on her.",
+ "date": "2026-12-12",
+ "record": "records/jujak/mecha-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "콜로니 상가 링 카페 바리스타",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "4c7054dde7ccf183091798cd0c8bfe2a5a4499c6b48eb693813ba06b4ff2f686",
+  "ref_sha256": "6c996c00def837834c1a69c34d9d17a9a608353d3416a1a13a96fad52392014c",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "f973c0285b6f133300d8f1146addf752ac3a935d5078efc545934a7eca4a1498",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "retries": [],
+  "actual_notes": [
+   "Framing extends below waist and shows the hip; the vest and top are interpreted as one integrated fitted garment."
+  ],
+  "normalization": {
+   "method": "proportional resize without cropping",
+   "output_size": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2026-12-12"
+}
