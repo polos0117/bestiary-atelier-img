@@ -1,0 +1,106 @@
+{
+ "atelier": "bestiary",
+ "card": "yukionna",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "yukionna_lore_bestiary_api25_f.webp",
+ "ref_sha256": "bee1bf757d1eca39072524b2c994bdd63dad765df87b94c5e904566b10d3ab3d",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ll_yukionna_woodcutter_hut",
+  "ofam": "swimwear",
+  "item": "sw_hw_ring_onepiece",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "behind_head",
+  "left": "prop",
+  "use": "glass_carry",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "event": "yk_secret_finger",
+  "season": "rainy",
+  "hair": "braid",
+  "light": "two_tone",
+  "depth": "flat",
+  "view": "glass",
+  "color": "mono",
+  "expr": "serious",
+  "preset": "recline_head",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "petal_lips",
+   "silver_earrings"
+  ]
+ },
+ "file": "yukionna_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — yuki-onna, the snow woman of Japanese folk tales who appears on blizzard nights in the snow country, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snow-buried mountain villages, cedar forests and frozen rivers of the Edo-period snow country. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: inside a small thatched woodcutter's hut — a sunken hearth with a few glowing embers, an iron kettle on a hook, axes and bundles of firewood by the plank door.\nEVENT — the picture is about this instant, caught mid-way: someone has just seen her breath frost a whole window white — she turns to him, lays one finger against her lips and holds his gaze, quietly asking for a promise.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a one-piece swimsuit with a large metal ring at the bust joining two angled panels — in a monochrome palette of black and charcoal with at most one white or grey accent; the outfit colour reads clearly at first glance; styled with a textured crinkle swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: swimwear is a bathing wrap of that age — fine linen or cotton pieces tied with cords at the shoulder and hip, edged with simple woven bands. Small touches of her world: lips tinted with a petal stain and a light powder and earrings of beaten silver. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera slightly above, looking down at her; a wall or backdrop of the place close behind her; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a faint lilac frost on the lids, a cool pale pink touch high on her cheeks, a soft pale pink lip.\n\nBODY: her yuki-onna traits stay exactly as in the attached image — fine frost crystals forming along her eyelashes and on the ends of her hair; her breath a faint, pale snow-mist at her lips; her fingertips faintly translucent like clear ice up to the first knuckle; a few snowflakes hovering motionless around her. No animal parts — her face and body are entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her icicle hairpin — a small clear hairpin shaped like an icicle) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — he nods very slowly, not daring to speak — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, animal ears, tails, horns, wings or fur, fangs, claws, grey or blue lifeless skin, a see-through ghostly body, missing or faded legs, a skull-like face, icicles growing from her body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-12",
+ "record": "records/yukionna/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "d0deb81d06201db19d64ff93c0d701c916ea690ea034b6fcdbb4f9736702d9d9",
+  "ref_sha256": "bee1bf757d1eca39072524b2c994bdd63dad765df87b94c5e904566b10d3ab3d",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2616,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1752
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2959
+  },
+  "seconds": 18.223,
+  "prompt_sha256": "a53ca9dc6efc1757633be2df7f36543e9d62765cdd69054b2832dfcccfb14578",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "4ff29f5ef58c850159d746849148946ce6e45690c0434922814b04a19b52a7a0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "imported": "2026-12-12"
+}
