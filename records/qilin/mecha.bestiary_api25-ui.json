@@ -1,0 +1,48 @@
+{
+ "creature": "qilin",
+ "ko": "기린",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the qilin, the gentle auspicious beast of Chinese legend who appears only in the age of a wise ruler, reimagined as an adult woman — a rescue-frame pilot of a disaster-relief carrier.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long clear sky-blue monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; thin, straight brows, a slim, refined nose, small, bow-shaped pale rose lips; smooth fair skin with a warm glow.\nMakeup: almost bare and matte, a thin gold cloud decal at one cheekbone.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping, level shoulders; soft lilac-silver hair whose ends curl softly like auspicious clouds and catch an iridescent gold shimmer, cut into a chin-length bob, with blunt straight bangs, a slim sensor band at her temple, the ends tucked into a slim white sleeve with a jade bead.\nSkin marks: a soft glowing gold neural-link seam along her nape — flat on the skin.\nCreature motif, worn rather than grown: a slim armoured headpiece with two short branching antler-shaped sensor fins of white alloy tipped in jade; shoulder armour of iridescent scale-plates shifting jade to gold, and a long flexible tail-cable with a tufted plume of light at its tip hanging from the back of her waist armour — armour parts, not part of her body. Her weapon carries the third sign: a scroll-shield staff — a long armoured staff of white alloy whose head holds a drum of jade energy plates that unrolls into a broad curving barrier like an unfurled scroll. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, warm and quietly radiant — so light of step she never bends a blade of grass.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a slim upper body plate over a wide flared skirt of thruster plates fanning out from the hips, armoured boots.\nDetails: white enamelled plates with jade-green panels, gold cloud-scroll trim lines, iridescent scale-plate inserts at the shoulders, small soft green sensor lights.\nColours: white armour and jade green, gold trim, lilac, with small accents of rescue-orange light.\nExposure (bold): a deep neckline window with cleavage and bare shoulders, the thruster plates parted at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a disaster-relief carrier's flight deck after a storm: rain-wet white plating, a jade-and-white rescue frame kneeling in its cradle behind her with its arms folded, rescue drones lifting off, a flooded coastline and breaking clouds beyond.\nPower: a gentle wind of golden light and small soft clouds rolls out from her barrier, pale flames of good fortune flickering at their edges.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her scroll-shield staff upright, its jade energy plates unrolling into a curved barrier above her, her left hand raised to the side with a small orange rescue beacon glowing in her palm, a calm, gentle gaze with a soft, closed-lip smile.\nLight: breaking sunlight through storm clouds, a pale gold beam across the deck, orange beacon lights blinking.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole scroll-shield staff and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, deer, horse or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a deer, horse or dragon face, a muzzle or snout, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1309,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1309
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1652
+  },
+  "seconds": 17.8,
+  "png_sha256": "a944f13bdc08c416d58362f24e4444f9f9c5daa26ad8e04aeb1e58237c724e65",
+  "prompt_sha256": "badbe6f22701978a137c026372d08696b6f67b990395bd7a1774103c9e479b48",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "thruster_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "qilin_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
