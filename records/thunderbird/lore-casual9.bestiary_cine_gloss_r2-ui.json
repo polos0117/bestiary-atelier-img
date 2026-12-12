@@ -1,0 +1,87 @@
+{
+ "atelier": "bestiary",
+ "card": "thunderbird",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "thunderbird_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "fcef05a4aeca2138d805c823a8cf2d0486410536df406cc787a79c33f7aebcc9",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "leather",
+   "acc": "baseball_cap"
+  },
+  "era": "now",
+  "place": "food_truck",
+  "ofam": "subculture",
+  "item": "grunge",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "front",
+  "time": "dawn",
+  "season": "spring",
+  "hair": "down",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "confident",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt"
+ },
+ "file": "thunderbird_lore_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — thunderbird, the great storm bird of Pacific Northwest Coast and other North American Indigenous oral traditions, whose wingbeats are thunder and whose eyes flash lightning, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the serving window of a bright food truck at an evening street market, a counter ledge with paper napkins and string lights overhead.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nOutfit: grunge — an oversized plaid flannel tied at the waist over a slip dress and combat boots; styled with supple matte leather and a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks up at the sky.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: soft charcoal lash shading, a muted beige cheek tint and natural beige lip colour; skin marks: a faint silver-white lightning-fork shimmer along her left collarbone, flat on the skin.\n\nBODY: her thunderbird traits stay exactly as in the attached image — a pair of great wings growing from her shoulder blades, half-raised and spread wide behind her — long, heavy feathers of dark storm-grey and slate-black whose edges turn pale silver-white like lightning, faint harmless threads of white light flickering along them. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a lightning-fork pendant — a tiny zigzag of pale silver like a frozen spark) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face, a beak, feathers on her face, talons, a tail, white swan wings, flaming feathers, a feather headdress, carved masks, totem poles.",
+ "date": "2026-12-12",
+ "record": "records/thunderbird/lore-casual9.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "1df0fbd3313baa9c65d8d38aaaf28d98c147faa18b01ed707ea582e3765103a5",
+  "ref_sha256": "fcef05a4aeca2138d805c823a8cf2d0486410536df406cc787a79c33f7aebcc9",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "3f86795aaa9b2094113e3fb7e858ccd5f65e64c3ffd3416d3c6672ec8f621892",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "review": {
+   "status": "preserved_as_generated",
+   "notes": [
+    "Output depicts an awning-side food stall rather than a clearly mobile food truck; original preserved."
+   ],
+   "regenerated": false
+  },
+  "retries": [],
+  "normalization": {
+   "method": "proportional_resize",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "crop": false
+  }
+ },
+ "imported": "2026-12-12"
+}
