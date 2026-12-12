@@ -1,0 +1,48 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — a fire-warding guardian watching over the great gate of a Joseon royal palace.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a soft sheen on silk, a crisp weave on ramie, cool polish on jade, warm glints on gold leaf and soft highlights along tufted fur.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long clear jade-green monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; brows that lift at the outer ends, a small nose with a delicately pointed tip, a cat-like mouth with upturned corners, lips of soft rose; a tiny beauty mark beside her right eye; clear, fair skin with a warm ivory undertone.\nMakeup: a light peach flush, a fine dark line at the outer eye corners, a soft rose lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, poised shoulders and a long neck; thick ink-black hair in soft, mane-like curls, with a few curling locks of jade-green framing her face, swept over one shoulder from a deep side part, with light, wispy bangs, a small white jade hair ornament shaped like a seated haetae.\nHaetae traits, part of her own body: one short, smooth horn of pale grey-green ivory curving back from the crown of her head; two soft, rounded lion ears with tufted tips nestled in her curls; one slender lion's tail growing from her lower back, ending in a full curling tuft of her hair colour and curving behind her to her calves; a few small jade-green scale patterns on her outer forearms, blending into her skin. Her face stays entirely human.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the horn, ears, tail and forearm scales are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — JOSEON KOREA\nSilhouette: a long, full skirt tied high just above the bust, falling straight to the floor under a short open jacket.\nCostume: Joseon court-painting hanbok — a very short jade-green jeogori jacket with a deep red collar band and a narrow white collar strip, a long full skirt of deep indigo silk with a gold-stamped hem border, a norigae tassel of white jade and red cord at the skirt ties; silk, ramie, jade and gold leaf.\nColours: jade green and deep indigo silk, deep red bands, polished gold, with small accents of snow-white.\nExposure (bold): the short jacket slipped back off both shoulders, the high-tied skirt band wrapped low into a deep neckline with natural cleavage, the long skirt slit at one side to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the great front gate of a Joseon royal palace in late spring: a two-tiered timber gate-tower with a sweeping tiled roof and painted dancheong beams, a broad granite forecourt flanked by two carved stone haetae, blue mountains behind.\nPower: a cool mist of water droplets swirls around her, quenching drifting embers.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand gripping a tall red-lacquered judgment staff crowned with a small gilt haetae head, its foot planted beside her, her left hand cradling a small celadon water flask at her hip, a calm, level gaze with a faint, composed closed-lip smile.\nLight: clear late-spring morning sun from the east, glinting on the jade and the gilt haetae head of her staff.\nComposition: her whole figure from the tip of her horn to both feet inside the frame with clear margins, about four-fifths of the image height, the full curve of her tail and the whole staff inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Joseon-era Korean clothing, architecture and materials only — no Goguryeo armour, no modern objects, no readable letters or symbols.\nAvoid: a lion face, muzzle, whiskers or fangs, paws or claws, fur covering her body, more than one horn, antlers, fox or tiger ears, extra tails, a tail growing from anywhere but her lower back, a statue-like body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1351,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1351
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1694
+  },
+  "seconds": 15.856,
+  "png_sha256": "b05ccd1d6ec1c1780ef4d4176140c6c7fcc737a67f5f7687b685d18ae46c325d",
+  "prompt_sha256": "eb0c8fdc0129588beca32344ff884b0e2d1da96bba915159e9b03223db1f1e9e",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "high_waist",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "haetae_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
