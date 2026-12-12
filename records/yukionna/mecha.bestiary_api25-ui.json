@@ -1,0 +1,73 @@
+{
+ "creature": "yukionna",
+ "ko": "유키온나",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "wing_pack",
+ "hair": "high_pony",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yuki-onna, the snow woman of Japanese folk tales who appears on blizzard nights in the snow country, reimagined as an adult woman — a snow-seeding frame pilot who flies above the clouds to bring snow to the parched farms of a frontier colony.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white armour plates with a soft satin gloss, translucent ice-blue wing blades glowing from within, fine frost crystals sparkling on every edge, sunrise light gleaming gold on polished metal.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, wide-set bright rose-red eyes, fully open with the iris clearly visible; softly arched brows; a small, straight nose; plush, heart-shaped soft coral-pink lips; smooth, pale porcelain skin.\nMakeup: a pale rose shimmer on the lids, a soft warm flush high on her cheeks, a satin soft coral-pink lip.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, level shoulders; very long, straight, silky soft silver-pink hair whose very ends fade to pale ice blue, tied in a high, swinging ponytail at the crown, with parted curtain bangs, a slim sensor band at her temple, the ends tucked into a slim white ceramic sleeve.\nSkin marks: glowing ice-blue neural-link seams behind her ears — flat on the skin.\nCreature motif, worn rather than grown: a sleek pearl-white headset with two swept-back crystal antenna fins like frosted feathers; a large folding wing unit on her back, its long translucent ice-blue blades scattering a trail of glittering snow crystals. Her weapon carries the third sign: a long slender seeding lance of pearl-white alloy, its tip a single clear icicle crystal set like a giant icicle hairpin, a cold blue glow pulsing inside. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, cool and melancholy — distant as falling snow, she keeps every promise and expects you to keep yours.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: slim armour with a large folding wing unit mounted on the back, its blades folded high behind the shoulders.\nDetails: tiny snowflake-shaped vent ports along the plates, rose-pink running lights, a frosted numbered emblem on one shoulder.\nColours: pearl white and pale ice blue, soft silver, with small accents of rose pink.\nExposure (bold): the armour open by design at a deep neckline window with cleavage and at bare upper thighs; everywhere else fully covered. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: high above a golden sea of clouds at sunrise over a frontier colony planet, far below a patchwork of dry terraced farms and domes glimpsed through gaps, a second pale moon on the horizon, fine snow beginning to fall from her wing trail.\nPower: a freezing wind of glittering ice particles roars out from her shield.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the seeding lance angled out to the side, her left arm swept back gracefully as she glides, snow streaming from her fingertips; a soft, joyful smile with her eyes bright, as if enjoying the flight.\nLight: warm golden sunrise light from the horizon behind her, a cool blue glow from her wing blades, glittering snow catching the light.\nComposition: her whole figure from the tips of her folded wing blades to both feet inside the frame with clear margins, about four-fifths of the image height, the sea of clouds and the dry colony farms far below; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a pale ghostly mask-like face, grey lifeless skin, blue lips or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1244,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1244
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1587
+  },
+  "seconds": 16.003,
+  "png_sha256": "b46c9369fba308939f639c72cbffe71131c994fd1218e07b2291bc4dc6398803",
+  "prompt_sha256": "964286f052007e5045ac89a93dc9c1af867ec721294214ee6f21363210c0dd5f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "gpt1",
+  "summary": "Yuki-onna as a winged snow-seeding frame pilot who makes snow above a sea of clouds for a parched colony at sunrise.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yukionna_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-12",
+ "summary": "Yuki-onna as a winged snow-seeding frame pilot who makes snow above a sea of clouds for a parched colony at sunrise.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "wide_set",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "heart",
+  "eye_color": "bright rose-red",
+  "lip": "soft coral-pink",
+  "hair": {
+   "main": "soft silver-pink",
+   "accent": "pale ice blue"
+  }
+ },
+ "makeup": "a pale rose shimmer on the lids, a soft warm flush high on her cheeks, a satin soft coral-pink lip",
+ "expression": "a soft, joyful smile with her eyes bright, as if enjoying the flight"
+}
