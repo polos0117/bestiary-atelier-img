@@ -1,0 +1,43 @@
+{
+ "creature": "peri",
+ "ko": "페리",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "tailored",
+ "hair": "lob",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the peri, the winged spirit of light and fragrance from the Shahnameh and the Persian miniature paintings of Safavid Isfahan, reimagined as an adult woman — a fragrance-water engineer tending a floating purification pavilion.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Persian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: translucent photovoltaic film, pearl-white composite, smooth mycelium leather and fine technical knit.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped soft violet eyes, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; small, bow-shaped rose-beige lips; warm ivory skin with a light sun-glow.\nMakeup: fine charcoal lashes, a peach cheek tint and rose-beige lips.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, graceful, relaxed shoulders; misty teal hair with fine, feather-light strands of pale lavender glinting through it, cut to a shoulder-length lob, with light, wispy bangs, a slim white band with a tiny turquoise light at the nape.\nSkin marks: a delicate fine-line feather tattoo along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a pearl-white crescent hair clip with three translucent solar-feather blades; a detachable shoulder mantle of overlapping translucent feather-shaped solar panels in pale lavender and pearl, visibly fastened to her clothing. Her weapon carries the third sign: a slender pearl-composite staff with a golden rose-water sprinkler head of faceted recycled glass. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: light-hearted, graceful and gently proud — she drifts through the world as if every garden were her own, and shares its fragrance with anyone who stops to look.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a tailored technical suit — a sleeveless waistcoat top and high-waisted wide shorts.\nDetails: pearl technical knit with etched rose-vein patterns, lavender photovoltaic piping and polished ceramic pocket clasps.\nColours: pearl white and pale lavender with small turquoise and champagne-gold accents.\nExposure (bold): the waistcoat cut into a deep V neckline with natural cleavage, bare arms and a band of bare waist, the shorts over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a floating water-purification pavilion on a turquoise reservoir, with white solar canopies, transparent membrane pools and planted futuristic towers on the distant shore.\nPower: a bright, fragrant breeze sweeps petals and glinting pollen in a ring around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the sprinkler-staff upright beside her, her left hand supporting a clear rose-water sample flask at waist height; a composed closed-lip smile with gently attentive eyes.\nLight: clear late-afternoon sunshine reflected from the water.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the complete sprinkler-staff and feather-shaped shoulder equipment fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird's face, beak or feathers on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a fragrance-water engineer tending a floating purification pavilion.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "straight_thin",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "soft violet",
+  "lip": "rose-beige",
+  "hair": {
+   "main": "misty teal",
+   "accent": "pale lavender"
+  }
+ },
+ "makeup": "fine charcoal lashes, a peach cheek tint and rose-beige lips",
+ "expression": "a composed closed-lip smile with gently attentive eyes",
+ "file": "peri_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "a7a3b43718eaf80fe99b15413e02ea9049524e4c7418325aab27e2e21df4543b",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-12"
+}

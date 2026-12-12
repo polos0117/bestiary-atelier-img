@@ -1,0 +1,77 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "df0ed6e51793ab18da3b22e0a03bb981330cf578d4de7562353a087889065df6",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_bio_lab",
+  "ofam": "workwear",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "commute_am",
+  "season": "winter",
+  "own": "solarpunk",
+  "placeText": "a bio-research greenhouse of a solarpunk city — white composite benches of seedlings, glass domes of pale night-blooming flowers, misting lines and soft grow-lights",
+  "ownProp": "a slim glass nectar vial",
+  "light": "back",
+  "spot": "left_third",
+  "expr": "gentle",
+  "preset": "half_kneel_use",
+  "prop": "0",
+  "outfit": "a botanist look fitted to her body — a cropped soft black knit top with a deep neckline, short garnet utility shorts and light boots",
+  "scene": "she checks the night-blooming flowers, half-kneeling beside a low bed to collect nectar from an opening moonflower into the slim glass vial",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "vampire_solarpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a bio-research greenhouse of a solarpunk city — white composite benches of seedlings, glass domes of pale night-blooming flowers, misting lines and soft grow-lights.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a botanist look fitted to her body — a cropped soft black knit top with a deep neckline, short garnet utility shorts and light boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a slim glass nectar vial at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\nScene note: she checks the night-blooming flowers, half-kneeling beside a low bed to collect nectar from an opening moonflower into the slim glass vial\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: soft taupe eyelids, pearl blush and pale rose-beige lips; skin marks: a delicate fine-line rose-vine tattoo around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver circlet of grown rose stems with a single garnet-red bloom of bio-resin at one temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a sword cane) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs, bared teeth, red at her lips, red-rimmed or sunken eyes, a corpse-like face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-12",
+ "record": "records/vampire/solarpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "밤꽃 온실 식물학자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "0e86aecf8b4f163f001cf906db78ab81d44278d79a0754a84f202f3344e49c8b",
+  "ref_sha256": "df0ed6e51793ab18da3b22e0a03bb981330cf578d4de7562353a087889065df6",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "05693892d045a78ce2d6b19fa7e6240b751d69efbf2f724df6b5b9fabff4b94f",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "resize": "none",
+  "actual_notes": "Half-kneeling botanist with vial and grounded left hand retained; tighter crop cuts part of rear boot rather than fully visible feet, added background adults. Original preserved.",
+  "retries": []
+ },
+ "imported": "2026-12-12"
+}
