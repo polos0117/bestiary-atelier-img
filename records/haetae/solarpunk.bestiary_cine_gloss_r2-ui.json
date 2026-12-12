@@ -1,0 +1,43 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "cape_dress",
+ "hair": "half_up",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — a fire-safety steward maintaining the solar conservatory of a future city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a fine photovoltaic grid on satin technical knit, translucent mist chambers in clear bio-resin, smooth white mycelium leather and pearl composite.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large, round clear rose-pink eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; soft, medium light rose-beige lips; fair skin with a light sun-warmth.\nMakeup: a faint pearl sheen on the lids, a muted rose-beige cheek tint and light rose-beige lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, relaxed shoulders; thick soft copper-orange hair in soft, mane-like curls, with a few curling locks of pale aqua framing her face, worn half-up, half-down, the top section tied back, with long side-swept bangs, a slim white band with a small blue light at the nape.\nSkin marks: a delicate water-drop line tattoo around her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a narrow stone-grey visor band with a single upright clear-resin horn ornament clipped over the forehead; a compact white technical shoulder yoke with rounded curled composite segments recalling a lion mane. Her weapon carries the third sign: a white composite mist staff with a single arcing bio-resin horn nozzle and a clear water bottle suspended inside its open handle. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a short structured shift dress with a light shoulder cape of translucent solar film.\nDetails: a cloud-scroll knit surface, clear capillary cooling channels, a small hip-mounted water flask and water-blue magnetic fasteners.\nColours: warm terracotta with white shoulder equipment, pale jade trim and tiny clear water-blue indicators.\nExposure (bold): the dress cut into a deep scooped neckline with natural cleavage, sleeveless under the cape, the hem short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a vast airy solar conservatory with white composite ribs, transparent roof panels, tall planted terraces and a shallow circular water court.\nPower: a bright, cool mist sweeps around her in a ring, glittering with tiny rainbows.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the mist staff upright beside her, her right hand lightly supporting its transparent water bottle near her waist; a quietly thoughtful gaze with relaxed lips gently closed.\nLight: warm low afternoon sunlight filtered through transparent solar glass, soft water reflections across the white floor.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the entire mist weapon and its tip fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a fire-safety steward maintaining the solar conservatory of a future city.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "soft_medium",
+  "eye_color": "clear rose-pink",
+  "lip": "light rose-beige",
+  "hair": {
+   "main": "soft copper-orange",
+   "accent": "pale aqua"
+  }
+ },
+ "makeup": "a faint pearl sheen on the lids, a muted rose-beige cheek tint and light rose-beige lips",
+ "expression": "a quietly thoughtful gaze with relaxed lips gently closed",
+ "file": "haetae_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "289b6fab3b8b0090b8f91bb65404e78c8e78e25db295b92a4a0ea179f82ce0ea",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-12"
+}
