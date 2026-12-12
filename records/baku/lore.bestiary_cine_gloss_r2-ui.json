@@ -1,0 +1,45 @@
+{
+ "creature": "baku",
+ "ko": "바쿠",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "kaftan",
+ "hair": "chignon",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, reimagined as an adult woman — a palace storehouse guardian gathering restless dreams into a small silk pouch before sunrise.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte raw silk, reflective silver clasps and smooth black lacquer.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned warm red eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin peach-beige lips with a defined cupid's bow; clear, fair skin with a soft moonlit glow.\nMakeup: soft ivory powder, a delicate warm beige lid wash, light pink cheeks and peach-beige lips.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders and a long, graceful neck; gently wavy muted indigo-blue hair crossed by one broad horizontal band of pale ivory from ear to ear, like the pale saddle of a tapir, gathered into a low chignon at the nape, with long side-swept bangs, a small silver hair ornament shaped like a crescent moon.\nSkin marks: a faint crescent-moon birthmark on her left shoulder — flat on the skin.\nBaku traits, part of her own body: two small, rounded tapir-like ears of soft dark-grey fur with pale cream rims, set high in her hair; a slender tail of smooth dark-grey skin from her lower back, ending in a soft ivory tuft; and a faint dappling of small pale cream spots along her collarbones and outer forearms. Her face stays entirely human — no trunk, snout or tusks.\nPersonality: gentle, unhurried and kind — she listens to frightened sleepers without judging and quietly eats their nightmares, never speaking of what she has swallowed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the small rounded ears, the tufted tail and the pale dappled markings are the only extra parts; she has no human ears.\n\n3. COSTUME AND EQUIPMENT — HEIAN JAPAN\nSilhouette: a long open-fronted coat-dress closed only at the waist, over slim trousers or a long underskirt.\nCostume: a long Heian open-front silk outer robe tied with a narrow braided cord over an ivory silk chest wrap and scarlet pleated nagabakama, the outer robe patterned with tiny silver sleeping clouds, lacquered sandals.\nColours: deep lilac with ivory, scarlet trouser layers, silver cloud stitching and tiny pale jade accents.\nExposure (bold): bare shoulders above a deep open neckline, a small band of bare midriff and a high split in the outer robe over the trouser layers. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a Heian palace storehouse terrace before sunrise, closed wooden shutters sheltering the sleeping rooms, reed baskets of folded silk, a low lacquer chest and distant tiled roofs.\nPower: dark wisps of nightmare mist drift toward her from the sleeping chambers and dissolve into soft silver light around her hand.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding open a small ivory silk pouch to receive dream-mist while her left hand holds its braided drawcord at her waist; a peaceful thoughtful look and a subtle closed-mouth smile.\nLight: pale lavender predawn light with amber oil-lamp reflections on the lacquer chest.\nComposition: her whole figure from the top of her hair to both feet inside the frame with clear margins, about four-fifths of the image height, her tail and all handheld objects entirely inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tapir, elephant or other animal. No captions, lettering, logo, watermark or frame border. Heian-period Japanese court and travelling dress, architecture and materials only — no Edo or later kimono, no wide obi bows, no readable characters or symbols.\nAvoid: a trunk, snout or tusks, an elephant or tapir head, tiger stripes, paws, claws or hooves, fur on her face, horns, wings, human ears as well as the small rounded ears, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a palace storehouse guardian gathering restless dreams into a small silk pouch before sunrise.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "warm red",
+  "lip": "peach-beige",
+  "hair": {
+   "main": "muted indigo-blue",
+   "accent": "pale ivory"
+  }
+ },
+ "makeup": "soft ivory powder, a delicate warm beige lid wash, light pink cheeks and peach-beige lips",
+ "expression": "a peaceful thoughtful look and a subtle closed-mouth smile",
+ "file": "baku_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": null,
+  "by": "gpt-session",
+  "png_sha256": "bbb70f2ea9c15cb1f426383c7981d1536e60d03d7b015eb6185db90a30f4af72",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selection": 6
+ },
+ "imported": "2026-12-12"
+}

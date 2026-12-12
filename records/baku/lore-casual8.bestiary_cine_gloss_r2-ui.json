@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "baku",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "baku_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7a46d3abfd1d28898c68201e1247c1a7fadbac9c678161a44c3c25450e712c80",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "linen",
+   "wear": "collar_open",
+   "fit": "midi",
+   "acc": "pearls",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "lecture_hall",
+  "ofam": "office",
+  "item": "of_shirt_dress",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "prop",
+  "left": "prop",
+  "use": "notebook_write",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "summer",
+  "color": "pattern",
+  "expr": "pensive",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true,
+  "wdet": true
+ },
+ "file": "baku_lore_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a tiered university lecture hall — curved rows of wooden desks, tall windows and a wide chalkboard at the front.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a belted poplin shirt dress with rolled sleeves and slingback heels — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with airy, slightly crumpled linen, the collar turned up and left open, a mid-calf length and a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she writes in a notebook with a pen on the table — her own right hand holds the pen, her own left hand keeps the page flat.\nLEGS: knees together, feet slightly apart.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: soft ivory powder, a delicate warm beige lid wash, light pink cheeks and peach-beige lips; skin marks: a faint crescent-moon birthmark on her left shoulder, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide hat hung with a sheer veil hides her small rounded ears, a long skirt to the ankles hides her tufted tail, and long sleeves cover the pale spots on her forearms. Her baku traits stay tucked away out of sight except one small giveaway: the soft ivory tuft of a tail peeking out beneath her hem. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her dream charm — a small rounded pillow charm of night-blue silk stitched with a pale crescent) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a trunk, snout or tusks, an elephant or tapir head, tiger stripes, paws, claws or hooves, fur on her face, horns, wings, human ears as well as the small rounded ears.",
+ "date": "2026-12-12",
+ "record": "records/baku/lore-casual8.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": null,
+  "by": "gpt-session",
+  "png_sha256": "ef53237202fcd615756e04977b7aa98e285daf44eb8b99a04c1bd836003d0841",
+  "ref_sha256": "7a46d3abfd1d28898c68201e1247c1a7fadbac9c678161a44c3c25450e712c80",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "retries": [],
+  "original_png_sha256": "1e536920c8a9de1dc36f07e0e49c866cfe4958ea66e1f7716ebc152b9a7d249f",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "prepared_size": [
+   1024,
+   1024
+  ],
+  "resize": "proportional without crop",
+  "observed_deviations": [
+   "Camera is elevated front three-quarter rather than side profile; the notebook contains decorative illegible marks."
+  ],
+  "original_preserved": true
+ },
+ "imported": "2026-12-12"
+}
