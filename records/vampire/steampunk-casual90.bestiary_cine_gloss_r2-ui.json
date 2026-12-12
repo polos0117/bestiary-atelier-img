@@ -1,0 +1,79 @@
+{
+ "atelier": "bestiary",
+ "card": "vampire",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "vampire_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "2b46d7c69a37619650023116affeeb6626f5c8a4831168cc06be0e4620e0eaa3",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_steampunk_opera_foyer",
+  "ofam": "workwear",
+  "posture": "walk",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_low",
+  "legs": "walk_pause",
+  "gaze": "camera",
+  "time": "night_out",
+  "season": "rainy",
+  "own": "steampunk",
+  "placeText": "the gaslit foyer of a steam-age opera house — a sweeping marble staircase, crystal chandeliers, red velvet ropes and gilded balconies above",
+  "ownProp": "a silver-handled sword cane",
+  "spot": "left_third",
+  "expr": "focused",
+  "preset": "walk_lookback",
+  "prop": "0",
+  "outfit": "an impresario look fitted to her body — a cropped black brocade tailcoat over a garnet velvet corset with a deep neckline, a short ruffled skirt and black lace stockings",
+  "scene": "she greets the arriving audience as the house's patroness, coming down the grand staircase and glancing back to nod to a guest, the sword cane low at her side",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "vampire_steampunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — vampire, the ageless night noblewoman of the 1720s Habsburg-frontier vampire tales and the Gothic novels that followed, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the gaslit foyer of a steam-age opera house — a sweeping marble staircase, crystal chandeliers, red velvet ropes and gilded balconies above.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: an impresario look fitted to her body — a cropped black brocade tailcoat over a garnet velvet corset with a deep neckline, a short ruffled skirt and black lace stockings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nPROP: with her own right hand she carries a silver-handled sword cane low at her side; it is all she holds.\nLEGS: paused mid-walk, weight on the front foot.\nGAZE: she looks into the camera.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\nScene note: she greets the arriving audience as the house's patroness, coming down the grand staircase and glancing back to nod to a guest, the sword cane low at her side\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a soft smoky liner, a pearl powder, a natural rose lip; skin marks: a tiny black velvet star patch high on her cheekbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a small black silk top hat tilted to one side with a short garnet net veil and a single black rose) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a mechanical sword cane) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fangs, bared teeth, red at her lips, red-rimmed or sunken eyes, a corpse-like face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-12",
+ "record": "records/vampire/steampunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "오페라 극장 후원 감독",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "7186614fd4175683e1e2e1bd9fcb5e3bb5c4752a07597b3e301b18285201bc11",
+  "ref_sha256": "2b46d7c69a37619650023116affeeb6626f5c8a4831168cc06be0e4620e0eaa3",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "retries": [
+   {
+    "level": "bold",
+    "result": "completed",
+    "tool": "image_gen"
+   }
+  ],
+  "actual_notes": "Square original reduced whole-frame to 1024; opera patron director look-back shown with cane as generated, although planned off-duty no-weapon rule. Tailcoat becomes a long brocade train; hands lower than planned. Preserved for review without regeneration.",
+  "source_original": "/workspace/scratch/9c1f06df198c/generated_images/exec-e0469083-8401-43f7-a870-89d2c890cc93.png",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "source_sha256": "b5d41c30ccf5dfd2a58375db410a2505d9b8c28aa9c35cfd39feb0be17c6ed1d"
+ },
+ "imported": "2026-12-12"
+}
