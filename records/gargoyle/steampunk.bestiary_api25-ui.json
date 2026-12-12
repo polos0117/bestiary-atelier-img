@@ -1,0 +1,48 @@
+{
+ "creature": "gargoyle",
+ "ko": "가고일",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the gargoyle, the stone rain-spout guardian of the Gothic cathedrals of medieval France, reimagined as an adult woman — a rooftop rain-engineer who keeps the lead drainage works of a steam-age cathedral city running.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Western European adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round soft grey-green eyes, fully open with the iris clearly visible; brows that lift at the outer ends, a small button nose with a rounded tip, plush, heart-shaped natural rose lips; a faint smudge of grey stone dust on one cheekbone; pale skin with a cool undertone.\nMakeup: a cool flush, a fine grey liner, a natural rose lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, steady shoulders; smoke-grey hair with a hidden underlayer of verdigris-teal showing at the nape and the ends, cut in a shaggy, layered wolf cut to the shoulders, with blunt straight bangs, a leather tie with a small copper rain-spout charm at the nape.\nSkin marks: a small grey-ink stone-arch tattoo on the inside of her right wrist — flat on the skin.\nCreature motif, worn rather than grown: a cast-lead helmet with a pushed-up brass visor and two short stub-horn finials at the brow; a heavy slate-grey oilcloth coat with a stiff caped shoulder folded like closed stone wings, and grey leather bracers stamped with a granite grain. Her weapon carries the third sign: a steam mallet — a heavy riveting hammer whose head is a cast-lead rain-spout shaped like a gargoyle's head, venting steam and water from its open mouth. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: watchful, patient and quietly protective — still as stone by day, gently curious once dusk falls.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long-sleeved Victorian mourning dress with a high lace collar and a narrow skirt to the floor.\nDetails: smoke-grey oilcloth and cream linen with polished copper buckles, a storm-blue neckerchief, a tool belt of wrenches and gauges, copper rain-pipe fittings hanging at her hip.\nColours: smoke-grey oilcloth and cream linen, deep storm blue, verdigris green, polished copper, with small accents of lamp-orange.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, a long narrow slit up the front of the skirt to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the rain-swept roofs of a steam-age cathedral city: copper gutters and cast-lead rain-spouts gushing water, a forest of pinnacles and brass chimney cowls, a clock tower and airship lights in the low cloud.\nPower: rain and puffs of steam whirl around her mallet in a gusting wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her steam mallet head-down at her side, her left hand gripping a long brass gutter wrench over her shoulder, a calm, watchful gaze with a faint, closed-lip smile.\nLight: grey rainy evening light, warm gaslamp glow from the windows below, rain streaks glittering on wet copper.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole steam mallet and both arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character or animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a monster face, fangs, a snout or grey stone skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1300,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1300
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1643
+  },
+  "seconds": 18.207,
+  "png_sha256": "51a5df280669561879a6c838e14aa844ba1ac9ad68aed3ded8146b8f8029dd04",
+  "prompt_sha256": "9873773aed2015e5b87d637634656edfe0645f88532565f9993c39b71d6518bd",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "mourning_gown",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "gargoyle_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
