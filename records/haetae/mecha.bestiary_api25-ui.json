@@ -1,0 +1,73 @@
+{
+ "creature": "haetae",
+ "ko": "해태",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "thruster_skirt",
+ "hair": "high_pony",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the haetae, the single-horned, lion-like guardian of the Joseon palace gates who judges right from wrong and wards off fire, reimagined as an adult woman — the gate-guardian pilot who holds the great gate of an imperial palace-fortress on a terraformed Mars.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white armour plates hold a satin sheen, gold trim glows warm, jade-green energy lines shine crisp, red dust hangs soft in the low light.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long amber-gold phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small nose with a delicately pointed tip; softly full warm coral lips; smooth fair skin.\nMakeup: a fine gold liner lifted at the outer corners, a warm apricot flush, a satin warm coral lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, braced shoulders; thick warm honey-blonde hair in soft, mane-like curls, with a few curling locks of coral pink framing her face, tied in a high, swinging ponytail at the crown, with long side-swept bangs, a slim sensor band at her temple, a slim jade-green ceramic ring holding one lock at her temple.\nSkin marks: a small glowing cyan link-port mark below her left collarbone — flat on the skin.\nCreature motif, worn rather than grown: a pearl-white sensor crown with a single swept-back horn antenna of gold at its brow and two small rounded audio guards at her ears; two flared shoulder thruster-plates shaped like the curled mane of a seated guardian beast, edged in gold and venting a faint blue mist. Her weapon carries the third sign: a long pearl-white hydro-cannon whose muzzle is the head of a single-horned guardian beast, a spiral of glowing blue water vapour bursting from its jaws. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: upright, fair-minded and unshakable — she hears both sides before she lets her judgment fall.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a slim upper body plate over a wide flared skirt of thruster plates fanning out from the hips, armoured boots.\nDetails: pearl-white plates engraved with cloud-scroll lines, gold trim, jade-green energy seams, a small jade seal at her hip.\nColours: pearl white and burnished gold, deep crimson, with small accents of jade green and glowing blue.\nExposure (bold): a deep neckline window with cleavage and bare shoulders, the thruster plates parted at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the colossal main gate of an imperial palace-fortress on a terraformed Mars at dusk: two giant seated guardian-beast statues flanking a tiered gate of white alloy and red lacquer, red dunes and domed gardens beyond, two small moons rising in a violet sky.\nPower: a roaring spiral of blue water vapour bursts off the cannon's muzzle.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand bracing the hydro-cannon upright at her side, her left hand raised palm-out as if halting whoever approaches the gate; a fearless, commanding look with a confident half-smile.\nLight: warm low Martian sunset from the side, violet sky light on the armour, blue glow from the cannon's muzzle.\nComposition: her whole figure from the tip of her horn antenna to both feet inside the frame with clear margins, about four-fifths of the image height, the giant guardian-beast statues and the tiered palace gate; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lion face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1267,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1267
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1610
+  },
+  "seconds": 17.258,
+  "png_sha256": "75c439e5bed38b74d3d307826c5e3f2b98c354c64fa7e1aa11bf3936f8b260fe",
+  "prompt_sha256": "d00909159e602d02ea27c089418579fdbd1f4816102cdb668d8db060f87abc40",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "gpt1",
+  "summary": "Haetae as the gate-guardian pilot of an imperial palace-fortress on a terraformed Mars at dusk.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "haetae_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-12",
+ "summary": "Haetae as the gate-guardian pilot of an imperial palace-fortress on a terraformed Mars at dusk.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "phoenix",
+  "brows": "high_arch",
+  "nose": "pointed",
+  "lips": "soft_full",
+  "eye_color": "amber-gold",
+  "lip": "warm coral",
+  "hair": {
+   "main": "warm honey-blonde",
+   "accent": "coral pink"
+  }
+ },
+ "makeup": "a fine gold liner lifted at the outer corners, a warm apricot flush, a satin warm coral lip",
+ "expression": "a fearless, commanding look with a confident half-smile"
+}
