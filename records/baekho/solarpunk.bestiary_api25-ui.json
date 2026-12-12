@@ -1,0 +1,48 @@
+{
+ "creature": "baekho",
+ "ko": "백호",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a ridge-trail ranger guarding the maple forest preserve of a solarpunk mountain city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; soft grey-blue cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows, a short snub nose, a generous mouth whose corners lift easily, lips of light rose; a few light freckles across her nose; fair skin with a light sun-warmth.\nMakeup: dewy skin, a soft rose flush on her cheeks and lips.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, relaxed shoulders; jet-black hair with fine, tiger-stripe streaks of white running through its lengths, gathered into a low chignon at the nape, parted in the centre with no bangs, a slim white band with a small green light at the nape.\nSkin marks: a delicate black stripe-and-leaf line around her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a slim white headset with two small rounded tiger-ear sensor shells striped in black bio-resin; a long striped sash of white and black technical knit tied at her hip, its end trailing behind her like a tiger's tail. Her weapon carries the third sign: a ring-pommel sword of white grown composite with a straight blade of clear solar glass, a ring at the pommel holding a small green-lit turbine. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, steadfast and fiercely protective — she has already decided you are under her guard.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a short structured shift dress with a light shoulder cape of translucent solar film.\nDetails: white technical knit with a fine black stripe weave, smooth grey mycelium leather, a slim deep red belt, a forearm guard with a soft green status light, a thin silver earpiece.\nColours: white and soft grey, black stripes, deep red, with accents of leaf green.\nExposure (bold): the dress cut into a deep scooped neckline with natural cleavage, sleeveless under the cape, the hem short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a bright solarpunk mountain city in autumn: white composite and timber towers terraced along a ridge to the west, maple-red vertical forests, wind turbines turning, a glass bridge over a clear river.\nPower: a bright west wind sweeps red leaves and glinting light in a ring around her blade.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her solar-glass ring sword held lightly in her right hand at her side, the pommel ring glinting, her left hand holding the trailing end of her striped sash, a calm, level gaze with a faint, confident closed-lip smile.\nLight: clear autumn afternoon sun from the west, red leaves glowing, bright glints on the solar glass of her blade.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole sword and the trailing sash fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tiger or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tiger face, muzzle, whiskers or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1289,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1289
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1632
+  },
+  "seconds": 18.722,
+  "png_sha256": "083af42e17a07efd744e88870ff2da869a80ab264b9bcb40839b3edb5467e2f8",
+  "prompt_sha256": "3b81acc8b7bb4b45e105cc69ecb034f7403fb6461b439d98392e5a34708a6c24",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-12",
+  "design": "ours1",
+  "sil": "cape_dress",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baekho_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-12"
+}
