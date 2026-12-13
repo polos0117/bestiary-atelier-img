@@ -1,0 +1,49 @@
+{
+ "creature": "baku",
+ "ko": "바쿠",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, reimagined as an adult woman — a night-shift sweeper who scrubs nightmares out of the dream-data vaults of a neon megacity.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft matte charcoal fleece absorbs the light, glossy white plastic shells catch clean highlights, amber and mint data-light glows from within the racks, and polished black floors mirror everything.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a softly squared face with a gentle, rounded jawline; long warm amber-gold monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; thick, straight brows; a small nose with an upturned tip; a cat-like mouth with upturned corners, lips of soft apricot-pink; cool, pale porcelain skin.\nMakeup: a sharp amber graphic liner flick, a light warm flush, a soft apricot-pink lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, softly sloping shoulders; gently wavy glossy jet-black hair crossed by one broad horizontal band of bright white from ear to ear, like the pale saddle of a tapir, cut in a shaggy, layered wolf cut to the shoulders, with light, wispy bangs, thin light-fibre strands glowing at the ends, a lilac light clip shaped like a crescent.\nSkin marks: thin glowing lilac circuit lines shaped like clouds across her upper back — flat on the skin.\nCreature motif, worn rather than grown: a pair of chunky white over-ear headphones with soft rounded padded cups shaped like small tapir ears, a thin amber light ring on each; a puffy quilted white sleeping-bag scarf wound loosely around her neck and shoulders, its seams glowing faint amber — clothing, not part of her body. Her weapon carries the third sign: a long white vacuum-wand with a clear tip chamber in which a tiny embroidered pillow charm floats, sucking dark static nightmare-glitches out of the air in a swirl. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, unhurried and kind — she listens to frightened sleepers without judging and quietly eats their nightmares, never speaking of what she has swallowed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: an oversized cropped hoodie jacket falling off the shoulders over a fitted bra top, bike shorts and chunky sneakers.\nDetails: charcoal fleece hoodie with white quilted panels and amber light piping, a white bra top, black bike shorts, chunky white sneakers with amber soles, small glyph-like patches with no readable text.\nColours: charcoal and white as the main colours, with glowing amber and small accents of mint.\nExposure (bold): the jacket slipping off both shoulders, the bra top showing natural cleavage and a bare midriff, short bike shorts over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a cavernous dream-data vault beneath a neon megacity at night: endless rows of tall white server racks holding softly glowing orbs of stored dreams in amber, mint and pink, a few corrupted racks crackling with dark static nightmares, cable trays overhead, a polished black floor reflecting the light.\nPower: slow ripples of lilac light spread outward from her wand like calm breathing.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the vacuum-wand out toward a crackling dark glitch, her left hand resting on her hip; a lazy, mischievous grin with half-lidded eyes, bored but sharp.\nLight: warm amber and cool mint data-light from the racks on both sides, flickers of dark static from the nightmare glitch.\nComposition: her whole figure from the top of her headphones to both feet inside the frame with clear margins, about four-fifths of the image height, the converging rows of glowing server racks leading back behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tapir, elephant or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a trunk, snout or tusks, an elongated nose, an elephant or tapir face, fur on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1324,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1324
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1667
+  },
+  "seconds": 16.211,
+  "png_sha256": "adb5f3a1fe7142b9b53a4d83ad4d17f07e9d87b59428b13b8e0c27d630fbf04d",
+  "prompt_sha256": "f5774a338668f11edc3bfcbbe9de338c0252ad1182828673f2f41bdda0c13b7e",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "A baku dream-data sweeper with jet-black wolf-cut hair crossed by a white band and amber monolid eyes in an oversized cropped hoodie, in a cavernous server vault where the city's dreams are stored as glowing light.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baku_cyberpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
