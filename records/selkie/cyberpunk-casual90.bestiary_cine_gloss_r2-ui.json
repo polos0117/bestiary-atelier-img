@@ -1,0 +1,82 @@
+{
+ "atelier": "bestiary",
+ "card": "selkie",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "selkie_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9495aa4f2907767645d4028d88d3c42b6f038d58a1c5fd15ab928516c1f959cd",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_roof_pool",
+  "ofam": "everyday",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_hold",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "time": "dawn",
+  "season": "summer",
+  "own": "cyberpunk",
+  "placeText": "a rooftop pool between megatowers at night — glowing blue water, wet tiles, glass railings over the neon canyon and signs with glyph-like shapes only",
+  "ownProp": "a chrome lifeguard whistle",
+  "spot": "left_third",
+  "expr": "calm",
+  "preset": "stride_prop",
+  "prop": "0",
+  "outfit": "a lifeguard look fitted to her body — a cropped silver-grey rash-guard top over a high-cut black swimsuit, a slim aqua waist pack and water shoes",
+  "scene": "she walks her round as the night lifeguard, striding along the wet edge of the glowing pool with her chrome whistle held ready at her chest",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "selkie_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — selkie, the seal-woman of the Orkney and Shetland tales who sheds her sealskin to walk ashore as a woman, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rooftop pool between megatowers at night — glowing blue water, wet tiles, glass railings over the neon canyon and signs with glyph-like shapes only.\nSeason: high summer — hot air and strong sunlight.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a lifeguard look fitted to her body — a cropped silver-grey rash-guard top over a high-cut black swimsuit, a slim aqua waist pack and water shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side.\nPROP: with her own right hand she holds a chrome lifeguard whistle at chest height; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks into the camera.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\nScene note: she walks her round as the night lifeguard, striding along the wet edge of the glowing pool with her chrome whistle held ready at her chest\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a bare dewy look, a thin silver line along the lower lashes, a soft natural-pink gloss; skin marks: thin glowing aqua dot-lines in a dappled pattern across her shoulders, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim chrome ear-cuff headset with a small dappled-grey shell plate over one ear and a thin aqua light line) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a net-launcher gauntlet) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a seal face, whiskers, a snout, fur on her face or all-black seal eyes with no whites, animal ears or a tail on her.",
+ "date": "2026-12-13",
+ "record": "records/selkie/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "옥상 수영장 야간 안전요원",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "e49feb56ee4a3d41ade1b618e2c021c37017004643f5ea486d9e081804fa9c97",
+  "ref_sha256": "9495aa4f2907767645d4028d88d3c42b6f038d58a1c5fd15ab928516c1f959cd",
+  "webp": {
+   "quality": 90
+  },
+  "source_original": "cyberpunk-casual90-original.png",
+  "source_sha256": "a40db01095ec39ffe779f0dc7be66c08ed8276c8ff4ae50c26b206e7241363b6",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "normalization": {
+   "size": [
+    1024,
+    1536
+   ],
+   "method": "none"
+  },
+  "retries": [],
+  "regenerated": false,
+  "observations": [
+   "Whistle and pool round visible. Rash-guard is an open sleeveless vest over swimsuit rather than a long-sleeved top; no regeneration."
+  ]
+ },
+ "imported": "2026-12-13"
+}
