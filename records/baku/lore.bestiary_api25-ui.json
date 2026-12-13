@@ -1,0 +1,48 @@
+{
+ "creature": "baku",
+ "ko": "바쿠",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, reimagined as an adult woman — a wandering dream-healer on the country roads beyond the Heian capital, visiting villages troubled by bad dreams.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a soft sheen on layered raw silk, the sheer shimmer of silk gauze, the dark gloss of lacquer and soft drifting night mist.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; soft blue-grey cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; thick, straight brows, a short snub nose, soft, medium pale peach lips; a tiny beauty mark above the right corner of her mouth; clear, fair skin with a soft moonlit glow.\nMakeup: a fresh dewy face, a faint lilac shimmer at the outer corners of her eyes, a pale peach lip.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders and a long, graceful neck; gently wavy pale dove-grey hair crossed by one broad horizontal band of deep lilac from ear to ear, like the pale saddle of a tapir, worn half-up, half-down, the top section tied back, with parted curtain bangs, a small silver hair ornament shaped like a crescent moon.\nSkin marks: a faint crescent-moon birthmark on her left shoulder — flat on the skin.\nBaku traits, part of her own body: two small, rounded tapir-like ears of soft dark-grey fur with pale cream rims, set high in her hair; a slender tail of smooth dark-grey skin from her lower back, ending in a soft ivory tuft; and a faint dappling of small pale cream spots along her collarbones and outer forearms. Her face stays entirely human — no trunk, snout or tusks.\nPersonality: gentle, unhurried and kind — she listens to frightened sleepers without judging and quietly eats their nightmares, never speaking of what she has swallowed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the small rounded ears, the tufted tail and the pale dappled markings are the only extra parts; she has no human ears.\n\n3. COSTUME AND EQUIPMENT — HEIAN JAPAN\nSilhouette: a long robe hitched up to mid-calf with a cord at the waist for walking, layered hems showing, over bare lower legs and sandals.\nCostume: a Heian lady's travelling dress — a wide lacquered ichime-gasa hat tilted back, its brim hung with a sheer ivory silk-gauze veil falling past her shoulders, parted at the front to show her face and small ears, over long robes of pale lilac silk hitched up to mid-calf with a scarlet cord at the waist hung with small pewter charms, ivory and night-blue under-hems showing in layers, bare lower legs and straw sandals.\nColours: pale lilac silk as the dominant colour, with ivory and deep night-blue, pewter trim and small accents of scarlet cord.\nExposure (bold): bare shoulders and arms showing through the sheer gauze of the veil, the robes crossed low into a deep neckline with natural cleavage, the hitched-up layers slit at one side to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a country road beyond the Heian capital at dawn: an earthen path between flooded rice fields, thatched farmhouses, a wooden bridge over a stream and blue hills fading into morning mist.\nPower: thin wisps of grey morning mist curl toward her and melt into pale light as they touch her veil.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand lifting the edge of her sheer veil aside, her left hand holding a tall pale-wood walking staff hung with small silk pillow charms, a soft, calm gaze with a gentle, serene closed-lip smile.\nLight: soft pink-gold dawn breaking through the morning mist, dew glittering on the grasses.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, her tufted tail and everything in her hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tapir, elephant or other animal. No captions, lettering, logo, watermark or frame border. Heian-period Japanese court and travelling dress, architecture and materials only — no Edo or later kimono, no wide obi bows, no readable characters or symbols.\nAvoid: a trunk, snout or tusks, an elephant or tapir head, tiger stripes, paws, claws or hooves, fur on her face, horns, wings, human ears as well as the small rounded ears, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1379,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1379
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1722
+  },
+  "seconds": 16.987,
+  "png_sha256": "4e1a9f3a5d89a6a35eb100bfee83512a1ab8d07b547e46d5da20b4fe52437973",
+  "prompt_sha256": "15820480bf7713d297904e4419026b394f383269f1b06072bf63a6f35c8e7e79",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours2",
+  "sil": "hitched_robe",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baku_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
