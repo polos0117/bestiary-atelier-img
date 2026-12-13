@@ -1,0 +1,48 @@
+{
+ "creature": "valkyrie",
+ "ko": "발키리",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the valkyrie, a swan-winged chooser of the brave from the Norse Eddas, reimagined as an adult woman — a sky-cavalry captain who leads the winged-horse riders of a northern high-fantasy kingdom.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scandinavian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long bright sky-blue fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows, a small nose with a delicately pointed tip, softly full soft rose-pink lips; fair skin with a cool, pearly glow.\nMakeup: a fine silver liner, a hint of frost shimmer on her lids, a soft rose-pink lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, proud shoulders; platinum-white hair with a few thin temple braids streaked in pale sky-blue, tied in a low ponytail at the nape, with parted curtain bangs, a thin silver wire bead at the end of each temple braid.\nSkin marks: a thin glowing pale-blue swan-wing line curving along her left collarbone — flat on the skin.\nCreature motif, worn rather than grown: a silver circlet-helm with two small swept-back swan wings of white enamelled steel at the temples; a long swan-feather cloak of layered white feathers clasped at her shoulders, falling to her calves — the swan maiden's feather cloak, a garment, not part of her body. Her weapon carries the third sign: a winged spear — a tall ash-wood shaft bound in silver with a long leaf-shaped blade of bright steel, two small swan-wing lugs below the blade and a white feather tassel, carried with a round shield painted white and sky blue. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: steady, honourable and bright-hearted — she measures courage at a glance and never forgets a brave face.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short armoured corselet with sculpted shoulder guards, a pleated metal-strip skirt, greaves and a long cloak.\nDetails: white-enamelled steel edged in polished silver, small swan-wing reliefs on the shoulder guards, a blue sash, white fur at the cloak collar, pale aurora-green rune-stones set at her wrists.\nColours: swan-white enamel and pearl-grey, sky blue, deep aurora green, polished silver, with small accents of rose-pink aurora light.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, bare shoulders, the strip skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the high stables of a northern high-fantasy sky citadel: white stone stalls open to the clouds, winged horses tossing their manes, pennants of white and blue snapping, snowy peaks and a fjord far below.\nPower: a bright north wind swirls loose white swan feathers and glittering frost around her spear.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her winged spear upright at her side, its butt planted on the stone, her left arm carrying a round white-and-blue shield at her hip, a calm, clear gaze with a faint, assured closed-lip smile.\nLight: bright, crisp morning sun above the clouds, cool blue shadows, a silver glint along the spearhead.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole spear, the shield and the feather cloak fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse, swan or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak, feathers on her face or a bird-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1333,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1333
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1676
+  },
+  "seconds": 15.165,
+  "png_sha256": "f9a52edaefb86df734eeabe7c6cd50880e0c07609f105f62e0ec952708a0c883",
+  "prompt_sha256": "d1fb3509754cce19fa40937ab6770699d7b92ff7796fe2b17083a653ed778fc2",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours1",
+  "sil": "valkyrie",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "valkyrie_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
