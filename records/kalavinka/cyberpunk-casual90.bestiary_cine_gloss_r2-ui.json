@@ -1,0 +1,74 @@
+{
+ "atelier": "bestiary",
+ "card": "kalavinka",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kalavinka_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "179b5f9bbf9f5d474a00f474f1806d839056547df1a66d22831d05d015923f12",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "neon_roof",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "hip",
+  "use": "sig_hold",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "own": "cyberpunk",
+  "placeText": "a rooftop of a neon megacity at night — glowing billboards without readable text, water tanks and cables, rain mist and the canyon of towers below",
+  "ownProp": "a white wireless microphone",
+  "expr": "pout",
+  "preset": "stand_hold_full",
+  "prop": "0",
+  "outfit": "a busker look fitted to her body — a cropped white jacket slipping off the shoulders over a pale aqua bra top, short glossy shorts and white platform boots",
+  "scene": "she sings to the night with a white microphone held close, her free hand lifted to the glow of the towers",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "kalavinka_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — kalavinka, the sweet-voiced human-faced songbird carved with spread wings and a curling plumed tail on Unified Silla roof tiles, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rooftop of a neon megacity at night — glowing billboards without readable text, water tanks and cables, rain mist and the canyon of towers below.\nOutfit: a busker look fitted to her body — a cropped white jacket slipping off the shoulders over a pale aqua bra top, short glossy shorts and white platform boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera slightly below, looking up at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a white wireless microphone at chest height; it is all she holds.\nLEGS: weight on one leg, the other knee softly bent.\nGAZE: she looks into the camera.\nEXPRESSION: lips pushed forward in a playful pout, cheeks a little puffed, eyes open and bright.\nScene note: she sings to the night with a white microphone held close, her free hand lifted to the glow of the towers\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: glossy lids with a pale aqua shimmer, a fine white liner, a glossy soft pink lip; skin marks: a thin glowing pale-aqua line of sound waves around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim white headset with two upswept holographic feather fins glowing pale celadon over her ears) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a saenghwang sonic emitter) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, bird eyes, or feathers on her face, animal ears or a tail on her.",
+ "date": "2026-12-13",
+ "record": "records/kalavinka/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "네온 옥상 버스커",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "8a887ec75bc4418e5f2ebcd4362fcdfc0c347750038ac648bc0d4cbf4c2fe40e",
+  "ref_sha256": "179b5f9bbf9f5d474a00f474f1806d839056547df1a66d22831d05d015923f12",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "4f1d42c55937bbbbd51a7129325bbf40454b910c5a90969bf394db3ca1a48b7a",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "conversion": {
+   "size": [
+    1024,
+    1536
+   ],
+   "method": "unchanged"
+  },
+  "review_notes": "Wireless microphone represented with small cable-like detail; original retained. Original preserved; no regeneration."
+ },
+ "imported": "2026-12-13"
+}
