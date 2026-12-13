@@ -1,0 +1,49 @@
+{
+ "creature": "rougarou",
+ "ko": "루가루",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "bustle_gown",
+ "hair": "updo",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the rougarou, the loup-garou of Cajun and Creole Louisiana folklore, said to roam the bayous and cypress swamps around Lake Pontchartrain in the nights of Lent, reimagined as an adult woman — the keeper of a riverfront mechanical moon clock.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Cajun adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: silk glows softly beside tarnished silver and dark polished brass.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a small, delicate face with a short, softly rounded chin; large, round silver-grey eyes, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; softly full pale pink lips; light olive skin with a river-wind flush.\nMakeup: a soft charcoal lash line, a pale pink blush and a pale pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, steady shoulders; thick, wild midnight blue waves tangled with fine mist-silver strands that hang like Spanish moss, pinned into an elegant updo, a few strands falling at her neck, with long side-swept bangs, a leather tie wound with thin brass wire at the nape.\nSkin marks: a small dark-ink crescent moon tattoo behind her left ear — flat on the skin.\nCreature motif, worn rather than grown: a silvered clockwork tiara with two folded wolf-ear-shaped brass plates; a detachable grey fur train clasped to her belt and moss-like silk tassels at her shoulders. Her weapon carries the third sign: a slender dark brass lantern sceptre with a wolf-mask cage and a crescent reflector. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick, watchful and wry — she knows every channel of the swamp by night and never leaves a lost traveller alone in the dark.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: blackened teal velvet, cream silk, silver reed embroidery and dark brass crescent clasps.\nColours: blackened teal, cream silk and silver with dark brass and small orange highlights.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a glass-roofed clock tower gallery above the river, enormous brass moon-phase wheels and distant paddle-steamer funnels.\nPower: drifting steam and a few glowing sparks from the stacks swirl slowly around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the lantern sceptre beside her and her left hand resting on a moon-phase adjustment lever; a serene closed-lip expression with gently focused eyes.\nLight: silver moonlight through glass and warm amber reflections from the clockwork.\nComposition: her whole figure from the top of her clockwork tiara to both feet inside the frame with clear margins, about four-fifths of the image height, the entire sceptre, train and both hands inside the picture; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, wolf, alligator or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a wolf face or muzzle, fangs, or fur on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "A blue-haired moon-clock keeper in a glass tower gallery.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "button",
+  "lips": "soft_full",
+  "eye_color": "silver-grey",
+  "lip": "pale pink",
+  "hair": {
+   "main": "midnight blue",
+   "accent": "mist-silver"
+  }
+ },
+ "makeup": "a soft charcoal lash line, a pale pink blush and a pale pink lip",
+ "expression": "a serene closed-lip expression with gently focused eyes",
+ "file": "rougarou_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "built-in-image_gen",
+  "by": "gpt-session",
+  "png_sha256": "8c20f891b088b091ec54fdfbc193a1482a943a3e3e53784338162f6f2d0813f2",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 6,
+  "regenerated": false,
+  "tool": "built-in image_gen",
+  "observed_deviations": [
+   "Bustled train reaches the image edge; selected original preserved."
+  ]
+ },
+ "imported": "2026-12-13"
+}
