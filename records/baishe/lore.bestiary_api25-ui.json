@@ -1,0 +1,49 @@
+{
+ "creature": "baishe",
+ "ko": "백사(백소정)",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baishe, Bai Suzhen the White Snake Lady of the Legend of the White Snake, set by the West Lake of Song-dynasty Hangzhou, reimagined as an adult woman — a white-robed lady who walks the lakeshore beneath Leifeng Pagoda at dusk, waiting in the rain for the one she loves.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine white silk gauze glows translucent and soft, pale jade ornaments shine cool and smooth, oiled paper of the umbrella glows warm against the lamplight, and wet stone mirrors the lantern light.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long pale jade-green phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; plush, heart-shaped soft peach-pink lips; luminous fair skin with a cool, pearly porcelain glow.\nMakeup: a fine red line at the outer corners of her eyes, a pale pink flush, a soft peach-pink lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, softly sloping shoulders and a long, graceful neck; snow-white hair, smooth as poured silk, with a faint pearly silver lustre gliding along it like light on a white scale, pinned into an elegant updo, a few strands falling at her neck, with light, wispy bangs, a long silver hairpin topped with a small white jade snake coiled around a pearl.\nWhite snake traits, part of her own body: fine pearly-white snake scales, small as sequins, shimmering along the sides of her neck below her ears and over the backs of her hands and wrists, fading smoothly into her skin; and pale eyes with narrow vertical slit pupils like a snake's. No scales on her face.\nPersonality: gentle, warm-hearted and loyal — a healer at heart who repays kindness a thousandfold, bears hardship quietly and holds firm for the ones she loves.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the faint scales at her neck and hands and the slit pupils are the only unhuman details.\n\n3. COSTUME AND EQUIPMENT — SOUTHERN SONG CHINA\nSilhouette: a softly draped dress pinned at the shoulders, falling in long folds.\nCostume: a long white silk gauze gown draped and pinned at the shoulders with small jade clasps, a pale celadon silk sash tied high under the bust with long trailing ends, a sheer white silk shawl over her arms, white embroidered silk slippers.\nColours: white and pale celadon as the main colours, with pearl and soft jade accents.\nExposure (bold): the gauze draped low into a deep neckline with natural cleavage, bare shoulders and arms below the jade clasps, the skirt parting in a high slit to the thigh as she steps. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the shore of West Lake beneath Leifeng Pagoda at dusk in a spring rain: the tall octagonal pagoda rising dark against a misty violet sky with lanterns glowing at its eaves, wet stone steps down to the water, lotus leaves on the lake and willows dripping with rain.\nPower: fine spring rain drifts around her, and in the mist over the lake the pale shape of a great white serpent coils faintly and fades.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding an open white oil-paper umbrella painted with faint willow branches over her shoulder, her left hand holding a single white lotus blossom at her waist; a wistful, tender smile with softly shining eyes, full of longing.\nLight: soft violet dusk light through the rain, warm lantern glow from the pagoda's eaves on her face and umbrella, silver rain streaks catching the light.\nComposition: her whole figure from the top of her updo and hairpin to both feet inside the frame with clear margins, about four-fifths of the image height, the lantern-lit pagoda and the misty lake behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. Southern Song Chinese clothing, hairstyles, architecture and materials only — no Ming or Qing dress, no qipao, no readable characters or signs.\nAvoid: a snake face, scales on her face, fangs, a forked tongue, a snake tail or snake body, yellow eyes, horns, animal ears, wings, a live snake, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1318,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1318
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1661
+  },
+  "seconds": 14.703,
+  "png_sha256": "6ca8264a56ab5fd5b3981a6a60fa5e4276967d16094ae4ecfa3b75124be76000",
+  "prompt_sha256": "32d4b7597349209a17bf0d70f6dcccd215bc2b78d899a181e80951a6b456817c",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "A baishe white-robed lady with snow-white updo hair and pale jade eyes in a draped gown, by Leifeng Pagoda on West Lake at rainy dusk with an oil-paper umbrella.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baishe_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
