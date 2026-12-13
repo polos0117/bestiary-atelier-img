@@ -1,0 +1,43 @@
+{
+ "creature": "melusine",
+ "ko": "멜뤼진",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "fishtail_gown",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, reimagined as an adult woman — a spring-network architect guarding a rooftop reservoir above the neon city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined French adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: iridescent technical silk, polished chrome, smoked transparent resin and rain-bright stone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long almond-shaped violet eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped pale rose lips; pale ivory skin with a cool glow.\nMakeup: a thin violet lash line, a pearl cheek highlight and pale rose lip gloss.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, poised shoulders; midnight blue hair with smooth, slow waves, its ends shading to mint green like spring water running over stone, woven into a single long braid down her back, with light, wispy bangs, thin light-fibre strands glowing at the ends, a chrome clip shaped like a tiny winged serpent above one ear.\nSkin marks: thin glowing aqua circuit lines winding down her spine like a serpent — flat on the skin.\nCreature motif, worn rather than grown: a narrow chrome tiara with a miniature folded-wing serpent engraved in luminous aqua resin; two translucent wing-shaped shoulder panels clipped to her clothing and a scaled iridescent overskirt panel attached at her waist. Her weapon carries the third sign: a single spring-water sword sheathed at her hip, with a translucent straight scabbard, chrome winged-serpent guard and liquid aqua core. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gracious, devoted and quietly proud — she keeps every promise exactly, and asks only that one secret be kept in return.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a floor-length fishtail gown fitted to the knee and flaring into a wide trailing hem.\nDetails: iridescent technical silk, chrome wave embroidery, smoked resin clasps and tiny aqua circuit accents.\nColours: silver-grey as the dominant colour, sea-green iridescence, chrome and small aqua accents.\nExposure (bold): a deep plunging neckline with natural cleavage, bare shoulders and back, a high slit up the fitted skirt to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a shallow rooftop spring reservoir enclosed by clear wind screens high above a neon metropolis at night, distant towers reflected in the water, narrow illuminated stepping stones.\nPower: rings of aqua light ripple outward across the spring pool from where she stands.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand lifting a small transparent reservoir key while her left hand gently holds a folded survey tablet at her waist; a serene attentive gaze with relaxed lips softly closed.\nLight: soft white reservoir lighting with distant cyan city reflections and a pale violet rim.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the complete sheathed spring sword inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, serpent, dragon or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a serpent face, slit snake pupils, scales or fins on her face, a forked tongue, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a spring-network architect guarding a rooftop reservoir above the neon city.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "violet",
+  "lip": "pale rose",
+  "hair": {
+   "main": "midnight blue",
+   "accent": "mint green"
+  }
+ },
+ "makeup": "a thin violet lash line, a pearl cheek highlight and pale rose lip gloss",
+ "expression": "a serene attentive gaze with relaxed lips softly closed",
+ "file": "melusine_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "bf595736e289c17bad7e6be84b13cc076a348b5d530cb6cf7163fc3d1e8b0d5a",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-13"
+}
