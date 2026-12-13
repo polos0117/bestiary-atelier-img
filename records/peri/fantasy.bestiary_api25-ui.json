@@ -1,0 +1,48 @@
+{
+ "creature": "peri",
+ "ko": "페리",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the peri, the winged spirit of light and fragrance from the Shahnameh and the Persian miniature paintings of Safavid Isfahan, reimagined as an adult woman — a perfumer-alchemist who distils starlight essences in a high-fantasy mage tower.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Persian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long almond-shaped soft dark brown eyes, fully open with the iris clearly visible; soft, feathered brows, a small nose with an upturned tip, a generous mouth whose corners lift easily, lips of pale peach; warm ivory skin with a soft golden glow.\nMakeup: dewy skin, a pearl shimmer at the inner corners, a pale peach lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, graceful, sloping shoulders; pearl-blonde hair with fine, feather-light strands of turquoise glinting through it, pinned into an elegant updo, a few strands falling at her neck, parted in the centre with no bangs, fine gold chains with tiny turquoise drops woven through her hair.\nSkin marks: a fine gold vine pattern along the back of her left hand — flat on the skin.\nCreature motif, worn rather than grown: a gold circlet holding a jewelled aigrette — a spray of lapis and turquoise feathers rising above her brow; a long cloak cut in the shape of two folded wings, layered with lapis and turquoise silk feathers edged in gold thread — a cloak, not part of her body. Her weapon carries the third sign: a sprinkler-sceptre — a tall gilded sceptre whose head is a long-necked rose-water sprinkler of lapis enamel, spraying a fine stream of glittering starlight. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: light-hearted, graceful and gently proud — she drifts through the world as if every garden were her own, and shares its fragrance with anyone who stops to look.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a regal ball gown with a fitted bodice and an enormous wide skirt sweeping to the floor.\nDetails: pearl-white silk embroidered with gold rose-and-cloud arabesques, lapis-blue panels lined in rose-pink, a belt of turquoise plaques, gold armlets and anklets.\nColours: lapis blue as the dominant colour, with pearl-white silk, antique gold trim and small accents of rose-pink.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, bare shoulders, the great skirt parted at the front by a high slit to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a perfumer-alchemist's study at the top of a high-fantasy mage tower: copper stills bubbling, shelves of glowing crystal flasks, bundles of dried roses hanging from the beams, a round window open to a star-filled sky.\nPower: glittering threads of scented starlight curl up from the flasks and drift around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a small crystal flask of glowing essence held up to the light in her right hand, her left hand resting on the sprinkler-sceptre leaning at her side, a calm, gentle closed-lip smile with soft, shining eyes.\nLight: deep blue night through the round window, warm candle and alembic glow from the work table, starlight sparkling in the flasks.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole sceptre and the winged cloak fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird's face, beak or feathers on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1309,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1309
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1652
+  },
+  "seconds": 18.662,
+  "png_sha256": "4fa73f51a54b0b4f5db6d8d0a9324d3900e14eac625d9f4459e42c9aab64114d",
+  "prompt_sha256": "b72c800bd9d2fff5b4145d7067a674b4efe06b7f3eb83dde8c9e7c0f916590cc",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours2",
+  "sil": "ballgown",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "peri_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
