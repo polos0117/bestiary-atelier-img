@@ -1,0 +1,48 @@
+{
+ "creature": "baku",
+ "ko": "바쿠",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, reimagined as an adult woman — the medical-bay officer of a deep-space carrier who watches over crews in cryo-sleep.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; pale rose-pink eyes whose outer corners lift gently upward, fully open with the iris clearly visible; gracefully high-arched brows, a slim, refined nose, small, bow-shaped pale rose lips; smooth fair skin with a soft glow.\nMakeup: almost bare and matte, a soft lilac line at the outer corners of her eyes.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, level shoulders; gently wavy slate-grey hair crossed by one broad horizontal band of white from ear to ear, like the pale saddle of a tapir, gathered into one thick braid over her shoulder, parted in the centre with no bangs, a slim sensor band at her temple, the ends tucked into a slim white ceramic sleeve with a tiny crescent light.\nSkin marks: glowing lilac neural-link seams along her nape — flat on the skin.\nCreature motif, worn rather than grown: an armoured headpiece with two small rounded sensor domes at the sides like tapir ears and a slim crescent visor; a wide, rounded armoured collar-mantle of quilted white plates over her shoulders, trailing a faint mist from its vents — armour, not part of her body. Her weapon carries the third sign: a beam staff — a long white alloy staff whose head is a ring-shaped intake glowing soft lilac, drawing dark mist into its core. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, unhurried and kind — she listens to frightened sleepers without judging and quietly eats their nightmares, never speaking of what she has swallowed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: slim armour with a large folding wing unit mounted on the back, its blades folded high behind the shoulders.\nDetails: white enamelled plates with soft lilac trim lines, slate-grey joints, thin rose seams, small pale-blue medical sensor lights and armoured gloves.\nColours: white armour and lilac trim, slate-grey joints and rose seams, chrome, with small accents of pale blue sensor light.\nExposure (bold): the armour open by design at a deep neckline window with cleavage and at bare upper thighs; everywhere else fully covered. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the cryo-sleep bay of a deep-space carrier: long rows of frosted cryo-pods glowing softly, a white medical frame kneeling in its gantry at the end of the bay, a long window onto a star field.\nPower: a cold mist rises from the cryo-pods and curls slowly around her staff.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand laid flat on the frosted glass lid of a cryo-pod, her left hand holding her beam staff upright at her side, a soft, calm gaze with a gentle, serene closed-lip smile.\nLight: cold, soft white light, the pale blue glow of the cryo-pods, faint starlight.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole beam staff and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tapir, elephant or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a trunk, snout or tusks, an elongated nose, an elephant or tapir face, fur on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1280,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1280
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1623
+  },
+  "seconds": 16.193,
+  "png_sha256": "384b3873671aedf9cc57a39bbe20d2bad225b4dc1ead2c03b1a3d4e2849ec044",
+  "prompt_sha256": "b8ebcf3a08a232675b532d82ecf135d64208437ede71f3fad262c2b0f07f824c",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours1",
+  "sil": "wing_pack",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baku_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
