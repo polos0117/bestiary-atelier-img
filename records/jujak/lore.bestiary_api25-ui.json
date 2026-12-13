@@ -1,0 +1,49 @@
+{
+ "creature": "jujak",
+ "ko": "주작",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the jujak, the Vermilion Bird guardian of the south from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a Goguryeo southern-frontier mounted archer captain who rides out at dawn to guard the southern passes.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: lacquered iron lamellar plates with warm edge highlights, soft vermilion silk with a gentle sheen, matte tooled leather, bright gilt-bronze and fine feather down catching the sun.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped clear jade-green eyes, fully open with the iris clearly visible; softly arched brows; a slim, refined nose; small, bow-shaped soft rose-pink lips; warm, light skin with a sun-kissed golden glow.\nMakeup: a warm rose-gold wash on her lids, a soft rosy flush and a soft rose-pink lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, graceful shoulders and a long neck; rose-gold pink hair with long, feather-fine wisps of vermilion and gold sweeping back from her temples, tied in a high, swinging ponytail at the crown, parted in the centre with no bangs, tied with a vermilion silk ribbon, a small gilt-bronze hairpin shaped like a flame.\nSkin marks: two small round vermilion rouge dots on her cheeks, after the ladies of the Goguryeo murals — flat on the skin.\nJujak traits, part of her own body: a tall crest of vermilion feathers tipped with gold rising from the crown of her head through her hair like a small flame; two long, narrow, ribbon-like tail feathers of vermilion fading to gold growing from her lower back and trailing in curves behind her to the ground; and small tufts of soft vermilion down at the outer sides of her wrists. She has no wings. Her face stays entirely human.\nPersonality: bright, warm and light-footed — she turns every road into a stage and every silence into a song.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the crest, the two tail feathers and the wrist tufts are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — GOGURYEO KOREA\nSilhouette: a moulded cuirass to the waist over a short skirt of hanging strips, greaves and a short cloak pinned at one shoulder.\nCostume: a Goguryeo armoured rider's dress after the Anak tomb murals — a moulded cuirass of small black-lacquered iron lamellae laced with vermilion cord, a short skirt of hanging vermilion leather strips edged in gilt-bronze, lamellar greaves over soft black riding boots, a short saffron silk cloak pinned at one shoulder with a round gilt-bronze brooch, a quiver of red-fletched arrows at her hip; iron, leather, silk and gilt-bronze.\nColours: vermilion and black lacquer, saffron-yellow silk, gilt-bronze, with small accents of jade green.\nExposure (bold): the cuirass cut low by design into a deep neckline with natural cleavage, both shoulders bare under the pinned cloak, a bare band of midriff below the cuirass, the strip skirt short and parting over bare thighs above the greaves. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a mountain pass on Goguryeo's southern frontier at sunrise: a stone beacon tower on the ridge, a timber palisade, pine-covered peaks rolling south under a gold-and-rose sky, a red-tasselled war banner without symbols snapping in the wind.\nPower: warm sparks and drifting vermilion down spiral up around her in a hot south wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding a short Goguryeo recurve bow of horn and lacquered wood lowered at her side, her right hand resting on the round gilt-bronze brooch at her shoulder; a clear, eager look with a small confident closed-lip smile.\nLight: low golden sunrise light from the side, rose sky glow, rim light catching her crest and tail feathers.\nComposition: her whole figure from the tip of her crest feathers to both feet inside the frame with clear margins, about four-fifths of the image height, the whole bow, both trailing tail feathers and both arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. Goguryeo-era Korean clothing, architecture and materials only — no later Joseon hanbok, no readable letters or symbols.\nAvoid: wings of any kind, a bird face, a beak, talons, feathers covering her body, fire wings, more than two tail feathers, a tail growing from anywhere but her lower back, horns, animal ears, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1424,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1424
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1767
+  },
+  "seconds": 16.612,
+  "png_sha256": "383ffde391def4b8d9be037d9b442a465488729c3368e3a92d16597234da1716",
+  "prompt_sha256": "66a971027cc7c79b4767b90fd9e4e71ede8d7a597c2328ce96e239e4b7b9abe6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "Jujak as a Goguryeo southern-frontier archer captain in lamellar armour at a sunrise mountain pass.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "jujak_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
