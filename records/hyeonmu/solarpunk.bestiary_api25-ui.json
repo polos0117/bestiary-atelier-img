@@ -1,0 +1,48 @@
+{
+ "creature": "hyeonmu",
+ "ko": "현무",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the hyeonmu, the Black Tortoise-and-Serpent guardian of the north from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a tidal-energy engineer of the northern harbour of a near-future coastal city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long clear sea-blue monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; gracefully high-arched brows, a small button nose with a rounded tip, thin clear natural pink lips with a defined cupid's bow; a few light freckles across her cheekbones; fair skin with a fresh, cool glow.\nMakeup: fresh bare skin, a light peach flush, a clear balm on her lips.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, relaxed shoulders; sleek soft ash-brown hair with a silver gleam at its ends, like light under dark water, cut to a shoulder-length lob, parted in the centre with no bangs, a slim white band with a small sea-blue light at the nape.\nSkin marks: a delicate fine-line hexagon-and-wave tattoo around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a white composite headband with a small hexagonal plate of dark tortoiseshell bio-resin at the temple; a short shoulder cape of overlapping hexagonal solar-cell panels in dark tortoiseshell bio-resin, and a slim black mycelium-leather cord coiled around her right forearm like a snake. Her weapon carries the third sign: a round shield of translucent dark-green bio-resin grown in hexagonal cells like tortoiseshell, a clear solar-glass hexagon glowing at its centre. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, patient and immovable — she listens long before she speaks, and once she has promised her protection it never wavers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sleek field-research outfit — a fitted vest with sample pockets over a sports top, a short cargo skirt and gaiters.\nDetails: deep green technical knit with a fine hexagonal weave, smooth black mycelium leather, a slim sea-blue belt, a forearm guard with a soft white status light, a thin earpiece.\nColours: sea-blue as the dominant colour, with deep green and black and small accents of soft white.\nExposure (bold): the sports top showing natural cleavage and a bare midriff, the short skirt over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a tidal-energy barrage at the harbour of a northern solarpunk coastal city: white composite walkways over turning underwater turbines, kelp-green water, white sails and green-roofed towers along the shore.\nPower: a cool sea breeze lifts fine spray and glinting light around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a slim white diagnostic wand against a turbine housing, her left hand carrying her round bio-resin shield by its grip at her side, a calm, still gaze with a faint, serene closed-lip smile.\nLight: soft pearl-grey morning light breaking into sunshine over the sea, reflections dancing on the walkway.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole shield and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tortoise, extra snake or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tortoise or snake face, a beak, scales on her face or slit snake pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1319,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1319
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1662
+  },
+  "seconds": 15.385,
+  "png_sha256": "73885ff0068d57e7b70b8d0c3f68364dcc3bb34351ab6dc1b6970baaea54912a",
+  "prompt_sha256": "8639b708b27a4bac61dd174eeaaa366a107536ce9cac871d197c806ffe5d20ed",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours2",
+  "sil": "field_suit",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "hyeonmu_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
