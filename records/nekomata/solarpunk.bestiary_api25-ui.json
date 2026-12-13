@@ -1,0 +1,49 @@
+{
+ "creature": "nekomata",
+ "ko": "네코마타",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the nekomata, the two-tailed cat yokai of Edo-period Japanese tales, reimagined as an adult woman — the kite-keeper of a solarpunk city's hilltop park, who keeps its strings of solar lantern-kites flying day and night.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: smooth white composite catches clean sunlight, soft coral fabric has a gentle satin sheen, fine solar film shimmers iridescent, and fresh grass and leaves glow bright green.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; soft violet cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; brows that lift at the outer ends; a small nose with an upturned tip; softly full coral-pink lips; light, sun-kissed skin with a warm glow.\nMakeup: a soft coral shimmer on her lids, a sunny peach flush, a soft coral-pink lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a relaxed, easy carriage; soft coral-pink hair with two longer, tapering locks at the nape tipped with cream, like a split tail, woven into a single long braid down her back, with light, wispy bangs, a slim white clip with a tiny glowing lantern charm.\nSkin marks: a delicate fine-line tattoo of a curling split tail around her right wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim white composite sun visor with two small pointed cat-ear-shaped solar fins rising from its band, shimmering iridescent in the sun; a long sheer coral sash knotted at her hip, its ends splitting into two long streamers with cream tips that curl and float in the wind — clothing, not part of her body. Her weapon carries the third sign: a tall white composite kite-staff whose top forks into two curling tines like twin tails, a small round lantern of pale-blue light hanging between them with a fine kite line rising from it. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: curious, quick and teasing but never cruel — she loves warm lamps, gossip and a good dance, and keeps every secret of the house she once lived in.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted halter top and a long asymmetric overskirt over fitted shorts.\nDetails: white composite halter with fine leaf-vein piping, an iridescent solar-film overskirt in coral and cream, a slim belt of small lantern charms, white strappy sandals.\nColours: coral and white as the main colours, with iridescent solar film and fresh green.\nExposure (bold): the halter cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, the overskirt open at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a grassy hilltop park above a bright solarpunk city on a sunny afternoon: slim white wind turbines turning slowly, dozens of glowing lantern-kites flying on long lines against a clear blue sky, wildflowers in the grass, green vertical-forest towers and a river far below.\nPower: a light breeze sets small pale-blue lights bobbing around her like released lanterns.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the kite-staff upright with its line rising to the kites above, her left hand shading her eyes as she looks out; a bright, carefree laugh with sparkling eyes, the wind in her hair.\nLight: bright warm afternoon sunlight from the side, soft blue sky light, a pale-blue glow from the lantern on her staff.\nComposition: her whole figure from the tips of her visor's ear fins to both feet inside the frame with clear margins, about four-fifths of the image height, the turning turbines and the flying lantern-kites in the sky behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, cat or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a cat face or muzzle, whiskers, slit cat pupils, fangs or fur on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1358,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1358
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1701
+  },
+  "seconds": 16.555,
+  "png_sha256": "27740f09fba9fcc4fc16d23f85ebaf515299a5b793bf602ddd876cebbc54ce9a",
+  "prompt_sha256": "260ff9f737b68672778020ab3192e0d65cd620ba6ea3bc9ea8acd3a90ad8f8b6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "A nekomata-inspired kite-keeper with coral-pink braid hair and violet cat eyes in a sculpted halter and open overskirt, on a sunny hilltop park of wind turbines and lantern kites above a solarpunk city.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "nekomata_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
