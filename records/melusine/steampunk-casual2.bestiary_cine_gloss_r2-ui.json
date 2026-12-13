@@ -1,0 +1,84 @@
+{
+ "atelier": "bestiary",
+ "card": "melusine",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "melusine_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f85100c9298c308fc87d3b68c1f58322b2cdd56d3b1570e04ce44074e1d2f04a",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "dr_cloud_stairs",
+  "ofam": "lingerie",
+  "item": "slip_lingerie",
+  "posture": "levitate_cross",
+  "support": "levitate",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "spellbook_read",
+  "kind": "both",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "commute_pm",
+  "light": "side",
+  "expr": "gentle",
+  "preset": "mg_lev_read",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "cameo",
+   "reticule"
+  ],
+  "wcol": true,
+  "wdet": true
+ },
+ "file": "melusine_steampunk_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a staircase of pale stone drifting through a sea of clouds at dusk, its steps floating apart with nothing beneath them.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a bias-cut satin slip with narrow straps and a straight hem; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean. For this outfit: lingerie is a boned corset with a busk front and laced back, silk garters with brass clips, lace drawers and ribbon trim. Small touches of her world: a cameo choker on a velvet ribbon and a beaded reticule purse on her wrist. Any print or colour is rendered the way her world makes it — pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: levitating cross-legged in calm meditation a little above the ground, a soft glow beneath her.\nSUPPORT: a soft glow of magic holds her up — nothing else supports her.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she reads a glowing spellbook with drifting rune light held open in both hands — her own right hand holds the right page, her own left hand holds the left page.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long bustle-train of sea-green oilcloth quilted in serpent scales trailing behind her to the floor) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: soft brown liner, a peach blush and rose-beige lips; skin marks: a small sea-green tattoo of a winged serpent on the inside of her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a small brass diving-bell hat tipped back on her head, its round glass port framed by a riveted brass winged serpent) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pressure rapier) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a serpent face, slit snake pupils, scales or fins on her face, a forked tongue, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/melusine/steampunk-casual2.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e7930c9efded1fe57fc6ca2ec4a2247afc3778583a278b2c7aabcad09eb5ac4c",
+  "ref_sha256": "f85100c9298c308fc87d3b68c1f58322b2cdd56d3b1570e04ce44074e1d2f04a",
+  "webp": {
+   "quality": 90
+  },
+  "original_size": [
+   1254,
+   1254
+  ],
+  "original_file": "exec-1907eaa3-897a-4f3f-8801-03a2252592d3.png",
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "crop": false
+  },
+  "retries": [],
+  "observed_deviations": "슬립 대신 코르셋 란제리형으로 생성됨.",
+  "preserved_without_regeneration": true
+ },
+ "imported": "2026-12-13"
+}
