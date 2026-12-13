@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "baku",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_api25",
+ "ref": "baku_solarpunk_bestiary_api25_f.webp",
+ "ref_sha256": "3bafd6a451f6b352102128190d3b0c5839534ef4e6a9d712e4d4bc43d45a4679",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_repair_shop",
+  "ofam": "workwear",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "commute_am",
+  "season": "summer",
+  "own": "solarpunk",
+  "placeText": "a bright neighbourhood workshop in a solarpunk city — workbenches of mycelium foam blocks and bolts of technical knit, solar skylights, hanging plants and finished pillows stacked on open shelves",
+  "ownProp": "a soft pale mycelium pillow core",
+  "light": "top",
+  "expr": "soft_smile",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "a maker look fitted to her body — a cropped soft lavender knit wrap top, short ivory technical shorts, a sage-green tool apron tied at the hip and light composite sandals",
+  "scene": "she shapes a new mycelium pillow core at her bench, pressing and smoothing its curve with both hands",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "baku_solarpunk_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a bright neighbourhood workshop in a solarpunk city — workbenches of mycelium foam blocks and bolts of technical knit, solar skylights, hanging plants and finished pillows stacked on open shelves.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a maker look fitted to her body — a cropped soft lavender knit wrap top, short ivory technical shorts, a sage-green tool apron tied at the hip and light composite sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a soft pale mycelium pillow core in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she shapes a new mycelium pillow core at her bench, pressing and smoothing its curve with both hands\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: dewy skin, a soft lavender shimmer, a light rose tint on her lips; skin marks: a delicate fine-line crescent-moon tattoo behind her left ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a white composite headband with two small rounded ear-shaped light pods) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a mist staff) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a trunk, snout or tusks, an elongated nose, an elephant or tapir face, fur on her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-13",
+ "record": "records/baku/solarpunk-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "균사 베개 공방 디자이너",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "375f71acc8226e0b2fb6cee9f54f7c908d9d239dfbf652e4605f7e9de585086f",
+  "ref_sha256": "3bafd6a451f6b352102128190d3b0c5839534ef4e6a9d712e4d4bc43d45a4679",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2382,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1518
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2821
+  },
+  "seconds": 20.826,
+  "prompt_sha256": "ef0e37d5bff66d53ebbcaa76e37d0d741b8d52fe23458dac2630d88a2fc7b6a6",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "88f7b50a6a84e4b667d8fc442ce50ccd0b7298af20531e59aa752422c7d32a70"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13"
+ },
+ "imported": "2026-12-13"
+}
