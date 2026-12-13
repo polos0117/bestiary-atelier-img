@@ -1,0 +1,89 @@
+{
+ "atelier": "bestiary",
+ "card": "griffin",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "griffin_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "3469ff84f07bc27826dfcc39f451fc7eb0424756cc64d81114c69c6c3da88351",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_roof_dojo",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "dawn",
+  "season": "spring",
+  "own": "cyberpunk",
+  "placeText": "a rooftop martial-arts dojo in a neon megacity — a padded floor under a canopy, practice staffs racked by the wall and the towers glowing all around without readable signs",
+  "ownProp": "a padded practice staff",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "soft_smile",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "an instructor look fitted to her body — a cropped black sports top with gold trim, short black training shorts, gold-edged hand wraps and light trainers",
+  "scene": "she leads the evening class, raising a padded practice staff high above her head to show the opening guard while her students copy her",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "griffin_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — griffin, the eagle-winged, lion-tailed guardian of gold from Greek and Scythian legend, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rooftop martial-arts dojo in a neon megacity — a padded floor under a canopy, practice staffs racked by the wall and the towers glowing all around without readable signs.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nOutfit: an instructor look fitted to her body — a cropped black sports top with gold trim, short black training shorts, gold-edged hand wraps and light trainers, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a padded practice staff up beside her face; it is all she holds.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she leads the evening class, raising a padded practice staff high above her head to show the opening guard while her students copy her\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a sharp black liner flick, a gold highlight on her cheekbones, a glossy pale rose lip; skin marks: thin glowing gold circuit lines in a feather pattern across her shoulders, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a black visor-band with two tall, pointed gold fins rising at the temples like a griffin's ears) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a hard-light sagaris) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, an eagle's face, feathers on her face, a lion's muzzle or whiskers, animal ears or a tail on her.",
+ "date": "2026-12-13",
+ "record": "records/griffin/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "옥상 도장 무술 사범",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "4ed6965f5b13be425c9c9cb50a7952a1c324cef53140ec238b766895cf147522",
+  "ref_sha256": "3469ff84f07bc27826dfcc39f451fc7eb0424756cc64d81114c69c6c3da88351",
+  "webp": {
+   "quality": 90
+  },
+  "generator": "built-in image_gen",
+  "original_file": "exec-ae03c673-00c4-42ca-8111-d140320ae166.png",
+  "original_sha256": "6713eb47ed5a18e38b0a192a65c53d9c6c4d7a662b50dffbcf6a12c38ad28cef",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "output_observations": [
+   "Raised practice staff shown above head; source square proportionally downscaled without crop."
+  ],
+  "regenerated": false,
+  "retries": [],
+  "normalization": {
+   "method": "proportional downscale without crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2026-12-13"
+}
