@@ -1,0 +1,104 @@
+{
+ "atelier": "bestiary",
+ "card": "valkyrie",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "valkyrie_lore_bestiary_api25_f.webp",
+ "ref_sha256": "52ce9f30f7f45a7240ba65808b2687463ae96e9e711fd8c00a4238623692f5f2",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ll_valkyrie_aurora_ridge",
+  "ofam": "costume",
+  "item": "cs_fairy_wings_sculpt",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "out",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "night_out",
+  "event": "qt_firefly",
+  "season": "winter",
+  "depth": "flat",
+  "color": "neutral",
+  "lifeMust": true,
+  "expr": "soft_smile",
+  "preset": "pout_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "jade_bracelet",
+   "hair_cord"
+  ],
+  "wdet": true
+ },
+ "file": "valkyrie_lore_bestiary_api25_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — valkyrie, a swan-winged chooser of the brave from the Norse Eddas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the fjords, longhouses and wind-swept headlands of Viking-age Scandinavia. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a snowy mountain ridge beneath a sky rippling with green and violet aurora, a frozen lake shining far below and a lone cairn on the crest.\nEVENT — the picture is about this instant, caught mid-way: a firefly has landed on the back of her hand, which she has raised beside her face — she is holding very still, watching it glow.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a fairy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — petal layers and glittering wing props — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. Small touches of her world: a jade or bead bracelet and a ribbon tied in her hair. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a close-up of her face and hair; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — skin marks: a few pale freckles scattered across her shoulders, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her valkyrie traits stay exactly as in the attached image — a pair of large white swan wings growing from her shoulder blades, half-folded behind her — soft, layered white feathers with long flight feathers at the tips and a faint pearly sheen, never black or leathery; a few tiny downy white feathers among the braids at her temples. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her winged spear — a small silver spearhead pendant flanked by two tiny swan wings) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face or beak, feathers covering her body, bird legs or talons, more than two wings, black or bat-like wings, a horned or winged helmet, readable runes, fallen bodies. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/valkyrie/lore-casual1.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "d19b357cac38df17d23b2cdf97a7482d288f6b22233355c16c532502d0902f5b",
+  "ref_sha256": "52ce9f30f7f45a7240ba65808b2687463ae96e9e711fd8c00a4238623692f5f2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2512,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1648
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2855
+  },
+  "seconds": 16.35,
+  "prompt_sha256": "5fb0a3ec13491dd4c0d70f9840734410ac33983f253946281a3e7b53885e49a5",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "74eb5746c18fb4d58db289b2eaba8ac02b4f1692bf798337748dc7953a19a1a0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13"
+ },
+ "imported": "2026-12-13"
+}

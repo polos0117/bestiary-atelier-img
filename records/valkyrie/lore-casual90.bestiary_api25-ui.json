@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "valkyrie",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "valkyrie_lore_bestiary_api25_f.webp",
+ "ref_sha256": "52ce9f30f7f45a7240ba65808b2687463ae96e9e711fd8c00a4238623692f5f2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_valkyrie_longhouse_hall",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_am",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "the great hall of a Viking-age longhouse — a long hearth glowing down the middle, carved roof posts, benches spread with furs and painted round shields hanging on the walls",
+  "ownProp": "a carved wooden mead pitcher",
+  "spot": "right_third",
+  "expr": "wink",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a mead-hall look fitted to her body — a short sleeveless wool overdress pinned at the shoulders with oval brooches over a low-cut linen shift, a short wrapped wool skirt slit to the thigh and soft leather boots",
+  "scene": "she pours the new mead, working along the long table with both hands to fill a row of drinking horns from a carved wooden pitcher",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist",
+  "wcol": true
+ },
+ "file": "valkyrie_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — valkyrie, a swan-winged chooser of the brave from the Norse Eddas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the fjords, longhouses and wind-swept headlands of Viking-age Scandinavia. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the great hall of a Viking-age longhouse — a long hearth glowing down the middle, carved roof posts, benches spread with furs and painted round shields hanging on the walls.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nOutfit: a mead-hall look fitted to her body — a short sleeveless wool overdress pinned at the shoulders with oval brooches over a low-cut linen shift, a short wrapped wool skirt slit to the thigh and soft leather boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a carved wooden mead pitcher in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\nScene note: she pours the new mead, working along the long table with both hands to fill a row of drinking horns from a carved wooden pitcher\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a few pale freckles scattered across her shoulders, flat on the skin.\n\nBODY: her valkyrie traits stay exactly as in the attached image — a pair of large white swan wings growing from her shoulder blades, half-folded behind her — soft, layered white feathers with long flight feathers at the tips and a faint pearly sheen, never black or leathery; a few tiny downy white feathers among the braids at her temples. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her winged spear — a small silver spearhead pendant flanked by two tiny swan wings) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face or beak, feathers covering her body, bird legs or talons, more than two wings, black or bat-like wings, a horned or winged helmet, readable runes, fallen bodies. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/valkyrie/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "긴 집 홀의 꿀술 양조가",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "4becc238a1e8c1bb73a2352eababf5b6a42aa57da059e5ebb92f3872e19a4ce7",
+  "ref_sha256": "52ce9f30f7f45a7240ba65808b2687463ae96e9e711fd8c00a4238623692f5f2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2334,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1470
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2773
+  },
+  "seconds": 19.611,
+  "prompt_sha256": "7d44d644c59f21fb1cf4e428072ac7fc7a4513e5b678a95bc073f43d41824620",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "74eb5746c18fb4d58db289b2eaba8ac02b4f1692bf798337748dc7953a19a1a0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13"
+ },
+ "imported": "2026-12-13"
+}

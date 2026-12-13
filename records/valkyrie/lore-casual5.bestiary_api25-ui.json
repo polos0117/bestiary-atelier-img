@@ -1,0 +1,120 @@
+{
+ "atelier": "bestiary",
+ "card": "valkyrie",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "valkyrie_lore_bestiary_api25_f.webp",
+ "ref_sha256": "52ce9f30f7f45a7240ba65808b2687463ae96e9e711fd8c00a4238623692f5f2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "home_bedroom",
+  "ofam": "game_cosplay",
+  "item": "gc_winter__fur_coat_mini",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "hair_tuck",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "rainy",
+  "depth": "layered",
+  "cosplay": {
+   "source": "game",
+   "game": "dead_or_alive_5",
+   "character": "Sarah Bryant",
+   "cut": "winter",
+   "round": 1,
+   "outfit": {
+    "key": "gc_winter__fur_coat_mini",
+    "design": "everyday.fur_coat_mini",
+    "ko": "퍼 코트 + 미니 원피스",
+    "en": "a short faux-fur coat open over a fitted mini dress",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "everyday",
+     "item": "fur_coat_mini"
+    }
+   }
+  },
+  "expr": "gentle",
+  "preset": "wall_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "valkyrie_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — valkyrie, a swan-winged chooser of the brave from the Norse Eddas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: her bedroom, an unmade bed and soft window light.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a daring adult cosplay of Sarah Bryant from Dead or Alive 5, reinterpreted as a short faux-fur coat open over a fitted mini dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Sarah Bryant's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing, leaning back against a wall.\nSUPPORT: her back rests against the wall.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera at her eye level; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a few pale freckles scattered across her shoulders, flat on the skin.\n\nBODY: her valkyrie traits stay exactly as in the attached image — a pair of large white swan wings growing from her shoulder blades, half-folded behind her — soft, layered white feathers with long flight feathers at the tips and a faint pearly sheen, never black or leathery; a few tiny downy white feathers among the braids at her temples. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face or beak, feathers covering her body, bird legs or talons, more than two wings, black or bat-like wings, a horned or winged helmet, readable runes, fallen bodies.",
+ "date": "2026-12-13",
+ "record": "records/valkyrie/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "5b4c1b1f6a28b72e60d51ff374865a926b5fbe58837564de0194717a17d08718",
+  "ref_sha256": "52ce9f30f7f45a7240ba65808b2687463ae96e9e711fd8c00a4238623692f5f2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2203,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1339
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2546
+  },
+  "seconds": 16.753,
+  "prompt_sha256": "4c22ebc7dd9f4be171e16137e335dcbd3154024762e869b84d835cc775c5d924",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "74eb5746c18fb4d58db289b2eaba8ac02b4f1692bf798337748dc7953a19a1a0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "cosplay": {
+   "source": "game",
+   "game": "dead_or_alive_5",
+   "character": "Sarah Bryant",
+   "cut": "winter"
+  }
+ },
+ "imported": "2026-12-13"
+}
