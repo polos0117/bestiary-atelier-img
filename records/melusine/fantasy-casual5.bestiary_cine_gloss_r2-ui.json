@@ -1,0 +1,103 @@
+{
+ "atelier": "bestiary",
+ "card": "melusine",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "melusine_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "996cf0440f1a5a7d3a75d8c40174fd19a492a5e40bf5a01a2233acfb72b004cb",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_training_yard",
+  "ofam": "game_cosplay",
+  "item": "gc_winter__wk_puffer_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "pocket",
+  "use": "gun_fill",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "commute_am",
+  "season": "winter",
+  "light": "back",
+  "spot": "left_third",
+  "view": "foreground",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Sandrone",
+   "cut": "winter",
+   "round": 1,
+   "outfit": {
+    "key": "gc_winter__wk_puffer_mini",
+    "design": "cosplay.winter.wk_puffer_mini",
+    "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+    "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "pocket"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "winter_knit",
+     "item": "wk_puffer_mini"
+    }
+   }
+  },
+  "expr": "lip_bite",
+  "preset": "pocket_look",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "melusine_fantasy_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a training yard of the knights' order — sand ground, straw targets, weapon racks and a water trough.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Sandrone from Genshin Impact, reinterpreted as an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Sandrone's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is tucked into a pocket — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she fills a carved wooden water squirter under a tap; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a faint, glowing sea-green pattern of waves and a small winged serpent along her left collarbone, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a serpent face, slit snake pupils, scales or fins on her face, a forked tongue, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/melusine/fantasy-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "262a0d08af52105fc0c4e9f0aa47c8b12b74796648f05ce7584f7d7fd65f4680",
+  "ref_sha256": "996cf0440f1a5a7d3a75d8c40174fd19a492a5e40bf5a01a2233acfb72b004cb",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "retries": [],
+  "regenerated": false,
+  "original_file": "fantasy-casual5-original.png",
+  "original_sha256": "262a0d08af52105fc0c4e9f0aa47c8b12b74796648f05ce7584f7d7fd65f4680",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "normalization": "none",
+  "observed_deviations": [
+   "Winter Sandrone-inspired costume has an off-shoulder quilted jacket with visible zipper-like trim. Water squirter rendered as carved vessel with nozzle."
+  ],
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Sandrone",
+   "cut": "winter"
+  }
+ },
+ "imported": "2026-12-13"
+}

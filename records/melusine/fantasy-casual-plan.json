@@ -1,0 +1,535 @@
+{
+ "card": "melusine",
+ "world": "fantasy",
+ "seed": 125140953,
+ "tree": 2,
+ "style": "bestiary_cine_gloss_r2",
+ "size": 11,
+ "required": "life:ul_underpass · hide:ul_underpass · lingerie · swimwear · roleplay · cosplay:genshin_impact/Sandrone/winter · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/679ea803c639/bestiary-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "lore": 11
+  },
+  "usage": {
+   "dir": "../679ea803c639/bestiary-atelier-img/records",
+   "cuts": 5244
+  },
+  "pending": {
+   "roots": [
+    "../730f1e6a6e74/bestiary-atelier/pack",
+    "../679ea803c639/bestiary-atelier/pack"
+   ],
+   "cuts": 12
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "ul_underpass",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "toast_mouth",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_moon_priestess_sculpt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "hide": true,
+   "lifeMust": true,
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "one_side",
+   "depth": "flat",
+   "season": "rainy",
+   "turn": "left",
+   "charm": "wrist",
+   "wtouch": [
+    "circlet",
+    "satchel"
+   ],
+   "wdet": true
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "floor_brace",
+   "legs": "cross_legged",
+   "gaze": "horizon",
+   "item": "lg_suspender_set",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "commute_pm",
+   "light": "side",
+   "spot": "low_small",
+   "season": "spring",
+   "turn": "right",
+   "moment": "robe_pool",
+   "charm": "ear",
+   "wtouch": [
+    "berry_lips",
+    "rune_cuff"
+   ],
+   "wcol": true
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "wd_fantasy_elf_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_dangle",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_sideribbon_cutout",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "anklet"
+   },
+   "event": "ml_reflection",
+   "time": "night_out",
+   "spot": "right_third",
+   "view": "foreground",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "left",
+   "charm": "neck",
+   "wtouch": [
+    "bone_pin",
+    "ankle_boots"
+   ],
+   "wcol": true
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "ride_carousel",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_pole",
+   "use": "icecream_hold",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "pole_hold",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_baker_jacket_apron_gown",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "time": "dawn",
+   "light": "side",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "downpour",
+   "turn": "right",
+   "charm": "bag",
+   "wtouch": [
+    "moonstone",
+    "dried_flower"
+   ],
+   "wcol": true,
+   "wdet": true
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "wd_fantasy_training_yard",
+   "ofam": "game_cosplay",
+   "item": "gc_winter__wk_puffer_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pocket_look",
+   "use": "gun_fill",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Sandrone",
+    "cut": "winter",
+    "round": 1,
+    "outfit": {
+     "key": "gc_winter__wk_puffer_mini",
+     "design": "cosplay.winter.wk_puffer_mini",
+     "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+     "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "pocket"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_puffer_mini"
+     }
+    }
+   },
+   "time": "commute_am",
+   "light": "back",
+   "spot": "left_third",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "left"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wd_fantasy_harbour",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "heels_shoulder",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_corset_skirt",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "material": "lace_trim",
+    "pattern": "plain"
+   },
+   "event": "wear_goth_teacup",
+   "time": "commute_am",
+   "light": "dappled",
+   "season": "rainy",
+   "cityWeather": "drizzle",
+   "charm": "belt",
+   "worn": true,
+   "wtouch": [
+    "belt_pouch",
+    "gem_ring"
+   ]
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "wd_fantasy_tavern",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sc_mod",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "newsboy_cap",
+    "pattern": "plain"
+   },
+   "event": "w_fa_owl_letter",
+   "time": "commute_pm",
+   "hair": "pinned_up",
+   "light": "top",
+   "season": "autumn",
+   "turn": "front",
+   "charm": "neck",
+   "worn": true,
+   "wtouch": [
+    "moonstone",
+    "berry_lips"
+   ]
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "subway_platform",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_tech_skirt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "material": "vinyl",
+    "wear": "sleeves_up",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "season": "summer",
+   "turn": "front",
+   "charm": "bag",
+   "wtouch": [
+    "braid_ribbon",
+    "belt_pouch"
+   ]
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "basketball_jersey",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "dawn",
+   "spot": "right_third",
+   "season": "spring",
+   "cityWeather": "windy",
+   "turn": "front",
+   "charm": "wrist",
+   "wtouch": [
+    "braid_ribbon",
+    "circlet"
+   ],
+   "wcol": true,
+   "wdet": true
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a vaulted library of the royal academy — standing close to a high shelf or line",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an aquarium's glass walk-through tunnel with a handrail along the glass — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "a city park with benches — spins a stitched leather ball on one raised fingertip",
+    "a strength-training yard of stone weights — at the bottom of a barbell back squat in the rack",
+    "a university festival lane of booths under bunting and paper lanterns — standing and leaning her upper body forward toward the camera from the hips",
+    "a mountain bathhouse of the elves — standing",
+    "a rooftop bar at midnight — standing and leaning her upper body forward toward the camera from the hips",
+    "an underground pedestrian passage at night — lets go of a slice of warm honey bread now held in her mouth by one bitten corner",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "a mountain bathhouse of the elves — perched on a ledge or edge",
+    "a carved wooden carousel horse on a gilded pole — holds an ice cream cone at chest height",
+    "a training yard of the knights' order — fills a carved wooden water squirter under a tap",
+    "a fantasy harbour in the morning — slings a pair of embroidered silk heeled slippers back over her shoulder by their straps",
+    "a timber tavern at night — standing",
+    "an underground subway platform — standing and leaning her upper body forward toward the camera from the hips",
+    "a calm enchanted lake — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "breakdown",
+   "charm": "ear",
+   "wtouch": [
+    "rune_cuff",
+    "ankle_boots"
+   ]
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_baker_jacket_apron_gown",
+   "gsitu": "free",
+   "recent": [
+    "a vaulted library of the royal academy — standing close to a high shelf or line",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an aquarium's glass walk-through tunnel with a handrail along the glass — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "a city park with benches — spins a stitched leather ball on one raised fingertip",
+    "a strength-training yard of stone weights — at the bottom of a barbell back squat in the rack",
+    "a university festival lane of booths under bunting and paper lanterns — standing and leaning her upper body forward toward the camera from the hips",
+    "a mountain bathhouse of the elves — standing",
+    "a rooftop bar at midnight — standing and leaning her upper body forward toward the camera from the hips",
+    "an underground pedestrian passage at night — lets go of a slice of warm honey bread now held in her mouth by one bitten corner",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "a mountain bathhouse of the elves — perched on a ledge or edge",
+    "a carved wooden carousel horse on a gilded pole — holds an ice cream cone at chest height",
+    "a training yard of the knights' order — fills a carved wooden water squirter under a tap",
+    "a fantasy harbour in the morning — slings a pair of embroidered silk heeled slippers back over her shoulder by their straps",
+    "a timber tavern at night — standing",
+    "an underground subway platform — standing and leaning her upper body forward toward the camera from the hips",
+    "a calm enchanted lake — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "midday",
+   "charm": "ear",
+   "wtouch": [
+    "satchel",
+    "bone_pin"
+   ]
+  }
+ ]
+}
