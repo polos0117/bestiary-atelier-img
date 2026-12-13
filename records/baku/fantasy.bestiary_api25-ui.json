@@ -1,0 +1,49 @@
+{
+ "creature": "baku",
+ "ko": "바쿠",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baku, the gentle dream-eating chimera of Japanese folklore, kept on pillow charms against bad dreams, reimagined as an adult woman — an archmage of dreams who tends a floating sky-island where the sleeping world's dreams drift by at night.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: midnight-blue velvet drinks the light with a soft plush sheen, quilted silver satin glows like moonlit bedding, polished moonstone holds a milky inner light, and drifting dream-creatures glow translucent pink and aqua.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a gently long oval face with a slender jaw; soft, gently downturned sea-green eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped soft rose-pink lips; fair skin with a soft pearly glow.\nMakeup: a soft pearl shimmer on her lids, a gentle pink flush high on her cheeks, a soft rose-pink lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders; gently wavy soft silver-white hair crossed by one broad horizontal band of charcoal-grey from ear to ear, like the pale saddle of a tapir, twisted into two buns high on her head, with parted curtain bangs, a slim silver chain woven through her hair with a small moonstone.\nSkin marks: a faint constellation of tiny silver dots on her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a pair of small rounded silver bun-covers set with moonstones, shaped like soft tapir ears, joined by a thin crescent chain across her brow; a wide quilted stole of silver satin puffed like a soft pillow, draped across her shoulders and embroidered with sleeping crescent moons — cloth, not part of her body. Her weapon carries the third sign: a long silver crescent-moon staff with a small embroidered pillow charm hanging from its crook on silk tassels, drawing thin dark wisps of nightmare into it and breathing out silver light. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, unhurried and kind — she listens to frightened sleepers without judging and quietly eats their nightmares, never speaking of what she has swallowed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a voluminous archmage's coat-robe with wide sleeves and an upturned collar, worn open over a short fitted dress.\nDetails: midnight-blue velvet stitched with silver constellations, a fitted silver satin dress with a quilted bodice, moonstone buttons, thin silver bracelets of tiny crescent charms.\nColours: midnight blue and silver as the main colours, with soft pearl pink and glowing aqua accents.\nExposure (bold): the fitted dress cut into a deep neckline with natural cleavage, the coat-robe open at the front, the dress short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a floating sky-island garden above a sea of moonlit clouds at night: soft white grass and sleeping poppies, a small round marble observatory with an open dome, and countless glowing jellyfish-like dreams in pink, aqua and gold drifting slowly through the starry air around her.\nPower: faint wisps of dark mist spiral slowly into the orb of her staff and turn to silver light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the crescent staff upright beside her, her left hand raised palm-up as a small glowing dream-jellyfish settles onto her fingertips; a soft, enchanted smile with wondering eyes, gently delighted by the drifting dreams.\nLight: cool silver moonlight from above against the soft pink and aqua glow of the drifting dreams lighting her face.\nComposition: her whole figure from the top of her buns to both feet inside the frame with clear margins, about four-fifths of the image height, the drifting glowing dreams and the observatory dome framing her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tapir, elephant or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a trunk, snout or tusks, an elongated nose, an elephant or tapir face, fur on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1329,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1329
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1672
+  },
+  "seconds": 17.317,
+  "png_sha256": "931e222269601165c921f5a9a113491c7e97d34536dbfbe6b6eba1f3afad22e2",
+  "prompt_sha256": "4d4895b4fdd5e787c9200202830d4895cf025c866b1927c9118489132be26c84",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "A baku dream-archmage with silver-white twin-bun hair and sea-green eyes in an open star-quilted coat-robe, on a moonlit sky-island where dreams drift like glowing jellyfish.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baku_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
