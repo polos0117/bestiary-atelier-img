@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "nekomata",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_api25",
+ "ref": "nekomata_mecha_bestiary_api25_f.webp",
+ "ref_sha256": "78b87b12be00ff9dc4f57dd8f7d41e1bb0e20716dc7ccf89d1acce3a90cb085d",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_mess_deck",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "rainy",
+  "own": "mecha",
+  "placeText": "the crew mess deck of a deep-space carrier at night shift — long white tables, a stainless galley counter with a hotplate, a round viewport onto the stars and soft blue strip lights",
+  "ownProp": "a pair of long steel tongs",
+  "light": "side",
+  "expr": "confident",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a galley look fitted to her body — a cropped white crew jacket with the sleeves pushed up over a fitted black crop top, short black crew shorts and white deck boots",
+  "scene": "she cooks a late meal for the night crew, turning skewers of grilled fish on the galley hotplate with a pair of long tongs",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "nekomata_mecha_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — nekomata, the two-tailed cat yokai of Edo-period Japanese tales, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the crew mess deck of a deep-space carrier at night shift — long white tables, a stainless galley counter with a hotplate, a round viewport onto the stars and soft blue strip lights.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a galley look fitted to her body — a cropped white crew jacket with the sleeves pushed up over a fitted black crop top, short black crew shorts and white deck boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a pair of long steel tongs in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she cooks a late meal for the night crew, turning skewers of grilled fish on the galley hotplate with a pair of long tongs\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: almost bare, a soft blush, a thin silver line at the outer corners of her eyes; skin marks: a glowing pale-blue neural-link seam along her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two small pointed sensor fins rising like cat ears and a slim pale-blue visor) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a chain flail) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a cat face or muzzle, whiskers, slit cat pupils, fangs or fur on her face, animal ears or a tail on her.",
+ "date": "2026-12-13",
+ "record": "records/nekomata/mecha-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "모함 승무원 식당 야간 조리사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "30b98e23cce981217c4abd54b304bf60e485c5813cec8a7b192dab91659f7cd4",
+  "ref_sha256": "78b87b12be00ff9dc4f57dd8f7d41e1bb0e20716dc7ccf89d1acce3a90cb085d",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2359,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1495
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2702
+  },
+  "seconds": 18.338,
+  "prompt_sha256": "f936522329bece935502fda8277ae5d3cba0fb93d26f322dac0b5d015914ccd4",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "da5481dcd0eddf62d95f79285dee5be10dde2adadaded59c38f0dc80735e0d19"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13"
+ },
+ "imported": "2026-12-13"
+}
