@@ -1,0 +1,94 @@
+{
+ "atelier": "bestiary",
+ "card": "nekomata",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "nekomata_lore_bestiary_api25_f.webp",
+ "ref_sha256": "0ea5c9b5e338e9b1506b747c90a992408e19cba97e2017ec3546ec8308a4583a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ryokan_room",
+  "ofam": "lingerie",
+  "item": "lg_halter_bralette",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "cross_legged",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "dawn",
+  "season": "rainy",
+  "light": "two_tone",
+  "depth": "layered",
+  "color": "pattern",
+  "expr": "heavy_lidded",
+  "preset": "floor_horizon",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "nekomata_lore_bestiary_api25_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — nekomata, the two-tailed cat yokai of Edo-period Japanese tales, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a ryokan guest room — tatami mats, a low table set with tea, a futon laid out and a paper screen slid open onto a small garden.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a lingerie set with a halter-neck lace bralette and matching high-leg briefs — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly above, looking down at her; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on her knee — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEGS: legs folded cross-legged.\nGAZE: she looks toward the far distance.\nEXPRESSION: heavy-lidded, half-closed eyes, lips softly parted and relaxed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a tiny birthmark shaped like a paw print on the inside of her right wrist, flat on the skin.\n\nBODY: her nekomata traits stay exactly as in the attached image — two upright, softly pointed cat ears rising from her hair, with short fur the colour of her hair and pale cream inner fur; and two long, slender cat tails from her lower back — one tail split in two just below its base, each half curling on its own in a lazy S-curve, with pale cream tips. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her ghost-fire lantern — a tiny round paper lantern charm glowing pale blue) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a cat face, muzzle or whiskers, slit pupils, fangs, paw hands, fur on her face or body, one or more than two tails, human ears as well as the cat ears.",
+ "date": "2026-12-13",
+ "record": "records/nekomata/lore-casual2.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "b230c7ec94f8222b4965344b55573c69ca40e81855182707f28e02275761e46c",
+  "ref_sha256": "0ea5c9b5e338e9b1506b747c90a992408e19cba97e2017ec3546ec8308a4583a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2129,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1265
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2472
+  },
+  "seconds": 16.731,
+  "prompt_sha256": "e5389507e21494a16fb27d63ec82add3d342c138fddd3388031d7267095a0a63",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "531858f57c54d641c7890dea20a1612d3f59a0857d2825f6f7f4af2cd82cf617"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13"
+ },
+ "imported": "2026-12-13"
+}

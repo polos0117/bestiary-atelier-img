@@ -1,0 +1,119 @@
+{
+ "atelier": "bestiary",
+ "card": "nekomata",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "nekomata_lore_bestiary_api25_f.webp",
+ "ref_sha256": "0ea5c9b5e338e9b1506b747c90a992408e19cba97e2017ec3546ec8308a4583a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_parade",
+  "ofam": "game_cosplay",
+  "item": "gc_cutout_dress__pt_cutout_mini",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "winter",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "my_hero_academia",
+   "character": "Midnight",
+   "cut": "cutout_dress",
+   "round": 2,
+   "outfit": {
+    "key": "gc_cutout_dress__pt_cutout_mini",
+    "design": "party.pt_cutout_mini",
+    "ko": "사이드 컷아웃 미니",
+    "en": "a fitted mini dress with small side cutouts and pointed heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_cutout_mini"
+    }
+   }
+  },
+  "expr": "focused",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "nekomata_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — nekomata, the two-tailed cat yokai of Edo-period Japanese tales, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an amusement-park parade street lined with spectators, a bright float and drifting confetti passing in the background.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Midnight from My Hero Academia (pro heroes), reinterpreted as a fitted mini dress with small side cutouts and pointed heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Midnight's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks up at the sky.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a tiny birthmark shaped like a paw print on the inside of her right wrist, flat on the skin.\n\nBODY: her nekomata traits stay exactly as in the attached image — two upright, softly pointed cat ears rising from her hair, with short fur the colour of her hair and pale cream inner fur; and two long, slender cat tails from her lower back — one tail split in two just below its base, each half curling on its own in a lazy S-curve, with pale cream tips. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a cat face, muzzle or whiskers, slit pupils, fangs, paw hands, fur on her face or body, one or more than two tails, human ears as well as the cat ears.",
+ "date": "2026-12-13",
+ "record": "records/nekomata/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "7de29651aba16c32dc3cafec3d41ea4ff95c5d48e22a8bd9a78ac1263362807d",
+  "ref_sha256": "0ea5c9b5e338e9b1506b747c90a992408e19cba97e2017ec3546ec8308a4583a",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2203,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1339
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2546
+  },
+  "seconds": 22.439,
+  "prompt_sha256": "c270f8541efd22baa5e97c8dbcb881ee0626d69943659f007895aed9403f7519",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "531858f57c54d641c7890dea20a1612d3f59a0857d2825f6f7f4af2cd82cf617"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "cosplay": {
+   "source": "anime",
+   "game": "my_hero_academia",
+   "character": "Midnight",
+   "cut": "cutout_dress"
+  }
+ },
+ "imported": "2026-12-13"
+}

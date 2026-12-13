@@ -1,0 +1,49 @@
+{
+ "creature": "nekomata",
+ "ko": "네코마타",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the nekomata, the two-tailed cat yokai of Edo-period Japanese tales, reimagined as an adult woman — a lamp-oil seller who wanders Edo's back alleys by night and secretly laps at the oil of the paper lanterns she sells.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: worn cotton stripes hold a soft matte texture, the black satin obi takes a deep gloss, lacquered wood gleams red-black, and paper lanterns glow warm and translucent.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; warm amber-gold cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; brows that lift at the outer ends; a small nose with an upturned tip; softly full warm rose lips; fair skin with a warm peach undertone.\nMakeup: a fine red flick at the outer corners of her eyes, a warm rosy flush, a soft warm rose lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long, supple neck and a light, springy carriage; glossy russet-orange hair with two longer, tapering locks at the nape tipped with pale cream, like a split tail, tied in a high, swinging ponytail at the crown, with long side-swept bangs, a black-lacquered comb carved with a curling tail at one end.\nSkin marks: a tiny birthmark shaped like a paw print on the inside of her right wrist — flat on the skin.\nNekomata traits, part of her own body: two upright, softly pointed cat ears rising from her hair, with short fur the colour of her hair and pale cream inner fur; and two long, slender cat tails from her lower back — one tail split in two just below its base, each half curling on its own in a lazy S-curve, with pale cream tips. Her face stays entirely human.\nPersonality: curious, quick and teasing but never cruel — she loves warm lamps, gossip and a good dance, and keeps every secret of the house she once lived in.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two cat ears and the two tails are the only extra parts; she has no human ears.\n\n3. COSTUME AND EQUIPMENT — EDO JAPAN\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a short indigo-and-rust striped cotton robe wrapped loosely and cinched by a wide black satin obi knotted at the back, a red under-collar, a small lacquered oil gourd hanging from the obi on a cord, bare legs and black-lacquered geta.\nColours: indigo and rust stripes as the main colours, with black satin, a red under-collar and warm lantern gold.\nExposure (bold): the robe slipped wide open off both shoulders into a deep plunging neckline with natural cleavage, bare shoulders, the skirt split high to the hip at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a narrow Edo back alley at night between wooden tenement row-houses: round paper lanterns hanging from the eaves, a wooden well with a bucket, a drainage channel of dark water catching the light, laundry poles overhead and a thin crescent moon above the rooftops.\nPower: a few small pale-blue ghost-fire flames drift in the night air around her tails like floating lanterns.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a small lacquered oil jug at her lips as if about to sip, her left hand lifting a lit round paper lantern on a short pole; a sly, mischievous grin with narrowed, sparkling eyes, caught in the act.\nLight: warm orange lantern light from below and beside her, the cool pale-blue glow of the ghost-fire on her tails and skin, deep blue night shadows in the alley.\nComposition: her whole figure from the tips of her cat ears to both feet inside the frame with clear margins, about four-fifths of the image height, the narrow lantern-lined alley receding behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, cat or other animal. No captions, lettering, logo, watermark or frame border. Edo-period Japanese townspeople's clothing, architecture and materials only — no modern kimono prints, no Meiji or later dress, no readable characters or symbols.\nAvoid: a cat face, muzzle or whiskers, slit pupils, fangs, paw hands, fur on her face or body, one or more than two tails, human ears as well as the cat ears, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1347,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1347
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1690
+  },
+  "seconds": 16.36,
+  "png_sha256": "89a1a05713610414460c9d7608d0fbac9659d0852cd506c65dc2c92179221611",
+  "prompt_sha256": "c1fbb7394ebe7a10fbb85cd990dd01846fa18662e9d0a77ec52675b862e1bd36",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "A nekomata lamp-oil seller with russet-orange ponytail hair and amber cat eyes in a split striped robe, in a lantern-lit Edo back alley at night with ghost-fire drifting around her two tails.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "nekomata_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
