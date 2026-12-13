@@ -1,0 +1,48 @@
+{
+ "creature": "jujak",
+ "ko": "주작",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the jujak, the Vermilion Bird guardian of the south from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — a wandering bard-dancer of a sun-drenched southern high-fantasy coast.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; long warm chestnut-brown phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thin, straight brows, a short snub nose, a generous mouth whose corners lift easily, lips of soft coral; warm, light skin with a golden sun-glow.\nMakeup: a fine gold liner flick, a warm vermilion blush, a soft coral lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, graceful shoulders; flame-red hair with long, feather-fine wisps of saffron-gold sweeping back from her temples, worn half-up, half-down, the top section tied back, with light, wispy bangs, a thin gold cuff around one front lock.\nSkin marks: a small glowing vermilion feather mark on her left shoulder — flat on the skin.\nCreature motif, worn rather than grown: a gold circlet with a tall crest of vermilion feathers rising at the back like a flame; two long vermilion-and-gold silk streamers fixed at the back of her belt and trailing to the ground like long tail feathers, and small feather cuffs at her wrists — cloth, not part of her body. Her weapon carries the third sign: a pair of long vermilion silk dance ribbons, each on a short gold baton, their edges trailing small harmless flames. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: bright, warm and light-footed — she turns every road into a stage and every silence into a song.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a two-piece blade-dancer's outfit — a jewelled bra top, a low-slung skirt of long cloth panels, armlets and sashes.\nDetails: vermilion silk and gold filigree with flame-feather embroidery, small gold bells at the hems, a saffron sash, a jewelled gold belt, gold arm cuffs set with sun-stones.\nColours: vermilion and saffron, gold filigree, white silk, with accents of turquoise sea-light.\nExposure (bold): the jewelled top showing natural cleavage and a fully bare midriff, the long panels parting to show her legs to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a southern high-fantasy coast at midsummer: white cliffside terraces strung with vermilion pennants, a great carved gate of red stone shaped like a rising firebird above the harbour, a sun-gold sea.\nPower: warm golden sparks and drifting vermilion down spiral around her ribbons in a hot sea wind.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a gold dance baton in each hand, her right hand raised high so its vermilion ribbon arcs over her head, her left hand lowered so its ribbon curls around her ankles, a bright, calm gaze with a soft, closed-lip smile.\nLight: bright late-afternoon summer sun from the south, turquoise sea-light reflecting up, the ribbons glowing.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both ribbons and both trailing streamers fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird face, a beak, feathers on her face or round bird eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1286,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1286
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1629
+  },
+  "seconds": 17.257,
+  "png_sha256": "8cc539d88fe29a40edff20383397e3fe5faf172db7b80a73af71d8d305ab1d6b",
+  "prompt_sha256": "c596fc7ac69fd7412042a19317f243b5ffa0ca22bf8d492d54c1e876d2ac333d",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours1",
+  "sil": "blade_dancer",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "jujak_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
