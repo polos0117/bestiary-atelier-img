@@ -1,0 +1,49 @@
+{
+ "creature": "peri",
+ "ko": "페리",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the peri, the winged spirit of light and fragrance from the Shahnameh and the Persian miniature paintings of Safavid Isfahan, reimagined as an adult woman — a wind-garden keeper tending the flowering sea-cliff wind farms of a solarpunk coast.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Persian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white technical fabric ripples with soft satin sheen, violet solar film glows translucent against the sky, polished silver gleams cool and bright, and clear solar glass holds pale sunrise light.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large soft violet doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; plush, heart-shaped soft blush-pink lips; warm ivory skin with a light sun-glow.\nMakeup: a soft lilac shimmer on her lids, a light pink flush across her cheeks, a soft blush-pink lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, graceful, relaxed shoulders; pale silver-white hair with fine, feather-light strands of soft lavender glinting through it, cut to a shoulder-length lob, with blunt straight bangs, a slim white band with a tiny turquoise light at the nape.\nSkin marks: a delicate fine-line feather tattoo along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a pair of slim silver hair combs fanned with small violet solar-film feathers above each ear; a light, sheer violet solar-film sash cut in long feather shapes, wound loosely around her arms and streaming in the sea wind — worn fabric, not part of her body. Her weapon carries the third sign: a slender silver spear-staff whose head is a golden rosewater sprinkler of open filigree petals, scattering a fine bright mist of scented water into the wind. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: light-hearted, graceful and gently proud — she drifts through the world as if every garden were her own, and shares its fragrance with anyone who stops to look.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a one-shoulder cropped top and floor-length pleated palazzo trousers of technical fabric.\nDetails: a fine silver feather embroidery along the trouser pleats, small violet solar-cell scales on the top's edge, a slim silver armlet, tiny pearl ear studs.\nColours: pearl white and soft violet as the main colours, with polished silver and accents of sea-glass green.\nExposure (bold): the one-shoulder top cut into a deep neckline with natural cleavage, a bare midriff, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a sea-cliff wind garden of a solarpunk coast at sunrise: slender white vertical wind turbines rising from terraces of wild lavender and sea-thrift, kelp-farm rafts on a calm pale sea below, a white composite coastal city glinting on the far headland.\nPower: a bright, fragrant breeze sweeps petals and glinting pollen in a ring around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the spear-staff at an easy slant beside her, her right hand lifted to catch the feather sash as it streams in the wind; a wide, open-mouthed delighted smile, her eyes bright with wonder at the sunrise.\nLight: soft pink-gold sunrise light from low on the horizon, cool sea-blue shadows and a bright rim along her hair.\nComposition: her whole figure from the crown of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the slender white turbines and wild lavender framing her on both sides; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird's face, beak or feathers on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1331,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1331
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1674
+  },
+  "seconds": 16.953,
+  "png_sha256": "142179292dd96dd4a2f3e73fc21463c16e27638a5bd450837bc7505ec1f1ba02",
+  "prompt_sha256": "4886e9b99ac74ef446350c115a24af0af4605c84065c5439f186e1258a19fa3e",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt2",
+  "summary": "A wind-garden keeper peri with silver hair and violet eyes in palazzo trousers, on a sea-cliff wind farm of a solarpunk coast at sunrise.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "peri_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
