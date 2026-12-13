@@ -1,0 +1,43 @@
+{
+ "creature": "selkie",
+ "ko": "셀키",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "palazzo",
+ "hair": "bob",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the selkie, the seal-woman of the Orkney and Shetland tales who sheds her sealskin to walk ashore as a woman, reimagined as an adult woman — a tidal-garden conservator on a vertical coastal terrace.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scottish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: translucent bio-resin, satin technical knit, dappled mycelium leather and pearl-white composite.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned clear blue eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin rose-beige lips with a defined cupid's bow; fair skin with a fresh, sun-kissed glow.\nMakeup: soft apricot cheeks, light brown lash shading and rose-beige lip tint.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a relaxed, easy carriage; softly sea-waved deep ocean-blue hair with pale coral lights running through it like sun on a seal's wet back, cut into a chin-length bob, swept back off her forehead, a slim white band with a small sea-green light at the nape.\nSkin marks: a delicate fine-line wave tattoo around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slim sea-glass solar headband with an oval spotted grey resin plate above one temple; a silver-grey spotted mycelium-leather shoulder cape with a folded hood and pearl-white photovoltaic edging. Her weapon carries the third sign: a broad kelp-fibre net gathered on a pearl-white composite pole with smooth sea-glass floats. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, quiet and a little homesick — kind to everyone on the shore, but she always keeps one eye on the sea and one hand on her sealskin.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a one-shoulder cropped top and floor-length pleated palazzo trousers of technical fabric.\nDetails: fine dappled technical fabric, white bio-resin clasps and a small tide-monitor bracelet.\nColours: pearl-white dominant, soft sky-blue pleats, sea-grey edging and small coral-pink accents.\nExposure (bold): the one-shoulder top cut into a deep neckline with natural cleavage, a bare midriff, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a vertical tidal garden above the sea with white terraces, transparent water channels, living walls and distant wind turbines.\nPower: a cool sea breeze lifts glinting spray around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the net pole upright while her right hand supports a gathered coil of kelp-fibre net at her waist; a peaceful closed-mouth expression with gently attentive eyes.\nLight: warm early-evening sunlight with soft sea reflections.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the complete net pole inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, seal or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a seal face, whiskers, a snout, fur on her face or all-black seal eyes with no whites, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "바다빛 단발의 조수 정원 관리인, 흰 팔라초 팬츠와 해안 테라스.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "clear blue",
+  "lip": "rose-beige",
+  "hair": {
+   "main": "deep ocean-blue",
+   "accent": "pale coral"
+  }
+ },
+ "makeup": "soft apricot cheeks, light brown lash shading and rose-beige lip tint",
+ "expression": "a peaceful closed-mouth expression with gently attentive eyes",
+ "file": "selkie_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "a6b9e55a70bb62bcf4e4407c49c01218fa704e5c1e0e70bf6440850ee575500f",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-13"
+}
