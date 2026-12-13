@@ -1,0 +1,49 @@
+{
+ "creature": "peri",
+ "ko": "페리",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the peri, the winged spirit of light and fragrance from the Shahnameh and the Persian miniature paintings of Safavid Isfahan, reimagined as an adult woman — a samurai-style lancer frame pilot who guards a terraformed rose-garden moon from raiders at sunset.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Persian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: lacquered lapis-blue armour plates with deep glossy highlights, gold-lacquered edges, braided silk cords, matte black underlayers, glowing turquoise energy seams and gold-edged feather-shaped plates.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a diamond-shaped face with gently lifted cheekbones and a narrow chin; long warm amber-gold phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; thick, straight brows; a small, straight nose; thin soft rose-coral lips with a defined cupid's bow; smooth, warm ivory skin.\nMakeup: a crisp kohl wing with a fine gold decal line, a warm bronze flush and a soft rose-coral lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, graceful, level shoulders; glossy jet-black hair with fine, feather-light strands of gold glinting through it, tied in a high, swinging ponytail at the crown, swept back off her forehead, a slim sensor band at her temple, a slim lapis-blue band at the nape.\nSkin marks: glowing turquoise neural-link points behind her ears — flat on the skin.\nCreature motif, worn rather than grown: a slim lacquered head unit with a crest of gold-edged lapis feather-shaped blades rising at the back; a pair of long lapis-and-turquoise wing binders of overlapping feather-shaped plates edged in gold, mounted on her back and fanned half-open. Her weapon carries the third sign: a long naginata-style beam lance whose hilt ends in a gold long-necked rosewater sprinkler housing, venting a glowing turquoise energy mist along the blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: light-hearted, graceful and gently proud — she drifts through the world as if every garden were her own, and shares its fragrance with anyone who stops to look.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: layered lamellar-style mecha plates — big squared shoulder guards, a split plate skirt and armoured sleeves.\nDetails: braided gold silk cords lacing the lamellar rows, turquoise light seams, small gold rose-shaped rivets, glyph-like markings without readable text on the shoulder plates.\nColours: lapis blue and gold, turquoise, with small accents of rose pink.\nExposure (bold): a deep neckline window with cleavage, the split skirt open at the front over bare upper thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a terraformed moon garden at sunset: endless terraces of pink and red roses under a thin golden atmosphere, a huge ringed gas giant filling the sky, white garden towers and irrigation canals glinting, a lapis-winged frame kneeling on the terrace behind her.\nPower: a bright wind of turquoise particles streams back from her wing binders.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the beam lance diagonally before her with its glowing blade raised, her left hand resting on the hilt of a short sword at her hip; a calm, fierce look with a faint proud smile and steady, unflinching eyes.\nLight: warm low golden sunset light from the side, cool reflected light from the gas giant, turquoise glow from her binders.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the whole lance, both binders and both arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird's face, beak or feathers on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1282,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1282
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1625
+  },
+  "seconds": 19.801,
+  "png_sha256": "46020da32ac0bdd6746199feb42aa644dc70142608510baa341041900420ff29",
+  "prompt_sha256": "7fa1bcb45f158d571e190719d8a5955b3faf539b0dcf71b9c92e82d6e8e42b6c",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "Peri as a lamellar-armoured lancer guarding a rose-garden moon at sunset.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "peri_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
