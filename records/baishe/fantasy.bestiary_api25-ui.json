@@ -1,0 +1,48 @@
+{
+ "creature": "baishe",
+ "ko": "백사(백소정)",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baishe, Bai Suzhen the White Snake Lady of the Legend of the White Snake, set by the West Lake of Song-dynasty Hangzhou, reimagined as an adult woman — a twin-blade warden of the rain-swept stone bridges of a high-fantasy lake city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; long pale violet monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; softly arched brows, a small nose with a delicately pointed tip, small, bow-shaped soft rose lips; fair skin with a cool, moonlit sheen.\nMakeup: a fine silver liner, a pale violet shimmer on her lids, a soft rose lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, softly sloping shoulders; snow-white hair, smooth as poured silk, with a faint pale aqua lustre gliding along it like light on a white scale, worn long and loose down her back, with light, wispy bangs, a slim silver comb shaped like a coiled snake.\nSkin marks: a fine white-ink tattoo of a small coiled snake on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a wide, flat veiled hat of white silk stretched on fine silver ribs like a small umbrella canopy, a sheer white gauze veil falling from its rim at the back and sides, a tiny silver snake coiled at its crown; a long white silk scarf patterned with fine pearly scales, wound around her arms and over one shoulder like a coiling white snake — cloth, not part of her body. Her weapon carries the third sign: a pair of slim straight jian swords of pale moon-silver, each blade misted with clear lake water, their guards shaped as two small coiled white snakes. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, warm-hearted and loyal — a healer at heart who repays kindness a thousandfold, bears hardship quietly and holds firm for the ones she loves.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a sleeveless wrapped martial top and wide trousers bound at the ankle, a long sash with trailing tails, wrapped forearms.\nDetails: white silk and fine moon-silver mail panels worked in a faint pearly snake-scale pattern, a soft lake-blue sash, pale pink lotus embroidery at the hems, small water-clear crystal clasps, soft white boots.\nColours: white silk and moon-silver, soft lake-blue, pale pink lotus embroidery, with small accents of water-clear aqua light.\nExposure (bold): the wrap top cut into a deep neckline with natural cleavage, bare shoulders and arms, a bare midriff, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an ancient lake city of a high-fantasy realm in the rain: tall arched white-stone bridges linking willow-shaded isles, a slender seven-storey pagoda tower on the far shore, lotus leaves on misty jade water, rain rings spreading everywhere.\nPower: rain hangs suspended around her in still, glittering beads, and the lake water lifts in a slow coiling ribbon at her back.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding one slim jian sword lowered at her side, its point toward the wet stones, her left hand holding its twin flat against her forearm behind her, a gentle, calm gaze with a soft, closed-lip smile.\nLight: soft silver rain-light under low cloud, a cold gleam along her blades, a faint aqua glow rising from the lake.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both swords fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snake face, scales on her face, slit snake pupils, a forked tongue or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1363,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1363
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1706
+  },
+  "seconds": 19.059,
+  "png_sha256": "cba12cecab1dc6895e19aa4a428517c2484a5f25ccb3c5a96ef4117548c794b2",
+  "prompt_sha256": "d7aa44cd8ee80400ea8a8640c29de89c842806e25bae7578dbb76c59b177cb2f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "ours1",
+  "sil": "monk",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baishe_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
