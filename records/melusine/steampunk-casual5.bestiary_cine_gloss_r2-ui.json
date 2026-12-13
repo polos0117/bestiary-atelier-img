@@ -1,0 +1,115 @@
+{
+ "atelier": "bestiary",
+ "card": "melusine",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "melusine_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f85100c9298c308fc87d3b68c1f58322b2cdd56d3b1570e04ce44074e1d2f04a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "theme_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_street__short_jacket",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "balloon_float",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "autumn",
+  "light": "two_tone",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "rurouni_kenshin",
+   "character": "Tomoe Yukishiro",
+   "cut": "street",
+   "round": 2,
+   "outfit": {
+    "key": "gc_street__short_jacket",
+    "design": "cosplay.street.short_jacket",
+    "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+    "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "confident",
+  "preset": "walk_side_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "melusine_steampunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a themed concept café of pastel booths, a frilled counter with cake stands and a small photo corner of paper flowers.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Tomoe Yukishiro from Rurouni Kenshin, reinterpreted as an open cropped jacket over a bralette and a fitted micro mini skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Tomoe Yukishiro's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the side away from the camera.\nPROP: with her own right hand she holds the ribbon of a striped silk balloon on a long ribbon floating above her; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a small sea-green tattoo of a winged serpent on the inside of her left wrist, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a serpent face, slit snake pupils, scales or fins on her face, a forked tongue, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-13",
+ "record": "records/melusine/steampunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "fee0316c99ffda28a5caa552aeb4df5becb1d64232656243823f12d7240b504b",
+  "ref_sha256": "f85100c9298c308fc87d3b68c1f58322b2cdd56d3b1570e04ce44074e1d2f04a",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "rurouni_kenshin",
+   "character": "Tomoe Yukishiro",
+   "cut": "street",
+   "round": 2,
+   "outfit": {
+    "key": "gc_street__short_jacket",
+    "design": "cosplay.street.short_jacket",
+    "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+    "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "original_size": [
+   1024,
+   1536
+  ],
+  "original_file": "exec-7cfe3225-c992-432f-9b55-6f88648a07a1.png",
+  "normalization": {
+   "from": [
+    1024,
+    1536
+   ],
+   "to": [
+    1024,
+    1536
+   ],
+   "crop": false
+  },
+  "retries": [],
+  "observed_deviations": "코스프레 숏 재킷과 미니가 기모노풍 숄과 랩스커트로 해석됨.",
+  "preserved_without_regeneration": true
+ },
+ "imported": "2026-12-13"
+}
