@@ -1,0 +1,47 @@
+{
+ "creature": "griffin",
+ "ko": "그리핀",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "trouser_suit",
+ "hair": "side_braid",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the griffin, the eagle-winged, lion-tailed guardian of gold from Greek and Scythian legend, reimagined as an adult woman — a railway bullion sentinel supervising a locked gold transfer station in a steam-age desert.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: brushed brass glows warmly, cream linen scatters soft light and oxblood velvet holds a deep soft sheen.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large clear pink doe eyes with a soft lower lid, fully open with the iris clearly visible; gracefully high-arched brows; a slim, refined nose; thin pale rose-beige lips with a defined cupid's bow; warm olive skin with a light flush.\nMakeup: soft brown lash shading, a peach cheek wash and pale rose-beige lips.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, sturdy shoulders; thick muted teal hair with a full, mane-like volume, flecked with fine streaks of ivory, gathered into one thick braid over her shoulder, with parted curtain bangs, a brass clip shaped like an eagle feather at one temple.\nSkin marks: a small gold-ink feather tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a small brass diadem of overlapping eagle-feather plates with a griffin crest at the brow; a detachable shoulder mantle of tooled leather feather panels, secured visibly by brass buckles. Her weapon carries the third sign: a single hooked griffin-beak sagaris axe, with a brass piston haft and a gold-feather medallion. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, watchful and utterly loyal — she guards what is entrusted to her without rest, and is generous and warm to the few she trusts.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a waistcoat-corset over wide high-waisted trousers flaring to the floor, sleeves rolled to the elbow.\nDetails: tawny leather seam binding, deep red velvet waistcoat panels, cream linen sleeves, antique brass feather buttons and a small teal enamel pocket chain.\nColours: tawny brown dominant, cream linen, deep red velvet, antique brass and restrained teal enamel.\nExposure (bold): the waistcoat-corset cut into a deep V neckline with natural cleavage, bare arms, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an empty covered desert railway platform beside a sealed bullion carriage, brass pressure pipes, a mechanical signal tower, sandstone ridges and drifting pale dust.\nPower: warm steam and tiny glinting gold flecks drift around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the axe at her side with its head angled outward, her right hand turning a brass carriage latch; a composed, thoughtful closed-mouth expression with relaxed watchful eyes.\nLight: late afternoon amber sunlight across the platform with cool reflections beneath the iron canopy.\nComposition: her whole figure from the highest point of her brass diadem to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the complete axe comfortably inside the picture; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, griffin beast, eagle, lion or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak, an eagle's face, feathers on her face, a lion's muzzle or whiskers, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "A teal-haired railway bullion sentinel in a tailored trouser suit at a desert transfer platform.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "doe",
+  "brows": "high_arch",
+  "nose": "slim",
+  "lips": "thin_bow",
+  "eye_color": "clear pink",
+  "lip": "pale rose-beige",
+  "hair": {
+   "main": "muted teal",
+   "accent": "ivory"
+  }
+ },
+ "makeup": "soft brown lash shading, a peach cheek wash and pale rose-beige lips",
+ "expression": "a composed, thoughtful closed-mouth expression with relaxed watchful eyes",
+ "file": "griffin_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "built-in-image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b0b49adf7cdfae40232a20c76661dfac93ff291db5bfeba84fca3598321b0bd6",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 6,
+  "tool": "built-in image_gen",
+  "regenerated": false,
+  "observed_deviations": "Outer leg slit trousers; pink eyes read rose-red; hands mirrored from written directions. Original retained."
+ },
+ "imported": "2026-12-13"
+}
