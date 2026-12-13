@@ -1,0 +1,49 @@
+{
+ "creature": "hyeonmu",
+ "ko": "현무",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the hyeonmu, the Black Tortoise-and-Serpent guardian of the north from the Four Symbols of the Goguryeo tomb murals, reimagined as an adult woman — the orbital-ring warden of a polar sky-fortress, holding the shield ring over the northern lights.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white ceramic armour with soft satin highlights, dark graphite joints, glossy black hexagonal enamel, violet-tinted energy glow and fine frost glitter.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round soft violet eyes, fully open with the iris clearly visible; softly arched brows; a slim, refined nose; small, bow-shaped soft mauve-pink lips; smooth fair skin.\nMakeup: a soft lilac shimmer on her lids, a cool rosy flush and a soft mauve-pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, squared, braced shoulders; sleek pale silver-lavender hair with a deep violet gleam at its ends, like light under dark water, woven into a single long braid down her back, with light, wispy bangs, a slim sensor band at her temple, the ends tucked into a slim black ceramic sleeve at the nape.\nSkin marks: glowing sea-blue neural-link seams along her nape — flat on the skin.\nCreature motif, worn rather than grown: a slim white ceramic tiara-sensor with a small black hexagonal shell plate at the brow and a thin serpent-shaped antenna curling back over one ear; a slim black armoured cable coiled in a spiral around her left arm like a serpent, ending in a small snake-head clamp at her wrist. Her weapon carries the third sign: a long white-and-black halberd-emitter whose head folds open into a round hexagonal tortoiseshell shield of violet hard-light plates. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, patient and immovable — she listens long before she speaks, and once she has promised her protection it never wavers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: slim armour with a large ring unit encircling her back at shoulder height, standing clear of the body.\nDetails: pearl-white ceramic plates edged in black hexagonal segments, graphite joints, thin violet light seams, a ring unit made of linked hexagonal shell plates, small white sensor lights.\nColours: pearl-white and black armour, graphite joints, deep sea-blue trim, with small accents of soft violet light.\nExposure (bold): the armour open by design at a deep neckline window with cleavage and at bare upper thighs; everywhere else fully covered. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an open observation platform on the rim of a polar sky-fortress at night: aurora curtains rippling above, a huge black shell-plated fortress dome behind her, snowfields and ice far below through drifting cloud.\nPower: a cold sea-blue energy field shimmers outward from her shield in slow rings.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the halberd-emitter upright at her side, her left hand raised open at shoulder height toward the aurora; a soft, far-seeing look with lips gently closed.\nLight: green and violet aurora light from above, cool white rim light on her armour, a violet glow from the shield head.\nComposition: her whole figure from the top of her head and tiara-sensor to both feet inside the frame with clear margins, about four-fifths of the image height, the whole halberd-emitter, the ring unit and both arms fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tortoise, extra snake or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a tortoise or snake face, a beak, scales on her face or slit snake pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1290,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1290
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1633
+  },
+  "seconds": 15.391,
+  "png_sha256": "fd626543a1c39eab9b239e4943e48aaf7319800f4eb7ad0585266bc13c748047",
+  "prompt_sha256": "65d4cfb40c69a81278cbb0ab0813cdb12a63d951699feadca2904b18a0a5179a",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-13",
+  "design": "gpt1",
+  "summary": "Hyeonmu as a white ring-unit warden on a polar sky-fortress under the aurora.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "hyeonmu_mecha_bestiary_api25_f.webp",
+ "imported": "2026-12-13"
+}
