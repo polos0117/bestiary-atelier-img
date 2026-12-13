@@ -1,0 +1,43 @@
+{
+ "creature": "thunderbird",
+ "ko": "썬더버드",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "trouser_suit",
+ "hair": "bob",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the thunderbird, the great storm bird of Pacific Northwest Coast and other North American Indigenous oral traditions, whose wingbeats are thunder and whose eyes flash lightning, reimagined as an adult woman — a lightning-accumulator inspector in a steam-age tidal turbine hall.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Pacific Northwest Coast adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: warm glints on brass fittings, satin reflections on oilskin, soft steam against hammered copper.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned garnet-red eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin peach-beige lips with a defined cupid's bow; warm light-tan skin flushed by the sea wind.\nMakeup: delicate taupe eye shading, a light peach blush and peach-beige lips.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, broad, steady shoulders; heavy dusty lavender-purple hair with fine copper-orange streaks running through it like lightning inside a dark cloud, cut into a chin-length bob, with long side-swept bangs, a leather tie wound with thin copper wire at the nape.\nSkin marks: a small dark-ink lightning-fork tattoo on the inside of her right wrist — flat on the skin.\nCreature motif, worn rather than grown: a copper hair comb shaped as a compact pair of swept thunderbird wings with a forked lightning pin; a short grey oilskin shoulder cape with folded feather-shaped insulating panels riveted over the upper back, visibly wearable equipment. Her weapon carries the third sign: a slender brass arc-javelin with a zigzag copper lightning head and a caged glass accumulator above the grip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, reserved and fair — she keeps her distance, but when the sea turns against the coast she is the first one into the storm.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a waistcoat-corset over wide high-waisted trousers flaring to the floor, sleeves rolled to the elbow.\nDetails: grey canvas, black oilskin inserts, copper feather-shaped clasps, cream seam piping and brass instrument fittings.\nColours: copper-brown and black oilskin with grey canvas, brass trim and tiny cream accents.\nExposure (bold): the waistcoat-corset cut into a deep V neckline with natural cleavage, bare arms, the trousers slit along the outer leg to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an iron walkway inside a coastal steam-age tidal turbine hall, large riveted accumulator tanks, a round window onto churning sea water, ceramic insulators and a brass pressure valve beside her.\nPower: blue-white sparks dance from the tip of her javelin and steam curls around her boots.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand resting on the brass pressure valve wheel, her left hand holding her arc-javelin lowered beside her; quiet attentive eyes and a small composed closed-lip smile with relaxed brows.\nLight: soft late-afternoon light through the round window, warm amber furnace reflections and faint blue-white accumulator sparks.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the entire javelin and both arms fully visible with generous margins; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird, whale or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bird face, a beak, feathers on her face or bird-like eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a lightning-accumulator inspector in a steam-age tidal turbine hall.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "garnet-red",
+  "lip": "peach-beige",
+  "hair": {
+   "main": "dusty lavender-purple",
+   "accent": "copper-orange"
+  }
+ },
+ "makeup": "delicate taupe eye shading, a light peach blush and peach-beige lips",
+ "expression": "quiet attentive eyes and a small composed closed-lip smile with relaxed brows",
+ "file": "thunderbird_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "f5df1e69a3513104966a0e381f8729f0725cab62b860badb29aa4d0b88a52e18",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-13"
+}
