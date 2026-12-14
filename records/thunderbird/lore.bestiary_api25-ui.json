@@ -1,0 +1,48 @@
+{
+ "creature": "thunderbird",
+ "ko": "썬더버드",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the thunderbird, the great storm bird of Pacific Northwest Coast and other North American Indigenous oral traditions, whose wingbeats are thunder and whose eyes flash lightning, reimagined as an adult woman — a cliff-top lookout who warns a coastal fishing village of incoming storms.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Pacific Northwest Coast adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a dry matte weave on cedar bark, a soft nap on wool, a deep gloss along dark storm feathers, and cold rain beading on everything.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long deep onyx-black phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible; brows that lift at the outer ends, a small nose with an upturned tip, a cat-like mouth with upturned corners, lips of soft natural rose; a small beauty mark below her left eye; warm light-tan skin with a soft golden undertone.\nMakeup: a fine dark line along the upper lashes, a warm natural flush, a soft natural rose tint on her lips.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, broad, level shoulders and a long, straight back; heavy raven-black hair with fine storm-silver streaks running through it like lightning inside a dark cloud, gathered into one thick braid over her shoulder, swept back off her forehead, raindrops caught in the strands, a single thin braid at one temple tied with a strip of cedar bark.\nSkin marks: a faint silver-white lightning-fork shimmer along her left collarbone — flat on the skin.\nThunderbird traits, part of her own body: a pair of great wings growing from her shoulder blades, half-raised and spread wide behind her — long, heavy feathers of dark storm-grey and slate-black whose edges turn pale silver-white like lightning, faint harmless threads of white light flickering along them. Her face stays entirely human.\nPersonality: proud, reserved and fair — she keeps her distance, but when the sea turns against the coast she is the first one into the storm.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two wings are the only extra parts, growing from her shoulder blades.\n\n3. COSTUME AND EQUIPMENT — PACIFIC NORTHWEST COAST LEGEND\nSilhouette: a hooded cape falling to the elbows over a fitted knee-length dress, soft boots or bare feet below.\nCostume: a plain hooded rain cape of supple twined cedar bark falling to the elbows, cut open at the back around her wings, over a fitted knee-length dress of undyed wool closed by a wide woven wool belt; a plain charcoal woven border, no crests or emblems; she is barefoot; cedar bark and wool.\nColours: cedar-bark brown and charcoal wool, storm grey, off-white wool edging, with small accents of abalone-blue.\nExposure (bold): the cape parted at the front over the wool dress cut into a deep neckline with natural cleavage, both arms bare below the cape, the dress slit high at one side to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: high sea cliffs above a grey Pacific coast as a storm comes in: dark cedars clinging to the rock, white surf on the reef far below, towering storm clouds lit from within, the plank roofs of a small fishing village in the cove.\nPower: storm wind circles her and lifts her hair, threads of lightning arcing through the clouds behind her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raised toward the sea with the fingers open, a thin thread of harmless white lightning between her fingertips, her left hand resting on her woven belt, a calm, level gaze under still brows and a faint, composed closed-lip smile.\nLight: slate-grey storm light, a white flash of lightning behind her silvering her feather edges, cold rain glittering.\nComposition: her whole figure from the tips of her raised wings to both feet inside the frame with clear margins, about four-fifths of the image height, both wings fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird, whale or other animal. No captions, lettering, logo, watermark or frame border. Pre-contact Pacific Northwest Coast everyday clothing, cedar-plank buildings and natural materials only; no sacred or ceremonial regalia, feather headdresses, Chilkat or button blankets, carved masks, totem poles, face paint or ritual; no European clothing, no readable letters.\nAvoid: a bird face, a beak, feathers on her face, talons, a tail, white swan wings, flaming feathers, a feather headdress, carved masks, totem poles, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1342,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1342
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1685
+  },
+  "seconds": 16.336,
+  "png_sha256": "3bf4fcb752f529c002dc6c2c4cd33dc15529e17de0cb8ef9dcbcba17bc07e520",
+  "prompt_sha256": "686e768150fd8179d065bd6faa5bed2fe16db42663f397db3a80796ee642d879",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours1",
+  "sil": "hooded_cape",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "thunderbird_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
