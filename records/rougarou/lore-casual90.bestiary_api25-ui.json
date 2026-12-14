@@ -1,0 +1,102 @@
+{
+ "atelier": "bestiary",
+ "card": "rougarou",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "rougarou_lore_bestiary_api25_f.webp",
+ "ref_sha256": "7eca7a617993cc2ded87d60b5d8dcbbbbb67f09fefdf186ecc5df468df117bb1",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_rougarou_stilt_camp",
+  "ofam": "everyday",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "lap",
+  "use": "sig_hold",
+  "legs": "squat_heels",
+  "gaze": "at_prop",
+  "time": "midday",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "own": "lore",
+  "placeText": "the boardwalk of a stilted fish camp on Lake Pontchartrain — weathered cypress shacks, wooden crawfish traps stacked high, nets drying on poles and flat marsh water to the horizon",
+  "ownProp": "a wooden crawfish trap",
+  "light": "back",
+  "depth": "deep",
+  "expr": "pout_kiss",
+  "preset": "squat_prop",
+  "prop": "0",
+  "outfit": "a fisherwoman look fitted to her body — a short faded-blue cotton blouse tied up under the bust, a short brown homespun skirt hitched to the thigh and a canvas apron",
+  "scene": "she sorts the morning catch, crouching on the boardwalk to tip a wooden crawfish trap into a big basket and pick out the small ones to throw back",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "rougarou_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — rougarou, the loup-garou of Cajun and Creole Louisiana folklore, said to roam the bayous and cypress swamps around Lake Pontchartrain in the nights of Lent, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the bayous, cypress swamps and Lake Pontchartrain shores of 19th-century Cajun Louisiana. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the boardwalk of a stilted fish camp on Lake Pontchartrain — weathered cypress shacks, wooden crawfish traps stacked high, nets drying on poles and flat marsh water to the horizon.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fisherwoman look fitted to her body — a short faded-blue cotton blouse tied up under the bust, a short brown homespun skirt hitched to the thigh and a canvas apron, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head tilted slightly; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a wooden crawfish trap at chest height; it is all she holds.\nLEGS: crouched on the balls of her feet, knees bent.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: lips pursed forward in a small kiss pout, eyes gently closed, brows relaxed.\nScene note: she sorts the morning catch, crouching on the boardwalk to tip a wooden crawfish trap into a big basket and pick out the small ones to throw back\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: sun-warmed bare skin, a light sheen on her cheekbones, a natural peach lip; skin marks: a small crescent-moon birthmark on the inside of her left wrist, flat on the skin.\n\nBODY: her rougarou traits stay exactly as in the attached image — a pair of upright, pointed wolf ears of dark brindled brown-black fur with tawny inner fur rising from the top of her head through her hair; a long, bushy wolf tail of dark brindled brown fur growing from the base of her spine and falling to her calves, its tip almost black. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a tiny pierced-tin lantern charm with a crescent-moon cut-out) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wolf face or muzzle, fangs, claws, fur on her face or body beyond the ears and tail, a full wolf transformation, grey wolf fur, blood, wounds, bones. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/rougarou/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "호숫가 가재잡이 어부",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "ca5755b97ab578213aab82c6eb5398339c1d03fd72de47aba9facf8e9e9334f3",
+  "ref_sha256": "7eca7a617993cc2ded87d60b5d8dcbbbbb67f09fefdf186ecc5df468df117bb1",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2290,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1426
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2633
+  },
+  "seconds": 19.694,
+  "prompt_sha256": "9d25cae3959a692825152abfc194176efc4dc4c98248d5588a772b30faf0fda3",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "499f90787156332fa98ff95f1ef68148d59e152ec13902b5ffda4a887af80af7"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
