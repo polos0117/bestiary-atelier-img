@@ -1,0 +1,49 @@
+{
+ "creature": "ninki_nanka",
+ "ko": "닌키 난카",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the ninki nanka, the mirror-crested river dragon of Mandinka legend from the mangrove creeks of the Gambia River, reimagined as an adult woman — an indigo dyer working the riverside dye-pits of a Mandinka village at sunrise.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined West African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: wet indigo cloth gleams deep blue, clay dye-pots stay matte, brass anklets glint, cowrie shells shine ivory.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large clear hazel-green doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; a generous mouth whose corners lift easily, lips of soft rosy-beige; deep brown skin with a warm, glowing undertone.\nMakeup: a dewy glow, a soft copper shimmer on the lids, a soft rosy-beige lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long-limbed, with relaxed, graceful shoulders; honey-gold blonde hair in long, fine twists, a few wrapped in silver thread that glints like moving water, tied in a high, swinging ponytail at the crown, swept back off her forehead, a few twists tipped with tiny cowrie shells.\nSkin marks: a fine line of pale dotted clay paint along her collarbones — flat on the skin.\nNinki Nanka traits, part of her own body: a tall crest rising from the crown of her head through her hair — a fan of thin translucent fins, mirror-bright like polished glass; small iridescent river-green scales along her spine, over her shoulder blades and down the backs of her forearms, blending into her skin; and one long, smooth dragon's tail with a low ridge of soft fins, growing from the base of her spine and curving along the ground behind her. Her face stays entirely human.\nPersonality: serene and unhurried — she keeps to the quiet backwaters and guards the river's creatures with a patience as long as the tides.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the crest, the scales and the tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — MANDINKA GAMBIA\nSilhouette: a short fitted top and a long low-slung skirt, a band of bare waist between.\nCostume: a short fitted top of resist-dyed indigo cloth patterned with pale circles, a long low-slung wrapper skirt of deep indigo tied at the hip, a belt of cowrie shells and brass anklets.\nColours: deep indigo and pale sky blue with ivory and brass.\nExposure (bold): the short top cut into a deep neckline with cleavage, a band of bare midriff above the low-slung wrapper, the wrapper slit high at one side over a bare thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the riverside indigo dye-pits of a Mandinka village at sunrise: clay dye-pots sunk into the ground, long strips of blue cloth drying on lines between oil palms, the misty river beyond.\nPower: a low river mist curls around her feet and fireflies drift slowly over the dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a dripping strip of fresh indigo cloth held up in one hand, a wooden stirring paddle in the other; a bright, proud smile.\nLight: soft golden sunrise through the mist, blue shadows under the palms.\nComposition: her whole figure from the top of her mirror crest to both feet inside the frame with clear margins, about four-fifths of the image height, the drying cloth strips and the misty river behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon, crocodile or other animal. No captions, lettering, logo, watermark or frame border. Pre-colonial Mandinka clothing, architecture and materials of the Gambia River only — no modern or European objects, no readable letters or symbols.\nAvoid: a dragon or crocodile face, a snout, scales on her face, slit pupils, claws, horns, wings, more than one tail, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1255,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1255
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1598
+  },
+  "seconds": 19.235,
+  "png_sha256": "0741cdb14866ebef909f5b972491e15f145b93794860deb28a7ca550adc179c3",
+  "prompt_sha256": "9ab74e6956b26d6e095f80986903e169a2d446e2e4a2b4b38ad0c8ff5018ffb2",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "gpt2",
+  "summary": "A ninki nanka indigo dyer with a honey-blonde high ponytail of twists and green doe eyes in a resist-dyed top and low indigo wrapper, lifting fresh cloth from the dye-pits by the river at sunrise.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "ninki_nanka_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
