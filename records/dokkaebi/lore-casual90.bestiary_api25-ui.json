@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "dokkaebi",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "dokkaebi_lore_bestiary_api25_f.webp",
+ "ref_sha256": "5b5b7c397f76141b1d9a8f25fdcc87d57ed553c4e0bc070a06069fe51944b91b",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_dokkaebi_night_market",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "a buckwheat-jelly stall in a Joseon market-town lane at evening — a low wooden counter under a thatched eave, earthenware jars, trays of glossy grey-brown jelly and paper lanterns just lit on their poles",
+  "ownProp": "a short knife and a block of buckwheat jelly",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "pout_kiss",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a market-woman look fitted to her body — a short white ramie jeogori tied loosely off one shoulder over a wrapped chest band, a deep indigo wrapped skirt slit to the thigh, a straw-yellow apron tied at the hip and straw sandals",
+  "scene": "she slices buckwheat jelly at her stall, holding the trembling block steady with one hand while a short knife slides through it in neat even strips",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "dokkaebi_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — dokkaebi, the playful goblin-spirit of Korean folktales with a wish-granting magic club and a cap of invisibility, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountain passes, market towns and riverside villages of Joseon Korea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a buckwheat-jelly stall in a Joseon market-town lane at evening — a low wooden counter under a thatched eave, earthenware jars, trays of glossy grey-brown jelly and paper lanterns just lit on their poles.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nOutfit: a market-woman look fitted to her body — a short white ramie jeogori tied loosely off one shoulder over a wrapped chest band, a deep indigo wrapped skirt slit to the thigh, a straw-yellow apron tied at the hip and straw sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a short knife and a block of buckwheat jelly in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: lips pursed forward in a small kiss pout, eyes gently closed, brows relaxed.\nScene note: she slices buckwheat jelly at her stall, holding the trembling block steady with one hand while a short knife slides through it in neat even strips\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a natural flush on her cheeks, a fine dark line along the upper lashes, a soft coral-pink tint on her lips; skin marks: a small scatter of pale freckles across her shoulders, flat on the skin.\n\nBODY: her dokkaebi traits stay exactly as in the attached image — two small, smooth, rounded horns of pale ivory, no longer than a thumb, rising through her hair just above her hairline. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her goblin club charm — a tiny knobbed wooden club on a red cord) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a goblin or ogre face, tusks or fangs, large, long or curved horns, more than two horns, animal ears, a tail, wings, green, blue or red skin, a hunched or monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/dokkaebi/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "장터 메밀묵 장수",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "28ad54d7f14b784329e161bd379a91a59ea708d2d08a3d2bc8d5bee6a6d0a49b",
+  "ref_sha256": "5b5b7c397f76141b1d9a8f25fdcc87d57ed553c4e0bc070a06069fe51944b91b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2279,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1415
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2718
+  },
+  "seconds": 20.332,
+  "prompt_sha256": "e56ba9b83cd12fb17deb15ad701818a0d0d814ce40541dd2e070a66ac6f7778e",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "93de9b7c769ad9e9566b7d8eb4eab5c07241ff7207a8cf804301bb092024b0a1"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
