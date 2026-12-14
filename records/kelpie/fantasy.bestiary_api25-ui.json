@@ -1,0 +1,48 @@
+{
+ "creature": "kelpie",
+ "ko": "켈피",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the kelpie, the shape-shifting water-horse of the Scottish Highland lochs, reimagined as an adult woman — a lakeside herbalist who brews remedies from water-herbs in a stilt-house workshop.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scottish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large dark sea-green doe eyes with a soft lower lid, fully open with the iris clearly visible; brows that lift at the outer ends, a slim, refined nose, softly full natural peach lips; fair skin with a cool, pearly glow.\nMakeup: dewy skin, a soft green shimmer at the outer corners, a natural peach lip.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, sloping shoulders; soft charcoal-black hair with a wet, glossy sheen as if just risen from deep water, threaded with fine strands of pale aqua like drifting water weed, cut long with blunt cheek-length sidelocks and a straight hem, with light, wispy bangs, small silver rings threaded on two thin braids at her temples.\nSkin marks: a faint pale-green ripple pattern glowing softly along her left collarbone — flat on the skin.\nCreature motif, worn rather than grown: a silver brow-chain shaped like a horse's browband, hung with small river pearls and a few strands of green silk like water weed; a long hooded cloak of dark green wool fringed at its hem with strands of green silk like trailing water weed, beads of water glittering on it — a cloak, not part of her body. Her weapon carries the third sign: a bridle flail — a long chain of bright silver links like a horse's reins, ending in a heavy silver bit-ring etched with ripple patterns, a pale horsehair tassel at the grip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, changeable and deep as still water — she watches the shore with calm curiosity, keeps old promises, and is far kinder than the stories say.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a cropped high-collared riding jacket, a long riding skirt split open at the front over fitted breeches, one long leather gauntlet.\nDetails: dark green leather and silver scale panels shaped like overlapping water ripples, a slate-grey wool sash, strands of green silk fringe like water weed at the hips, small river pearls at the wrists.\nColours: deep teal as the dominant colour, with slate-grey wool, polished steel trim and small accents of pale green light.\nExposure (bold): the jacket cut low into a deep neckline with natural cleavage, a bare midriff below it, the riding skirt parting to the hip over bare thighs above tall boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a herbalist's workshop on stilts over a high-fantasy lake: shelves of glass jars of herbs, bundles drying from the beams, a round window over the water, a small blue-green flame under a copper still.\nPower: tiny glowing water droplets drift around her hands like slow fireflies.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding up a bundle of dripping water-mint and marsh herbs, her left hand resting on the chain of her bridle flail hooked at her belt, a calm, steady gaze with a faint, quiet closed-lip smile.\nLight: warm lamplight inside against cool blue evening light from the round window.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole bridle flail and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a horse's face or long muzzle, wet weed covering her face, fish scales, gills or webbing on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1313,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1313
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1656
+  },
+  "seconds": 17.708,
+  "png_sha256": "ab2c7c2e6d75fd45bd66a07be5b54008d85feee5c59935ca0abe793fa15768e8",
+  "prompt_sha256": "bb51e34631e10f8f4a024f4b73c05099506e7e4170fc13ce9099fc10a666b544",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours2",
+  "sil": "falconer",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "kelpie_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
