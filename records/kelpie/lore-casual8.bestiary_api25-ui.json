@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "kelpie",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "kelpie_lore_bestiary_api25_f.webp",
+ "ref_sha256": "4b1935b6e2bbfd1b3823986c984ed3d1959fe441ae357c1aae1199f8df2919f2",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "hair_clip"
+  },
+  "era": "now",
+  "place": "lighthouse_cliff",
+  "ofam": "outdoor",
+  "item": "od_sun_hoodie",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "out",
+  "use": "cap_brim",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "depth": "flat",
+  "expr": "nostalgic",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist",
+  "wcol": true,
+  "wdet": true
+ },
+ "file": "kelpie_lore_bestiary_api25_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kelpie, the shape-shifting water-horse of the Scottish Highland lochs, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a grassy clifftop by a white lighthouse above the sea — a low stone wall at the edge, a wooden bench facing the water and worn steps to its door.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a light sun hoodie over a fitted sports top and trail shorts; styled with matte, smooth performance fabric and a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — dark loch-green and slate-grey wool, silver brooch and buckle, white, with small accents of coral pink. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a close-up of her face and hair; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera at her eye level; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she tugs the brim of a soft baseball cap on her head down low over her eyes; it is all she holds.\nGAZE: she looks into the camera.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a cool pale powder, a fine grey line along the upper lashes, a soft rose lip; skin marks: a faint pale ripple-shaped birthmark on her right shoulder, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her kelpie traits stay exactly as in the attached image — two small, pointed horse ears of sleek, wet dark-grey hair at the sides of her head; strands of bright green water weed and tiny white water-crowfoot flowers growing through her hair; and one long horse's tail from her lower back, wet grey-black hair tangled with weed, falling to her calves. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her silver bridle charm — a small silver bit-ring worn on a cord) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse's face or muzzle, hooves, a horn, wings, a mane down her back, fish scales, fins, webbed hands, gills, more than one tail.",
+ "date": "2026-12-14",
+ "record": "records/kelpie/lore-casual8.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "c7a0626b3e3a77594c11a07e510117251b3df191f1a18e06151c964c32d56f4a",
+  "ref_sha256": "4b1935b6e2bbfd1b3823986c984ed3d1959fe441ae357c1aae1199f8df2919f2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2287,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1423
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2630
+  },
+  "seconds": 17.964,
+  "prompt_sha256": "b13fd0c9455b19f7879612e0f12530fc5847c4484f6bc2e277335ba5c3b599e3",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6ee52bf98b51fdfcfaeb520a20d370b58adfc8d9b6d14f64ea8db0eff89d3377"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
