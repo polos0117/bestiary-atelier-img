@@ -1,0 +1,48 @@
+{
+ "creature": "lamassu",
+ "ko": "라마수",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the lamassu, the winged, human-headed bull who guarded the palace gates of the Neo-Assyrian kings, reimagined as an adult woman — the keeper of the terraced royal gardens of Nineveh, tending the water channels fed by its stone aqueduct.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Assyrian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte fine wool, crisp linen, the warm gleam of hammered gold, smooth glazed tile and soft highlights along her feathers.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a small, delicate face with a short, softly rounded chin; warm chestnut-brown cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; thick, straight brows, a small nose with a delicately pointed tip, a generous mouth whose corners lift easily, lips of soft peach-pink; a small beauty mark above the left corner of her lips; warm olive skin with a soft golden undertone.\nMakeup: a soft gold shimmer on her lids, a fine black liner, a soft peach-pink lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, proud, level shoulders and a long neck; deep plum-violet hair in tight spiral ringlets, their ends glinting pale gold, cut long with blunt cheek-length sidelocks and a straight hem, with blunt straight bangs, a slim gold rosette pin above one ear.\nSkin marks: a small eight-petalled rosette faintly tattooed in pale gold on the inside of her right wrist — flat on the skin.\nLamassu traits, part of her own body: a pair of great feathered wings growing from her shoulder blades, folded down her back with their long tips curving up behind her shoulders — orderly rows of layered ivory and tawny-gold feathers like the carved wings of the palace guardians; and one long bull's tail of smooth tawny hide growing from the base of her spine, ending in a curled tassel of dark hair. Her face stays entirely human, with no beard.\nPersonality: steadfast, warm and watchful — she greets every traveller kindly, yet nothing that means harm passes her.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two wings and the tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — NEO-ASSYRIAN\nSilhouette: a halter-necked bodice tied behind the neck, leaving the shoulders and back bare, over a long gathered skirt.\nCostume: a Neo-Assyrian garden dress — a halter-necked bodice of saffron-yellow linen tied behind the neck with tasselled cords, over a long gathered skirt of ivory linen edged with a madder-red fringe; a narrow leather belt carrying her bronze mace, a fillet of small gold rosettes around her brow, gold bracelets and sandals.\nColours: ivory wool as the dominant colour, with madder red, bronze trim and small accents of saffron yellow.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, her shoulders and back bare around the roots of her wings, a bare band of midriff above the low gathered skirt, the skirt slit at one side to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the terraced royal gardens of Nineveh in early morning: stone water channels running down between tiers of pomegranate, fig and date palm trees, a tall arched aqueduct in the distance, white lilies along a quiet pool.\nPower: a few loose ivory feathers and fine drops of water from the channels drift slowly around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand cradling a pomegranate branch heavy with red fruit against her shoulder, her left hand resting on the winged-bull head of the bronze mace hanging at her belt, a calm, steady gaze with a faint, warm closed-lip smile.\nLight: soft rose-gold early morning light with a thin mist over the water, long gentle shadows under the palms.\nComposition: her whole figure from the top of her head or cap to both feet inside the frame with clear margins, about four-fifths of the image height, both wing tips, the whole tail and everything in her hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bull, lion or other animal. No captions, lettering, logo, watermark or frame border. Neo-Assyrian clothing, architecture and materials only — no later Persian, Greek or modern dress, no readable letters or cuneiform.\nAvoid: a bull or lion face, a muzzle, a beard, horns growing from her head, animal ears, hooves, more than two wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1359,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1359
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1702
+  },
+  "seconds": 16.671,
+  "png_sha256": "568d7ebf8c6e5d3f9fe69d8394e5b83877182f6c0602978805d1e08b156aee4d",
+  "prompt_sha256": "7c5d17588f39fe3e10de2585ee3bd5642c9aaf2e438441e193539fcb509d517f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours2",
+  "sil": "halter_gown",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "lamassu_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
