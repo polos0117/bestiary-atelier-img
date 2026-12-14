@@ -1,0 +1,48 @@
+{
+ "creature": "pegasus",
+ "ko": "페가수스",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the pegasus, the winged white horse of Greek myth who struck the Hippocrene spring from Mount Helicon, reimagined as an adult woman — a test pilot of a steam-age ornithopter works, flying winged machines above the city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; warm copper-orange cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows, a small, straight nose, plush, heart-shaped natural peach lips; a faint dusting of freckles across her nose; fair skin with a light flush from the high wind.\nMakeup: a light flush on her cheeks, a fine soft liner, a natural peach lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, lifted shoulders; soft apricot-orange hair with a light, airy lift at the crown and cream-white lights through its ends like sun through flight feathers, woven into a single long braid down her back, with long side-swept bangs, a leather tie wound with thin brass wire at the nape.\nSkin marks: a small fine-line tattoo of a winged horse on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a leather flying cap with two small swept-back wings of riveted brass feathers at its sides; a short shoulder cape of overlapping cream canvas panels cut and riveted like folded feathers, brass ribs along its edges — a cape, not part of her body. Her weapon carries the third sign: a steam riding-lance — a long brass-bound lance with a leaf-shaped steel head, a small piston chamber at its grip venting steam, a white horsehair tassel below the head. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: free-spirited, gentle and proud — she can never be tamed by force, only befriended, and she is deeply loyal to those she trusts.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a hooded fur-lined anorak to mid-thigh over quilted trousers and fur-topped boots.\nDetails: cream canvas and tan leather with brass rivets, a quilted flight harness with brass buckles, riveted feather-shaped panels at the shoulders, a sky-blue silk scarf, small pressure gauges on her belt.\nColours: cream canvas and tan leather, polished brass, sky-blue silk, with small accents of apricot orange.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line above a fitted corset. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the launch platform of an ornithopter works on a steam-age rooftop: a great white canvas-and-brass winged flying machine on its rails behind her, iron gantries, chimneys and clock towers below, small airships moored in the distance.\nPower: wind from the flying machine's wings sweeps steam and loose feathers around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her brass flying goggles by their strap at her side, her left hand gripping her riding lance upright, its butt planted on the platform, a clear, open gaze with a light, calm closed-lip smile.\nLight: bright, breezy morning sun between drifting clouds, warm brass glints, steam blown sideways by the wind.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole lance and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse, bird or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a horse's face or muzzle, a long equine nose, feathers on her face or a beak, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1322,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1322
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1665
+  },
+  "seconds": 17.729,
+  "png_sha256": "54cc4a03c706a514251cb00ae6aa93eefe1367084856aff7e47500a3e348f4fe",
+  "prompt_sha256": "71a49b337d271163b4912631ddd8d1441d0472340854cc1062c3c919e6f78945",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours1",
+  "sil": "arctic_furs",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "pegasus_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
