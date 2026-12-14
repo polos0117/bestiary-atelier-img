@@ -1,0 +1,88 @@
+{
+ "atelier": "bestiary",
+ "card": "lamassu",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "lamassu_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "dc657d7035a7580a6f5e2988394c4ea8f2e0aefc062531e705fed62566298078",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_lamassu_sculptors_yard",
+  "ofam": "workwear",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "commute_am",
+  "season": "rainy",
+  "cityWeather": "drizzle",
+  "own": "lore",
+  "placeText": "the stone carvers' yard of an Assyrian palace — half-carved alabaster slabs propped on timber frames, bronze chisels and wooden mallets on a bench and pale stone dust glittering in the sun",
+  "ownProp": "a bronze chisel and a wooden mallet",
+  "light": "two_tone",
+  "depth": "flat",
+  "view": "glass",
+  "expr": "sensual",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "a stone carver's look fitted to her body — a short sleeveless linen tunic belted with a fringed sash and slit high at the sides, a leather work apron tied low on her hips, gold rosette armlets and sandals",
+  "scene": "she carves the feathers of a winged guardian relief, working at the bench with a bronze chisel and a wooden mallet as she taps out one neat row of feathers after another",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wcol": true
+ },
+ "file": "lamassu_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — lamassu, the winged, human-headed bull who guarded the palace gates of the Neo-Assyrian kings, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the palace gates, terraced gardens and walled river cities of the old Assyrian heartland on the Tigris. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the stone carvers' yard of an Assyrian palace — half-carved alabaster slabs propped on timber frames, bronze chisels and wooden mallets on a bench and pale stone dust glittering in the sun.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a stone carver's look fitted to her body — a short sleeveless linen tunic belted with a fringed sash and slit high at the sides, a leather work apron tied low on her hips, gold rosette armlets and sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a bronze chisel and a wooden mallet in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: she carves the feathers of a winged guardian relief, working at the bench with a bronze chisel and a wooden mallet as she taps out one neat row of feathers after another\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: fine bronze eyeliner, subtle peach cheeks and pale apricot lips; skin marks: a small eight-petalled rosette faintly tattooed in pale gold on the inside of her right wrist, flat on the skin.\n\nBODY: her lamassu traits stay exactly as in the attached image — a pair of great feathered wings growing from her shoulder blades, folded down her back with their long tips curving up behind her shoulders — orderly rows of layered ivory and tawny-gold feathers like the carved wings of the palace guardians; and one long bull's tail of smooth tawny hide growing from the base of her spine, ending in a curled tassel of dark hair. Her face stays entirely human, with no beard.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her winged-bull mace — a small gold charm of a winged bull on a cord at her wrist) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bull or lion face, a muzzle, a beard, horns growing from her head, animal ears, hooves, more than two wings. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/lamassu/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "궁전 부조 석공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b7c9aa7b2148d16b5c77cf3aae10bee80125b33d6de39bd13545c8e28c1e9571",
+  "ref_sha256": "dc657d7035a7580a6f5e2988394c4ea8f2e0aefc062531e705fed62566298078",
+  "webp": {
+   "quality": 90
+  },
+  "source_png": "/workspace/scratch/08cac7f59978/generated_images/exec-8ca6e6a9-fbcf-494c-8b45-a1a5a8f67c0b.png",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "retries": [],
+  "size_adjustment": {
+   "method": "proportional resize; full frame preserved, no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  },
+  "observed_deviations": "Seated stone carving with mallet and chisel retained; no clear glass pane framing, front of apron and tunic interpreted freely. Original retained.",
+  "reviewed": true,
+  "original_preserved": true
+ },
+ "imported": "2026-12-14"
+}
