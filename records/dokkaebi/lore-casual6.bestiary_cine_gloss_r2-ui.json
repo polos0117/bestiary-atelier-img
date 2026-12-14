@@ -1,0 +1,72 @@
+{
+ "atelier": "bestiary",
+ "card": "dokkaebi",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "dokkaebi_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "edf652acd4750d4bf6dcdeac288c7c114eb796f6a3c0f2b861527922186a2cb3",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ul_bus_stop_rain",
+  "ofam": "office",
+  "item": "of_trouser_suit",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "light": "side",
+  "color": "metallic",
+  "shade": "bronze_metal",
+  "expr": "curious",
+  "preset": "lean_in_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true
+ },
+ "file": "dokkaebi_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — dokkaebi, the playful goblin-spirit of Korean folktales with a wish-granting magic club and a cap of invisibility, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bus stop on a rainy night — a glass shelter, a glowing light box, headlights smearing across the wet road.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a sharp double-breasted trouser suit over a fine knit shell top and pointed heels — in burnished bronze metallic; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: almost bare skin, a light peach flush across her nose and cheeks, a natural peach lip; skin marks: a small scatter of pale freckles across her shoulders, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide-brimmed straw hat pulled low and a cotton headscarf tied under it hide the two small horns at her hairline. Her dokkaebi traits stay tucked away out of sight except one small giveaway: the smooth ivory tip of one small horn peeking out from under the brim of her hat. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her goblin club charm — a tiny knobbed wooden club on a red cord) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a goblin or ogre face, tusks or fangs, large, long or curved horns, more than two horns, animal ears, a tail, wings, green, blue or red skin, a hunched or monstrous body.",
+ "date": "2026-12-14",
+ "record": "records/dokkaebi/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-image_gen",
+  "by": "gpt-session",
+  "png_sha256": "420472d381910bca40b91a970ed41bb35f155ed3dfb86fdaa7eb8d8a7cceaf97",
+  "ref_sha256": "edf652acd4750d4bf6dcdeac288c7c114eb796f6a3c0f2b861527922186a2cb3",
+  "webp": {
+   "quality": 90
+  },
+  "source": "built-in image_gen",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "original_png_sha256": "420472d381910bca40b91a970ed41bb35f155ed3dfb86fdaa7eb8d8a7cceaf97",
+  "observed_deviations": "Leaning rainy bus-stop composition retained; hat added for concealment, small horn remains partly visible under brim; jacket rendered brown rather than source planned colour.",
+  "regenerated": false,
+  "staged_source": "/workspace/scratch/d34838eab40c/bestiary-atelier/pack/dokkaebi/casual-final/lore-casual6.png"
+ },
+ "imported": "2026-12-14"
+}
