@@ -1,0 +1,102 @@
+{
+ "atelier": "bestiary",
+ "card": "tanuki",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "tanuki_lore_bestiary_api25_f.webp",
+ "ref_sha256": "a3c2f70ccbfe1d1b7398d78ea57ecc76a533d0183dff37eddc7398abedad8c22",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "bodycon",
+   "layer": "shoulders_draped",
+   "acc": "earrings",
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "ul_last_train",
+  "ofam": "evening",
+  "item": "one_shoulder_satin",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "reach",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "winter",
+  "light": "low_warm",
+  "color": "metallic",
+  "shade": "gunmetal",
+  "expr": "half_smile",
+  "preset": "reach_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist",
+  "hide": true
+ },
+ "file": "tanuki_lore_bestiary_api25_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — tanuki, the shapeshifting raccoon-dog of Edo-period Japanese folklore who changes her form with a leaf on her head, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the last subway train of the night — an almost empty carriage, swaying hand straps, the black window flashing with tunnel lights.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a one-shoulder satin evening dress — in dark gunmetal metallic with fine contrast piping along the seams; the outfit colour reads clearly at first glance; styled with a close, body-hugging bodycon fit, a light jacket draped over the shoulders, arms not in the sleeves and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand reaches gently toward the camera — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a small leaf-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide straw hat pulled low covers her raccoon-dog ears and the leaf on her head, and a long padded travelling coat falling to her ankles hides her bushy tail. Her tanuki traits stay tucked away out of sight except one small giveaway: the dark tip of her bushy tail poking out below the hem of her coat. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her shapeshifting leaf — a small fresh green leaf charm) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a raccoon-dog muzzle, black mask markings around her eyes, whiskers, an animal nose, a big round belly, a sake bottle, more than one tail, horns, wings.",
+ "date": "2026-12-14",
+ "record": "records/tanuki/lore-casual8.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "50b0a380b2edf28eb4d020374a4f887d404bc20909bdf187368522e1f0f827e0",
+  "ref_sha256": "a3c2f70ccbfe1d1b7398d78ea57ecc76a533d0183dff37eddc7398abedad8c22",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2082,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1218
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2425
+  },
+  "seconds": 14.76,
+  "prompt_sha256": "1ce1367a316c0ce8bd2139667c26d87b0517a2b6078570d0c4941d036724b09a",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "4686561789a129bb427ee14687f81f248ccade7cd3bbc12529cfbdad4bf60952"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}

@@ -1,0 +1,49 @@
+{
+ "creature": "tanuki",
+ "ko": "타누키",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tanuki, the shapeshifting raccoon-dog of Edo-period Japanese folklore who changes her form with a leaf on her head, reimagined as an adult woman — a teahouse waitress on a mountain pass who plays little leaf tricks on travellers.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: cotton stripes hold a soft matte, the obi's silk gleams, lacquer glows deep red, autumn leaves glow translucent in the low sun.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large warm amber-gold doe eyes with a soft lower lid, fully open with the iris clearly visible; softly arched brows; a short snub nose; a cat-like mouth with upturned corners, lips of coral; fair skin with a warm, rosy glow.\nMakeup: a rosy flush on the cheeks, a fine warm-brown liner, a coral lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders; thick, fluffy jet-black hair with russet tips, like the grizzled ends of a raccoon-dog's winter fur, twisted into two buns high on her head, with blunt straight bangs, a plain boxwood comb tucked into her hair.\nSkin marks: a small leaf-shaped birthmark on the inside of her left wrist — flat on the skin.\nTanuki traits, part of her own body: two small, rounded raccoon-dog ears of brown-grey fur with dark rims and pale cream inner fur rising from her hair; one big, bushy raccoon-dog tail of grizzled brown-grey fur with a black tip, growing from her lower back and curling beside her legs; and a single fresh green leaf resting on the crown of her head — her shapeshifting leaf. Her face stays entirely human.\nPersonality: easygoing, warm-hearted and endlessly inventive — she loves a good joke and a good song, and her tricks are meant to make people laugh, never to hurt them.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two ears and the single bushy tail are the only animal parts; the leaf simply rests on her hair.\n\n3. COSTUME AND EQUIPMENT — EDO JAPAN\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a short cotton kimono striped in persimmon orange and indigo, tied with a wide mustard-yellow obi knotted at the front, a small dark apron and straw sandals.\nColours: persimmon orange, indigo and mustard.\nExposure (bold): the kimono collar loosened wide into a deep V with cleavage and slipping off both shoulders, the hem split high at one side over a bare thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a thatched roadside teahouse on a mountain pass at an autumn sunset: red felt benches under the eaves, maples ablaze in red and gold, a stone path winding down into a misty valley.\nPower: a few green leaves swirl lazily around her in the autumn breeze.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a lacquered tray with a teapot and cups balanced on one palm, her free hand raised in a cheeky wave; a sly, playful grin with a wink.\nLight: warm low sunset light through the maples, long golden shadows.\nComposition: her whole figure from the top of her leaf to both feet inside the frame with clear margins, about four-fifths of the image height, the teahouse eaves and the blazing maples behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, raccoon dog or other animal. No captions, lettering, logo, watermark or frame border. Edo-period Japanese folk clothing, architecture and materials only — no later Meiji or modern items, no readable letters, crests or shop signs.\nAvoid: a raccoon-dog muzzle, black mask markings around her eyes, whiskers, an animal nose, a big round belly, a sake bottle, more than one tail, horns, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1235,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1235
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1578
+  },
+  "seconds": 16.775,
+  "png_sha256": "15fed38e857eb0fb05318057d31d5fe2ec712c22a6e5cef92f3b670c60456de8",
+  "prompt_sha256": "23882732232567c917f7a9ebf60e9a95700eee4bd46c80447ad1d50fe4e96148",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "gpt1",
+  "summary": "A tanuki teahouse waitress with black twin buns and amber doe eyes in a short persimmon-and-indigo striped kimono and mustard obi, a tea tray on one palm, at a thatched mountain-pass teahouse among red maples at sunset.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tanuki_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}

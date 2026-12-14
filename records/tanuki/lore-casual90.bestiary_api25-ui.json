@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "tanuki",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "tanuki_lore_bestiary_api25_f.webp",
+ "ref_sha256": "a3c2f70ccbfe1d1b7398d78ea57ecc76a533d0183dff37eddc7398abedad8c22",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_tanuki_post_town",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "summer",
+  "own": "lore",
+  "placeText": "the front of a straw-goods stall in a Nakasendō post town — dark timber inns with lattice fronts, finished straw hats stacked on a low bench, persimmons drying under the eaves",
+  "ownProp": "a half-woven straw hat",
+  "depth": "flat",
+  "expr": "nostalgic",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a hat-peddler look fitted to her body — a short persimmon-orange cotton kimono jacket open off one shoulder over a wrapped indigo chest band, a short indigo wrap skirt slit to the thigh, a striped cotton sash and straw sandals",
+  "scene": "she weaves a new straw hat at her stall, working at the low counter and twisting the rice straw tight with both hands",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "tanuki_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — tanuki, the shapeshifting raccoon-dog of Edo-period Japanese folklore who changes her form with a leaf on her head, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the post towns, mountain villages and bamboo groves along the old highways of Edo-period Japan. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the front of a straw-goods stall in a Nakasendō post town — dark timber inns with lattice fronts, finished straw hats stacked on a low bench, persimmons drying under the eaves.\nSeason: high summer — hot air and strong sunlight.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nOutfit: a hat-peddler look fitted to her body — a short persimmon-orange cotton kimono jacket open off one shoulder over a wrapped indigo chest band, a short indigo wrap skirt slit to the thigh, a striped cotton sash and straw sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a half-woven straw hat in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\nScene note: she weaves a new straw hat at her stall, working at the low counter and twisting the rice straw tight with both hands\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a small leaf-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nBODY: her tanuki traits stay exactly as in the attached image — two small, rounded raccoon-dog ears of brown-grey fur with dark rims and pale cream inner fur rising from her hair; one big, bushy raccoon-dog tail of grizzled brown-grey fur with a black tip, growing from her lower back and curling beside her legs; and a single fresh green leaf resting on the crown of her head — her shapeshifting leaf. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her shapeshifting leaf — a small fresh green leaf charm) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a raccoon-dog muzzle, black mask markings around her eyes, whiskers, an animal nose, a big round belly, a sake bottle, more than one tail, horns, wings. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/tanuki/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "역참 마을 삿갓 장수",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "4c42c6a432a9fda9ea4b48e69d921067051e3e7d7cd3512f2be110826069efe6",
+  "ref_sha256": "a3c2f70ccbfe1d1b7398d78ea57ecc76a533d0183dff37eddc7398abedad8c22",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2252,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1388
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2691
+  },
+  "seconds": 20.656,
+  "prompt_sha256": "dcba571f953f96e1a1fd87af5e4c4874632b80541874b5c6d4cb3fc3ccc8a3f6",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "4686561789a129bb427ee14687f81f248ccade7cd3bbc12529cfbdad4bf60952"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
