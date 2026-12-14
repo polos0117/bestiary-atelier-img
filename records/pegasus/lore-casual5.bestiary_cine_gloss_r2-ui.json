@@ -1,0 +1,110 @@
+{
+ "atelier": "bestiary",
+ "card": "pegasus",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "pegasus_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "0706896b4c2d0359b4cf2981407324b531d4f9bb52d5f473e2057efe2d112afe",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_pegasus_harbour",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__sweetheart_bunny",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "rail",
+  "use": "rod_rest",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "midday",
+  "event": "pg_wing_umbrella",
+  "season": "summer",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Hina",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__sweetheart_bunny",
+    "design": "cosplay.bunny.sweetheart_bunny",
+    "ko": "스위트하트 바니",
+    "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "legwear"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "calm",
+  "preset": "counter_cup",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "pegasus_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — pegasus, the winged white horse of Greek myth who struck the Hippocrene spring from Mount Helicon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountain springs, olive groves, harbours and white marble cities of ancient Greece. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a small harbour of ancient Greece — black-hulled wooden ships with painted eyes on their prows, amphorae stacked on the stone quay and whitewashed houses climbing the hill.\nEVENT — the picture is about this instant, caught mid-way: a sudden summer shower has caught her in the open, and she has half-opened her wings over her head like an umbrella, quietly sheltering the stranger beside her too.\nSeason: high summer — hot air and strong sunlight.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a daring adult cosplay of Hina from One Piece (post-timeskip looks), reinterpreted as a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Hina's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small feather-shaped birthmark on her left shoulder, flat on the skin.\n\nBODY: her pegasus traits stay exactly as in the attached image — a pair of large feathered wings growing from her shoulder blades, half-raised behind her — white feathers dappled with pale grey across the coverts like a dapple-grey horse's coat, the long flight feathers pure white; and two small, pointed horse ears of short white hair at the sides of her head. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the stranger looks up at the feathered roof in wonder — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse's face or muzzle, hooves, a horn, a horse's tail, a mane down her back, more than two wings, black or leathery wings, feathers on her face, a beak. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/pegasus/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "built-in-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "f75a775a47ce6ab0597a0431f36a723bd8d051e5f17e80e2083aeeb4cbdd5cbb",
+  "ref_sha256": "0706896b4c2d0359b4cf2981407324b531d4f9bb52d5f473e2057efe2d112afe",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Hina",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__sweetheart_bunny",
+    "design": "cosplay.bunny.sweetheart_bunny",
+    "ko": "스위트하트 바니",
+    "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "legwear"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "original_path": "/workspace/scratch/17465d9d55b9/generated_images/exec-057a2e9b-0a57-4bf4-9da3-5d7fd0144004.png",
+  "original_sha256": "eacce7686a95c9231295cc297db041c9a6c90b0989a6b553f38c8b6f65b08a8e",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "prepared_size": [
+   1024,
+   1536
+  ],
+  "resized_without_crop": false,
+  "observed_deviations": "Rain-sheltering interaction replaces fishing rod and railing pose; adult companion in foreground; colour and design motifs differ from Hina source, bunny silhouette retained. No regeneration.",
+  "regenerated": false
+ },
+ "imported": "2026-12-14"
+}
