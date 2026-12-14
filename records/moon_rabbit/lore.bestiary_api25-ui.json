@@ -1,0 +1,49 @@
+{
+ "creature": "moon_rabbit",
+ "ko": "옥토끼",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Jade Rabbit (Yutu) of Chinese moon legend, who pounds the elixir of immortality beneath the moon palace's cassia tree, reimagined as an adult woman — the elixir-maker of the moon, pounding herbs of long life on a terrace above the moon's silver lake.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: moon-white silk glows softly, sheer gauze floats translucent, white jade holds cool clean highlights, the lake mirrors the stars.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; warm amber cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; brows that lift at the outer ends; a small, straight nose; softly full rose lips; fair, moon-pale skin with a soft pink warmth.\nMakeup: luminous pale skin, a soft peach blush high on the cheeks, a small red dot between the brows, a rose lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, gentle shoulders and a long, slender neck; soft, silky jet-black hair with a fluffy silver-white sheen at its ends like rabbit down, twisted into two buns high on her head, with blunt straight bangs, a long silver hairpin topped with a tiny jade rabbit.\nSkin marks: a small pale crescent-moon mark glowing faintly on her left collarbone — flat on the skin.\nJade rabbit traits, part of her own body: two long, upright white rabbit ears rising from the top of her head through her hair, velvety with pale pink insides, the left one folding softly at the tip; and a small, round, fluffy white tail at the small of her back. Her face stays entirely human.\nPersonality: gentle, cheerful and diligent — she hums while she works, shares every sweet she has and startles easily.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two rabbit ears and the small round tail are the only extra parts; she has no human ears.\n\n3. COSTUME AND EQUIPMENT — TANG CHINA\nSilhouette: a long, full skirt tied high just above the bust, falling straight to the floor under a short open jacket.\nCostume: a Tang ruqun: a short open jacket of pale blue silk with wide sleeves, a long flowing skirt of moon-white silk tied high above the bust with a long silver ribbon sash, and a long sheer gauze shawl floating over her arms.\nColours: moon white and pale blue with silver and soft gold.\nExposure (bold): the skirt's band tied low enough to show deep cleavage above it, the short jacket slipping from bare shoulders, the skirt slit at the front over one bare leg. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a white jade terrace above the moon's still silver lake: a round stone mortar on a low stand, floating lotus lanterns, a tall glittering cassia tree on a far islet, a vast star-filled sky.\nPower: glittering moon dust and tiny cassia petals swirl slowly around her pestle.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a long jade pestle in one hand resting in the stone mortar, her other hand lifting the drifting gauze shawl; a sweet, sleepy smile.\nLight: cool silver moonlight with warm gold glows from the lanterns.\nComposition: her whole figure from the tips of her rabbit ears to both feet inside the frame with clear margins, about four-fifths of the image height, the silver lake and the glittering cassia tree behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, rabbit, toad or other animal. No captions, lettering, logo, watermark or frame border. Tang-dynasty Chinese clothing, architecture and materials only — no Ming or Qing dress, no qipao, no readable characters or symbols.\nAvoid: a rabbit face, muzzle, whiskers or buck teeth, paws, fur covering her body, human ears as well as the rabbit ears, more than two ears, drooping lop ears, a long tail, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1267,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1267
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1610
+  },
+  "seconds": 18.296,
+  "png_sha256": "e5678106fe626f6c2aba8bd20fc7fe07d157a3ab2fa7bbbca9d33951755e902a",
+  "prompt_sha256": "0601c34ee9569fbe07877086599506fdbd3c1fcdc1301dd8803e2c4db69cffa6",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "gpt1",
+  "summary": "A jade rabbit with black twin buns and amber cat eyes in a Tang ruqun of moon-white and pale blue silk, pounding elixir in a stone mortar on a jade terrace over the moon's silver lake.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "moon_rabbit_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
