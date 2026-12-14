@@ -1,0 +1,66 @@
+{
+ "atelier": "bestiary",
+ "card": "tanuki",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "tanuki_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4ba915ad996ad748e86d1f92b3596ee1951fe7cb0655df2e2f99f0e35a42c806",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "evening_opera",
+  "ofam": "traditional",
+  "item": "kimono_formal",
+  "posture": "stair_down",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "rail",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dawn",
+  "season": "winter",
+  "depth": "deep",
+  "expr": "curious",
+  "preset": "stair_down_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear",
+  "hide": true,
+  "wcol": true
+ },
+ "file": "tanuki_lore_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — tanuki, the shapeshifting raccoon-dog of Edo-period Japanese folklore who changes her form with a leaf on her head, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the grand lobby and staircase of an opera house.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nOutfit: a formal Japanese kimono — straight-cut silk robe wrapped left over right, wide obi tied at the back, tabi and zori, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a fine charcoal lash line, light pink cheeks and pale pink lips; skin marks: a small leaf-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide straw hat pulled low covers her raccoon-dog ears and the leaf on her head, and a long padded travelling coat falling to her ankles hides her bushy tail. Her tanuki traits stay tucked away out of sight except one small giveaway: the dark tip of her bushy tail poking out below the hem of her coat. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her shapeshifting leaf — a small fresh green leaf charm) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a raccoon-dog muzzle, black mask markings around her eyes, whiskers, an animal nose, a big round belly, a sake bottle, more than one tail, horns, wings.",
+ "date": "2026-12-14",
+ "record": "records/tanuki/lore-casual9.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "db58d8b6dc4094239622914a59c3bc2a082009eaa0205b6120a09af08510276b",
+  "ref_sha256": "4ba915ad996ad748e86d1f92b3596ee1951fe7cb0655df2e2f99f0e35a42c806",
+  "webp": {
+   "quality": 90
+  },
+  "original_path": "/workspace/scratch/f471af659620/generated_images/exec-fe125c05-4bd0-4211-b6bd-5495ceba7d0e.png",
+  "original_png_sha256": "db58d8b6dc4094239622914a59c3bc2a082009eaa0205b6120a09af08510276b",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "retries": [],
+  "regenerated": false
+ },
+ "imported": "2026-12-14"
+}
