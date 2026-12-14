@@ -1,0 +1,48 @@
+{
+ "creature": "pegasus",
+ "ko": "페가수스",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the pegasus, the winged white horse of Greek myth who struck the Hippocrene spring from Mount Helicon, reimagined as an adult woman — a wind-chart cartographer of a floating sky-island observatory.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; long almond-shaped soft violet eyes, fully open with the iris clearly visible; thick, straight brows, a small, straight nose, a cat-like mouth with upturned corners, lips of soft rose; fair skin with a bright, sun-kissed glow.\nMakeup: a pearly shimmer on her lids, a soft lavender line at the outer corners, a soft rose lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, lifted shoulders; soft periwinkle-blue hair with a light, airy lift at the crown and silver-white lights through its ends like sun through flight feathers, twisted into two buns high on her head, swept back off her forehead, a small silver feather clip above one ear.\nSkin marks: a faint silver tracery of feather lines glowing softly across her upper back — flat on the skin.\nCreature motif, worn rather than grown: a silver circlet with a pair of small, swept-back white feathered wings at the temples and a sky-blue stone at the brow; a short mantle of overlapping white and dove-grey feathers over her shoulders, shaped like a pair of folded wings — a mantle, not part of her body; no wings grow from her. Her weapon carries the third sign: a long riding lance of pale ash wood bound in silver rings, its broad leaf-shaped head of bright steel, a white horsehair tassel tied below the head. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: free-spirited, gentle and proud — she can never be tamed by force, only befriended, and she is deeply loyal to those she trusts.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a sleeveless high-necked robe that splits below the waist into many narrow ribbons falling to the floor.\nDetails: white enamelled plate and pale silver engraved with flowing feather patterns across the chest, sky-blue silk panels, small white feather fringes at the shoulders, a thin gold chain at the waist, small sapphire studs at the wrists.\nColours: sky-blue silk as the dominant colour, with dove-grey feathers, polished steel trim and small accents of white starlight.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, bare shoulders and arms, her legs showing between the ribbons as she stands. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the open observatory terrace of a floating sky island at sunset: a ring of white stone pillars, a great silver armillary sphere, rolled sky-charts on a stone table, other islands drifting among golden clouds below.\nPower: thin ribbons of visible wind curl around her, carrying a few white feathers.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding up a small silver astrolabe with a crystal wind-vane at eye level, her left arm cradling her lance against her shoulder, its butt on the ground, a clear, open gaze with a light, calm closed-lip smile.\nLight: warm gold-and-violet sunset light from the side, long shadows across the white stone, the first stars appearing overhead.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole lance and the whole feather mantle inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse, bird or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a horse's face or muzzle, a long equine nose, feathers on her face or a beak, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1312,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1312
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1655
+  },
+  "seconds": 16.758,
+  "png_sha256": "38d21d8a83e525044e976c05ea6d16759d4bda572e15c0e8694a40562002d49e",
+  "prompt_sha256": "533a2d5ad1f7e5b2910e32fa18b73dc40efc3784f18e73d9ea30c67fdc7852b0",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours2",
+  "sil": "ribbon_robe",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "pegasus_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
