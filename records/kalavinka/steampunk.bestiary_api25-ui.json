@@ -1,0 +1,48 @@
+{
+ "creature": "kalavinka",
+ "ko": "가릉빈가",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the kalavinka, the sweet-voiced human-faced songbird carved with spread wings and a curling plumed tail on Unified Silla roof tiles, reimagined as an adult woman — a recording engineer cutting wax cylinders in a steam-age phonograph studio.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; soft, gently downturned clear grey-green eyes, fully open with the iris clearly visible; thin, straight brows, a small nose with an upturned tip, plush, heart-shaped natural rose lips; fair skin with a light, warm flush.\nMakeup: a light rose flush, a fine brown liner, a natural rose lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, gently rounded shoulders; warm caramel-brown hair, soft and airy as down, with a few pale jade strands that curl at the ends like the tips of plumes, worn half-up, half-down, the top section tied back, with long side-swept bangs, a brass comb with a tiny winged medallion.\nSkin marks: a small ink tattoo of a curled feather behind her right ear — flat on the skin.\nCreature motif, worn rather than grown: a brass headband with two upswept fan-shaped feather plumes of riveted brass and a small round medallion at the brow bearing a winged relief; a short brass-boned shoulder cape of layered silk feathers fanned like folded wings, and long curling silk plume streamers falling from her belt to the floor behind her. Her weapon carries the third sign: a brass resonance gun shaped like a saenghwang — a ring of slim brass pipes rising from a riveted round bowl on a pistol grip, a small steam valve at its base. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: sunny, gentle and dreamy — she hums without noticing and answers a sad face with a song.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a brass-age diving-suit outfit — a fitted rubberised-canvas suit with a brass collar ring, riveted shoulder plates and weighted boots.\nDetails: cream silk and celadon-green brocade woven with a scrolling feather pattern, soft lavender ribbon trim, polished brass buttons, a ruffled cream jabot, a fine brass chain at the waist.\nColours: cream and celadon-green, polished brass, soft lavender ribbon trim, with small accents of garnet-red.\nExposure (bold): the suit cut open by design into a deep neckline below the brass collar with natural cleavage, cut high at the hips over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a steam-age phonograph studio: walls padded with quilted cream silk, great brass recording horns on stands, shelves of wax cylinders in round boxes, a small steam engine turning the recording lathe, tall windows onto rainy rooftops.\nPower: visible ripples of sound in soft pale-gold rings spread from the recording horns around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand lowering the brass needle arm onto a turning wax cylinder, her left hand resting on the flared rim of a great brass recording horn beside her, a soft, calm gaze with a small, closed-lip smile, as if listening to a faraway tune.\nLight: warm amber gaslight, soft grey daylight from the tall windows.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything in them fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak, bird eyes, or feathers on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1314,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1314
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1657
+  },
+  "seconds": 17.656,
+  "png_sha256": "8cf18aa6706a0c062738fff6a0eedcad022738f9750d527150bb5ce678eabb9f",
+  "prompt_sha256": "16259354c278c4f7cbe5cb6ef62e95452003dd7674093c9d87bc88571f291924",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours1",
+  "sil": "diver",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "kalavinka_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
