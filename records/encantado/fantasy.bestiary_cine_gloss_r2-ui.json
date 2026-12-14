@@ -1,0 +1,43 @@
+{
+ "creature": "encantado",
+ "ko": "엔칸타두",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "ballgown",
+ "hair": "updo",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, reimagined as an adult woman — the pearl-vault envoy of a floating river palace.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Brazilian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: silk glows softly, pearls shine with milky highlights, silver catches precise moonlit glints and marble holds cool reflected light.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped pale violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; small, bow-shaped soft peach lips; warm light-brown skin with a soft, pearly glow.\nMakeup: a pale champagne lid shimmer, subtle peach cheeks and soft peach lips.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, rounded shoulders; loosely wavy deep ocean-blue hair with a few slim pale rose-pink streaks that shimmer like wet river-dolphin skin, pinned into an elegant updo, a few strands falling at her neck, swept back off her forehead, a few tiny pink river pearls threaded into her hair.\nSkin marks: a faint pearly-pink shimmer along her collarbones — flat on the skin.\nCreature motif, worn rather than grown: a white woven-reed cavalier hat with a curled brim, pink pearl band and silver river-dolphin pin; a rose silk shoulder mantle embroidered with a low dorsal-keel seam, its fin shape made entirely of cloth. Her weapon carries the third sign: a silver-bound driftwood trident with a long dolphin-beak central tine and three small rose pearls beneath its crown. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, teasing and light on her feet — she loves music and a crowded festa, charms everyone with easy grace, and always slips back to the river before dawn.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a regal ball gown with a fitted bodice and an enormous wide skirt sweeping to the floor.\nDetails: pearl-white silk jacquard with rose water-lily embroidery, silver scalloped edging and tiny river-green bead fastenings.\nColours: pearl-white dominant, rose-pink lining, pale silver edging and small river-green jewels.\nExposure (bold): an off-shoulder sweetheart neckline with natural cleavage and bare shoulders, the great skirt parted at the front by a high slit to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a moonlit terrace of a floating river palace, white marble arches over dark water, suspended pearl lanterns and distant enchanted waterfalls.\nPower: fine river mist curls around her and glows with lantern light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the trident vertically with its butt on the marble, her left hand lifting the edge of her skirt slightly clear of a shallow pool; a quiet closed-mouth smile with a warmly attentive gaze.\nLight: silver moonlight and soft pink pearl-lantern reflections.\nComposition: her whole figure from the top of her white hat to both feet inside the frame with clear margins, about four-fifths of the image height, her complete hat brim and entire trident fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dolphin or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dolphin face, a beak or snout, a blowhole on her face, fins or glossy grey dolphin skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the pearl-vault envoy of a floating river palace.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "pale violet",
+  "lip": "soft peach",
+  "hair": {
+   "main": "deep ocean-blue",
+   "accent": "pale rose-pink"
+  }
+ },
+ "makeup": "a pale champagne lid shimmer, subtle peach cheeks and soft peach lips",
+ "expression": "a quiet closed-mouth smile with a warmly attentive gaze",
+ "file": "encantado_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "f255da9ae433c02a50f7040a2407a250aca50075df501209c9d06d0d45407b24",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-14"
+}
