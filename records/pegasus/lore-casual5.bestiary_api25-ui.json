@@ -1,0 +1,123 @@
+{
+ "atelier": "bestiary",
+ "card": "pegasus",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "pegasus_lore_bestiary_api25_f.webp",
+ "ref_sha256": "8bd2772aef2df11a7d817f73f05ed0ee7b4c44c21584630912e5d56c18315386",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_pegasus_peirene_fountain",
+  "ofam": "game_cosplay",
+  "item": "gc_knit__knit_dress_home",
+  "posture": "kneel_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "hair_lift_both",
+  "left": "hair_lift_both",
+  "use": "",
+  "legs": "kneel_apart",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "commute_pm",
+  "event": "pg_horse_bow",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "light": "back",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "black_clover",
+   "character": "Mereoleona Vermillion",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__knit_dress_home",
+    "design": "cosplay.knit.knit_dress_home",
+    "ko": "오프숄더 니트 미니",
+    "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "homewear",
+     "item": "knit_dress_home"
+    }
+   }
+  },
+  "expr": "amused",
+  "preset": "pin_kneel_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "pegasus_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — pegasus, the winged white horse of Greek myth who struck the Hippocrene spring from Mount Helicon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountain springs, olive groves, harbours and white marble cities of ancient Greece. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the Peirene fountain-house below the citadel of Corinth — water running from bronze spouts into a long stone basin under a Doric colonnade, cypresses and the great rock of Acrocorinth behind.\nEVENT — the picture is about this instant, caught mid-way: every horse in the yard has turned to face her and lowered its head, and she strokes the nearest nose, pretending this is perfectly normal.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Mereoleona Vermillion from Black Clover, reinterpreted as an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Mereoleona Vermillion's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small feather-shaped birthmark on her left shoulder, flat on the skin.\n\nBODY: her pegasus traits stay exactly as in the attached image — a pair of large feathered wings growing from her shoulder blades, half-raised behind her — white feathers dappled with pale grey across the coverts like a dapple-grey horse's coat, the long flight feathers pure white; and two small, pointed horse ears of short white hair at the sides of her head. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the grooms exchange baffled looks — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse's face or muzzle, hooves, a horn, a horse's tail, a mane down her back, more than two wings, black or leathery wings, feathers on her face, a beak. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/pegasus/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "d2a8f8e734515f3590fb7e059f076775649e981cb214e61d9f11551e5eaba5fd",
+  "ref_sha256": "8bd2772aef2df11a7d817f73f05ed0ee7b4c44c21584630912e5d56c18315386",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2473,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1609
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2816
+  },
+  "seconds": 19.34,
+  "prompt_sha256": "3cc795eb319316b86112b539531b3afa18f6a93ffaa9d228802f9c4ba4d1fb95",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "78ce53fa271dea2ce82c80df2c0ec1ebd037f347e40e5cac4df0355c13c37fd2"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "cosplay": {
+   "source": "anime",
+   "game": "black_clover",
+   "character": "Mereoleona Vermillion",
+   "cut": "knit"
+  }
+ },
+ "imported": "2026-12-14"
+}
