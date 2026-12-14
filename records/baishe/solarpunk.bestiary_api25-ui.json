@@ -1,0 +1,48 @@
+{
+ "creature": "baishe",
+ "ko": "백사(백소정)",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the baishe, Bai Suzhen the White Snake Lady of the Legend of the White Snake, set by the West Lake of Song-dynasty Hangzhou, reimagined as an adult woman — the keeper of a public pagoda library on a lake island of a solarpunk city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large deep black doe eyes with a soft lower lid, fully open with the iris clearly visible; gracefully high-arched brows, a small button nose with a rounded tip, softly full warm peach lips; a few faint freckles across her nose; fair skin with a fresh, dewy glow.\nMakeup: a warm golden shimmer on the lids, a fine brown liner, a soft warm peach lip.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, relaxed shoulders; warm copper-orange hair, smooth as poured silk, with a faint ivory lustre gliding along it like light on a white scale, woven into a single long braid down her back, with parted curtain bangs, a slim white composite hairpin tipped with a tiny clear snake.\nSkin marks: a delicate fine-line tattoo of a coiled white snake around her left ankle — flat on the skin.\nCreature motif, worn rather than grown: a wide, flat sun-hat of white solar film on slim composite ribs like a small umbrella canopy, a sheer white mesh veil falling from its rim at the back; a long wrap of pearly bio-silk woven in a fine snake-scale pattern, wound around her arms and waist like a coiling white snake. Her weapon carries the third sign: a pair of slim jian swords of white grown composite with clear solar-glass blades, a small coiled-snake guard on each sword. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, warm-hearted and loyal — a healer at heart who repays kindness a thousandfold, bears hardship quietly and holds firm for the ones she loves.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted peplum top flaring at the hips over slim ankle trousers and pointed composite flats.\nDetails: white technical knit and pearly bio-silk with a fine scale-weave texture, a slim lake-blue belt, a clear bio-resin forearm guard with a soft green status light.\nColours: pale sage-green as the dominant colour, with white knit and small accents of soft lake-blue.\nExposure (bold): the peplum top cut into a deep neckline with natural cleavage and bare shoulders. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: inside a white pagoda library on a lake island of a solarpunk city: tiers of curved timber-and-glass balconies lined with books, hanging green plants, a spiral stair, round windows onto the lake and the green towers.\nPower: tiny motes of warm light drift slowly up the spiral stair around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand sliding a slim bound book onto a high shelf, her left hand holding a small stack of books against her hip, a gentle, calm gaze with a soft, closed-lip smile.\nLight: soft warm late-afternoon light through the round windows, dust motes glowing in the air.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything in them fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snake or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snake face, scales on her face, slit snake pupils, a forked tongue or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1300,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1300
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1643
+  },
+  "seconds": 16.997,
+  "png_sha256": "6377dcf0edb78144478bcf808777d4da83bbd5caf230e0bb0286e249b7a17602",
+  "prompt_sha256": "3867dec41149204a7001739f846449d4b1361bc3a903a316d33c60882a401e37",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours2",
+  "sil": "peplum",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baishe_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
