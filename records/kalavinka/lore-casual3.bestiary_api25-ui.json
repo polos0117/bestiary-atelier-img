@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "kalavinka",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "kalavinka_lore_bestiary_api25_f.webp",
+ "ref_sha256": "9832fce62c5aba36c96ce4e51e4d7cbb790f2d9acb89445bafd6fbb15a84305f",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "sun_visor",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "water_yacht",
+  "ofam": "swimwear",
+  "item": "hanbok_coverup",
+  "posture": "lie_side",
+  "support": "side_floor",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "camera",
+  "time": "commute_pm",
+  "season": "winter",
+  "hair": "one_side",
+  "spot": "left_third",
+  "color": "neutral",
+  "shade": "white",
+  "expr": "knowing_smirk",
+  "preset": "lie_side_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "wdet": true
+ },
+ "file": "kalavinka_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kalavinka, the sweet-voiced human-faced songbird carved with spread wings and a curling plumed tail on Unified Silla roof tiles, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the cushioned foredeck of a moored yacht.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; light glittering off the water, dappling her skin.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nOutfit: swimwear under a hanbok-line cover-up with a high waist and wide skirt — in crisp white; the outfit colour reads clearly at first glance; styled with a sporty sun visor, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying on her left side.\nSUPPORT: she lies on her left side, her left hip and left shoulder on the ground.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side, the upper one as she lies: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera slightly above, looking down at her; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her near arm, on the image's right side toward the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEGS: legs stacked as she lies — her lower left leg straight along the ground, her upper right leg resting on top of it, hips stacked one above the other, both feet together at the far end of her body, both legs kept straight and long, one on top of the other — no bent knee.\nGAZE: she looks into the camera.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her kalavinka traits stay exactly as in the attached image — a pair of wings growing from her shoulder blades, raised and spread like the carved wings on Silla roof tiles — rounded wings of layered celadon-green and ivory feathers with pale lilac-grey tips; and long tail plumes growing from her lower back, slender ivory and celadon plumes sweeping down behind her to the ground and curling up at their ends in scrolls like carved cloud patterns. Her face, arms and legs stay human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her end-tile pendant — a small round grey roof-tile charm with a winged figure in relief) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, feathers on her face, bird eyes, bird legs or talons, a feather crest, more than two wings, ribbon-like tail feathers, flames, a halo.",
+ "date": "2026-12-14",
+ "record": "records/kalavinka/lore-casual3.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "42145e274b6dd2c7576748c4c9874e7f7c870be1a6d3299e2783d73a151ad578",
+  "ref_sha256": "9832fce62c5aba36c96ce4e51e4d7cbb790f2d9acb89445bafd6fbb15a84305f",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2297,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1433
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2640
+  },
+  "seconds": 16.421,
+  "prompt_sha256": "21435dbaebb399037f656b613f71da5b3f0b4fa248c346fbec9e039093d44306",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "440e55907752a52e78482451df8fe2e27cce21bb9ef23072239e61771db799b5"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
