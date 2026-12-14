@@ -1,0 +1,111 @@
+{
+ "atelier": "bestiary",
+ "card": "banshee",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "banshee_lore_bestiary_api25_f.webp",
+ "ref_sha256": "edb92e46fbeb7cf2753cf416248d1d7a3db783618796e51db91d59c4de01ff96",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "acc": "sunglasses_on_head",
+   "pattern": "dot"
+  },
+  "era": "now",
+  "place": "spa_cedar",
+  "ofam": "swimwear",
+  "item": "sw_one_sleeve_surf",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "edge_brace_both",
+  "left": "edge_brace_both",
+  "use": "",
+  "legs": "dangle",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "rainy",
+  "depth": "layered",
+  "color": "earth",
+  "shade": "olive",
+  "expr": "relieved",
+  "preset": "edge_env_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "moderate"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "banshee_lore_bestiary_api25_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — banshee, the bean sí — the fairy woman of the Irish mounds who keens by night for the old Gaelic families, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a cedar-wood tub by the window of a mountain inn.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a one-shoulder surf bikini top with a single long fitted sleeve and a short front zip, paired with high-cut briefs — in muted olive green with small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and sunglasses pushed up on top of her head, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands brace on the edge on either side of her hips.\nLEGS: legs dangling loosely over the edge.\nGAZE: she looks toward the far distance.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: bare, pale skin, a faint silver shimmer on her lids, a pale rose tint on her lips.\n\nBODY: her bean sí traits stay exactly as in the attached image — her hair stirs slowly as though in a wind no one else feels, its ends thinning into wisps of silver mist; the very edges of her figure — her fingertips, the hem of her skirt and her bare feet — fade softly into faint translucency against the dark air; a faint, cool silver glow lies just beneath her skin. Her face stays entirely human and fully solid.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her silver comb — a fine long-toothed comb of old silver tucked into her hair) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a skull, bones, a ghoulish or decayed look, an open or screaming mouth, tears, glowing empty eyes, a fully transparent body, a floating or legless body, wings, horns, animal ears, a tail.",
+ "date": "2026-12-14",
+ "record": "records/banshee/lore-casual3.bestiary_api25-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "c5c2323811a5dee07328c8dc14b450fd97312e496ecdc10d20c3f73cdcb01ffe",
+  "ref_sha256": "edb92e46fbeb7cf2753cf416248d1d7a3db783618796e51db91d59c4de01ff96",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2021,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1157
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2364
+  },
+  "seconds": 16.099,
+  "prompt_sha256": "6009aaf04950a6ba5dad7c789270f0191f9f489da2cc6ec92b472876414d8924",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "844f242e5e2bf30f70a6d918d7bfb4a5dfc4d3a7f73826baf5de0feaf1ac37ca"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "free_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — banshee, the bean sí — the fairy woman of the Irish mounds who keens by night for the old Gaelic families, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the stone edge of an old open-air sea-swimming pool on a city's coast, the harbour lights and a lighthouse across the dark bay.\nSeason: the rainy weeks of early summer — a soft drizzle has just passed, the stone still wet and the air mild.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; the pool lit by a few old lamp posts, the sea dark beyond.\nOutfit: a one-shoulder surf bikini top with a single long fitted sleeve and a short front zip, paired with mid-rise swim shorts — in muted olive green with small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with a matte swim fabric and a light open linen shirt over her shoulders, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands brace on the edge on either side of her hips.\nLEGS: legs dangling loosely over the edge.\nGAZE: she looks toward the far distance.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: bare, pale skin, a faint silver shimmer on her lids, a pale rose tint on her lips.\n\nBODY: her bean sí traits stay exactly as in the attached image — her hair stirs slowly as though in a wind no one else feels, its ends thinning into wisps of silver mist; the very edges of her figure — her fingertips, the hem of her skirt and her bare feet — fade softly into faint translucency against the dark air; a faint, cool silver glow lies just beneath her skin. Her face stays entirely human and fully solid.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her silver comb — a fine long-toothed comb of old silver tucked into her hair) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a skull, bones, a ghoulish or decayed look, an open or screaming mouth, tears, glowing empty eyes, a fully transparent body, a floating or legless body, wings, horns, animal ears, a tail.",
+  "free_design": {
+   "Place": "the stone edge of an old open-air sea-swimming pool on a city's coast, the harbour lights and a lighthouse across the dark bay.",
+   "Season": "the rainy weeks of early summer — a soft drizzle has just passed, the stone still wet and the air mild.",
+   "Outfit": "a one-shoulder surf bikini top with a single long fitted sleeve and a short front zip, paired with mid-rise swim shorts — in muted olive green with small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with a matte swim fabric and a light open linen shirt over her shoulders, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered."
+  }
+ },
+ "imported": "2026-12-14"
+}
