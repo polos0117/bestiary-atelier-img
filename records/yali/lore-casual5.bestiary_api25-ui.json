@@ -1,0 +1,120 @@
+{
+ "atelier": "bestiary",
+ "card": "yali",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "yali_lore_bestiary_api25_f.webp",
+ "ref_sha256": "0bbe4a1607ab7613d798d6ad8d307ecdc46fbc271478ca5db79e399b70afb7b2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_yali_coracle_crossing",
+  "ofam": "game_cosplay",
+  "item": "gc_swim__triangle_bikini_micro",
+  "posture": "swim_crawl",
+  "support": "water",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "swim_arms",
+  "left": "swim_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "situ": "sweat",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Raiden Makoto",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__triangle_bikini_micro",
+    "design": "cosplay.swim.triangle_bikini_micro",
+    "ko": "끈 마이크로 비키니",
+    "en": "an opaque-lined string micro bikini with small triangle cups and tie-side bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "dedicated",
+    "group": "bikini"
+   }
+  },
+  "expr": "wink",
+  "preset": "swim_crawl_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "yali_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — yali, the horned leonine guardian carved on the granite temple pillars of South India, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the granite temple towns, boulder hills and river valleys of Vijayanagara and Nayaka South India. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a coracle crossing on the Tungabhadra river — round boats of woven bamboo, granite boulders in the current and bright cotton cloths drying on the rocks.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Raiden Makoto from Genshin Impact, reinterpreted as an opaque-lined string micro bikini with small triangle cups and tie-side bottoms; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — the heat of the place has left a fine sheen on her skin, her top clinging lightly at the collar and the small of her back, a few damp strands at her temples; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Raiden Makoto's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: swimming freestyle at an easy pace — one arm reaching forward over the water, her face turned to the side above the surface to breathe.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: her arms are placed exactly as the posture describes, moving with the water.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small dark beauty mark on her left shoulder, flat on the skin.\n\nBODY: her yali traits stay exactly as in the attached image — two short horns curling back from above her temples in a tight spiral like the horns of a temple yali — smooth, polished and dark granite-grey; and one long lion's tail of short tawny fur growing from her lower back, ending in a full tufted curl that sweeps upward behind her like the carved tails on the temple pillars. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion muzzle, an elephant trunk, tusks, bulging eyes, fur or a mane on her face, more than one tail, wings, animal ears. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/yali/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "fe0ab70d3f72d6b4e2151c8352197d7159f48a71005efdc7b93379c339dd3a94",
+  "ref_sha256": "0bbe4a1607ab7613d798d6ad8d307ecdc46fbc271478ca5db79e399b70afb7b2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2365,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1501
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2708
+  },
+  "seconds": 19.851,
+  "prompt_sha256": "8f7701d6283b54656f5955d1f9c70c83c67b11b70a50dbf633c0b82525eac852",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "60319540446c391a01916c2df19b08743a9c76235de2ab3706bad00119580edb"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "cosplay": {
+   "source": "game",
+   "game": "genshin_impact",
+   "character": "Raiden Makoto",
+   "cut": "swim"
+  }
+ },
+ "imported": "2026-12-14"
+}

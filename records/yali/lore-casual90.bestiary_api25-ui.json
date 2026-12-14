@@ -1,0 +1,104 @@
+{
+ "atelier": "bestiary",
+ "card": "yali",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "yali_lore_bestiary_api25_f.webp",
+ "ref_sha256": "0bbe4a1607ab7613d798d6ad8d307ecdc46fbc271478ca5db79e399b70afb7b2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_yali_pillared_hall",
+  "ofam": "workwear",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "night_out",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "own": "lore",
+  "placeText": "a granite pillared hall of the Nayaka era under construction — a half-finished pillar carved as a rearing yali, chisels laid out on a mat and stone dust drifting in the sun",
+  "ownProp": "a small iron chisel",
+  "light": "two_tone",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "soft_smile",
+  "preset": "half_kneel_use",
+  "prop": "0",
+  "outfit": "a stone-carver look fitted to her body — a short vermilion cotton blouse with a deep neckline, a peacock-teal cotton wrap skirt hitched up and tucked to the thigh, a waist cloth against the dust and bare feet",
+  "scene": "she carves the curl of a yali's horn, half-kneeling at the base of the pillar with a small iron chisel held steady against the stone",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear",
+  "wcol": true
+ },
+ "file": "yali_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — yali, the horned leonine guardian carved on the granite temple pillars of South India, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the granite temple towns, boulder hills and river valleys of Vijayanagara and Nayaka South India. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a granite pillared hall of the Nayaka era under construction — a half-finished pillar carved as a rearing yali, chisels laid out on a mat and stone dust drifting in the sun.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a stone-carver look fitted to her body — a short vermilion cotton blouse with a deep neckline, a peacock-teal cotton wrap skirt hitched up and tucked to the thigh, a waist cloth against the dust and bare feet, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — deep vermilion as the dominant colour, with peacock-teal and ivory, polished brass trim and small accents of black. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a small iron chisel at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she carves the curl of a yali's horn, half-kneeling at the base of the pillar with a small iron chisel held steady against the stone\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a bold black kohl wing, a matte warm base, a natural peach lip; skin marks: a small dark beauty mark on her left shoulder, flat on the skin.\n\nBODY: her yali traits stay exactly as in the attached image — two short horns curling back from above her temples in a tight spiral like the horns of a temple yali — smooth, polished and dark granite-grey; and one long lion's tail of short tawny fur growing from her lower back, ending in a full tufted curl that sweeps upward behind her like the carved tails on the temple pillars. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her yali charm — a small gold pendant of a horned yali with a tiny loose bead rolling in its jaws) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion muzzle, an elephant trunk, tusks, bulging eyes, fur or a mane on her face, more than one tail, wings, animal ears. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/yali/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "얄리 기둥 석공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "5e16ff1c40bf04dec780e00f950e117114a7ebac392f57dccd72c2b7164fddbf",
+  "ref_sha256": "0bbe4a1607ab7613d798d6ad8d307ecdc46fbc271478ca5db79e399b70afb7b2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2398,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1534
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2741
+  },
+  "seconds": 19.585,
+  "prompt_sha256": "57e0bfc272232fed4bd3bae39b955879d45bd3b1de09784e1f824c1e5fad405a",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "60319540446c391a01916c2df19b08743a9c76235de2ab3706bad00119580edb"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
