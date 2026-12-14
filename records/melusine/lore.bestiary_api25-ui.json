@@ -1,0 +1,49 @@
+{
+ "creature": "melusine",
+ "ko": "멜뤼진",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, reimagined as an adult woman — the fairy lady of Lusignan walking her castle's battlements at moonrise.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined French adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: velvet drinks the light in deep folds, silk kirtle holds a soft sheen, white fur glows, gold mesh and jewels glint, scales gleam silver-green.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round deep sapphire eyes, fully open with the iris clearly visible; gracefully high-arched brows; a small, straight nose; small, bow-shaped soft rose lips; fair, luminous skin with a cool pearly undertone.\nMakeup: moonlit porcelain skin, a faint silver shimmer on the lids, a soft rose lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender, sloping shoulders and a long, graceful neck; raven-black hair with smooth, slow waves, its ends shading to deep sea-green like spring water running over stone, pinned into an elegant updo, a few strands falling at her neck, swept back off her forehead, a slim silver fillet across her brow set with a single drop-shaped aquamarine.\nSkin marks: a tiny crescent of pearly, scale-like freckles just below her left collarbone — flat on the skin.\nMelusine traits, part of her own body: a long serpent's tail growing from the base of her spine beneath her skirts, sliding out from under the back of her hem and looping across the ground behind her — smooth sea-green scales shading to silver beneath; and a pair of slender dragon wings folded close behind her shoulders — translucent pale sea-green membrane over fine silver ribs. She stands on her own two legs, and her face stays entirely human.\nPersonality: gracious, devoted and quietly proud — she keeps every promise exactly, and asks only that one secret be kept in return.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the serpent tail and the two folded wings are the only extra parts; she stands on two human legs.\n\n3. COSTUME AND EQUIPMENT — 14TH-CENTURY POITOU\nSilhouette: a long underdress beneath a sleeveless overgown cut deeply open at both sides.\nCostume: a fitted silver-grey silk kirtle under a sideless surcote of deep sea-blue velvet edged with white fur, its wide side openings cut to the hip; a jewelled girdle low on her hips; her updo held in gold-mesh crespines at the temples.\nColours: deep sea blue, silver-grey and white with gold.\nExposure (bold): the kirtle's neckline cut wide and low into a deep scoop with cleavage and bare shoulders, the side openings of the surcote showing the curve of her waist, the kirtle slit at the front to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the battlements of Lusignan castle at moonrise: a crenellated wall walk of pale limestone, a round tower with a conical slate roof, the Vonne valley below filled with silver mist, a full moon over the oak woods.\nPower: a thin, glittering mist rises from the valley and curls around her tail like water around stone.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, one hand resting on a merlon, the other lifting the hem of her surcote; a serene, faintly proud smile.\nLight: cool silver moonlight, warm torchlight spilling from a tower doorway.\nComposition: her whole figure from the tips of her folded wings to both feet inside the frame with clear margins, about four-fifths of the image height, the round tower, the moon and the misty valley behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, serpent, dragon or other animal. No captions, lettering, logo, watermark or frame border. late-14th-century French court dress and Gothic architecture only — no Renaissance or later fashion, no lettering or readable heraldry.\nAvoid: a serpent face, slit pupils, scales on her face, a serpent or fish body in place of her legs, a forked tongue, horns, animal ears, feathered wings, extra wings or tails, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1295,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1295
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1638
+  },
+  "seconds": 17.277,
+  "png_sha256": "86dfc4aceb9f406c8070f5dbfa09ea2bfe128d4b910452a80104ce523a0aaa50",
+  "prompt_sha256": "8ebd8527d9c79416a09de041cea23642a7767760f06e7457bdff20faf7901390",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "gpt1",
+  "summary": "Melusine with a raven-black updo in gold crespines and sapphire eyes, in a sea-blue sideless surcote over a silver kirtle, on the moonlit battlements of Lusignan above a misty valley.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "melusine_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}

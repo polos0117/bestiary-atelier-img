@@ -1,0 +1,103 @@
+{
+ "atelier": "bestiary",
+ "card": "melusine",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "melusine_lore_bestiary_api25_f.webp",
+ "ref_sha256": "14f90e7f86c438a027d9668e693130e19df04f68123c2a08036c7f0a6f7e74d7",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_melusine_castle_ramparts",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "own": "lore",
+  "placeText": "the wall-walk of Lusignan's new towers in Poitou — pale limestone crenellations, timber scaffolding against the next tower, masons at work and the oak forest spreading to the horizon",
+  "ownProp": "a rolled vellum castle plan tied with a sea-green ribbon",
+  "light": "side",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "pensive",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a castle-lady look fitted to her body — a sleeveless sea-green silk surcoat cut deeply open at the sides over a low square-necked white underdress, a silver girdle low on her hips and the skirt slit to the thigh",
+  "scene": "she oversees the raising of a new tower, standing on the wall-walk and lifting the rolled castle plan toward the masons on the scaffolding as she points out the next course of stone",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "melusine_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — melusine, the serpent-tailed fairy of the spring from the medieval romance of Lusignan in Poitou, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the oak forests, springs and new-built castles of 14th-century Poitou in western France. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the wall-walk of Lusignan's new towers in Poitou — pale limestone crenellations, timber scaffolding against the next tower, masons at work and the oak forest spreading to the horizon.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: light snow falling through the cold air, frost on every edge.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a castle-lady look fitted to her body — a sleeveless sea-green silk surcoat cut deeply open at the sides over a low square-necked white underdress, a silver girdle low on her hips and the skirt slit to the thigh, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a rolled vellum castle plan tied with a sea-green ribbon up beside her face; it is all she holds.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\nScene note: she oversees the raising of a new tower, standing on the wall-walk and lifting the rolled castle plan toward the masons on the scaffolding as she points out the next course of stone\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a tiny crescent of pearly, scale-like freckles just below her left collarbone, flat on the skin.\n\nBODY: her melusine traits stay exactly as in the attached image — a long serpent's tail growing from the base of her spine beneath her skirts, sliding out from under the back of her hem and looping across the ground behind her — smooth sea-green scales shading to silver beneath; and a pair of slender dragon wings folded close behind her shoulders — translucent pale sea-green membrane over fine silver ribs. She stands on her own two legs, and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her winged-serpent brooch — a small silver serpent with folded wings coiled around a drop of clear crystal) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a serpent face, slit pupils, scales on her face, a serpent or fish body in place of her legs, a forked tongue, horns, animal ears, feathered wings, extra wings or tails. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/melusine/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "뤼지냥 성 축성 감독",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "001dc52fc0769d11c8c0631d7745bdb30b4085241882403f889df9e464e678ec",
+  "ref_sha256": "14f90e7f86c438a027d9668e693130e19df04f68123c2a08036c7f0a6f7e74d7",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2270,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1406
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2709
+  },
+  "seconds": 24.16,
+  "prompt_sha256": "0c69b92254de0c32ef488c6f736a103934e4929461648745ee8841cbb7d5113b",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "66bc8c33bc2afe84fa1f8dd614761566870c3b23af3add2f220f222df601894d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}
