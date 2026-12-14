@@ -1,0 +1,48 @@
+{
+ "creature": "salamander",
+ "ko": "살라만더",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the salamander, the fire elemental of Paracelsus' Renaissance alchemy, a spirit who lives in flame yet stays cool to the touch, reimagined as an adult woman — the furnace-keeper of a Nuremberg alchemist's laboratory, tending the athanor through the night.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined German adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte black wool, shining slashed silk, warm brass, glassy alembics, her satin spotted tail and living flame.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large, wide-set deep garnet-red eyes, fully open with the iris clearly visible; thin, straight brows, a small button nose with a rounded tip, a generous mouth whose corners lift easily, lips of soft peach-rose; a small beauty mark on her right cheekbone; clear, fair skin with a faint warm glow.\nMakeup: a warm flush on her cheeks, a fine soft-brown line along the upper lashes, a soft peach-rose lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, poised shoulders; soot-black hair that lifts slightly as if in rising heat, its ends tinted ember-orange like cooling embers, gathered into a low chignon at the nape, with long side-swept bangs, a slim gilt hairpin shaped like a curled salamander.\nSalamander traits, part of her own body: a long, slender salamander's tail from the base of her spine, curving out from beneath her hem to the floor — cool, satin-black skin with bright sulphur-yellow and ember-orange spots, its tip wrapped in a small harmless flame; the same spots scattered over her shoulders and the backs of her arms; small tongues of clear flame resting on her shoulders and forearms without burning her. Her face stays entirely human.\nPersonality: bright, curious and quick — drawn to every furnace, forge and candle, she speaks warmly but keeps a little distance, and calmly steadies any fire that threatens to run wild.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the tail and the spots are the only extra parts; the flames are harmless and only rest on her skin.\n\n3. COSTUME AND EQUIPMENT — RENAISSANCE GERMAN LANDS\nSilhouette: a fitted bodice with big puffed sleeves slashed to show the lining beneath, over a full ankle-length skirt.\nCostume: German Renaissance dress after the Nuremberg and Cranach portraits — a black wool bodice laced with brass-tipped cord, puffed sleeves slashed to show flame-orange silk, the black skirt banded in flame-orange velvet, a girdle hung with small glass vials, a flat black beret with one white plume; wool, silk, velvet, leather and brass.\nColours: black wool and flame-orange silk, warm brass, white linen, with small accents of sulphur-yellow.\nExposure (bold): the bodice cut into a deep square neckline with natural cleavage, the slashed sleeves set low to bare her shoulders, the skirt slit at one side from the hem to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an alchemist's vaulted laboratory in 16th-century Nuremberg: a tall brick athanor furnace glowing at its open door, glass alembics and retorts on oak shelves, a leaded window onto steep tiled roofs at night.\nPower: slow sparks and curls of heat-shimmer rise around her and vanish in the air.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left palm open at waist height holding a small living flame that does not burn her, her right hand holding long iron furnace tongs upright at her side, calm, steady eyes and a faint, closed-lip smile.\nLight: deep night, the orange glow of the furnace mouth on one side, cool blue moonlight through the leaded window on the other.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, everything in them and the flame-tipped end of her tail inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lizard, salamander or other animal. No captions, lettering, logo, watermark or frame border. 16th-century German Renaissance dress, laboratory glass, brickwork and timber architecture only — no later Baroque fashion, no modern laboratory equipment, no readable letters or written symbols.\nAvoid: a lizard face, slit pupils, scales on her face, burns or charred skin, a dragon, wings, horns, animal ears, claws, flames covering her face or her hair, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1353,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1353
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1696
+  },
+  "seconds": 17.206,
+  "png_sha256": "0ba0b4aa72e11365380a835d61f8354a6ed02da4fc820e5670969e758da95366",
+  "prompt_sha256": "f20e2e95fa555e40a1f2c2aed03057d7c22c32627c5824b772bf6aa1d688fead",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours1",
+  "sil": "slashed_sleeves",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "salamander_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
