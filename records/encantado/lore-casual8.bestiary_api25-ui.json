@@ -1,0 +1,105 @@
+{
+ "atelier": "bestiary",
+ "card": "encantado",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "encantado_lore_bestiary_api25_f.webp",
+ "ref_sha256": "62cdd40a87a58b2174cb88c2ec01660655ff46a38d0a7110f292cc4b8be83310",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "layer_peek",
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "ll_encantado_opera_square",
+  "ofam": "winter_knit",
+  "item": "wk_knit_set",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "prop",
+  "left": "prop",
+  "use": "cup_wrap",
+  "kind": "both",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "right",
+  "time": "night_out",
+  "event": "fam_wk_static_hair",
+  "season": "rainy",
+  "depth": "flat",
+  "denier": "d80",
+  "expr": "flustered",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "fan",
+   "cloth_shoes"
+  ],
+  "wcol": true
+ },
+ "file": "encantado_lore_bestiary_api25_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the rivers, flooded forests and stilt-house villages of the Brazilian Amazon. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the square before a domed rubber-boom opera house in a river port city, a pavement of black-and-white wave mosaic, gas lamps and tall palms.\nEVENT — the picture is about this instant, caught mid-way: as she pulls her knit off over her head, a few strands of hair have lifted with static and are floating up — she is pressing them down with her palm, glancing up at them.\nSeason: the rainy weeks of early summer — warm, humid air under low grey skies.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a matching knit cardigan and wide knit trousers over a fitted knit top; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier fine silk; shorts, skirts, leather and other heavy materials stay opaque; styled with an inner layer peeking out at the hem and cuffs and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — white cotton and white straw, rose-pink ribbon, warm river-brown wood, with small accents of jade-green. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: outerwear becomes that age's padded or wool overcoat, wrap or fur-lined vest, closed with ties, toggles or pins. Small touches of her world: a folding fan tucked into her sash and soft cloth or leather shoes of that land. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft pink flush across her cheeks, a light shimmer on her lids, a coral-pink lip.\n\nBODY: her encantado traits stay exactly as in the attached image — smooth rose-pink river-dolphin skin with a soft wet sheen over the tops of her shoulders and down her outer upper arms, mottled paler pink and blending into her own skin at the edges; a small, rounded pink fin like a tiny dolphin flipper growing from the outer edge of each forearm below the elbow; and a long, low pink fin ridge down the middle of her back. The legend's blowhole stays hidden under her hat. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her white hat — a small white straw-hat charm with a rose-pink ribbon band) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dolphin face or beak, a blowhole on her face, grey shark skin, a fish or dolphin tail, legs joined into a tail, gills, scales, animal ears, horns, wings. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/encantado/lore-casual8.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "cee1fc48e5d50aa5f5b7d98dbbc72145e99ff1833426b37d9f0a3b9ac7604f80",
+  "ref_sha256": "62cdd40a87a58b2174cb88c2ec01660655ff46a38d0a7110f292cc4b8be83310",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2626,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1762
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 3065
+  },
+  "seconds": 20.346,
+  "prompt_sha256": "39e725fcebd52963cd146fe241b45ce6d479483ec3dca1413242dcd71111e4fb",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a4bc1d999d3db51cf5eaf40c4c59eb74ee596224fab65f9892814583a4b7abce"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}

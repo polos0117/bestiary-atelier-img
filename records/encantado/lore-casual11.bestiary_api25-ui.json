@@ -1,0 +1,106 @@
+{
+ "atelier": "bestiary",
+ "card": "encantado",
+ "slot": "casual11",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "encantado_lore_bestiary_api25_f.webp",
+ "ref_sha256": "62cdd40a87a58b2174cb88c2ec01660655ff46a38d0a7110f292cc4b8be83310",
+ "scene": {
+  "treeV": 2,
+  "time": "dawn",
+  "sfree": true,
+  "gfree": "roleplay",
+  "gsitu": "free",
+  "gnot": "rp_event_staff_gown",
+  "recent": [
+   "a long granite pillared hall — holds her own object at chest height",
+   "a coconut grove beside a village pond — standing",
+   "a cosy candle-making workshop — standing",
+   "a riverside seating area waiting for festival fireworks — standing and leaning her upper body forward toward the camera from the hips",
+   "an esports arena — standing",
+   "a sunny campus lawn under old trees — plays on a handheld game console",
+   "the lounge of an airship gondola — standing",
+   "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+   "a packed-earth dance floor on an Amazon riverbank strung with paper lanterns and coloured pennants — standing",
+   "the flooded igapó forest — kneeling upright on a soft surface",
+   "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+   "a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves",
+   "a water park wave pool — leans her forearms over a swim ring floating in the water",
+   "a long timber jetty in a small harbour — standing",
+   "a canoe landing on a forest river — lying on her left side",
+   "the square before a domed rubber-boom opera house in a river port city — holds a cup in both hands",
+   "an underground pedestrian passage at night — standing"
+  ],
+  "often": [
+   "race",
+   "pastry"
+  ],
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "encantado_lore_bestiary_api25_f_casual11.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her world and her own legend — the creature she comes from, its old tales, its places and habits — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a long granite pillared hall — holds her own object at chest height; a coconut grove beside a village pond — standing; a cosy candle-making workshop — standing; a riverside seating area waiting for festival fireworks — standing and leaning her upper body forward toward the camera from the hips; an esports arena — standing; a sunny campus lawn under old trees — plays on a handheld game console; the lounge of an airship gondola — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; a packed-earth dance floor on an Amazon riverbank strung with paper lanterns and coloured pennants — standing; the flooded igapó forest — kneeling upright on a soft surface; a calm lake behind a tow boat — kneeling on her paddleboard on calm water; a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves; a water park wave pool — leans her forearms over a swim ring floating in the water; a long timber jetty in a small harbour — standing; a canoe landing on a forest river — lying on her left side; the square before a domed rubber-boom opera house in a river port city — holds a cup in both hands; an underground pedestrian passage at night — standing.\nUsed often lately in this atelier — pick something else: races or contests, cakes and pastries.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nOutfit family (required): role-play costume — any role-play costume outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nNot the same outfit as the one already in this set: an event staff costume cut as a floor-length gown with a high side slit — a name-tag ribbon and a lanyard.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet — set your scene at this time.\nOutfit: …, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft pink flush across her cheeks, a light shimmer on her lids, a coral-pink lip.\n\nBODY: her encantado traits stay exactly as in the attached image — smooth rose-pink river-dolphin skin with a soft wet sheen over the tops of her shoulders and down her outer upper arms, mottled paler pink and blending into her own skin at the edges; a small, rounded pink fin like a tiny dolphin flipper growing from the outer edge of each forearm below the elbow; and a long, low pink fin ridge down the middle of her back. The legend's blowhole stays hidden under her hat. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her white hat — a small white straw-hat charm with a rose-pink ribbon band) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dolphin face or beak, a blowhole on her face, grey shark skin, a fish or dolphin tail, legs joined into a tail, gills, scales, animal ears, horns, wings.",
+ "date": "2026-12-14",
+ "record": "records/encantado/lore-casual11.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "45db2f70097dac8095f156fe6ce820c3a81a24517acd61749072bc61fb0f233f",
+  "ref_sha256": "62cdd40a87a58b2174cb88c2ec01660655ff46a38d0a7110f292cc4b8be83310",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2695,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1831
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 3038
+  },
+  "seconds": 15.374,
+  "prompt_sha256": "c64114e3a6a4c7c10aa967878777e27949f2254a2eaaa318eec37102a9699495",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a4bc1d999d3db51cf5eaf40c4c59eb74ee596224fab65f9892814583a4b7abce"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "free_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her world and her own legend — the creature she comes from, its old tales, its places and habits — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a long granite pillared hall — holds her own object at chest height; a coconut grove beside a village pond — standing; a cosy candle-making workshop — standing; a riverside seating area waiting for festival fireworks — standing and leaning her upper body forward toward the camera from the hips; an esports arena — standing; a sunny campus lawn under old trees — plays on a handheld game console; the lounge of an airship gondola — standing; an indoor velodrome — racing a track bike low over the handlebar drops around the banked track; a packed-earth dance floor on an Amazon riverbank strung with paper lanterns and coloured pennants — standing; the flooded igapó forest — kneeling upright on a soft surface; a calm lake behind a tow boat — kneeling on her paddleboard on calm water; a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves; a water park wave pool — leans her forearms over a swim ring floating in the water; a long timber jetty in a small harbour — standing; a canoe landing on a forest river — lying on her left side; the square before a domed rubber-boom opera house in a river port city — holds a cup in both hands; an underground pedestrian passage at night — standing.\nUsed often lately in this atelier — pick something else: races or contests, cakes and pastries.\nPlace: a riverside beach lifeguard tower with wooden steps at dawn, a pale mist on the river, a few empty sun loungers, no one else in sight\nActivity: finishing her night shift, drinking coconut water through a straw as the first light rises, relaxed and a little sleepy\nPose: sitting on the wooden tower steps with her knees together, her right hand holding a coconut with a straw near her chin, her left hand resting flat on the step beside her hip\nFraming: three-quarter shot from head to knees, camera at chest height, her face toward the viewer, the misty river behind her\nOutfit family (required): role-play costume — any role-play costume outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nNot the same outfit as the one already in this set: an event staff costume cut as a floor-length gown with a high side slit — a name-tag ribbon and a lanyard.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet — set your scene at this time.\nOutfit: a lifeguard role-play costume — a red cropped lifeguard top with a deep neckline and a white cross-less stripe trim, high-cut red shorts with a whistle on a lanyard and a white visor cap; situation: a strap slipped off her right shoulder and a sheen of sweat on her collarbones, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft pink flush across her cheeks, a light shimmer on her lids, a coral-pink lip.\n\nBODY: her encantado traits stay exactly as in the attached image — smooth rose-pink river-dolphin skin with a soft wet sheen over the tops of her shoulders and down her outer upper arms, mottled paler pink and blending into her own skin at the edges; a small, rounded pink fin like a tiny dolphin flipper growing from the outer edge of each forearm below the elbow; and a long, low pink fin ridge down the middle of her back. The legend's blowhole stays hidden under her hat. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her white hat — a small white straw-hat charm with a rose-pink ribbon band) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dolphin face or beak, a blowhole on her face, grey shark skin, a fish or dolphin tail, legs joined into a tail, gills, scales, animal ears, horns, wings.",
+  "free_design": {
+   "place": "a riverside lifeguard tower at dawn with mist",
+   "activity": "finishing a night shift drinking coconut water",
+   "pose": "sitting on the tower steps, right hand holding the coconut, left hand flat on the step",
+   "framing": "three-quarter head-to-knees",
+   "outfit": "lifeguard role-play: red cropped top with deep neckline, high-cut red shorts, whistle lanyard, white visor cap; strap slipped, sheen of sweat; intimate areas covered"
+  }
+ },
+ "imported": "2026-12-14"
+}

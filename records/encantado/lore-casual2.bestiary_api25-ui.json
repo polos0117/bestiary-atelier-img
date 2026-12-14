@@ -1,0 +1,107 @@
+{
+ "atelier": "bestiary",
+ "card": "encantado",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "encantado_lore_bestiary_api25_f.webp",
+ "ref_sha256": "62cdd40a87a58b2174cb88c2ec01660655ff46a38d0a7110f292cc4b8be83310",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "night_powder",
+  "ofam": "lingerie",
+  "item": "lg_leopard_satin_set",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "tamb_tap",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "past_midnight",
+  "event": "trophy_lift",
+  "season": "summer",
+  "depth": "flat",
+  "expr": "soft_smile",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "encantado_lore_bestiary_api25_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a club powder room with a lit mirror and neon on the tiles.\nEVENT — the picture is about this instant, caught mid-way: she has just won — she is lifting the trophy overhead with both hands under a rain of streamers.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a leopard-print satin bralette with matching high-waisted briefs under an open sheer black robe, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft pink flush across her cheeks, a light shimmer on her lids, a coral-pink lip.\n\nBODY: her encantado traits stay exactly as in the attached image — smooth rose-pink river-dolphin skin with a soft wet sheen over the tops of her shoulders and down her outer upper arms, mottled paler pink and blending into her own skin at the edges; a small, rounded pink fin like a tiny dolphin flipper growing from the outer edge of each forearm below the elbow; and a long, low pink fin ridge down the middle of her back. The legend's blowhole stays hidden under her hat. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her white hat — a small white straw-hat charm with a rose-pink ribbon band) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a crowd cheers below her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dolphin face or beak, a blowhole on her face, grey shark skin, a fish or dolphin tail, legs joined into a tail, gills, scales, animal ears, horns, wings.",
+ "date": "2026-12-14",
+ "record": "records/encantado/lore-casual2.bestiary_api25-ui.json",
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  },
+  {
+   "from": "moderate",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "009a1eddd332c59270e00e482ac5ecd24d40dcbe126f39472e85e2a320a9f696",
+  "ref_sha256": "62cdd40a87a58b2174cb88c2ec01660655ff46a38d0a7110f292cc4b8be83310",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2114,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1250
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2457
+  },
+  "seconds": 18.087,
+  "prompt_sha256": "dff0a7f755d55f5ab4949b3026834194778e3840ab81a4efb923f7671f629eb3",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "a4bc1d999d3db51cf5eaf40c4c59eb74ee596224fab65f9892814583a4b7abce"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "safety"
+   },
+   {
+    "n": 2,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}

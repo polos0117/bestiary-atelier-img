@@ -1,0 +1,48 @@
+{
+ "creature": "encantado",
+ "ko": "엔칸타두",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, reimagined as an adult woman — a mysterious stranger in white at a riverside June festa on the Amazon.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Brazilian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: matte cotton, openwork lace, glossy straw, the wet pearly sheen of her pink dolphin skin and firelight on dark water.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; bright soft rose-pink eyes with a clear double-eyelid crease, fully open with the iris clearly visible; gracefully high-arched brows, a small nose with a delicately pointed tip, a cat-like mouth with upturned corners, lips of soft coral-pink; a small beauty mark beside her left eye; warm light-brown skin with a soft, dewy glow.\nMakeup: a soft pink flush across her cheeks, a light shimmer on her lids, a coral-pink lip.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, rounded shoulders; loosely wavy glossy black hair with a few slim rose-pink streaks that shimmer like wet river-dolphin skin, woven into a single long braid down her back, with blunt straight bangs, a white river-lily tucked behind one ear.\nEncantado traits, part of her own body: smooth rose-pink river-dolphin skin with a soft wet sheen over the tops of her shoulders and down her outer upper arms, mottled paler pink and blending into her own skin at the edges; a small, rounded pink fin like a tiny dolphin flipper growing from the outer edge of each forearm below the elbow; and a long, low pink fin ridge down the middle of her back. The legend's blowhole stays hidden under her hat. Her face stays entirely human.\nPersonality: warm, teasing and light on her feet — she loves music and a crowded festa, charms everyone with easy grace, and always slips back to the river before dawn.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the pink dolphin skin, the two forearm fins and the back ridge are the only extra parts; her legs stay human legs.\n\n3. COSTUME AND EQUIPMENT — AMAZON RIVERSIDE BRAZIL\nSilhouette: a loose gathered smock to the knee tied with a cord at the waist, sleeves rolled, over bare legs and simple shoes.\nCostume: a festa dress of fine white cotton, its neckline and hem edged with eyelet lace, a rose-pink cord at the waist, white cloth slippers; a broad white straw hat with a rose-pink ribbon band worn low on her head; cotton, lace, straw and ribbon.\nColours: white cotton and white straw, rose-pink ribbon, warm river-brown wood, with small accents of jade-green.\nExposure (bold): the smock slipped wide off both shoulders into a deep neckline with natural cleavage, the cord cinched high to show the curve of her waist, the hem lifted above the knee and slit at one side to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a riverside festa on the Amazon at night: wooden stilt houses, paper lanterns and coloured pennants over a packed-earth dance floor, a fiddle-and-drum band under a palm-thatch shelter, dugout canoes beside a bonfire on the dark river.\nPower: fine river mist drifts low around her ankles, glinting in the lantern light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand lifting the brim of her white straw hat in greeting, her left hand holding a white river-lily against her waist, a soft, closed-lip smile with calm, dreamy eyes.\nLight: warm firelight and lantern glow on her white dress, a deep blue river night, the moon low over the black water.\nComposition: her whole figure from the crown of her hat to both feet inside the frame with clear margins, about four-fifths of the image height, the whole brim of her hat and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dolphin or other animal. No captions, lettering, logo, watermark or frame border. Early-20th-century Amazon riverside folk dress, stilt houses, canoes and festa decorations only — no motors, plastics or readable letters.\nAvoid: a dolphin face or beak, a blowhole on her face, grey shark skin, a fish or dolphin tail, legs joined into a tail, gills, scales, animal ears, horns, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1361,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1361
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1704
+  },
+  "seconds": 15.859,
+  "png_sha256": "d06a0af904c276384d572ee7a357ac4c8c6e319031109ee207c5c2e2a32819b3",
+  "prompt_sha256": "4b87816b0d930a081fb112e54820e35f9b68a8e253c8dcc16e3c55c299f148f7",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours1",
+  "sil": "smock_dress",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "encantado_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
