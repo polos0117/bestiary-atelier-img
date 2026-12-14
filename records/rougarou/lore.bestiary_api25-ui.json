@@ -1,0 +1,48 @@
+{
+ "creature": "rougarou",
+ "ko": "루가루",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the rougarou, the loup-garou of Cajun and Creole Louisiana folklore, said to roam the bayous and cypress swamps around Lake Pontchartrain in the nights of Lent, reimagined as an adult woman — a net-mender at a stilted fish camp on the shore of Lake Pontchartrain.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Cajun adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a matte weave on homespun cotton, a fuzzy nap on wool, dull gleams on a pierced tin lantern, glossy black swamp water and soft highlights along brindled fur.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round soft garnet-red eyes, fully open with the iris clearly visible; soft, feathered brows, a small nose with a delicately pointed tip, softly full natural peach lips; a scatter of light freckles across her nose and cheeks; light olive skin with a warm sun-kissed glow.\nMakeup: sun-warmed bare skin, a light sheen on her cheekbones, a natural peach lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, springy shoulders and long legs; thick, wild deep moss-green waves tangled with fine pale ash-silver strands that hang like Spanish moss, swept over one shoulder from a deep side part, with light, wispy bangs, a few strands of real Spanish moss caught in her waves, a faded indigo ribbon tied around a thick lock at one side.\nSkin marks: a small crescent-moon birthmark on the inside of her left wrist — flat on the skin.\nRougarou traits, part of her own body: a pair of upright, pointed wolf ears of dark brindled brown-black fur with tawny inner fur rising from the top of her head through her hair; a long, bushy wolf tail of dark brindled brown fur growing from the base of her spine and falling to her calves, its tip almost black. Her face stays entirely human.\nPersonality: quick, watchful and wry — she knows every channel of the swamp by night and never leaves a lost traveller alone in the dark.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the wolf ears and the tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — CAJUN LOUISIANA LEGEND\nSilhouette: a short wrap jacket with rolled sleeves over a full knee-length skirt, a long work apron tied over it and wrapped leggings below.\nCostume: a bayou fish-camp work outfit — a short wrap jacket of moss-green cotton with sleeves rolled to the elbow, a full knee-length skirt of brown homespun, a long canvas work apron tied over it, wrapped cotton leggings and low leather shoes; cotton, canvas and leather.\nColours: moss-green as the dominant colour, with faded indigo-blue and natural cotton-brown and small accents of off-white.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, slipped off one shoulder, a band of bare midriff above the apron strings, the skirt and apron slit at one side above the knee to the bare thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a fish camp on stilts at the edge of Lake Pontchartrain at sunset: weathered cypress-plank shacks on pilings, cast nets hung to dry on poles, wooden crab traps stacked on the boardwalk, marsh grass and wide flat water to the horizon.\nPower: a warm breeze off the lake stirs her apron and loose strands of her hair.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a wooden netting needle threaded with twine, her left hand gathering a fold of cast net over her forearm, a calm, watchful gaze and a faint, quiet closed-lip smile.\nLight: warm hazy orange sunset over the flat lake, long golden reflections on the water, a humid glow in the air.\nComposition: her whole figure from the tips of her wolf ears to both feet inside the frame with clear margins, about four-fifths of the image height, her whole tail and everything in her hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, wolf, alligator or other animal. No captions, lettering, logo, watermark or frame border. 19th-century Acadian (Cajun) Louisiana clothing, cypress-plank buildings and bayou boats only; no modern objects, no religious rites, no readable letters; eerie and beautiful, never gore.\nAvoid: a wolf face or muzzle, fangs, claws, fur on her face or body beyond the ears and tail, a full wolf transformation, grey wolf fur, blood, wounds, bones, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1376,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1376
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1719
+  },
+  "seconds": 16.413,
+  "png_sha256": "0ad78ab4c0366200c1c1665ce9c8b5e788e5045b5fbc900f2df77d77e482cc37",
+  "prompt_sha256": "ff1439c0fd3e47c1c9ea428bda7fb05c0f465d366ed3cd1e877424d3ccacf038",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours2",
+  "sil": "work_apron",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "rougarou_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
