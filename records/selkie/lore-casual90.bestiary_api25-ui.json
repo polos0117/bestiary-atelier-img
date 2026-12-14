@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "selkie",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "selkie_lore_bestiary_api25_f.webp",
+ "ref_sha256": "75ddc544e869cf87f770631ea161639d426891e4f8f6e7ff1fcb900943cc10bd",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_selkie_skerry_beach",
+  "ofam": "everyday",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "lap",
+  "use": "sig_hold",
+  "legs": "squat_heels",
+  "gaze": "at_prop",
+  "time": "past_midnight",
+  "season": "summer",
+  "cityWeather": "shower",
+  "own": "lore",
+  "placeText": "a pale sand bay below black skerries on an Orkney shore — flat wet rocks hung with kelp, sea-foam on the sand and a long low island on the horizon",
+  "ownProp": "a dripping armful of brown kelp",
+  "expr": "proud",
+  "preset": "squat_prop",
+  "prop": "0",
+  "outfit": "a kelp-gatherer look fitted to her body — a short grey wool wrap jacket tied loosely off one shoulder over a linen chest band, a short sea-blue wool skirt kilted up above the knee and bare legs wet from the tide",
+  "scene": "she gathers storm-cast kelp for the croft fields, crouching at the edge of the tide with a dripping armful of brown fronds gathered against her chest, her wicker creel beside her",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "selkie_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — selkie, the seal-woman of the Orkney and Shetland tales who sheds her sealskin to walk ashore as a woman, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the windswept islands of old Orkney and Shetland — black skerries and pale sand bays, stone crofts with turf roofs, standing stones on the heather and a cold grey northern sea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a pale sand bay below black skerries on an Orkney shore — flat wet rocks hung with kelp, sea-foam on the sand and a long low island on the horizon.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a kelp-gatherer look fitted to her body — a short grey wool wrap jacket tied loosely off one shoulder over a linen chest band, a short sea-blue wool skirt kilted up above the knee and bare legs wet from the tide, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head tilted slightly; camera slightly above, looking down at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a dripping armful of brown kelp at chest height; it is all she holds.\nLEGS: crouched on the balls of her feet, knees bent.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\nScene note: she gathers storm-cast kelp for the croft fields, crouching at the edge of the tide with a dripping armful of brown fronds gathered against her chest, her wicker creel beside her\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a light warm flush on her cheeks, a soft brown line along the upper lashes, a pale peach lip.\n\nBODY: her selkie traits stay exactly as in the attached image — soft pale grey seal spots dappled across her shoulders, upper arms and the outer sides of her thighs; faint translucent webbing at the bases of her fingers; and her own dappled silver-grey sealskin, its fur gleaming as if wet, always on her. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sealskin — a folded wrap of dappled silver-grey sealskin she never lets out of reach) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a seal face, whiskers or a snout, flippers instead of hands or feet, a fish tail, fins, scales, gills, a living seal beside her, horns, animal ears, wings. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/selkie/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "섬 해변 다시마 거두는 일꾼",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "5ffb7255f2e4e8fe7ffe194faa86ad050f3b0597224eaea10ade2803d1910f37",
+  "ref_sha256": "75ddc544e869cf87f770631ea161639d426891e4f8f6e7ff1fcb900943cc10bd",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2276,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1412
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2619
+  },
+  "seconds": 15.89,
+  "prompt_sha256": "a7e0207135533890c4fea1cee1cfe96502dcf0cd13d5ce2a2bcf8d56f6e25807",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "96f3bb8be43a4b242cf8a52b6656aad1d6e82a4ecb075dbfa1265b517cbb795a"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "imported": "2026-12-14"
+}

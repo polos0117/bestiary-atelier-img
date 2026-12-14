@@ -1,0 +1,48 @@
+{
+ "creature": "selkie",
+ "ko": "셀키",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the selkie, the seal-woman of the Orkney and Shetland tales who sheds her sealskin to walk ashore as a woman, reimagined as an adult woman — a seal-wife living as a crofter's wife, mending the herring nets on a Shetland shore.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scottish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: the wet, silky sheen of dappled sealskin fur, matte knitted wool, soft linen, cool glints on old silver, and wet black rock and sea-foam.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a slim V-line face with a neat pointed chin; bright soft grey-green eyes with a clear double-eyelid crease, fully open with the iris clearly visible; thick, straight brows, a slim, refined nose, small, bow-shaped pale peach lips; a tiny beauty mark beneath her left eye; fair, cool-toned skin with a sea-wind flush on her cheeks.\nMakeup: a light warm flush on her cheeks, a soft brown line along the upper lashes, a pale peach lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a gentle, upright carriage and a long neck; softly sea-waved warm chestnut-brown hair with pale copper lights running through it like sun on a seal's wet back, gathered into one thick braid over her shoulder, with long side-swept bangs, a thin braid at one temple tied with a strip of sealskin.\nSelkie traits, part of her own body: soft pale grey seal spots dappled across her shoulders, upper arms and the outer sides of her thighs; faint translucent webbing at the bases of her fingers; and her own dappled silver-grey sealskin, its fur gleaming as if wet, always on her. Her face stays entirely human.\nPersonality: gentle, quiet and a little homesick — kind to everyone on the shore, but she always keeps one eye on the sea and one hand on her sealskin.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the spots and the finger webbing are her only selkie marks; the sealskin is her own shed skin worn as clothing, not a second animal.\n\n3. COSTUME AND EQUIPMENT — ORKNEY SCOTLAND\nSilhouette: a short wrap jacket with rolled sleeves over a full knee-length skirt, a long work apron tied over it and wrapped leggings below.\nCostume: an eighteenth-century Shetland crofter's working dress — a short wrap jacket of sea-blue wool, a full knee-length skirt of grey wool, a long cream linen apron, knitted wool leggings and soft rawhide shoes, her dappled sealskin folded over her shoulders like a shawl; wool, linen and sealskin.\nColours: deep sea-blue wool as the dominant colour, with sea-grey, polished silver trim and small accents of cream-white.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, slipping off one shoulder from under the sealskin, a band of bare midriff above the apron strings, the skirt hitched up at one side over a bare thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a stony Shetland shore on a grey morning: an upturned wooden boat, brown nets drying on driftwood poles, a low stone croft with a turf roof and a thread of peat smoke, a long sea inlet between bare green hills.\nPower: a cold sea breeze lifts loose strands of her hair, fine salt spray glinting in the air around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand drawing a wooden netting needle through the meshes of a brown fishing net hung on a driftwood frame beside her, her left hand holding the net taut by its float line, a soft, calm gaze with a gentle closed-lip smile.\nLight: soft, overcast morning light, a pale break of sun on the water, cool silver tones over the stones.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, the whole sealskin and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, seal or other animal. No captions, lettering, logo, watermark or frame border. Eighteenth-century Orkney and Shetland island clothing, crofts and boats only — wool, linen, sealskin and simple silver; no tartan kilts, no Highland military dress, no readable letters.\nAvoid: a seal face, whiskers or a snout, flippers instead of hands or feet, a fish tail, fins, scales, gills, a living seal beside her, horns, animal ears, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1399,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1399
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1742
+  },
+  "seconds": 16.068,
+  "png_sha256": "b1a8d1b955180e86ba94849a615177ff2ca3e5ea08d9d2ec0856dd125086ab51",
+  "prompt_sha256": "59e1ccebba86fd320fdf3ef96992c149d716f5b4678211d6da8a7d1fa8b05aa0",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-14",
+  "design": "ours2",
+  "sil": "work_apron",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "selkie_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-14"
+}
