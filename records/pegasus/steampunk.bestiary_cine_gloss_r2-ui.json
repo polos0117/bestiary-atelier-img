@@ -1,0 +1,43 @@
+{
+ "creature": "pegasus",
+ "ko": "페가수스",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "aviator",
+ "hair": "high_pony",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the pegasus, the winged white horse of Greek myth who struck the Hippocrene spring from Mount Helicon, reimagined as an adult woman — a courier captain guiding a steam airship through mountain passes.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: soft highlights on ivory canvas, warm glints on brass, supple leather and hazy steam.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long almond-shaped clear violet eyes, fully open with the iris clearly visible; thin, straight brows; a slim, refined nose; small, bow-shaped pale rose lips; fair skin with a light flush from the high wind.\nMakeup: fine brown liner, a soft peach cheek tint and pale rose lips.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, light, lifted shoulders; deep teal hair with a light, airy lift at the crown and ivory lights through its ends like sun through flight feathers, tied in a high, swinging ponytail at the crown, with light, wispy bangs, a leather tie wound with thin brass wire at the nape.\nSkin marks: a small fine-line tattoo of a winged horse on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a narrow brass headband with two swept feather-shaped ivory enamel wings; a removable flight harness with folded feather-shaped canvas shoulder panels braced with brass. Her weapon carries the third sign: a long polished brass riding lance with a leaf-shaped steel point, a piston collar and an ivory horsehair tassel. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: free-spirited, gentle and proud — she can never be tamed by force, only befriended, and she is deeply loyal to those she trusts.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped leather flight jacket with a fleece collar, a fitted blouse, flight breeches and tall boots.\nDetails: ivory canvas inserts, tan leather seams, wing-etched brass buckles and a small blue silk neck scarf.\nColours: ivory and tan leather with pale sky-blue silk and polished brass.\nExposure (bold): the blouse unbuttoned low into a deep neckline with natural cleavage, a bare midriff under the cropped jacket, the breeches cut short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a mountain airship docking balcony above clouds, a folded canvas ornithopter on its mooring behind her and brass winches beside stone arches.\nPower: wind from the flying machine's wings sweeps steam and loose feathers around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a folded brass navigation sextant at her waist and her left hand holding the riding lance upright with its butt on the deck; a serene attentive gaze and a gentle closed-mouth smile.\nLight: clear late-afternoon light spilling over clouds and warm gas lamps under the dock arches.\nComposition: her whole figure from the top of her winged headband to both feet inside the frame with clear margins, about four-fifths of the image height, her whole lance and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse, bird or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a horse's face or muzzle, a long equine nose, feathers on her face or a beak, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a courier captain guiding a steam airship through mountain passes.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "almond",
+  "brows": "straight_thin",
+  "nose": "slim",
+  "lips": "small_bow",
+  "eye_color": "clear violet",
+  "lip": "pale rose",
+  "hair": {
+   "main": "deep teal",
+   "accent": "ivory"
+  }
+ },
+ "makeup": "fine brown liner, a soft peach cheek tint and pale rose lips",
+ "expression": "a serene attentive gaze and a gentle closed-mouth smile",
+ "file": "pegasus_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "f08978119030a3aaecb9a5ea8c9e1b7054b8a1943923ce8c13d8e067ce5cd1fa",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-15"
+}
