@@ -1,0 +1,49 @@
+{
+ "creature": "kelpie",
+ "ko": "켈피",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the kelpie, the shape-shifting water-horse of the Scottish Highland lochs, reimagined as an adult woman — a wetland ranger who walks the boardwalks of a restored lake and greets the evening herons.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Scottish adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: woven reed, linen, polished silver and clear glass.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large warm hazel-brown doe eyes with a soft lower lid, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; plush, heart-shaped soft coral-rose lips; fair skin with a fresh, cool glow.\nMakeup: a light bronze shimmer, a fine brown liner, a sun-warm flush, a soft coral-rose lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, relaxed shoulders; deep burgundy-wine hair with a wet, glossy sheen as if just risen from deep water, threaded with fine strands of pale aqua like drifting water weed, gathered into a low chignon at the nape, with blunt straight bangs, a slim white band with a tiny clear bead of water at the nape.\nSkin marks: a delicate fine-line ripple tattoo around her left ankle — flat on the skin.\nCreature motif, worn rather than grown: a slim woven-silver circlet with trailing fine strands of pale green fibre like drifting water-weed; a narrow silver bridle-chain worn as a necklace across her collarbones — not part of her body. Her weapon carries the third sign: a long bamboo lance bound in silver rings with a looped silver bridle-strap and a knotted reed-green cord below its head. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, changeable and deep as still water — she watches the shore with calm curiosity, keeps old promises, and is far kinder than the stories say.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted halter top and a long asymmetric overskirt over fitted shorts.\nDetails: undyed linen and woven reed trim with soft leaf-green embroidery, small wave-shaped silver charms at the neck tie, a woven fibre belt and wooden bead bracelets.\nColours: cream, leaf-green and wine-red, with small accents of golden sunlight.\nExposure (bold): the halter cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, the overskirt open at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the white composite boardwalks of a restored lake wetland in a solarpunk city at golden hour: reed beds in clear water, floating solar gardens, vertical-forest towers on the shore and herons in the shallows.\nPower: fine mist and glinting light drift up from the water around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the long lance upright beside her, her left hand holding a small woven basket of reed cuttings at her hip; a gentle, easy smile with a calm gaze.\nLight: warm golden-hour sun low from the side with a bright rim on her hair and shoulders and cool green shadows.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, her whole lance and basket inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a horse's face or long muzzle, wet weed covering her face, fish scales, gills or webbing on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1264,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1264
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1607
+  },
+  "seconds": 18.874,
+  "png_sha256": "678aa12824eb64371a846006dd8ab6aab8dbe05de1d288fbcc554ebae7e4ee60",
+  "prompt_sha256": "9aa557eb624c16fe6199ba9fc87274b94c476fb01d8417419efd2e6f3442c612",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-15",
+  "design": "gpt1",
+  "summary": "Reed-bed boardwalk ranger in a halter top and a long flowing skirt with a silver circlet, hazel-brown eyes, wine-red low chignon, at a sunlit wetland at golden hour.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "kelpie_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-15"
+}
