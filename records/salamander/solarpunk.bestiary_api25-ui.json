@@ -1,0 +1,48 @@
+{
+ "creature": "salamander",
+ "ko": "살라만더",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the salamander, the fire elemental of Paracelsus' Renaissance alchemy, a spirit who lives in flame yet stays cool to the touch, reimagined as an adult woman — a fire-ecology ranger watching over a controlled meadow burn.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined German adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: clean satin-matte engineered fabric, a fine glassy grid on photovoltaic cloth, translucent bio-resin panels lit by the sun, smooth mycelium leather, and bright white composite.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large, wide-set soft violet eyes, fully open with the iris clearly visible; faint, pale brows, a small, straight nose, small, bow-shaped clear natural pink lips; a few light freckles across her cheekbones; fair skin with a fresh, sun-warmed glow.\nMakeup: fresh bare skin, a light peach flush, a clear balm on her lips.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, relaxed shoulders; soft apricot-orange hair that lifts slightly as if in rising heat, its ends tinted cream-white like cooling embers, worn long and loose down her back, with parted curtain bangs, a slim white band with a small orange light at the nape.\nSkin marks: a delicate fine-line flame-and-sun tattoo around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a white composite sun-visor band with a small orange bio-resin salamander curled at the temple; a light stole of salamander-weave — pale grey fireproof basalt-fibre cloth printed with soft ember-orange spots — over her shoulders. Her weapon carries the third sign: a solar-focus sword — a slim blade of white composite with a clear lens pommel that gathers sunlight into a small, steady flame. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: bright, curious and quick — drawn to every furnace, forge and candle, she speaks warmly but keeps a little distance, and calmly steadies any fire that threatens to run wild.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a short belted trench-cut coat dress with a flared hem above the knee and sleek ankle boots.\nDetails: white technical knit with a fine heat-reflective weave, smooth terracotta mycelium leather, a slim ember-orange belt, a forearm guard with a small sun-gauge light.\nColours: terracotta as the dominant colour, with white and small accents of warm grey.\nExposure (bold): the coat dress open at the collar into a deep neckline with natural cleavage, the flared hem high over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a wildflower hillside below a solarpunk city: a low, gentle line of controlled flame moving through dry grass, white composite firebreak paths, green towers and wind turbines in the distance.\nPower: drifting smoke and slow glowing sparks swirl around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a slim white drip-torch tilted toward the grass, her left hand raised to the earpiece at her ear, calm, steady eyes and a faint, closed-lip smile.\nLight: golden late-afternoon sun through soft drifting smoke, long shadows.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything in them fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lizard, salamander or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lizard or salamander face, scales on her face, slit pupils, or flames covering her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1275,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1275
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1618
+  },
+  "seconds": 17.859,
+  "png_sha256": "40687ec0431d40ecb5da12b8ea74c385fd73ab4f39c6e952a816392350887fbb",
+  "prompt_sha256": "4e486ec91162a24db847bbb5f2a2bc77a1130feef375b76f1422b9587bca5f60",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-15",
+  "design": "ours2",
+  "sil": "trench_mini",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "salamander_solarpunk_bestiary_api25_f.webp",
+ "imported": "2026-12-15"
+}

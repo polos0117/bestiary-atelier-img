@@ -1,0 +1,106 @@
+{
+ "atelier": "bestiary",
+ "card": "salamander",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_api25",
+ "ref": "salamander_solarpunk_bestiary_api25_f.webp",
+ "ref_sha256": "62a216977a0fea587c4a44b29da80aa5788c678e1b5a5a3c8649a5ae06d605e8",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_hemp_linen",
+   "acc": "pearls"
+  },
+  "era": "now",
+  "place": "wd_solarpunk_wetland_boardwalk",
+  "ofam": "office",
+  "item": "of_trench_suit",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "moment": "bubbles_float",
+  "season": "autumn",
+  "cityWeather": "fog",
+  "hair": "hat",
+  "light": "dappled",
+  "depth": "deep",
+  "expr": "gentle",
+  "preset": "lean_in_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "lumen_pendant",
+   "dewy"
+  ],
+  "wcol": true
+ },
+ "file": "salamander_solarpunk_bestiary_api25_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — salamander, the fire elemental of Paracelsus' Renaissance alchemy, a spirit who lives in flame yet stays cool to the touch, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a wetland boardwalk of pale timber — reeds and water lilies, herons in the shallows and a bird hide with a living roof.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: morning fog after a cold, clear night.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nHair: a casual hat, cap or hood that suits the outfit, her hair showing beneath it — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a classic trench coat worn open over a tailored trouser suit; styled with a soft natural hemp-linen texture and a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — terracotta as the dominant colour, with white and small accents of warm grey. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. For this outfit: each piece is remade as its solarpunk counterpart in the same cut — clean technical cotton or solar-weave with laser-cut leaf perforations, a bio-resin buckle and a thin seed-bead trim. Small touches of her world: a small softly glowing bioluminescent pendant and dewy natural makeup with a soft green eyeliner. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a light stole of salamander-weave) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: fresh bare skin, a light peach flush, a clear balm on her lips; skin marks: a delicate fine-line flame-and-sun tattoo around her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a white composite sun-visor band with a small orange bio-resin salamander curled at the temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a solar-focus sword) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a light stole of salamander-weave) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lizard or salamander face, scales on her face, slit pupils, or flames covering her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-15",
+ "record": "records/salamander/solarpunk-casual8.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "753f0c64241d1f3938dc2ed8d83eca58c49da35f364981c86e024b4d4c0e2df5",
+  "ref_sha256": "62a216977a0fea587c4a44b29da80aa5788c678e1b5a5a3c8649a5ae06d605e8",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2697,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1833
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 3136
+  },
+  "seconds": 22.837,
+  "prompt_sha256": "97e721daf2fc1ae2f2fa1b5d8012d494ed437127090219d152a78f43f5335cef",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "5f4da7ddfcb3b147db559e36a65563af67ec92d443db8f6eafa8a8d0c24dbcdb"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-15"
+ },
+ "imported": "2026-12-15"
+}
