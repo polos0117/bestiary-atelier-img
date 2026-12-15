@@ -1,0 +1,48 @@
+{
+ "creature": "encantado",
+ "ko": "엔칸타두",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, reimagined as an adult woman — a lantern-festival dancer of a high-fantasy river city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Brazilian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large, wide-set clear aqua-teal eyes, fully open with the iris clearly visible; gracefully high-arched brows, a small nose with a delicately pointed tip, a cat-like mouth with upturned corners, lips of soft rose; warm light-brown skin with a soft, pearly glow.\nMakeup: a soft rose flush, a pearly shimmer on her lids, a soft rose lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, rounded shoulders; loosely wavy dark chestnut-brown hair with a few slim pale rose-pink streaks that shimmer like wet river-dolphin skin, swept over one shoulder from a deep side part, with light, wispy bangs, a few tiny pink river pearls threaded into her hair.\nSkin marks: a faint pearly-pink shimmer along her collarbones — flat on the skin.\nCreature motif, worn rather than grown: a wide-brimmed white hat of woven river reed with a band of pink river pearls, a small silver dolphin pinned at the brim; a short capelet of glossy rose-pink silk over her shoulders with a long, low keel-shaped ridge stitched down its back like a river dolphin's fin — a garment, not part of her body. Her weapon carries the third sign: a river trident of pale driftwood bound in silver, its long central tine shaped like a slender dolphin's beak, rose-pink pearls set at the base of the prongs. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, teasing and light on her feet — she loves music and a crowded festa, charms everyone with easy grace, and always slips back to the river before dawn.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short fitted dress with enormous bell sleeves sweeping from the elbow to the knee, thigh-high boots.\nDetails: white silk with pale river-pearl beading, rose-pink ribbon trims, small silver fish-scale sequins along the edges, a sash of woven water-lily fibre at the waist.\nColours: white silk and rose-pink, pale silver, with small accents of river-green.\nExposure (bold): the dress cut into a deep neckline with natural cleavage, the short hem over bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a lantern festival on a high-fantasy river at dusk: floating stages of giant lily pads on wide still water, rope bridges hung with glowing lantern-fruit, a pale stone city on the far bank.\nPower: fine river mist curls around her and glows with lantern light.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her trident upright beside her, its butt resting on the wooden stage, her left hand raised to tip the brim of her white hat in greeting, a soft, closed-lip smile with calm, dreamy eyes.\nLight: warm lantern light reflected in the still river under a violet dusk sky.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole trident and the brim of her hat fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dolphin or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dolphin face, a beak or snout, a blowhole on her face, fins or glossy grey dolphin skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1307,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1307
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1650
+  },
+  "seconds": 17.564,
+  "png_sha256": "0f1178ef2994cf0455e7f83b57f73059906ce387b0dab68bad7dd193e9a2b4e8",
+  "prompt_sha256": "42d484687bfb55a48960917c12530acb8257aee110fb9c70e3ae5da0dd61e3ba",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-15",
+  "design": "ours1",
+  "sil": "bell_sleeve",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "encantado_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-15"
+}
