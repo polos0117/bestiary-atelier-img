@@ -1,0 +1,49 @@
+{
+ "creature": "encantado",
+ "ko": "엔칸타두",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, reimagined as an adult woman — a guest of honour who strolls the promenade deck of a steam-age riverboat before the midnight opera.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Brazilian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: white silk, lace, polished brass and mother-of-pearl.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped deep sapphire-blue eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; softly full soft rose-coral lips; warm light-brown skin with a light sheen from the river heat.\nMakeup: a pearly shimmer on the lids, a fine brown liner, a rosy flush, a soft rose-coral lip.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, rounded shoulders; loosely wavy deep burgundy-wine hair with a few slim rose-pink streaks that shimmer like wet river-dolphin skin, pinned into an elegant updo, a few strands falling at her neck, with light, wispy bangs, a rose-pink silk ribbon tied with a small brass clasp.\nSkin marks: a small dolphin-shaped ink tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a wide-brimmed white straw hat with a brass-buckled pearl ribbon worn low over her crown to hide her blowhole; a mother-of-pearl cameo choker with matching cuffs, worn as jewellery — not part of her body. Her weapon carries the third sign: a slim white-lacquered cane-lance with a brass tip and a pearl-pink ribbon tied below its head. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, teasing and light on her feet — she loves music and a crowded festa, charms everyone with easy grace, and always slips back to the river before dawn.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: ivory silk and lace with pearl-pink embroidery, small mother-of-pearl buttons, a brass cameo brooch at the collar and a thin gold chain at the waist.\nColours: ivory, pearl-pink and brass, with small accents of warm gaslight gold.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the promenade deck of a steam-age paddle-steamer on the Amazon at night: brass rails, hanging gas lamps, a tall funnel puffing steam, the black river and the lamps of a port city with a domed opera house beyond.\nPower: soft river mist and drifting chandelier sparkles circle slowly around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the slim cane-lance upright beside her, her left hand holding the brim of her white hat; a teasing, bright smile with a sideways glance.\nLight: warm gaslight on her face and bare shoulders against deep blue night and glints on the river.\nComposition: her whole figure from the brim of her hat to both feet inside the frame with clear margins, about four-fifths of the image height, her whole lance and hat inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dolphin or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dolphin face, a beak or snout, a blowhole on her face, fins or glossy grey dolphin skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1258,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1258
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1601
+  },
+  "seconds": 18.271,
+  "png_sha256": "f98bcee97d53e0272b2b3dca5ce09cfb584086f5be6d5ac1e4950591b5925069",
+  "prompt_sha256": "f8e2c59654fe7a64ce0058337f03149d87a566d3174193a5ab89aed45aa84d2f",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-15",
+  "design": "gpt1",
+  "summary": "Riverboat opera guest in a white bustle gown with a wide white hat, sapphire eyes, burgundy updo, on a gaslit paddle-steamer promenade deck at night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "encantado_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-15"
+}
