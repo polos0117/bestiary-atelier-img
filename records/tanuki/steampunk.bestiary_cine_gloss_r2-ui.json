@@ -1,0 +1,43 @@
+{
+ "creature": "tanuki",
+ "ko": "타누키",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "sailor",
+ "hair": "side_braid",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the tanuki, the shapeshifting raccoon-dog of Edo-period Japanese folklore who changes her form with a leaf on her head, reimagined as an adult woman — a steam ferry signal keeper who uses leaf-shaped shutters to guide boats through canal fog.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: brushed copper, warm brass, soft cream canvas and waxed leather.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped clear teal eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; small, bow-shaped pale peach lips; fair skin with a warm flush from the forge heat.\nMakeup: soft taupe lids, peach cheeks and pale peach lips.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders; thick, fluffy dusty lavender hair with cream tips, like the grizzled ends of a raccoon-dog's winter fur, gathered into one thick braid over her shoulder, with long side-swept bangs, a leather tie wound with fine copper wire.\nSkin marks: a small fine-line leaf tattoo behind her right ear — flat on the skin.\nCreature motif, worn rather than grown: a brass ferry cap bearing a folding copper leaf badge; a quilted shoulder harness carrying a round kettle-shaped fog condenser with a grizzled fur collar. Her weapon carries the third sign: a short copper drum-hammer with a round pressure-drum head and leaf-shaped steam vents. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: easygoing, warm-hearted and endlessly inventive — she loves a good joke and a good song, and her tricks are meant to make people laugh, never to hurt them.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a sailor blouse with a broad square collar, a high-waisted short pleated skirt and laced deck boots.\nDetails: cream canvas panels, copper leaf engraving, charcoal leather straps and tiny persimmon enamel studs.\nColours: charcoal and cream with copper trim, walnut-brown leather and small persimmon-orange accents.\nExposure (bold): the blouse tied up and opened low into a deep neckline with natural cleavage, a bare midriff, the pleated skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a deserted steam ferry landing beside a canal, iron mooring posts, copper signal shutters and a distant paddle steamer in pale afternoon mist.\nPower: puffs of steam curl around her and briefly take the shapes of small leaves.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the drum-hammer downward beside her thigh, her left hand resting on a copper signal lever; a serene closed-lip smile and attentive eyes.\nLight: soft cool afternoon daylight with warm gas lamps reflected in the water.\nComposition: her whole figure from the top of her leaf headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the entire drum-hammer visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, raccoon dog or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a raccoon-dog muzzle, black mask markings around her eyes, whiskers or an animal nose, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a steam ferry signal keeper who uses leaf-shaped shutters to guide boats through canal fog.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "clear teal",
+  "lip": "pale peach",
+  "hair": {
+   "main": "dusty lavender",
+   "accent": "cream"
+  }
+ },
+ "makeup": "soft taupe lids, peach cheeks and pale peach lips",
+ "expression": "a serene closed-lip smile and attentive eyes",
+ "file": "tanuki_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b139bf69835381d2c1c187ad16b7187ea558ad0926b82539f70830f3e84ec77f",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-15"
+}
