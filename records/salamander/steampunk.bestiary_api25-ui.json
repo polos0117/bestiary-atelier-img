@@ -1,0 +1,49 @@
+{
+ "creature": "salamander",
+ "ko": "살라만더",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the salamander, the fire elemental of Paracelsus' Renaissance alchemy, a spirit who lives in flame yet stays cool to the touch, reimagined as an adult woman — an observatory astronomer who warms the brass telescopes of a steam-age dome before the stars come out.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined German adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: velvet, polished brass, glass and glowing ember-metal.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a gently long oval face with a slender jaw; large deep cobalt-blue doe eyes with a soft lower lid, fully open with the iris clearly visible; gracefully high-arched brows; a small button nose with a rounded tip; plush, heart-shaped soft apricot-rose lips; fair skin with a warm flush from the furnace heat.\nMakeup: a soft gold shimmer, a fine brown liner, a light peach flush, a soft apricot-rose lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, poised shoulders; soft rose-pink hair that lifts slightly as if in rising heat, its ends tinted copper like cooling embers, pinned into an elegant updo, a few strands falling at her neck, parted in the centre with no bangs, a leather tie wrapped with thin copper wire at the nape.\nSkin marks: a small black-ink salamander tattoo curled on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a velvet hat-band with a flame-shaped brass pin and a small glowing glass bead; a gilded copper collar-plate embossed with flame patterns, worn as equipment — not part of her body. Her weapon carries the third sign: a slim rapier with a spiral flame-shaped brass guard and a blade that glows faintly from within. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: bright, curious and quick — drawn to every furnace, forge and candle, she speaks warmly but keeps a little distance, and calmly steadies any fire that threatens to run wild.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: plum velvet with gold braid trim, small flame-shaped brass buttons, a brass compass brooch at the collar and a thin gold chain at the waist.\nColours: plum, gold and ember-red glow, with small accents of cream lace.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the interior of a steam-age brass observatory dome at dusk: a huge riveted telescope, gear-driven dome ribs, charts on a table without readable text and a violet sky through the open slit.\nPower: sparks swirl slowly around her and settle harmlessly on her shoulders.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the glowing rapier upright beside her, her left hand holding a small brass lantern at her chest; a calm, knowing smile with a steady gaze.\nLight: deep violet dusk through the slit with warm lantern glow on her face and bare shoulders and a rim of firelight on the brass.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, her whole rapier and lantern inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lizard, salamander or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a lizard or salamander face, scales on her face, slit pupils, or flames covering her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1219,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1219
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1562
+  },
+  "seconds": 17.923,
+  "png_sha256": "affa64b3fdfefec2ebcfe7372fece4f0f4202cf2d0d3471a94753267ca58354c",
+  "prompt_sha256": "e10bd5ac4b3a6812f0c6c46e7c8296380ba1d645abdde2cf02141a0cd52da884",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-15",
+  "design": "gpt2",
+  "summary": "Observatory astronomer in a bustle gown with a flame-pin velvet hat-band, cobalt eyes, rose-pink updo, under a brass observatory dome at dusk.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "salamander_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-15"
+}
