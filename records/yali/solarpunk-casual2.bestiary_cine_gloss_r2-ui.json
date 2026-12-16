@@ -1,0 +1,78 @@
+{
+ "atelier": "bestiary",
+ "card": "yali",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "yali_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "633e83e5d7cd066dbe81fdfd9e681229f23e494fb87c35da5d1be56a10fd86ea",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {},
+  "era": "now",
+  "place": "dr_cloud_stairs",
+  "ofam": "casual",
+  "item": "",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "cross_legged",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "w_so_seed_fluff",
+  "hair": "pinned_up",
+  "expr": "wistful",
+  "preset": "",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "seed_bracelet",
+   "net_tote"
+  ],
+  "wcol": true,
+  "wdet": true,
+  "actual_outfit_override": "흰 긴소매 하이넥 블라우스·회색 카디건·청록색 긴바지"
+ },
+ "file": "yali_solarpunk_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Create one horizontal 3:2 illustration, 1536x1024. Reference image provides ONLY the adult woman's identity, face, deep chestnut hair with marigold highlights, skin tone, and cinematic painterly style. New peaceful everyday scene: this same adult woman sits on pale composite steps floating through a sea of clouds at early evening in an optimistic solarpunk dreamscape. Meadow planters scatter downy seeds; one seed rests on her open right palm and she looks quietly at it, left hand rests on the step. Environmental long shot, whole figure taking no more than one-third of frame, camera slightly above. She wears opaque peacock-teal relaxed trousers, a white long-sleeved high-neck blouse with rose-pink trim, and a light granite-grey cardigan, all engineered plant-fibre fabric, fully clothed. Her hair is twisted up with a tiny scroll hairpin, small staff-shaped pendant necklace. No weapons, armour, animal features, text or watermark. Soft sunset and warm lamps, clean white composites, greenery, gentle dream mood. Natural anatomy and hands. Preserve reference identity and illustration finish without its clothing.",
+ "date": "2026-12-16",
+ "record": "records/yali/solarpunk-casual2.bestiary_cine_gloss_r2-ui.json",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "14468b4266d8d05dfe5ec17057c4086846c6497e0d9ebaf00d55599a61f388d3",
+  "ref_sha256": "633e83e5d7cd066dbe81fdfd9e681229f23e494fb87c35da5d1be56a10fd86ea",
+  "webp": {
+   "quality": 90
+  },
+  "submitted_prompt": "Create one horizontal 3:2 illustration, 1536x1024. Reference image provides ONLY the adult woman's identity, face, deep chestnut hair with marigold highlights, skin tone, and cinematic painterly style. New peaceful everyday scene: this same adult woman sits on pale composite steps floating through a sea of clouds at early evening in an optimistic solarpunk dreamscape. Meadow planters scatter downy seeds; one seed rests on her open right palm and she looks quietly at it, left hand rests on the step. Environmental long shot, whole figure taking no more than one-third of frame, camera slightly above. She wears opaque peacock-teal relaxed trousers, a white long-sleeved high-neck blouse with rose-pink trim, and a light granite-grey cardigan, all engineered plant-fibre fabric, fully clothed. Her hair is twisted up with a tiny scroll hairpin, small staff-shaped pendant necklace. No weapons, armour, animal features, text or watermark. Soft sunset and warm lamps, clean white composites, greenery, gentle dream mood. Natural anatomy and hands. Preserve reference identity and illustration finish without its clothing.",
+  "actual_outfit": "opaque high-neck blouse, cardigan and full-length trousers",
+  "safety_alternative": true,
+  "retries": [
+   {
+    "result": "blocked",
+    "level": "original"
+   },
+   {
+    "result": "generated",
+    "level": "fully_clothed_alternative"
+   }
+  ]
+ },
+ "imported": "2026-12-16"
+}
