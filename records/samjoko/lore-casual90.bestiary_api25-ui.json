@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "samjoko",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "samjoko_lore_bestiary_api25_f.webp",
+ "ref_sha256": "a28b67d6a660937bdd8ee5bd7af30e928b08ce4bef89d14142e5c2e46d8d6fd0",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_samjoko_bronze_workshop",
+  "ofam": "workwear",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "past_midnight",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "a gilt-bronze workshop in the Goguryeo capital — a low workbench of chisels and fine files, a small charcoal furnace glowing in the corner, pierced round ornaments hanging to cool and a lacquer box of gold leaf",
+  "ownProp": "a round openwork gilt-bronze disc and a fine file",
+  "depth": "layered",
+  "expr": "half_smile",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "a metalworker look fitted to her body — a short black hemp wrap jacket with vermilion bands tied open off one shoulder over a wrapped chest band, a short pleated wrap skirt slit to the thigh, a leather work apron tied at the hip and soft leather shoes",
+  "scene": "she finishes a round openwork sun ornament at her bench, turning the gilt-bronze disc with one hand while the other works a fine file through its flame-shaped cuts",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "samjoko_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — samjoko, the three-legged crow that lives inside the sun, painted within the sun disc of the Goguryeo tomb murals of ancient Korea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the walled capitals, mountain fortresses and river plains of Goguryeo Korea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a gilt-bronze workshop in the Goguryeo capital — a low workbench of chisels and fine files, a small charcoal furnace glowing in the corner, pierced round ornaments hanging to cool and a lacquer box of gold leaf.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a metalworker look fitted to her body — a short black hemp wrap jacket with vermilion bands tied open off one shoulder over a wrapped chest band, a short pleated wrap skirt slit to the thigh, a leather work apron tied at the hip and soft leather shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera slightly above, looking down at her; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a round openwork gilt-bronze disc and a fine file — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: she finishes a round openwork sun ornament at her bench, turning the gilt-bronze disc with one hand while the other works a fine file through its flame-shaped cuts\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — skin marks: a small birthmark shaped like a thin ring on the back of her right shoulder, flat on the skin.\n\nBODY: her samjoko traits stay exactly as in the attached image — her hair ends turn into real, glossy crow feathers with a blue-violet sheen; a small crest of three slender gold-tipped black feathers rises from her crown; and a small tuft of soft black feathers sweeps back behind each ear. She has no wings and no tail. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sun-disc charm — a tiny pierced gilt-bronze disc with three flame points on a red cord) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bird face or beak, bird eyes, feathers on her face, wings, a feather tail, a third leg, bird legs or talons, feathers covering her body, animal ears, horns, flames on her body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/samjoko/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "금동 해 장식 장인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "f215c1e317ab778e0b590d2d110ea068a2411fd11e8fc73d883aca8db20c5f07",
+  "ref_sha256": "a28b67d6a660937bdd8ee5bd7af30e928b08ce4bef89d14142e5c2e46d8d6fd0",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2288,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1424
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2727
+  },
+  "seconds": 22.579,
+  "prompt_sha256": "dc80bbedd63214cc3135266833ac41a9e1b43f86af6833db97cde59bd4b85266",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "416595e9e82f83d2ef90bdab7b1a6690b34eb27a18e7e853f38afb8224159b3f"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}

@@ -1,0 +1,49 @@
+{
+ "creature": "samjoko",
+ "ko": "삼족오",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the samjoko, the three-legged crow that lives inside the sun, painted within the sun disc of the Goguryeo tomb murals of ancient Korea, reimagined as an adult woman — a sun-bearer of a Goguryeo royal palace who raises the gilt sun disc over the courtyard at high noon.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: silk, gilt bronze, polished timber and glossy black-blue feathers.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped warm amber eyes, fully open with the iris clearly visible; thick, straight brows; a small, straight nose; softly full soft coral-rose lips; clear, fair skin with a warm sunlit glow.\nMakeup: a small round vermilion rouge spot on each cheek, a fine dark liner, a gold shimmer on the lids, a soft coral-rose lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, proud shoulders; glossy deep midnight-blue hair tapering into fine feather-like points tipped with gold, worn long and loose down her back, parted in the centre with no bangs, a slim gilt-bronze hairpin topped with a tiny pierced sun disc.\nSkin marks: a small birthmark shaped like a thin ring on the back of her right shoulder — flat on the skin.\nSamjoko traits, part of her own body: her hair ends turn into real, glossy crow feathers with a blue-violet sheen; a small crest of three slender gold-tipped black feathers rises from her crown; and a small tuft of soft black feathers sweeps back behind each ear. She has no wings and no tail. Her face stays entirely human.\nPersonality: proud, punctual and generous — she has never missed a dawn, carries herself like a queen's envoy and bows to no one.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the feather-tipped hair, the small three-feather crest and the feather tufts behind her ears are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — GOGURYEO KOREA\nSilhouette: a wrapped robe cinched by a wide sash, the skirt split for walking.\nCostume: a Goguryeo court wrap robe — a robe of saffron silk with a deep indigo border wrapped across the body and cinched by a wide vermilion sash, its skirt split for walking, with a wide gilt-bronze belt plaque and soft felt shoes; silk and gilt bronze.\nColours: saffron, vermilion and deep indigo, with small accents of gilt bronze.\nExposure (bold): the wrapped robe pulled open at the chest into a deep neckline with natural cleavage and slipped off both shoulders, a band of bare waist above the sash, the split skirt open high over one bare leg to mid-thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the courtyard of a Goguryeo timber palace at high noon: a long hall with a dark tiled roof and painted eaves, vermilion pillars, a swept stone yard and a white-blue sky with a bright sun overhead.\nPower: a thin ring of warm golden light glows around the pierced disc of her standard.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raising a gilt-bronze sun-disc standard on a tall pole beside her, her left hand resting open at her hip; a proud, bright half-smile with a lifted chin.\nLight: bright high noon sun with crisp shadows and warm gold glints on the sun disc and a glossy blue sheen on her hair.\nComposition: her whole figure from the top of her three-feather crest to both feet inside the frame with clear margins, about four-fifths of the image height, her whole standard inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. Goguryeo-era Korean clothing, architecture and materials only — no later Joseon hanbok, no shaman or ritual dress, no readable letters or symbols.\nAvoid: a bird face or beak, bird eyes, feathers on her face, wings, a feather tail, a third leg, bird legs or talons, feathers covering her body, animal ears, horns, flames on her body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1278,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1278
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1621
+  },
+  "seconds": 20.94,
+  "png_sha256": "d3a721494ec380af927c322de97ac2a3c7bfbaf2267916cad7ae21545af9afc6",
+  "prompt_sha256": "e3803bbea3271a3a483516401681aef75e68ae698d3a13402f70692e767c28b9",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "gpt1",
+  "summary": "Palace-courtyard sun-bearer in a wrapped sash robe with an amber gaze and midnight-blue hair, under a high noon sun.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "samjoko_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
