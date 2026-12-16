@@ -1,0 +1,109 @@
+{
+ "atelier": "bestiary",
+ "card": "ureong",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "ureong_lore_bestiary_api25_f.webp",
+ "ref_sha256": "28e6533cfb3f2a2d66fab2229ea1a8e81bb9ecb7b193905704114c78f3f3bf90",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_ureong_cottage_kitchen",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "the busy kitchen of a Joseon farmhouse on a feast day — a big dark earthenware water jar in the corner, an iron cauldron steaming on the clay stove and a long low board crowded with small brass bowls",
+  "ownProp": "a small brass side-dish bowl and a pair of long chopsticks",
+  "expr": "soft_smile",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a kitchen-woman look — a long-sleeved white cotton jeogori closed at the collar, a full ankle-length pale jade ramie skirt, a long chestnut-brown apron and white cotton socks with straw sandals",
+  "scene": "she fills the small brass side-dish bowls at the low board, holding a bowl steady with one hand while the other lays in seasoned greens with a pair of long chopsticks",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "ureong_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Ureong Gaksi, the snail bride of Korean folktale who secretly cooks a poor farmer's meals, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the rice-paddy villages, thatched farm cottages and market towns of Joseon Korea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the busy kitchen of a Joseon farmhouse on a feast day — a big dark earthenware water jar in the corner, an iron cauldron steaming on the clay stove and a long low board crowded with small brass bowls.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a kitchen-woman look — a long-sleeved white cotton jeogori closed at the collar, a full ankle-length pale jade ramie skirt, a long chestnut-brown apron and white cotton socks with straw sandals, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly above, looking down at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a small brass side-dish bowl and a pair of long chopsticks — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she fills the small brass side-dish bowls at the low board, holding a bowl steady with one hand while the other lays in seasoned greens with a pair of long chopsticks\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: bare, dewy skin, a soft natural flush on her cheeks, a sheer rose-pink tint on her lips.\n\nBODY: her snail-bride traits stay exactly as in the attached image — a small flat whorl of mother-of-pearl set smooth in her skin at each temple like a tiny spiral shell; and a faint pearly shimmer along her collarbones and the backs of her hands. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her spiral shell charm — a tiny mother-of-pearl snail shell on a jade-green cord) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snail body, eye stalks or feelers, slimy skin, a shell on her back, grey or green skin, animal ears, a tail, horns, wings. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/ureong/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "잔칫집 반찬 담는 찬모",
+  "level": "low",
+  "example": false
+ },
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  },
+  {
+   "from": "moderate",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "e91a04f8a20df33a25f192bcba28977eaf37a6c23381cc188099ea519646b35c",
+  "ref_sha256": "28e6533cfb3f2a2d66fab2229ea1a8e81bb9ecb7b193905704114c78f3f3bf90",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2210,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1346
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2649
+  },
+  "seconds": 20.185,
+  "prompt_sha256": "e2c4738971a73d5de4a92a939f88a91d4d020fde781bf2d0dabdd151f0c10466",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "6ed37e57f9558543499fb9977119b5a2d084c8a32d9fc23a7ec9d622d70598fa"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
