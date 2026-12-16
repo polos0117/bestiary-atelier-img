@@ -1,0 +1,106 @@
+{
+ "atelier": "bestiary",
+ "card": "liyu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "liyu_lore_bestiary_api25_f.webp",
+ "ref_sha256": "98d1202faa29a114b9f30454615250e2711ed6848be77c747fa62f3777a2a69e",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "sleeves_up",
+   "layer": "vest",
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "ll_liyu_carp_pond",
+  "ofam": "outdoor",
+  "item": "od_fisherman_knit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "midday",
+  "event": "leaf_jump",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "denier": "d80",
+  "lifeMust": true,
+  "expr": "playful",
+  "preset": "pout_kiss_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "petal_lips",
+   "tassel"
+  ],
+  "wcol": true
+ },
+ "file": "liyu_lore_bestiary_api25_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Dragon Gate carp of Chinese legend, the carp that leaps the Yellow River falls at Longmen to become a dragon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the Yellow River gorges, canal towns and lantern-lit capitals of ancient China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a scholar's garden pond — red and gold carp crowding under a zigzag stone bridge, lotus leaves, a moon gate in a whitewashed wall and willow branches trailing in the water.\nEVENT — the picture is about this instant, caught mid-way: she has just jumped into a big raked pile of autumn leaves — caught mid-landing with the leaves bursting up around her arms.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a chunky wool fisherman sweater, knee-length knickers and tall wool socks; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier fine silk; shorts, skirts, leather and other heavy materials stay opaque; styled with sleeves pushed up to the elbows, a fitted vest buttoned over it and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — pearl-white gauze as the dominant colour, with carp-vermilion, pale gold trim and small accents of river-ochre yellow. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: outerwear becomes that age's padded or wool overcoat, wrap or fur-lined vest, closed with ties, toggles or pins. Small touches of her world: lips tinted with a petal stain and a light powder and a knotted tassel ornament hanging from her sash. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly above, looking down at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: asymmetric grin with teeth just showing, one brow raised, eyes narrowed with amusement. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a Tang festival look — a small red flower mark between her brows, a soft peach blush, a soft peach-pink tint on her lips.\n\nBODY: her dragon gate carp traits stay exactly as in the attached image — three small round scales of vermilion and gold on each cheekbone below the outer corner of her eye; a small translucent vermilion fin, no longer than a finger joint, behind each ear; and a single narrow row of gold scales along the outside of each forearm. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her leaping carp charm — a tiny gold carp curled over a two-posted gate on a vermilion cord) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish face, fish lips, bulging eyes, barbels or whiskers, gills, a fish tail, webbed hands, scales covering her face or body, dragon horns, claws, wings. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/liyu/lore-casual1.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "b0d2450a552f66742ee4e23ed7d932639df12ebc5c296bae0255366a367c7e3b",
+  "ref_sha256": "98d1202faa29a114b9f30454615250e2711ed6848be77c747fa62f3777a2a69e",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2620,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1756
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2963
+  },
+  "seconds": 21.506,
+  "prompt_sha256": "41df2d7f878c63c40c603ce581d927462063ef397bf47e64f6268529b44f3f03",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "d0176f09c5c71cc9e5a3cf5afa8fec7f1bc315d89a19a177a4a9136b93279554"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
