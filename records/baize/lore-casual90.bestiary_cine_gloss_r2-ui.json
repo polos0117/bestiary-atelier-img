@@ -1,0 +1,88 @@
+{
+ "atelier": "bestiary",
+ "card": "baize",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "baize_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "af2d572b6ccf67efe84dd51ad840209b14abe021765fbb18aaef69ecc5b7d59a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_baize_painting_studio",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "autumn",
+  "own": "lore",
+  "placeText": "a court painter's studio of Six Dynasties China — a long low table with white silk unrolled across it, small painted beasts drying on bamboo racks, dishes of mineral pigment and a lattice window onto a quiet courtyard",
+  "ownProp": "a fine brush and a square of white silk",
+  "depth": "deep",
+  "view": "glass",
+  "expr": "confident",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a court-painter look fitted to her body — a short ivory silk wrap top crossed low and tied at the side, a high-waisted slate-blue pleated skirt slit to the thigh, a pigment-stained white half-apron and sleeves bound back with a silver cord",
+  "scene": "she paints a small white guardian beast onto a square of silk for a family's gate, holding the silk flat with one hand while her fine brush lays down the last careful strokes of its mane",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "baize_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Bai Ze, the talking white beast of Chinese legend who named every spirit under heaven for the Yellow Emperor, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the palace halls, picture-scroll archives, walled towns and misty eastern seashore of Six Dynasties China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a court painter's studio of Six Dynasties China — a long low table with white silk unrolled across it, small painted beasts drying on bamboo racks, dishes of mineral pigment and a lattice window onto a quiet courtyard.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nOutfit: a court-painter look fitted to her body — a short ivory silk wrap top crossed low and tied at the side, a high-waisted slate-blue pleated skirt slit to the thigh, a pigment-stained white half-apron and sleeves bound back with a silver cord, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a fine brush and a square of white silk — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she paints a small white guardian beast onto a square of silk for a family's gate, holding the silk flat with one hand while her fine brush lays down the last careful strokes of its mane\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft green lash accent, a faint peach blush and pale pink lips; skin marks: a faint cloud-scroll mark in pale silver on her left collarbone, flat on the skin.\n\nBODY: her baize traits stay exactly as in the attached image — one small, smooth pearl-white horn, no longer than a thumb, at the centre of her hairline; and one slender white lion's tail from her lower back, ending in a soft tuft of her hair colour beside her calves. Her face stays entirely human, with two eyes only.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her picture-scroll charm — a tiny rolled scroll of white silk on a silver cord, painted only with small beasts, no writing) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion or ox face, a muzzle, a beard, extra eyes on her face or body, more than one horn, long or curved horns, paws or hooves, fur on her body, wings, extra tails. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/baize/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "액막이 그림 화공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "359b0b4439b518183c5c4f07256166a09491e398174e83f45c0e9c09678f651e",
+  "ref_sha256": "af2d572b6ccf67efe84dd51ad840209b14abe021765fbb18aaef69ecc5b7d59a",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "d9656d3e5ad4fe3925dec1fe2c18add4a2aededc6b2fb874196b5fcba7fb4821",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "observed_deviations": [
+   "Hairpin retained at larger size; composition includes upper hips instead of strict waist crop."
+  ],
+  "retries": [],
+  "regenerated": false,
+  "normalization": {
+   "method": "proportional_lanczos_downscale",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "crop": false
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Bai Ze, the talking white beast of Chinese legend who named every spirit under heaven for the Yellow Emperor, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the palace halls, picture-scroll archives, walled towns and misty eastern seashore of Six Dynasties China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a court painter's studio of Six Dynasties China — a long low table with white silk unrolled across it, small painted beasts drying on bamboo racks, dishes of mineral pigment and a lattice window onto a quiet courtyard.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nOutfit: a court-painter look fitted to her body — a short ivory silk wrap top crossed low and tied at the side, a high-waisted slate-blue pleated skirt slit to the thigh, a pigment-stained white half-apron and sleeves bound back with a silver cord, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a fine brush and a square of white silk — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she paints a small white guardian beast onto a square of silk for a family's gate, holding the silk flat with one hand while her fine brush lays down the last careful strokes of its mane\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft green lash accent, a faint peach blush and pale pink lips; skin marks: a faint cloud-scroll mark in pale silver on her left collarbone, flat on the skin.\n\nBODY: her baize traits stay exactly as in the attached image — one small, smooth pearl-white horn, no longer than a thumb, at the centre of her hairline; and one slender white lion's tail from her lower back, ending in a soft tuft of her hair colour beside her calves. Her face stays entirely human, with two eyes only.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her picture-scroll charm — a tiny rolled scroll of white silk on a silver cord, painted only with small beasts, no writing) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a lion or ox face, a muzzle, a beard, extra eyes on her face or body, more than one horn, long or curved horns, paws or hooves, fur on her body, wings, extra tails. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+ },
+ "imported": "2026-12-16"
+}
