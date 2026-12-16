@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "tsuru",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_api25",
+ "ref": "tsuru_fantasy_bestiary_api25_f.webp",
+ "ref_sha256": "cabb842bcc0ad7b30b548d47217dd4d823da6acc679bbfb6938f370d431d5cb7",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_tailor_atelier",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "night_out",
+  "season": "rainy",
+  "own": "fantasy",
+  "placeText": "the weaving tower of a high-fantasy winter palace — a tall loom of pale wood strung with threads of light, arched windows onto snowy peaks and bolts of white cloth on carved racks",
+  "ownProp": "a spindle of softly glowing white thread",
+  "depth": "deep",
+  "expr": "soft_smile",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a court-weaver look fitted to her body — a cropped white brocade bodice laced over a pale ice-blue silk bandeau, a short black velvet skirt slit at one side, a silver thread belt and soft white boots",
+  "scene": "she winds enchanted thread for the loom, standing beside it and drawing a strand of pale light off the spindle with both hands",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "tsuru_fantasy_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — crane wife of the Japanese folktale, the rescued crane who returns as a woman and secretly weaves white cloth from her own feathers, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: the weaving tower of a high-fantasy winter palace — a tall loom of pale wood strung with threads of light, arched windows onto snowy peaks and bolts of white cloth on carved racks.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nOutfit: a court-weaver look fitted to her body — a cropped white brocade bodice laced over a pale ice-blue silk bandeau, a short black velvet skirt slit at one side, a silver thread belt and soft white boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a spindle of softly glowing white thread — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she winds enchanted thread for the loom, standing beside it and drawing a strand of pale light off the spindle with both hands\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a porcelain base, a fine black liner drawn out like a feather tip, a soft petal-pink lip; skin marks: a faint silver feather pattern glimmering along her right shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim silver circlet with a single round red garnet set at the crown of her head) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a shuttle blade) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, a bird face, a long bird neck, feathers on her face or a bald red patch of skin on her head, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/tsuru/fantasy-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "겨울 궁정 직조사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "d78c413851fc2c42def4bed1e604dc10889b2969a22a7247acc7e95f5b1add98",
+  "ref_sha256": "cabb842bcc0ad7b30b548d47217dd4d823da6acc679bbfb6938f370d431d5cb7",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2501,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1637
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2844
+  },
+  "seconds": 18.681,
+  "prompt_sha256": "2bfeb5117f4252becadde643e149cedb254bede2a30ce5070facd0c85abb8ade",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "5a86706d3ef87f799abe45fce66af1679fa58fa0c52394526006f0fb0e63f908"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
