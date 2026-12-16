@@ -1,0 +1,48 @@
+{
+ "creature": "tsuru",
+ "ko": "학 아내",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the crane wife of the Japanese folktale, the rescued crane who returns as a woman and secretly weaves white cloth from her own feathers, reimagined as an adult woman — a marsh guide of a high-fantasy winter fen who leads lost travellers across the ice by lantern light.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a round, soft face with full cheeks and a small rounded chin; long almond-shaped clear ice-blue eyes, fully open with the iris clearly visible; thin, straight brows, a small nose with a delicately pointed tip, a generous mouth whose corners lift easily, lips of soft petal-pink; very fair, porcelain-smooth skin with a cool glow.\nMakeup: a porcelain base, a fine black liner drawn out like a feather tip, a soft petal-pink lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long, graceful neck and softly sloping shoulders; smooth, fine deep midnight-blue hair with a feather-like sheen, its ends tipped with frost-white like a crane's flight feathers, swept over one shoulder from a deep side part, with blunt straight bangs, a thin red silk cord binding the ends.\nSkin marks: a faint silver feather pattern glimmering along her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a slim silver circlet with a single round red garnet set at the crown of her head, two long white feathers tipped with black sweeping back from it; a wide sash of shimmering white feather-woven silk knotted at the back of her waist, its long trailing ends tipped with black, and a small wooden loom shuttle hanging from it on a red cord. Her weapon carries the third sign: a shuttle blade — a long, slim double-pointed blade of pale silver shaped like a loom shuttle, a spool of shining white thread set in its hollow centre and trailing from its tip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, graceful and deeply grateful — she repays every kindness many times over and asks only that her one secret be kept.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a full-length hooded cloak closed at the throat and falling to the ankles, parted at the front over a short fitted dress.\nDetails: crane-white silk brocade woven with a feather pattern, glossy black velvet bands at the edges, silver thread embroidery of drifting feathers, dove-grey fur trim, a red garnet clasp at the collar, pale ice-blue silk lining.\nColours: wingtip-black as the dominant colour, with crane-white and dove-grey, platinum trim and small accents of pale ice-blue.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, the dress short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a frozen fen in a high-fantasy winter kingdom at dusk: a narrow path of pale ice winding between snow-laden reeds and bare black alders, will-o'-the-wisp lights far off over the marsh and the lit windows of a distant inn.\nPower: a slow spiral of snowflakes and small white feathers circles her lantern.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raising a small lantern of frosted glass, her left hand lifting the trailing sheer panel of her dress clear of the snow, calm, gentle eyes with a faint, serene closed-lip smile.\nLight: deep blue winter dusk, warm lantern glow on the snow around her, the first stars above the reeds.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crane or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak, a bird face, a long bird neck, feathers on her face or a bald red patch of skin on her head, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1352,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1352
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1695
+  },
+  "seconds": 16.14,
+  "png_sha256": "fede1f019ca40b799551fe683353f9e8aeb3bfd6ad2f1ff36827914811eea274",
+  "prompt_sha256": "a9223b5a8d7687468089f86ae3ac7e2d1a52fc82b0747ddfbf86786d7185670d",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours2",
+  "sil": "hooded_cloak",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "tsuru_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
