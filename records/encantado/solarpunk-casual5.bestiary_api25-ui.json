@@ -1,0 +1,116 @@
+{
+ "atelier": "bestiary",
+ "card": "encantado",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_api25",
+ "ref": "encantado_solarpunk_bestiary_api25_f.webp",
+ "ref_sha256": "cf93210a033286b825ba42b47382a6b0acaf3268e5874fef7902eaa3beb0233f",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_carousel",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_slit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "reach",
+  "left": "chest_hand",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "night_out",
+  "season": "autumn",
+  "spot": "left_third",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Sinestro",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "half_smile",
+  "preset": "reach_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "encantado_solarpunk_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — encantado, the pink river dolphin of Amazon folklore who comes ashore in white to dance at riverside festas, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: a carousel at rest in a leafy plaza between vertical-forest towers, carved timber horses on slim white poles under a solar-cloth canopy strung with warm bulbs.\nSeason: autumn — cool, clear air and turning leaves.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Sinestro from DC Comics, reinterpreted as a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Sinestro's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand reaches gently toward the camera — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests lightly on her collarbone — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a delicate fine-line wave-and-lily tattoo around her left wrist, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dolphin face, a beak or snout, a blowhole on her face, fins or glossy grey dolphin skin on her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-16",
+ "record": "records/encantado/solarpunk-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "2da8297fab851593966212ac55a09a91c4d5d847dc576f3926821a8e4627ec55",
+  "ref_sha256": "cf93210a033286b825ba42b47382a6b0acaf3268e5874fef7902eaa3beb0233f",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2319,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1455
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2662
+  },
+  "seconds": 18.747,
+  "prompt_sha256": "6894ab713a81a230ab86d08df53b2fa77f47b90e3d2c366e28da39c93ff4c4db",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "485f5f4132f06b7dd3ad4b86072f2d951731feb93b45a7b96b32e79ce1ff961a"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Sinestro",
+   "cut": "festival"
+  }
+ },
+ "imported": "2026-12-16"
+}
