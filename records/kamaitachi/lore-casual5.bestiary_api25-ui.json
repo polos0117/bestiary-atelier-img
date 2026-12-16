@@ -1,0 +1,122 @@
+{
+ "atelier": "bestiary",
+ "card": "kamaitachi",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "kamaitachi_lore_bestiary_api25_f.webp",
+ "ref_sha256": "ec814bb8adb9faa60fc8739dc2c637707bcb358f89993c7bbaa76e6fe3431228",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_kamaitachi_smithy",
+  "ofam": "game_cosplay",
+  "item": "gc_lingerie__lg_tri_bralette",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "winter",
+  "light": "top",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Ultron",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__lg_tri_bralette",
+    "design": "lingerie.lg_tri_bralette",
+    "ko": "삼각 브라렛 세트",
+    "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_tri_bralette"
+    }
+   }
+  },
+  "expr": "half_smile",
+  "preset": "lean_in_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "kamaitachi_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kamaitachi, the sickle-weasel yokai of Japan's snow country who rides the whirlwind and is gone in a single stroke, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snowy mountain villages, steep pampas slopes and old highway passes of Edo-period Hida and Shinano, in Japan's snow country. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a village blacksmith's forge in Edo Japan — a charcoal fire glowing in the hearth, a worn anvil and rows of finished sickles hanging on the timber wall.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Ultron from Marvel Comics, reinterpreted as a lingerie set with a soft triangle bralette and matching mid-rise briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Ultron's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small crescent-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nBODY: her kamaitachi traits stay exactly as in the attached image — two small, rounded weasel ears of short white fur, pale pink inside, set low in her hair; and one long, slender weasel tail of sleek white fur with a black tip, curving from her lower back behind her legs. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a weasel face or muzzle, whiskers, an animal nose, fangs, claws or blades growing from her hands, fur on her face or body, more than one tail, human ears as well as the weasel ears, blood, cuts or wounds. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/kamaitachi/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "1112168ece4314dc9e1c3762749c28e9c185415443de13b1e0b0f011cfcaa928",
+  "ref_sha256": "ec814bb8adb9faa60fc8739dc2c637707bcb358f89993c7bbaa76e6fe3431228",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2359,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1495
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2702
+  },
+  "seconds": 17.497,
+  "prompt_sha256": "a051257927293e4416f0f6359ecc331bac5777145b799d936644fb15c5a3888a",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "5bd1c378748ed719d1da3b0a1ed5c49b20354cdd16530e4327c65b2984c32dfa"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Ultron",
+   "cut": "lingerie"
+  }
+ },
+ "imported": "2026-12-16"
+}

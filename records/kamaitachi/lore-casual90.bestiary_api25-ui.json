@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "kamaitachi",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "kamaitachi_lore_bestiary_api25_f.webp",
+ "ref_sha256": "ec814bb8adb9faa60fc8739dc2c637707bcb358f89993c7bbaa76e6fe3431228",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_kamaitachi_medicine_shop",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_am",
+  "season": "spring",
+  "own": "lore",
+  "placeText": "the counter of a small medicine shop in a snow-country post town — tall wooden cabinets of small drawers without labels, rows of clamshells on the counter, dried herbs hanging from the beams",
+  "ownProp": "a small wooden spatula and an open clamshell of salve",
+  "expr": "relieved",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a salve-seller look fitted to her body — a short indigo cotton kimono jacket worn open off one shoulder over a wrapped white chest band, a short blue-grey wrap skirt slit to the thigh, a narrow hemp sash and straw sandals",
+  "scene": "she fills clamshells with fresh pale green salve at the counter, scooping the salve with a small wooden spatula and holding each open shell steady in her other hand",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "kamaitachi_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kamaitachi, the sickle-weasel yokai of Japan's snow country who rides the whirlwind and is gone in a single stroke, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snowy mountain villages, steep pampas slopes and old highway passes of Edo-period Hida and Shinano, in Japan's snow country. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the counter of a small medicine shop in a snow-country post town — tall wooden cabinets of small drawers without labels, rows of clamshells on the counter, dried herbs hanging from the beams.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nOutfit: a salve-seller look fitted to her body — a short indigo cotton kimono jacket worn open off one shoulder over a wrapped white chest band, a short blue-grey wrap skirt slit to the thigh, a narrow hemp sash and straw sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a small wooden spatula and an open clamshell of salve — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she fills clamshells with fresh pale green salve at the counter, scooping the salve with a small wooden spatula and holding each open shell steady in her other hand\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a bare winter face, a soft peach flush across her nose and cheeks from the cold, a pale peach lip; skin marks: a small crescent-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nBODY: her kamaitachi traits stay exactly as in the attached image — two small, rounded weasel ears of short white fur, pale pink inside, set low in her hair; and one long, slender weasel tail of sleek white fur with a black tip, curving from her lower back behind her legs. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her twin sickles — a tiny pair of crossed silver sickle charms on a white cord) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a weasel face or muzzle, whiskers, an animal nose, fangs, claws or blades growing from her hands, fur on her face or body, more than one tail, human ears as well as the weasel ears, blood, cuts or wounds. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/kamaitachi/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "역참 마을 고약 장수",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "6f9ab50f2dfecbaf36b6e330814eb9953b5a2dc1dcaee3e86b76db8c598fe257",
+  "ref_sha256": "ec814bb8adb9faa60fc8739dc2c637707bcb358f89993c7bbaa76e6fe3431228",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2325,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1461
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2764
+  },
+  "seconds": 23.746,
+  "prompt_sha256": "c7d5ffea885b2eddac6a53475d513e7bd026204fbb42a4a0381290f854b1c735",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "5bd1c378748ed719d1da3b0a1ed5c49b20354cdd16530e4327c65b2984c32dfa"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
