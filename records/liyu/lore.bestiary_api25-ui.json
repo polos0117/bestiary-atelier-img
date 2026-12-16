@@ -1,0 +1,48 @@
+{
+ "creature": "liyu",
+ "ko": "용문 잉어",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Dragon Gate carp of Chinese legend, the carp that leaps the Yellow River falls at Longmen to become a dragon, reimagined as an adult woman — a lantern dancer of the Tang capital, who carries the leaping fish lantern on Lantern Festival night.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: the smooth sheen of dyed silk, the raised glint of gold-woven brocade, the pale waxy skin of old bamboo, and wet rock shining in river spray.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large, wide-set soft coral-orange eyes, fully open with the iris clearly visible; thin, straight brows, a small, straight nose, a cat-like mouth with upturned corners, lips of soft peach-pink; a tiny beauty mark beside her left eyebrow; warm, light skin with a healthy peach flush.\nMakeup: a Tang festival look — a small red flower mark between her brows, a soft peach blush, a soft peach-pink tint on her lips.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, springy shoulders and long, quick limbs; sleek, glossy bright koi-orange hair whose ends flick outward like a carp's tail fin, tipped with pearl-white, twisted into two buns high on her head, with long side-swept bangs, bound with a vermilion silk cord, a short gold hairpin tipped with a single red lacquer scale.\nDragon Gate carp traits, part of her own body: three small round scales of vermilion and gold on each cheekbone below the outer corner of her eye; a small translucent vermilion fin, no longer than a finger joint, behind each ear; and a single narrow row of gold scales along the outside of each forearm. Her face stays entirely human.\nPersonality: bold, stubborn and bright — she always takes the upstream road and tries the same leap again the moment she falls short.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the cheek scales, the two small ear fins and the forearm scales are the only unhuman details.\n\n3. COSTUME AND EQUIPMENT — ANCIENT CHINA — HAN TO TANG\nSilhouette: a very short cross-collared jacket tied at the chest above a full skirt tied high at the waist and falling to the ankles.\nCostume: a Tang lantern-dancer's dress — a short fitted blouse of carp-vermilion silk above a long, full skirt of pearl-white silk gauze tied high at the waist, with deep front pleats and a carp-vermilion hem, a long sheer scarf looped over both arms, a pale gold belt of linked scale plaques, river-ochre yellow wrist ribbons and cloud-toed slippers; silk, gauze and gilt.\nColours: pearl-white gauze as the dominant colour, with carp-vermilion, pale gold trim and small accents of river-ochre yellow.\nExposure (bold): the short blouse cut low into a deep neckline with natural cleavage, a bare band of midriff above the skirt, the sheer scarf slipping off one bare shoulder, the front pleats parting over a bare leg to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a broad avenue of Tang Chang'an on Lantern Festival night: tall lantern trees and wheels hung with hundreds of round silk lanterns, long streamers without writing, a procession of glowing lanterns winding away behind her.\nPower: small sparks of gold light rise from the fish lantern.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raising a slim bamboo pole topped with a glowing fish-shaped lantern of vermilion and gold silk, her left hand lifting the trailing end of her gauze drape, clear, steady eyes with a faint closed-lip smile, quietly sure of herself.\nLight: deep blue night, warm red-gold lantern glow from every side.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, everything she holds, the whole pole included, and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, carp, dragon or other animal. No captions, lettering, logo, watermark or frame border. Han- and Tang-dynasty Chinese clothing, boats, architecture and materials only — no Ming or Qing dress, no qipao, no readable characters or symbols.\nAvoid: a fish face, fish lips, bulging eyes, barbels or whiskers, gills, a fish tail, webbed hands, scales covering her face or body, dragon horns, claws, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1343,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1343
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1686
+  },
+  "seconds": 16.577,
+  "png_sha256": "de28b94a8f7fe2567b82ad4f176f47158e5a8a1f0bcdf1772ce8749012a56776",
+  "prompt_sha256": "790e447e5d41ac7a318f77c628a9d674f7b6920cc8813822aa12e1b0ea3227ee",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours2",
+  "sil": "jacket_full_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "liyu_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
