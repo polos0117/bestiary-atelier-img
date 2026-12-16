@@ -1,0 +1,48 @@
+{
+ "creature": "ureong",
+ "ko": "우렁각시",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Ureong Gaksi, the snail bride of Korean folktale who secretly cooks a poor farmer's meals, reimagined as an adult woman — the secret cook of a poor farmer's cottage, who slips out of the water jar to set his table.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: the soft matte weave of cotton and ramie, the dark wet glaze of an earthenware jar, the warm gleam of brass, and a faint mother-of-pearl shimmer on her skin.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; long dark river-stone brown monolid eyes with no visible eyelid crease, fully open with the iris clearly visible; thick, straight brows, a short snub nose, small, bow-shaped soft rose-pink lips; a tiny beauty mark under her right eye; fair, dewy skin with a faint pearly glow.\nMakeup: bare, dewy skin, a soft natural flush on her cheeks, a sheer rose-pink tint on her lips.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, gentle shoulders and small, neat hands; smooth, glossy dark shell-chestnut brown hair with a pearly pale nacre-pink sheen, one lock at her temple curling into a small spiral, woven into a single long braid down her back, parted in the centre with no bangs, a jade-green cotton ribbon tied into it, a plain jade hairpin tipped with a tiny spiral shell.\nSnail-bride traits, part of her own body: a small flat whorl of mother-of-pearl set smooth in her skin at each temple like a tiny spiral shell; and a faint pearly shimmer along her collarbones and the backs of her hands. Her face stays entirely human.\nPersonality: quiet, diligent and warm — she leaves a hot meal rather than wait for thanks, and slips away the moment she is noticed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two pearly whorls and the faint shimmer are the only unhuman details.\n\n3. COSTUME AND EQUIPMENT — JOSEON KOREA\nSilhouette: a very short cross-collared jacket tied at the chest above a full skirt tied high at the waist and falling to the ankles.\nCostume: Joseon farm-wife dress — a short white cotton jeogori with a jade-green breast ribbon above a full chima of pale paddy-jade ramie tied high at the waist with deep pleats, its outer hem gathered up and tucked into a chestnut-brown waist cord for work, straw sandals; cotton, ramie and straw.\nColours: soft white cotton and pale paddy-water jade, chestnut-brown, with small accents of pearly pink.\nExposure (bold): the jeogori cut very short and tied loosely, the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, a bare band of midriff above the skirt, the tucked-up hem baring one leg to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the kitchen yard of a thatched Joseon farm cottage: a big dark earthenware water jar by the kitchen door, one empty spiral shell on its wet rim, an iron cauldron steaming on a clay stove, green rice paddies shining beyond a brushwood fence.\nPower: a few bright drops of water hang in the air above the water jar, each holding a tiny rainbow.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, a small round wooden meal table carried level before her, her right hand and her left hand each gripping its rim, rice and side dishes steaming on it, soft, calm eyes with a small closed-lip smile, a little shy.\nLight: warm late-afternoon sun slanting across the yard, steam glowing gold above the cauldron.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, everything she carries and both hands inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snail or other animal. No captions, lettering, logo, watermark or frame border. Joseon-era Korean folk clothing, tools, architecture and materials only — no modern objects, no readable letters or symbols.\nAvoid: a snail body, eye stalks or feelers, slimy skin, a shell on her back, grey or green skin, animal ears, a tail, horns, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1353,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1353
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1696
+  },
+  "seconds": 17.223,
+  "png_sha256": "0c462ee9cba08231a3eba702ed058da19143c5e4187bcce6a61a268871f5ddfa",
+  "prompt_sha256": "882e6caae358b01323d58fd680d79b64c004c5f018f2d87cb3eb3a7302a2fc8b",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours1",
+  "sil": "jacket_full_skirt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "ureong_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
