@@ -1,0 +1,48 @@
+{
+ "creature": "ninki_nanka",
+ "ko": "닌키 난카",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the ninki nanka, the mirror-crested river dragon of Mandinka legend from the mangrove creeks of the Gambia River, reimagined as an adult woman — a river cartographer of a steam-age survey office, charting the mangrove channels.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined West African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; soft, gently downturned cool grey eyes, fully open with the iris clearly visible; softly arched brows, a small nose with an upturned tip, a cat-like mouth with upturned corners, lips of soft rose-beige; deep brown skin with a warm sheen from the river damp.\nMakeup: a light gold shimmer, a soft dark liner, a soft rose-beige lip.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long-limbed, with relaxed shoulders; moss-green hair in long, fine twists, a few wrapped in cream thread that glints like moving water, swept over one shoulder from a deep side part, with long side-swept bangs, a leather band wound with brass wire around a few twists.\nSkin marks: a small fine-line wave tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a riveted brass headband rising into a fan-shaped crest of thin polished-steel fins at the crown, a small round glass lens set at its centre; a long scarf of overlapping verdigris-green enamelled scale-plates wound from her shoulder to her hip and trailing to the deck behind her like a tail — a scarf, not part of her body. Her weapon carries the third sign: a steam-glaive — a long iron-shafted glaive with a fan-shaped blade of polished steel like a dragon's crest, a small brass pressure chamber at the grip venting steam. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene and unhurried — she keeps to the quiet backwaters and guards the river's creatures with a patience as long as the tides.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long white canvas laboratory coat worn open over a waistcoat-corset and a short split skirt, laced boots.\nDetails: riveted brass trim, quilted indigo canvas panels in a scale pattern, a fringe of small brass discs at the hips, cowrie-shell buttons, a belt of small pressure gauges, verdigris-green enamel clasps.\nColours: oxblood leather as the dominant colour, with deep indigo and cream, copper trim and small accents of verdigris green.\nExposure (bold): the corset beneath cut into a deep neckline with natural cleavage, bare thighs below the short skirt inside the open coat. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the map room of a steam-age river survey office: long tables of hand-drawn charts with no readable text, brass instruments, a tall window over the river harbour with steamers at the quay, rain on the glass.\nPower: fine rain-mist and small glints of lamplight drift slowly around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a brass surveying compass up by its chain, her left hand pressing a rolled chart against her hip, a calm, serene gaze with a faint, gentle closed-lip smile.\nLight: grey rainy daylight through the tall window, warm lamplight on the brass instruments.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole glaive and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon, crocodile or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dragon or crocodile face, a snout, scales on her face or slit reptile pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1307,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1307
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1650
+  },
+  "seconds": 17.345,
+  "png_sha256": "b8a94619da774cc1c17d3502573d28deb45013c357b868fbc5f0be9331994493",
+  "prompt_sha256": "fa15de10c7e29167d6af282e5ad1b3ca9eb0a8331f70c6f5aaf6b29e3f34a9b7",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours2",
+  "sil": "lab_coat",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "ninki_nanka_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
