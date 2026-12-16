@@ -1,0 +1,49 @@
+{
+ "creature": "bulgae",
+ "ko": "불개",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the bulgae, the fire dog of Korean folktale, sent out from the Dark Country to fetch the sun and the moon — the reason for every eclipse, reimagined as an adult woman — a night watcher of a Joseon hillside who keeps an ember pot burning through a lunar eclipse above the rice terraces.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: cotton, hemp, glazed clay and glowing embers.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a gently long oval face with a slender jaw; deep sapphire-blue cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows; a small button nose with a rounded tip; thin soft peach-pink lips with a defined cupid's bow; light, warm-toned skin with a wind-flushed glow.\nMakeup: a soft bronze shimmer on the lids, a fine brown liner, a cold-flushed blush, a soft peach-pink lip.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, ready shoulders; thick, slightly shaggy warm chestnut-brown hair with singed-looking copper tips, pinned into an elegant updo, a few strands falling at her neck, with parted curtain bangs, a black cotton cord with two small beads, one ember-orange and one frost-blue.\nSkin marks: a small birthmark shaped like a bitten disc on the inside of her right wrist — flat on the skin.\nBulgae traits, part of her own body: two upright, softly pointed dog ears rising from her hair, furred in her hair colour with pale inner fur; and one plumed dog tail from her lower back, curled in a loose ring over her hip, its tip tinted like her hair tips. Her face stays entirely human — no muzzle, dog nose or fangs.\nPersonality: loyal, tireless and stubborn — she never abandons an errand however often it fails, hot-tempered but honest and gentler than her reputation.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two dog ears and the single curled tail are the only extra parts; she has no human ears.\n\n3. COSTUME AND EQUIPMENT — JOSEON KOREA\nSilhouette: a long, full skirt tied high just above the bust, falling straight to the floor under a short open jacket.\nCostume: a Joseon hill-farm outfit — a very short open jeogori of faded indigo hemp over a long full chima of undyed cotton tied high above the bust, a red cotton cord at the waist and straw shoes; hemp and cotton.\nColours: faded indigo, undyed cream and ember red, with small accents of copper.\nExposure (bold): the short jeogori left open and slipped off both shoulders, the chima tied low enough to leave a deep neckline with natural cleavage, the long skirt slit high up one side over a bare leg to mid-thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a stepped rice-terrace hillside of Joseon on a lunar-eclipse night: flooded terraces mirroring the sky, a small thatched watch hut, bare mountain ridges and the full moon bitten to a dim copper-red disc high above.\nPower: a few orange sparks rise from her ember-pot and drift up toward the darkened sun.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding up a small clay ember pot with orange sparks rising from it, her left hand holding the edge of her jacket; a calm, steady smile with watchful eyes.\nLight: the dim copper light of the eclipsed moon with the warm orange glow of her ember pot on her face and bare shoulders.\nComposition: her whole figure from the tips of her upright dog ears to both feet inside the frame with clear margins, about four-fifths of the image height, her whole tail and ember pot inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dog or other animal. No captions, lettering, logo, watermark or frame border. Joseon-era Korean folk clothing, tools, architecture and materials only — no modern objects, no court or ritual dress, no readable letters or symbols.\nAvoid: a dog face, muzzle or snout, a dog nose, fangs, whiskers, paws or claws, fur on her face or body, floppy ears, human ears too, more than one tail, flames on her body, burns or frostbite, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1295,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1295
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1638
+  },
+  "seconds": 16.888,
+  "png_sha256": "16fcaf9c13cd0a8d2e0f68ac584b00b6f8625100b2cf13b8f132b07de8f45cd1",
+  "prompt_sha256": "e4556dfc6d28f61b0f4c7e133132c8f6238887531f5f0189d970b10466f473e9",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "gpt2",
+  "summary": "Hillside rice-terrace watcher in a high-waisted chima with a short open jacket and an ember pot, sapphire eyes, chestnut updo, on a lunar-eclipse night.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "bulgae_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
