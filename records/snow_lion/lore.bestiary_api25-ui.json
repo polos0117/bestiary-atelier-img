@@ -1,0 +1,49 @@
+{
+ "creature": "snow_lion",
+ "ko": "설사자",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the snow lion, the white celestial lion of the Tibetan snow mountains with a turquoise mane, who leaps from peak to peak in fearless joy, reimagined as an adult woman — a dancer of the high summer pasture who leads a bounding circle dance below the snow peaks at noon.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Tibetan adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: wool, cotton, coral and turquoise beads and wind-kissed fur.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped vivid emerald-green eyes, fully open with the iris clearly visible; thick, straight brows; a small button nose with a rounded tip; softly full soft coral-rose lips; warm light-tan skin with a wind-kissed rosy flush high on her cheeks.\nMakeup: a wind-kissed rosy flush high on her cheeks, a fine brown liner, a soft golden shimmer, a soft coral-rose tint on her lips.\nBody and hair: a compact torso over very long legs, with a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, open, easy shoulders and a light, springing carriage; a thick mane of softly curling dark plum-violet hair, its curled ends touched with turquoise, worn long and loose down her back, with blunt straight bangs, a few small turquoise and coral beads braided into one lock.\nSkin marks: a small snowflake-shaped birthmark on her left collarbone — flat on the skin.\nSnow lion traits, part of her own body: two small, rounded lion ears of short white fur with turquoise tufts inside, set in her mane of hair; and one long, slender lion tail of white fur from her lower back, ending in a curling turquoise tuft. Her face stays entirely human.\nPersonality: fearless, sunny and playful — she bounds through the cold as if it were a game, carries herself with an easy nobility, and lifts the spirits of everyone who climbs beside her.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two small ears and the single tufted tail are the only animal parts; she has no human ears.\n\n3. COSTUME AND EQUIPMENT — TIBETAN PLATEAU\nSilhouette: a laced fitted bodice over many tiered layers of full skirt to mid-calf, a shawl over the shoulders.\nCostume: a Tibetan plateau festival outfit — a very short fitted open jacket of rust-red wool with a deep collar over a long full skirt of many tiers of striped wool in red, ochre and indigo, a woven sash, a coral-and-turquoise bead necklace and soft leather boots; wool and leather.\nColours: rust red, ochre, indigo and cream, with small accents of turquoise and coral.\nExposure (bold): the short jacket slipped off both shoulders over a deep neckline with natural cleavage, the long tiered skirt tied low to leave a bare midriff gap and slit high up one side over a bare leg to mid-thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a high summer pasture of the Tibetan plateau at noon: short green turf starred with tiny alpine flowers, a black yak-hair tent and grazing yaks far off, a turquoise lake and a wall of snow peaks under a deep blue sky.\nPower: a sparkle of wind-blown snow crystals drifts down from the peaks and glitters around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a long wool-tasselled staff upright beside her, her left hand held out open in a dance pose; a fearless, sunny laugh with bright eyes.\nLight: bright clear high-altitude sun with crisp shadows, glints of wind-blown snow and a bright rim along her hair.\nComposition: her whole figure from the tips of her small lion ears to both feet inside the frame with clear margins, about four-fifths of the image height, her whole tail and staff inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion or other animal. No captions, lettering, logo, watermark or frame border. everyday Tibetan plateau herders' and townspeople's clothing, tents and tools only — no monastic robes, ritual objects, prayer flags or temple buildings, no modern items, no readable letters or symbols.\nAvoid: a lion face or muzzle, whiskers, an animal nose, fangs, paws or claws, fur on her face or body, a four-legged lion body, more than one tail, human ears as well as the lion ears, wings, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1293,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1293
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1636
+  },
+  "seconds": 17.62,
+  "png_sha256": "4daa43fbe2f9a005aca563aba3305e4926e48fd48f23218f394acc289bfe4000",
+  "prompt_sha256": "298cc9c19c4bee2943f1e230792ec2eebe3669d3ce24e00c98b3d5aa93d8a9fd",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "gpt1",
+  "summary": "Plateau dancer in a layered striped skirt and a short open jacket, emerald eyes, plum-violet loose mane, on a sunlit pasture with snow peaks.",
+  "free_by": "claude",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "snow_lion_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
