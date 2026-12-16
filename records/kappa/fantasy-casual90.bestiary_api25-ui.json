@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "kappa",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_api25",
+ "ref": "kappa_fantasy_bestiary_api25_f.webp",
+ "ref_sha256": "3d5c6df75f8b25289e39280570779f15bae2c8b23f2d67df296c2c493f2a81e2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_academy_lounge",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "spring",
+  "own": "fantasy",
+  "placeText": "the practice gallery of a water-mages' academy in a high-fantasy river city — arched windows over a green canal, stone basins of still water, shelves of glass flasks and bamboo in glazed pots",
+  "ownProp": "a round glass flask with an orb of water turning inside it",
+  "spot": "right_third",
+  "depth": "layered",
+  "expr": "soft_smile",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "an apprentice look fitted to her body — a cropped river-teal wool bodice laced over a cream linen bandeau, a short cucumber-green pleated skirt, a bamboo-yellow cord belt and buckle shoes",
+  "scene": "she practises her water charm, holding a round glass flask up beside her face while the orb of water inside it spins slowly under her gaze",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "kappa_fantasy_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — kappa, the Japanese river yōkai with a water-filled dish on her crown, who loves cucumbers and never refuses a sumo bout, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: the practice gallery of a water-mages' academy in a high-fantasy river city — arched windows over a green canal, stone basins of still water, shelves of glass flasks and bamboo in glazed pots.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: an apprentice look fitted to her body — a cropped river-teal wool bodice laced over a cream linen bandeau, a short cucumber-green pleated skirt, a bamboo-yellow cord belt and buckle shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a round glass flask with an orb of water turning inside it up beside her face; it is all she holds.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\nScene note: she practises her water charm, holding a round glass flask up beside her face while the orb of water inside it spins slowly under her gaze\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a fresh peach blush, a soft teal shimmer at the outer corners of her eyes, a soft coral-pink lip; skin marks: a faint, softly glowing ripple pattern along her left collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a small shallow dish of jade-green enamel worn flat on her crown like a tiny cap) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a tide staff) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, a turtle or frog face, green, blue or scaly skin, bulging eyes, a wide frog mouth or a bald crown, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/kappa/fantasy-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "물 마법 견습생",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "57dc1140168bdd10c65f922c704be36bec1e1020e681e8967768364178e8a2ed",
+  "ref_sha256": "3d5c6df75f8b25289e39280570779f15bae2c8b23f2d67df296c2c493f2a81e2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2440,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1576
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2879
+  },
+  "seconds": 18.854,
+  "prompt_sha256": "6f4cc3bb34dafe67597995fb30532fee39ce244fb0cef4199fdb4b66e4175779",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "3272419b2263cead956e8a743cd6649e8bad24540ac02bd37b0b98763eea2c3d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
