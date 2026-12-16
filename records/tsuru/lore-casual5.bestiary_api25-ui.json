@@ -1,0 +1,124 @@
+{
+ "atelier": "bestiary",
+ "card": "tsuru",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "tsuru_lore_bestiary_api25_f.webp",
+ "ref_sha256": "d5e52a5884a10a534335a4878a0e0857a506693d6a150898530f947699c260fb",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "pc_bang",
+  "ofam": "game_cosplay",
+  "item": "gc_bodysuit__bodysuit",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "stretch_overhead",
+  "left": "stretch_overhead",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "night_out",
+  "season": "autumn",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "cosplay": {
+   "source": "game",
+   "game": "world_of_warcraft",
+   "character": "Vereesa Windrunner",
+   "cut": "bodysuit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bodysuit__bodysuit",
+    "design": "lingerie.bodysuit",
+    "ko": "보디수트",
+    "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "bodysuit"
+    }
+   }
+  },
+  "expr": "half_smile",
+  "preset": "pin_stretch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "tsuru_lore_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — crane wife of the Japanese folktale, the rescued crane who returns as a woman and secretly weaves white cloth from her own feathers, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a PC-bang gaming booth — a padded gaming chair before twin glowing monitors and a backlit keyboard, rows of booths behind her in neon-blue light.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Vereesa Windrunner from World of Warcraft, reinterpreted as a lingerie bodysuit with a scooped neckline, wide straps and lace side panels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Vereesa Windrunner's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both arms stretch high above her head, hands loosely clasped, in a long lazy stretch.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small feather-shaped birthmark below her left collarbone, flat on the skin.\n\nBODY: her crane traits stay exactly as in the attached image — a few small, soft white feathers growing among the hair at her temples and nape, the longest tipped with black; a narrow cuff of soft white feathers around each wrist like a sleeve trim; and one coin-sized spot of smooth red down on the very crown of her head, like a red silk ornament in her hair. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, a bird face, a long bird neck, wings, bird legs or clawed feet, a feathered body, feathers on her face, a bald red patch of skin, plucked or wounded skin.",
+ "date": "2026-12-16",
+ "record": "records/tsuru/lore-casual5.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "a63f41a488ac9ab396be07610a7f10990ea181f0861d7a2b78718c39ec07e1bf",
+  "ref_sha256": "d5e52a5884a10a534335a4878a0e0857a506693d6a150898530f947699c260fb",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2264,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1400
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2607
+  },
+  "seconds": 19.973,
+  "prompt_sha256": "4b60d3a221619e75b45cb6c9d8b39042312b050242156de4120843006180baf1",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "7caed4093fe0d43c7c48290898faab006efedbd3d197646b8547eabf4a0979d0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "cosplay": {
+   "source": "game",
+   "game": "world_of_warcraft",
+   "character": "Vereesa Windrunner",
+   "cut": "bodysuit"
+  }
+ },
+ "imported": "2026-12-16"
+}

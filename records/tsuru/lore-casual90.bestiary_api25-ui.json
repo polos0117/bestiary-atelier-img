@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "tsuru",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "tsuru_lore_bestiary_api25_f.webp",
+ "ref_sha256": "d5e52a5884a10a534335a4878a0e0857a506693d6a150898530f947699c260fb",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_tsuru_weaving_room",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "out",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "commute_am",
+  "season": "summer",
+  "own": "lore",
+  "placeText": "the weaving room of a snow-country farmhouse — a tall wooden floor loom strung with white thread, paper screens glowing with snow-light, a sunken hearth and hanks of thread under the beams",
+  "ownProp": "a length of white feather-woven cloth",
+  "expr": "focused",
+  "preset": "light_check",
+  "prop": "0",
+  "outfit": "a weaver look fitted to her body — a short wrapped white cotton jacket crossed low and slipping off one shoulder, its sleeves tied back with a red cord, a short dove-grey kasuri wrap skirt slit to the thigh, a white half apron and straw sandals",
+  "scene": "she checks a finished length of white cloth, lifting one corner up to the snow-light from the paper screen and following the weave with her eyes for any flaw",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "tsuru_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — crane wife of the Japanese folktale, the rescued crane who returns as a woman and secretly weaves white cloth from her own feathers, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snow-country farm villages, winter marshes and market towns of Edo-period Japan. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the weaving room of a snow-country farmhouse — a tall wooden floor loom strung with white thread, paper screens glowing with snow-light, a sunken hearth and hanks of thread under the beams.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nOutfit: a weaver look fitted to her body — a short wrapped white cotton jacket crossed low and slipping off one shoulder, its sleeves tied back with a red cord, a short dove-grey kasuri wrap skirt slit to the thigh, a white half apron and straw sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame — her far arm, on the side away from the camera.\nPROP: with her own right hand she holds a length of white feather-woven cloth at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\nScene note: she checks a finished length of white cloth, lifting one corner up to the snow-light from the paper screen and following the weave with her eyes for any flaw\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a pale, luminous base, a soft red tint at the outer corners of her eyes, a sheer rose tint on her lips; skin marks: a small feather-shaped birthmark below her left collarbone, flat on the skin.\n\nBODY: her crane traits stay exactly as in the attached image — a few small, soft white feathers growing among the hair at her temples and nape, the longest tipped with black; a narrow cuff of soft white feathers around each wrist like a sleeve trim; and one coin-sized spot of smooth red down on the very crown of her head, like a red silk ornament in her hair. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her feather-woven cloth — a small white feather charm tipped with black, tied on a red thread) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, a bird face, a long bird neck, wings, bird legs or clawed feet, a feathered body, feathers on her face, a bald red patch of skin, plucked or wounded skin. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/tsuru/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "눈 고장 농가의 베 짜는 이",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "34abb7017d3ed17da3dac7ff0cfed72159b3cf52393797d47e940d876c04d578",
+  "ref_sha256": "d5e52a5884a10a534335a4878a0e0857a506693d6a150898530f947699c260fb",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2307,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1443
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2650
+  },
+  "seconds": 17.951,
+  "prompt_sha256": "3a3181571103c9e1d9bf6d78a625f57dfb45f58b609f060e0ab702c38d1947e0",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "7caed4093fe0d43c7c48290898faab006efedbd3d197646b8547eabf4a0979d0"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
