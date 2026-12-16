@@ -1,0 +1,48 @@
+{
+ "creature": "ninki_nanka",
+ "ko": "닌키 난카",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the ninki nanka, the mirror-crested river dragon of Mandinka legend from the mangrove creeks of the Gambia River, reimagined as an adult woman — a river-pilot guiding royal barges through the mist-bound delta of a high-fantasy southern kingdom.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined West African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large warm brown doe eyes with a soft lower lid, fully open with the iris clearly visible; gracefully high-arched brows, a short snub nose, thin warm rose-beige lips with a defined cupid's bow; deep brown skin with a soft satin glow.\nMakeup: a fine silver line along the upper lashes, a soft gold highlight, a warm rose-beige lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long-limbed, with relaxed shoulders; seafoam-teal hair in long, fine twists, a few wrapped in silver thread that glints like moving water, cut to a shoulder-length lob, with parted curtain bangs, a few twists wrapped in silver wire at her temple.\nSkin marks: a faint shimmer of silver dots along her left collarbone like drops of river water — flat on the skin.\nCreature motif, worn rather than grown: a silver circlet rising at the crown into a tall fan of thin, mirror-bright silver fins, like a dragon's crest; a long sash of iridescent river-green scale sequins wound from her left shoulder to her right hip and trailing along the ground behind her like a tail — cloth, not part of her body. Her weapon carries the third sign: a long river-glaive with a fan-shaped, mirror-bright silver blade like a dragon's crest, its shaft of dark mangrove wood wrapped with indigo cord. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: serene and unhurried — she keeps to the quiet backwaters and guards the river's creatures with a patience as long as the tides.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a sleeveless high-necked robe that splits below the waist into many narrow ribbons falling to the floor.\nDetails: iridescent river-green scale sequins along the borders, indigo silk panels, fringes of tiny cowrie shells, silver filigree clasps at the shoulders, a sash of strip-woven indigo-and-white cloth, fine looping embroidery in pale silver thread.\nColours: deep indigo and river green, silver filigree, white cowrie, with small accents of warm amber lantern-light.\nExposure (bold): a keyhole opening at the high neck with natural cleavage, bare shoulders and arms, her legs showing between the ribbons as she stands. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the mist-bound delta of a high-fantasy southern kingdom at dawn: channels of glassy water winding between giant mangroves hung with glowing moss, a royal barge with indigo sails waiting at a carved landing, a white stone palace on stilts far off in the mist.\nPower: slow ribbons of river mist curl around her and the glaive.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding her crest-glaive upright beside her, its fan-shaped blade gleaming above her head, her left hand holding up a small lantern of green glass by its ring, a calm, serene gaze with a faint, gentle closed-lip smile.\nLight: pale green-gold dawn through the mist, the lantern glowing warm in her hand, mirror glints along the glaive blade.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole glaive and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon, crocodile or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dragon or crocodile face, a snout, scales on her face or slit reptile pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1351,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1351
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1694
+  },
+  "seconds": 16.844,
+  "png_sha256": "5a633833351d90d4f85b14fa32ecaa18bdc5c886be4c75077bdc85875f36b086",
+  "prompt_sha256": "323f202581309e2d41bc6822b5ee1ba92657138e77f1db22a0ac390cfc9f991e",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours1",
+  "sil": "ribbon_robe",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "ninki_nanka_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
