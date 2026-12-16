@@ -1,0 +1,105 @@
+{
+ "atelier": "bestiary",
+ "card": "kappa",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "kappa_lore_bestiary_api25_f.webp",
+ "ref_sha256": "64e0d6467fdb41de034486496ec3e0bd53bd552c6af9595b622f034e40888ec6",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain",
+   "placement": "top_only"
+  },
+  "era": "now",
+  "place": "ul_bus_stop_rain",
+  "ofam": "costume",
+  "item": "cs_belly_dance_tailored",
+  "posture": "bench_lie",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "behind_head",
+  "left": "chest_hand",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "summer",
+  "cityWeather": "shower",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "white_red",
+  "denier": "d40",
+  "lifeMust": true,
+  "expr": "calm",
+  "preset": "bench_lie_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true,
+  "wdet": true
+ },
+ "file": "kappa_lore_bestiary_api25_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kappa, the Japanese river yōkai with a water-filled dish on her crown, who loves cucumbers and never refuses a sumo bout, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bus stop on a rainy night — a glass shelter, a glowing light box, headlights smearing across the wet road.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nOutfit: a belly dance costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — coin trim and floating chiffon — mostly crisp white with one bright cherry-red piece or trim; the single accent piece stands out clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying on her back along an outdoor bench.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the left of the frame; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests lightly on her collarbone — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEGS: one knee raised with its foot flat on the bench slats, the other leg stretched long along the bench.\nGAZE: she looks up at the sky.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a fresh, dewy flush on her cheeks, a fine dark line along the upper lashes, a soft coral-pink tint on her lips; skin marks: a small water-drop-shaped birthmark on the inside of her right ankle, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a wide sedge hat worn level on her head covers the small water dish on her crown, and long cotton hand-guards reaching to her knuckles hide the faint webbing between her fingers. Her kappa traits stay tucked away out of sight except one small giveaway: a single drop of clear water running from under the hat brim down her temple, although the day is dry. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her water dish — a small round jade-green dish charm with a clear bead of water at its centre) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, a turtle or frog face, green, blue or scaly skin, a bald crown, a turtle shell growing from her back, webbed feet, claws, a tail, a hunched or monstrous body.",
+ "date": "2026-12-16",
+ "record": "records/kappa/lore-casual1.bestiary_api25-ui.json",
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "a837437f373ab2effba248c5f4a7dcfd0498b6881071d635b100b20fbcb82cf7",
+  "ref_sha256": "64e0d6467fdb41de034486496ec3e0bd53bd552c6af9595b622f034e40888ec6",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2384,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1520
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2727
+  },
+  "seconds": 18.124,
+  "prompt_sha256": "788ae75c92b00cb0e8ec7c44c6d4dd8dd1382e703c76115f96f47420ca468a91",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "ae9c428d0f52ff65a025a61ec98ad75ffc52c9183046b3c1ae43b78d105ed128"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}

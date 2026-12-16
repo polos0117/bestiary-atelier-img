@@ -1,0 +1,102 @@
+{
+ "atelier": "bestiary",
+ "card": "kappa",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "kappa_lore_bestiary_api25_f.webp",
+ "ref_sha256": "64e0d6467fdb41de034486496ec3e0bd53bd552c6af9595b622f034e40888ec6",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_kappa_ferry_landing",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "night_out",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "own": "lore",
+  "placeText": "the ferry landing of an Edo river village — a flat wooden ferry boat nosing off a plank jetty, green reeds along the bank, a thatched waiting hut and the wide river shining beyond",
+  "ownProp": "a long green bamboo ferry pole",
+  "light": "dappled",
+  "spot": "left_third",
+  "expr": "gentle",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a ferrywoman look fitted to her body — a short river-teal cotton hanten jacket open over a wrapped white chest band, brief white work shorts, a cucumber-green sash and straw sandals",
+  "scene": "she poles the flat ferry off the landing, standing at the stern with the long bamboo pole in both hands and leaning her weight steadily into it",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "kappa_lore_bestiary_api25_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kappa, the Japanese river yōkai with a water-filled dish on her crown, who loves cucumbers and never refuses a sumo bout, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the rivers, deep green pools, irrigation channels and paddy villages of Edo-period Japan. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the ferry landing of an Edo river village — a flat wooden ferry boat nosing off a plank jetty, green reeds along the bank, a thatched waiting hut and the wide river shining beyond.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a ferrywoman look fitted to her body — a short river-teal cotton hanten jacket open over a wrapped white chest band, brief white work shorts, a cucumber-green sash and straw sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a long green bamboo ferry pole — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\nScene note: she poles the flat ferry off the landing, standing at the stern with the long bamboo pole in both hands and leaning her weight steadily into it\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a fresh, dewy flush on her cheeks, a fine dark line along the upper lashes, a soft coral-pink tint on her lips; skin marks: a small water-drop-shaped birthmark on the inside of her right ankle, flat on the skin.\n\nBODY: her kappa traits stay exactly as in the attached image — a small, shallow jade-green dish no wider than a teacup, set flat on the crown of her head among her hair and brimming with clear water that never spills; and faint translucent webbing between the bases of her fingers, no higher than the first knuckle. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her water dish — a small round jade-green dish charm with a clear bead of water at its centre) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, a turtle or frog face, green, blue or scaly skin, a bald crown, a turtle shell growing from her back, webbed feet, claws, a tail, a hunched or monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/kappa/lore-casual90.bestiary_api25-ui.json",
+ "own": {
+  "job_ko": "강 나루 뱃사공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "59b223f68c47902be501d8033b36d6a898f2d0fe5c5a0f479e61c7654b801a08",
+  "ref_sha256": "64e0d6467fdb41de034486496ec3e0bd53bd552c6af9595b622f034e40888ec6",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2351,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1487
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2694
+  },
+  "seconds": 18.698,
+  "prompt_sha256": "0a34b196d5058ad8012e9bcf2eac0f0d5da50d6a3b4482c720fc753a9551c590",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "ae9c428d0f52ff65a025a61ec98ad75ffc52c9183046b3c1ae43b78d105ed128"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16"
+ },
+ "imported": "2026-12-16"
+}
