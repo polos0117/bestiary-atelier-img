@@ -1,0 +1,48 @@
+{
+ "creature": "kamaitachi",
+ "ko": "가마이타치",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the kamaitachi, the sickle-weasel yokai of Japan's snow country who rides the whirlwind and is gone in a single stroke, reimagined as an adult woman — a wind-scout of a high-fantasy mountain realm, who runs ahead of the caravans to clear windfall and bramble from the pass roads.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; bright clear steel-grey eyes with a clear double-eyelid crease, fully open with the iris clearly visible; gracefully high-arched brows, a slim, refined nose, softly full soft rose lips; fair skin with a cool, wind-fresh flush.\nMakeup: a cool pink flush on her cheeks, a fine slate-grey line along her upper lashes, a soft rose lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, light shoulders; sleek, fine pale storm-blue hair whose tapering ends are tipped with frost-white, like the tail-tip of a winter ermine, tied in two long tails high on her head, with parted curtain bangs, a small pale-steel crescent pin above one ear.\nSkin marks: a faint, softly glowing spiral mark on the back of her right hand — flat on the skin.\nCreature motif, worn rather than grown: a narrow headband of white fur with two small, rounded ear-shaped crests of pale steel filigree rising at its top; a long, narrow stole of white fur with a black tip, fastened at the back of her belt and trailing behind her like a slender tail, and a small round salve tin on a cord at her hip — gear, not part of her body. Her weapon carries the third sign: a pair of wind-sickles — two short crescent sickles of pale steel with white-wrapped grips, a faint mint-green spiral of wind turning along each blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick, exact and quietly kind — she is past before anyone notices, never wastes a motion, and always stays to mend whatever her wind has knocked over.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short fitted leather jerkin with a hooded half-cape, a belt of pouches and tall boots — light and agile.\nDetails: storm-blue quilted wool and soft leather set with small pale-steel studs, frost-white fur edging, slate-grey lining, soot-black cord ties, small crescent charms of pale steel, mint-green stitching along the seams.\nColours: storm-blue and frost-white, slate-grey wool, soot-black tips, pale steel, with small accents of glowing mint-green wind-light.\nExposure (bold): the jerkin laced low into a deep neckline with natural cleavage, a bare midriff, short leather shorts over bare upper thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a high pass road of a high-fantasy mountain realm: a narrow stone road cut along a cliff, wind-bent pines, a rope bridge swaying over a gorge, plain pennants without emblems streaming from poles and a line of caravan wagons far below.\nPower: thin ribbons of mint-green wind curl around her blades and stir the dust at her feet.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raising one wind-sickle level beside her to feel the gust along its blade, her left hand resting on the grip of its twin sheathed at her hip, a calm, alert gaze with a faint closed-lip smile.\nLight: bright, gusty morning light, fast clouds throwing moving shadows across the cliffs, a cold glint on her blades.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both sickles and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, weasel or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a weasel face or muzzle, whiskers, an animal nose, fangs or fur on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1368,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1368
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1711
+  },
+  "seconds": 18.306,
+  "png_sha256": "84a16ff077fc2d0c62a843e9bafc75bde7527286f65ae68a33229962fe59e2ac",
+  "prompt_sha256": "428342e471789d84ced3d4618d810e8e1445bac295042ce1f2bb657816fa1d30",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours1",
+  "sil": "ranger",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "kamaitachi_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
