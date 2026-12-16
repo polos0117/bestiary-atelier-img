@@ -1,0 +1,49 @@
+{
+ "creature": "lamassu",
+ "ko": "라마수",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "jumpsuit",
+ "hair": "half_up",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the lamassu, the winged, human-headed bull who guarded the palace gates of the Neo-Assyrian kings, reimagined as an adult woman — a canal-gate systems keeper balancing the living waterways of a bright desert city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Assyrian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: fine photovoltaic jacquard, translucent cast bio-resin, smooth mycelium leather and clean white composite.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, wide-set slate-blue eyes, fully open with the iris clearly visible; thin, straight brows; a small nose with an upturned tip; thin pale peach lips with a defined cupid's bow; warm olive skin with a fresh, sun-kissed glow.\nMakeup: a soft sand shimmer around the eyes, a light rosy cheek tint and pale peach lip gloss.\nBody and hair: a pear-shaped figure — slimmer shoulders, a modest bust, a narrow waist, full rounded hips and softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, relaxed, level shoulders; burnished copper-red hair in tight spiral ringlets, their ends glinting ivory, worn half-up, half-down, the top section tied back, with long side-swept bangs, a slim white band with a small gold rosette at the nape.\nSkin marks: a delicate fine-line rosette-and-feather tattoo around her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a low composite diadem carrying three pairs of small horn-shaped translucent solar fins and a fan of compact feather panels; a slim backpack frame carrying folded feather-shaped solar panels and a diagonal sash of fine white solar-fibre fringe. Her weapon carries the third sign: a slender terracotta-and-white composite mace capped by a winged bull of frosted solar glass with a luminous rosette core. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: steadfast, warm and watchful — she greets every traveller kindly, yet nothing that means harm passes her.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sleek sleeveless utility jumpsuit of technical knit with clean seams, a modular belt and short boots.\nDetails: ivory technical knit with terracotta mycelium leather reinforcement, laser-cut feather shapes on the belt, small lapis-blue connectors and brushed gold rosette fasteners.\nColours: ivory as the dominant colour, terracotta panels, lapis blue connectors, brushed gold fittings and small sage-green accents.\nExposure (bold): the front zip opened into a deep neckline with natural cleavage, bare shoulders, the legs cut short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a terraced canal lock in a clean solarpunk desert city in late afternoon, white composite water-control gates, clear solar-glass balustrades, floating wetland planters and vertical palm gardens above shimmering water.\nPower: warm motes of sunlight and drifting palm pollen glint slowly around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand supporting a small transparent water-flow globe near her waist, her left hand gripping the lowered mace beside her leg; a gentle thoughtful closed-lip smile with a quietly vigilant gaze.\nLight: warm late-afternoon sun reflecting from canal water with soft cool light from the white terraces.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole mace and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bull, lion or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bull or lion face, a muzzle, a beard, horns growing from her head or animal ears, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a canal-gate systems keeper balancing the living waterways of a bright desert city.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "wide_set",
+  "brows": "straight_thin",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "slate-blue",
+  "lip": "pale peach",
+  "hair": {
+   "main": "burnished copper-red",
+   "accent": "ivory"
+  }
+ },
+ "makeup": "a soft sand shimmer around the eyes, a light rosy cheek tint and pale peach lip gloss",
+ "expression": "a gentle thoughtful closed-lip smile with a quietly vigilant gaze",
+ "file": "lamassu_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "4670d132c8e63f5b515665bddff1a7ae69649710a9394dc590a0500c22db58e7",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 6,
+  "original_preserved": true,
+  "regenerated": false,
+  "observed_deviations": [
+   "Generated palette and decorative motifs retained; no changes to generated original."
+  ]
+ },
+ "imported": "2026-12-16"
+}
