@@ -1,0 +1,48 @@
+{
+ "creature": "baize",
+ "ko": "백택",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Bai Ze, the talking white beast of Chinese legend who named every spirit under heaven for the Yellow Emperor, reimagined as an adult woman — the court chronicler of strange things in Six Dynasties China, unrolling her picture-scroll of every spirit before the ruler's hall.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: the sheer glow of white silk gauze, matte indigo silk, fine silver thread and polished jade.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a round, soft face with full cheeks and a small rounded chin; long deep ink-violet fox eyes slanting upward at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows, a small, straight nose, a cat-like mouth with upturned corners, lips of soft rose; a tiny beauty mark beneath the outer corner of her right eye; cool, fair porcelain skin with a faint pearl glow.\nMakeup: pale, softly powdered skin, a fine ink line along the upper lashes, a soft rose tint on her lips.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, graceful shoulders and long, unhurried limbs; long, thick snowdrift white hair with a soft, mane-like wave, pale silver strands glinting through it, worn half-up, half-down, the top section tied back, parted in the centre with no bangs, a slim silver hairpin whose head is a tiny open eye of white jade.\nSkin marks: a faint cloud-scroll mark in pale silver on her left collarbone — flat on the skin.\nBaize traits, part of her own body: one small, smooth pearl-white horn, no longer than a thumb, at the centre of her hairline; and one slender white lion's tail from her lower back, ending in a soft tuft of her hair colour beside her calves. Her face stays entirely human, with two eyes only.\nPersonality: learned, composed and exact — she knows every spirit under heaven by name and speaks to a ruler as she would to a gatekeeper.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the single small horn and the slender tufted tail are the only extra parts.\n\n3. COSTUME AND EQUIPMENT — SIX DYNASTIES CHINA\nSilhouette: a long cross-collared robe with banded edges, closed at the waist by a belt or sash and parted below it over a long underskirt.\nCostume: a Six Dynasties court scholar's dress — a very wide, unlined outer gown of snow-white silk gauze with broad trailing sleeves, closed only at the waist by a pale grey sash, over a breast-wrap and long underskirt of deep ink-indigo silk, silver-thread open-eye roundels on the sleeve bands and hem, a jade-green ring pendant, cloud-toed shoes.\nColours: snow-white silk gauze and deep ink-indigo, pale grey, silver thread, with small accents of jade-green.\nExposure (bold): the wide gown parted above and below the sash and slipping off one shoulder, the breast-wrap tied low into a deep neckline with natural cleavage, the underskirt slit high to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the stone terrace before a ruler's audience hall in Six Dynasties China on a cold, clear morning: red pillars under a dark tiled roof, bronze lamp-trees along the steps, old pines and far blue mountains under thin frost.\nPower: faint outlines of small spirits rise from the painted scroll like ink-smoke and fade in the cold air.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the wooden roller of a long silk picture-scroll, her left hand drawing its painted length out across her body — small brush paintings of beasts and spirits, without writing, a clear, calm gaze with a faint, knowing closed-lip smile.\nLight: cold, clear morning light through thin mist, silver glints on the embroidered eyes of her gown.\nComposition: her whole figure from the tip of her small horn to both feet inside the frame with clear margins, about four-fifths of the image height, her scroll, both hands and her tufted tail inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, lion, ox or other animal. No captions, lettering, logo, watermark or frame border. Six Dynasties Chinese clothing and architecture only — no Tang, Ming or Qing dress, no qipao, no readable characters or seals; the scroll shows small paintings only.\nAvoid: a lion or ox face, a muzzle, a beard, extra eyes on her face or body, more than one horn, long or curved horns, paws or hooves, fur on her body, wings, extra tails, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1364,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1364
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1707
+  },
+  "seconds": 17.718,
+  "png_sha256": "ac9b5c9abe814af4d42d421a5ceded560df9a6b42710decf93ce37babdcabec4",
+  "prompt_sha256": "d015af6863c46e1d0df6d0fb6fd3310ce35eaa3b13a271bc8860ff663ced5dfe",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-16",
+  "design": "ours1",
+  "sil": "belted_po",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "baize_lore_bestiary_api25_f.webp",
+ "imported": "2026-12-16"
+}
