@@ -1,0 +1,45 @@
+{
+ "creature": "liyu",
+ "ko": "용문 잉어",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "explorer",
+ "hair": "lob",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Dragon Gate carp of Chinese legend, the carp that leaps the Yellow River falls at Longmen to become a dragon, reimagined as an adult woman — an aqueduct surveyor mapping the next passage upstream from a suspended iron bridge.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: warm gleams on hammered brass, soft highlights on waxed leather, diffuse light on cream canvas and drifting steam.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large, round violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; thin pale apricot lips with a defined cupid's bow; warm, light skin with a rosy flush from the river wind.\nMakeup: a thin sepia lash line, a soft apricot blush and pale apricot lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, straight, springy shoulders; sleek, glossy deep forest-green hair whose ends flick outward like a carp's tail fin, tipped with cream-gold, cut to a shoulder-length lob, swept back off her forehead, a brass clip shaped like a small tail fin.\nSkin marks: a tiny leaping-fish tattoo on her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a gilt double-arch hair clip holding a copper carp silhouette in mid-leap, its eye a small garnet lens; small overlapping copper scale panels attached to a shoulder strap and ivory silk fin cuffs around her wrists. Her weapon carries the third sign: a survey spear with an ivory-painted wooden shaft, a copper tail-fin blade and a two-post gate collar above a curved brass hook. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: bold, stubborn and bright — she always takes the upstream road and tries the same leap again the moment she falls short.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: an explorer's outfit — a fitted short-sleeved field jacket, a wide belt with pouches and a compass, a short pleated skirt, gaiters and boots.\nDetails: cream canvas with copper scale-pattern seams, vermilion leather pouches, ochre piping, a foldable brass surveying instrument on the belt.\nColours: ivory canvas with vermilion leather details, burnished copper and small ochre accents.\nExposure (bold): the jacket open over a low-cut camisole with natural cleavage, a bare midriff, the short skirt over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a suspended iron survey bridge above a winding river aqueduct, terraced brick water towers climbing a steep gorge and distant steam elevators.\nPower: spray from the sluices drifts upward around her spear against the fall of the water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the survey spear upright beside her, her right hand holding a folded unlettered survey chart at her waist; a gentle closed-lip smile with a focused, expectant gaze.\nLight: late afternoon light through river mist, pale warm highlights on copper and cool reflected water.\nComposition: her whole figure from the top of her gate-shaped hair clip to both feet inside the frame with clear margins, about four-fifths of the image height, the entire spear and both hands fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, carp, dragon or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a fish face, fish lips, bulging eyes, barbels or whiskers, gills, scales covering her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "an aqueduct surveyor mapping the next passage upstream from a suspended iron bridge.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "violet",
+  "lip": "pale apricot",
+  "hair": {
+   "main": "deep forest-green",
+   "accent": "cream-gold"
+  }
+ },
+ "makeup": "a thin sepia lash line, a soft apricot blush and pale apricot lips",
+ "expression": "a gentle closed-lip smile with a focused, expectant gaze",
+ "file": "liyu_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen (model not exposed)",
+  "by": "gpt-session",
+  "png_sha256": "d22e0ed4d2fc382beb483522a74f639cbdb7b3ec21b0442c8ddadb698b88ad53",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 6,
+  "observations": "Selected gpt2 surveyor; portrait contains rolled chart instead of folded chart, otherwise similar surveyor scene. Original preserved."
+ },
+ "imported": "2026-12-17"
+}
