@@ -1,0 +1,48 @@
+{
+ "creature": "ureong",
+ "ko": "우렁각시",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Ureong Gaksi, the snail bride of Korean folktale who secretly cooks a poor farmer's meals, reimagined as an adult woman — a marsh herbalist who gathers lotus root and water herbs in the flooded meadows of a high-fantasy realm.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; warm dark brown cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; gracefully high-arched brows, a slim, refined nose, a cat-like mouth with upturned corners, lips of natural peach-pink; fair, dewy skin with a faint pearly glow.\nMakeup: bare, fresh skin, a light peach flush, a natural peach-pink lip.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, gentle shoulders; smooth, glossy warm chestnut-brown hair with a pearly pale jade-green sheen, one lock at her temple curling into a small spiral, cut into a short, tousled pixie cut, with light, wispy bangs, a thin jade-green ribbon wound through it.\nSkin marks: a tiny pearly spiral shimmering faintly on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a slender jade hairpin whose head is a small spiral snail shell of mother-of-pearl, a few tiny pearl drops hanging from it; a short white half-apron tied at one hip with jade-green cords, and a palm-sized round water-jar flask of dark glazed clay hanging at her belt. Her weapon carries the third sign: a spiral shell shield — a round buckler coiled like a pond-snail shell, chestnut-brown lacquer banded with mother-of-pearl, a soft pearly light along its spiral groove. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quiet, diligent and warm — she leaves a hot meal rather than wait for thanks, and slips away the moment she is noticed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short dress of layered petal-cut panels with long sheer panels trailing behind from the waist, bare legs and soft slippers.\nDetails: soft white linen with pale jade-green silk panels, chestnut-brown leather straps, mother-of-pearl buttons and spiral inlay along the edges, a ring of small silver keys and a wooden spoon at the belt.\nColours: pale jade-green as the dominant colour, with soft white, pewter trim and small accents of chestnut-brown leather.\nExposure (bold): the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, bare shoulders, the petal hem high over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: flooded water meadows of a high-fantasy realm in the morning mist: still shallow pools between reed beds and broad lotus leaves, a narrow plank walkway, pale willows, and the mossy arches of a ruined aqueduct beyond.\nPower: small rings spread across the still water around her feet.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a small silver sickle lowered at her side, her left arm carrying her shell shield turned up like a basket, heaped with lotus roots and green herbs, soft, calm eyes with a small closed-lip smile, a little shy.\nLight: soft silver morning mist, a low white sun glowing behind the willows, mirror-bright water.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole shield, everything she carries and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, snail or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a snail face, eye stalks or feelers, slimy or wet-looking skin, grey or green skin, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1360,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1360
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1703
+  },
+  "seconds": 16.911,
+  "png_sha256": "7e5655d5c64054d0eb33626045167e7a0d748d24bfe8348b0c7be70d75fb261f",
+  "prompt_sha256": "7127f214f11c1e9ad8ca89d9dc01e7006456e9c0f3e966b5bfb31dbc5403d800",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-17",
+  "design": "ours2",
+  "sil": "fae_petal",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "ureong_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-17"
+}
