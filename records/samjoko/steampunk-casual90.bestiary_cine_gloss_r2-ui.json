@@ -1,0 +1,80 @@
+{
+ "atelier": "bestiary",
+ "card": "samjoko",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "samjoko_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "3b06d6585eafec0e02741be9ff99d6bdc0d22e79924a4a2ba8fa2740f94f9208",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_steampunk_workshop",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "season": "winter",
+  "own": "steampunk",
+  "placeText": "a chronometer workshop under a glass roof in a steam-age city — a long brass-fitted bench of clock movements under glass domes, a noon-mark line of sunlight falling across the bench and tools hung in neat rows",
+  "ownProp": "an open brass chronometer and a small setting key",
+  "light": "top",
+  "depth": "flat",
+  "expr": "focused",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a clock-setter look fitted to her body — a cropped black wool waistcoat with vermilion piping laced over a cream bandeau, short high-waisted black shorts, a leather tool apron tied at the hip and laced boots",
+  "scene": "she sets a ship's chronometer by the noon sun, working at the bench to hold the open brass case steady with one hand while the other turns its setting key a hair at a time",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "samjoko_steampunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — samjoko, the three-legged crow that lives inside the sun, painted within the sun disc of the Goguryeo tomb murals of ancient Korea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a chronometer workshop under a glass roof in a steam-age city — a long brass-fitted bench of clock movements under glass domes, a noon-mark line of sunlight falling across the bench and tools hung in neat rows.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a clock-setter look fitted to her body — a cropped black wool waistcoat with vermilion piping laced over a cream bandeau, short high-waisted black shorts, a leather tool apron tied at the hip and laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with an open brass chronometer and a small setting key — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\nScene note: she sets a ship's chronometer by the noon sun, working at the bench to hold the open brass case steady with one hand while the other turns its setting key a hair at a time\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a fine black liner, a soft gold shimmer at the inner corners of her eyes, a natural rose lip; skin marks: a tiny ink tattoo of a ring with three short rays on the inside of her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (brass sun goggles with round smoked lenses pushed up on her forehead, set in a low crown of pierced brass flames) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a heliograph lance) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak or bird face, bird eyes, feathers on her face, bird legs or talons, a third leg, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-17",
+ "record": "records/samjoko/steampunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "정오 시보 시계 맞춤공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "built-in-image_gen",
+  "by": "gpt-session",
+  "png_sha256": "0595b4a6abdb26d86505e9f2aaec90bbfc250f9b6e6cebfadace9b6fb1b03f24",
+  "ref_sha256": "3b06d6585eafec0e02741be9ff99d6bdc0d22e79924a4a2ba8fa2740f94f9208",
+  "webp": {
+   "quality": 90
+  },
+  "source_png": "/workspace/scratch/ae4df6391209/generated_images/exec-2adab9b0-05bd-4669-bd5f-2c050f829c11.png",
+  "source_png_sha256": "d1f0fe9188ea0b39a26df6b90ee7c27ac1e24687cc72c6d16e2fbee41096e380",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "resize": "proportional no crop",
+  "observed_deviations": [
+   "Clock dial includes numerals despite no-numbers prompt; no regeneration."
+  ],
+  "retries": []
+ },
+ "imported": "2026-12-17"
+}
