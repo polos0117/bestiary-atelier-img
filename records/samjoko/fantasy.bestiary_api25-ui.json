@@ -1,0 +1,48 @@
+{
+ "creature": "samjoko",
+ "ko": "삼족오",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the samjoko, the three-legged crow that lives inside the sun, painted within the sun disc of the Goguryeo tomb murals of ancient Korea, reimagined as an adult woman — the dawn herald of a high-fantasy sun kingdom, who raises the first light over its capital from the highest tower.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hard specular glints on enamelled plate, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed stone.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large, round bright onyx-black eyes, fully open with the iris clearly visible; thin, straight brows, a small nose with a delicately pointed tip, plush, heart-shaped soft rose lips; clear, fair skin with a warm golden glow.\nMakeup: a soft gold shimmer on her lids, a fine black liner, a soft rose lip.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, level, proud shoulders; glossy deep sunset orange hair tapering into fine feather-like points tipped with crow-black, cut to a shoulder-length lob, swept back off her forehead, three small gold feather-shaped pins fanned at one temple.\nSkin marks: a small ring-shaped mark glowing faint gold on the back of her right hand — flat on the skin.\nCreature motif, worn rather than grown: a gold diadem with a round openwork sun disc standing behind her head like a rising sun, three slim gold flames at its rim; a black sash at her waist whose three long feather-shaped tails hang behind her to the calves, and small pauldrons of layered black enamelled feather-shaped plates. Her weapon carries the third sign: a sun trident — a tall spear of black lacquered wood whose head is a gold ring-disc crowned with three flame-shaped blades, a core of warm sunlight glowing inside the ring. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: proud, punctual and generous — she has never missed a dawn, carries herself like a queen's envoy and bows to no one.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: an ankle-length tabard split high at both sides over close leggings, a wide belt and a single armoured shoulder.\nDetails: black enamelled plates and black silk panels with a blue-violet feather sheen, vermilion silk linings and cords, ivory trims, gold edging engraved with feather patterns, small pierced sun-disc clasps, a few sky-blue enamel studs.\nColours: crow-feather black and vermilion, ivory, deep violet sheen, gold, with small accents of sky-blue enamel.\nExposure (bold): the tabard cut into a deep neckline with natural cleavage, its side splits open to the hip over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the top of the dawn tower of a high-fantasy sun kingdom: a round white-stone terrace ringed with gilded sundials and tall bronze braziers, the roofs and domes of the capital far below still in blue shadow, the sun breaking over a sea of clouds.\nPower: thin rays of warm sunlight fan out behind her from the ring of her trident.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her sun trident held upright in her right hand with its butt on the stone, her left hand raised palm-up with a small ball of warm dawn light hovering above her fingers, a level, calm gaze with a faint, composed closed-lip smile.\nLight: the first golden light of sunrise from behind and to one side, a bright warm rim along her figure, cool blue shadow still on the stone.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the whole trident and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, crow or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak or bird face, bird eyes, feathers on her face, bird legs or talons, a third leg, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1320,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1320
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1663
+  },
+  "seconds": 16.539,
+  "png_sha256": "adfbc5af52da99c075d87b72c505470e77d91eeb89e3303034e7dd09c6f860d2",
+  "prompt_sha256": "56c557e9f31d2852e2f8c63b7991e31e46d2d7fd81c4c7f6fcce3c84a83ddc48",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-17",
+  "design": "ours1",
+  "sil": "long_tabard",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "samjoko_fantasy_bestiary_api25_f.webp",
+ "imported": "2026-12-17"
+}
