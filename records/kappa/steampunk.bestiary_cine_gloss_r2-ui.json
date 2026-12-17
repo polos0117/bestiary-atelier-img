@@ -1,0 +1,43 @@
+{
+ "creature": "kappa",
+ "ko": "갓파",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "sailor",
+ "hair": "lob",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the kappa, the Japanese river yōkai with a water-filled dish on her crown, who loves cucumbers and never refuses a sumo bout, reimagined as an adult woman — a hydraulic messenger on the deck of a river paddle steamer.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished brass gleams, lacquered bamboo shines softly and woven canvas catches diffuse light.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; soft, gently downturned silver-grey eyes, fully open with the iris clearly visible; brows that lift at the outer ends; a small, straight nose; softly full soft coral lips; fair skin with a light summer flush.\nMakeup: a fine warm-brown lash line, a delicate peach cheek tint and soft coral lips.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, softly rounded shoulders; sleek copper-red hair that always looks freshly rinsed, with ivory inner strands like river weed, cut to a shoulder-length lob, with blunt straight bangs, a leather tie with a small dish-shaped brass charm.\nSkin marks: a small fine-line water-drop tattoo behind her right ear — flat on the skin.\nCreature motif, worn rather than grown: a shallow green-enamel water dish on a copper crown comb, water sealed beneath a crystal lens; a compact rounded turtle-shell-pattern copper boiler pack attached with cream canvas straps. Her weapon carries the third sign: a bamboo hydraulic staff with polished brass knuckles, a circular dish reservoir and a long water-jet nozzle. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: cheerful, stubborn and scrupulously polite — she never refuses a wrestling bout or a fresh cucumber, and keeps every promise she makes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a sailor blouse with a broad square collar, a high-waisted short pleated skirt and laced deck boots.\nDetails: ivory woven cotton, teal collar binding, brass anchor-shaped fasteners and cucumber-green braided cords.\nColours: river-teal dominant, ivory secondary, brass trim and small vermilion ribbon accents.\nExposure (bold): the blouse tied up and opened low into a deep neckline with natural cleavage, a bare midriff, the pleated skirt short over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the open foredeck of a moored Victorian paddle steamer, copper ventilation funnels, rope coils and a distant red-brick riverside wharf at late afternoon.\nPower: fine spray drifts around her and beads of water roll along her pole.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding her hydraulic staff vertical against the deck, her right hand holding a coiled cream mooring rope at her waist; relaxed steady eyes and a gentle closed-mouth welcoming smile.\nLight: warm late-afternoon sunlight through drifting funnel steam.\nComposition: her whole figure from the top of her dish-shaped headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and her entire hydraulic pole fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, turtle, frog or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beak, a turtle or frog face, green, blue or scaly skin, bulging eyes, a wide frog mouth or a bald crown, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a hydraulic messenger on the deck of a river paddle steamer.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "droopy",
+  "brows": "lifted",
+  "nose": "petite_straight",
+  "lips": "soft_full",
+  "eye_color": "silver-grey",
+  "lip": "soft coral",
+  "hair": {
+   "main": "copper-red",
+   "accent": "ivory"
+  }
+ },
+ "makeup": "a fine warm-brown lash line, a delicate peach cheek tint and soft coral lips",
+ "expression": "relaxed steady eyes and a gentle closed-mouth welcoming smile",
+ "file": "kappa_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "c4d1f8c4b29c2a1fb27096517dc613786d115c8ef73897e21757cb7bed68bd5f",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-17"
+}
