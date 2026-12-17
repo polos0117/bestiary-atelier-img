@@ -1,0 +1,144 @@
+{
+ "atelier": "bestiary",
+ "card": "ureong",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "ureong_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9cdcc99d5dd8f32eaf4384660374262bd9cf0819b6644c5c022e2f740a774875",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_crosswalk_crowd",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__sailor_stage",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "cup_wrap",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "spring",
+  "cityWeather": "drizzle",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "situ": "waist_tied",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Nebula",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__sailor_stage",
+    "design": "cosplay.idol.sailor_stage",
+    "ko": "크롭 재킷 + 플리츠 미니",
+    "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "sailor_stage"
+    }
+   }
+  },
+  "expr": "lip_bite",
+  "preset": "bench_fix",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "placeParts": {
+   "core": "a busy crosswalk at night",
+   "layout": "at the curb on the corner",
+   "details": [
+    "open umbrellas",
+    "steam rising from a street vent",
+    "the walk signal glowing"
+   ]
+  }
+ },
+ "file": "ureong_cyberpunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Ureong Gaksi, the snail bride of Korean folktale who secretly cooks a poor farmer's meals, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a busy crosswalk at night, at the curb on the corner — open umbrellas, steam rising from a street vent and the walk signal glowing.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Nebula from Marvel Comics, reinterpreted as a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Nebula's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a self-heating tumbler with a glowing band in both hands, wrapped around its warm sides — her own right hand curls around the right side of the cup, her own left hand curls around the left side.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a small glowing spiral on the side of her neck, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a snail face, eye stalks or feelers, slimy or wet-looking skin, grey or green skin, animal ears or a tail on her.",
+ "date": "2026-12-17",
+ "record": "records/ureong/cyberpunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 0,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "728138167153373b052e9b7d3629e40c09ceb4d609b562f4ae76324cb4df6b4e",
+  "ref_sha256": "9cdcc99d5dd8f32eaf4384660374262bd9cf0819b6644c5c022e2f740a774875",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Nebula",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__sailor_stage",
+    "design": "cosplay.idol.sailor_stage",
+    "ko": "크롭 재킷 + 플리츠 미니",
+    "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "sailor_stage"
+    }
+   }
+  },
+  "source_png": "/workspace/scratch/89ad66126072/pack/ureong/casual/cyberpunk-casual5.png",
+  "source_sha256": "728138167153373b052e9b7d3629e40c09ceb4d609b562f4ae76324cb4df6b4e",
+  "retries": [
+   {
+    "level": "bold",
+    "result": "ok"
+   }
+  ],
+  "observed_deviations": "Purple stage-inspired cosplay, tied outer layer and two-handed tumbler are present; recognisable Nebula signature detail is weak and character identification cannot be confirmed visually.",
+  "inspection": {
+   "original_preserved": true,
+   "regenerated": false,
+   "reviewed": "contact sheets, face/colour, setting, posture, hands and outfit compared with plan",
+   "global_usage_limit": "Sparse checkout read Ureong records only; other characters excluded as requested."
+  }
+ },
+ "imported": "2026-12-17"
+}
