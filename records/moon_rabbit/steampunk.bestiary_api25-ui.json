@@ -1,0 +1,48 @@
+{
+ "creature": "moon_rabbit",
+ "ko": "옥토끼",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Jade Rabbit (Yutu) of Chinese moon legend, who pounds the elixir of immortality beneath the moon palace's cassia tree, reimagined as an adult woman — the pilot of a small hot-air balloon at a steam-age moon festival, carrying passengers up to see the moon rise.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: a waxy sheen on worn leather, warm specular glints on copper and brass, damp metal, and soft haze where steam drifts.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large deep teal doe eyes with a soft lower lid, fully open with the iris clearly visible; thick, straight brows, a small button nose with a rounded tip, a generous mouth whose corners lift easily, lips of soft coral-pink; a light smudge of brass polish on one cheekbone; fair skin with a soft rosy warmth.\nMakeup: a warm copper shimmer on her lids, a light flush from the wind, a soft coral-pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, gentle shoulders; soft, silky dark cocoa-brown hair with a fluffy pale copper sheen at its ends like rabbit down, cut into a short, tousled pixie cut, with blunt straight bangs, a cream ribbon tied with a small brass rabbit charm at the nape.\nSkin marks: a tiny ink crescent moon on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a brass headband with two tall upright ear-shaped panels of white felt and a small brass crescent at the temple — an ornament, not her own ears; a short white fur-trimmed capelet clasped at the throat, and a small brass mortar-shaped pendant on a chain at her belt. Her weapon carries the third sign: a piston hammer shaped like a long pestle — a polished brass shaft with a small steam cylinder at the grip and a rounded white-enamelled head, slung at her back. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, cheerful and diligent — she hums while she works, shares every sweet she has and startles easily.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a hooded fur-lined anorak to mid-thigh over quilted trousers and fur-topped boots.\nDetails: cream wool and dove-grey tweed panels, navy blue piping, small sage-green velvet trims, rows of brass buttons, a brass crescent brooch, a pocket of fine brass instruments at the hip.\nColours: navy blue as the dominant colour, with cream and dove-grey, gilt trim and small accents of sage-green.\nExposure (bold): the anorak unlaced at the front into a deep neckline with natural cleavage above a fitted corset. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a small hot-air balloon rising over a steam-age city at dusk: a patched cream envelope above, ropes and sandbags, clock towers and rooftops below strung with festival lanterns.\nPower: drifting lantern sparks and puffs of warm air swirl around the basket.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand pulling the brass burner valve above her head, her left hand gripping the wicker rim of the basket, soft, calm eyes with a gentle closed-lip smile.\nLight: violet-blue dusk, a huge orange moon rising on the horizon, warm burner flame glowing above her.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, the pestle hammer slung at her back and both hands fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, rabbit, toad or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a rabbit face, muzzle, whiskers, buck teeth or a split upper lip, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1311,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1311
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1654
+  },
+  "seconds": 18.372,
+  "png_sha256": "be8a5f836081209fab6a2407b2213a2183474aaa81bce9980a2bda620ea2231d",
+  "prompt_sha256": "216e4a671a79d4cf9430e5b5f43c0405164c5c01a677cf7ffbeb71262c9119e8",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-17",
+  "design": "ours2",
+  "sil": "arctic_furs",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "moon_rabbit_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-17"
+}
