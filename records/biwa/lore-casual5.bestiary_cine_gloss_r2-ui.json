@@ -1,0 +1,115 @@
+{
+ "atelier": "bestiary",
+ "card": "biwa",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "biwa_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "0101b77fe41816fc87840fece59541a7a0d4fb809cd6b22c89001357a10e03cb",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_biwa_market",
+  "ofam": "game_cosplay",
+  "item": "gc_backless__ruched_halter",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "worm",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "time": "dawn",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "situ": "strap",
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Altera",
+   "cut": "backless",
+   "round": 1,
+   "outfit": {
+    "key": "gc_backless__ruched_halter",
+    "design": "cosplay.backless.ruched_halter",
+    "ko": "셔링 홀터 미니",
+    "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+    "features": [
+     "allure",
+     "heels",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "half_smile",
+  "preset": "shelf_high_look",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "biwa_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — biwa-bokuboku, a Japanese lute awakened after long neglect, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the instrument makers and roadside stages of Muromachi Japan. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a plectrum seller's stall with graduated fans of boxwood, a little tapping block for testing their tone and scraps of polished horn in a dish.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Altera from Fate/Grand Order, reinterpreted as a ruched halter mini dress with a fully open back and an asymmetric short hem; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Altera's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the left of the frame, so her own left side is toward the camera; head turned back over her shoulder; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one arm reaches up, the hand on the shelf or line above her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her biwa-bokuboku traits stay exactly as in the attached image — four fine vibrating filaments along the hairline and golden wood grain on the backs of her hands.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an instrument for a head or a wooden face. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-18",
+ "record": "records/biwa/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8675,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "6fa71acad83f7afaf4278802772f3349bcb4c0331db13c9477b092c21e1b2e1a",
+  "ref_sha256": "0101b77fe41816fc87840fece59541a7a0d4fb809cd6b22c89001357a10e03cb",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Altera",
+   "cut": "backless",
+   "round": 1,
+   "outfit": {
+    "key": "gc_backless__ruched_halter",
+    "design": "cosplay.backless.ruched_halter",
+    "ko": "셔링 홀터 미니",
+    "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+    "features": [
+     "allure",
+     "heels",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "original_png_sha256": "6fa71acad83f7afaf4278802772f3349bcb4c0331db13c9477b092c21e1b2e1a",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "registered_size": [
+   1024,
+   1536
+  ],
+  "postprocess": "none",
+  "regenerated": false,
+  "observed_deviations": "Altera cosplay interpreted with white, black geometric and red-green motifs; signature accessory unclear and hem extends as long trailing fabric instead of mini dress. Front three-quarter rather than left profile; original preserved."
+ },
+ "imported": "2026-12-18"
+}
