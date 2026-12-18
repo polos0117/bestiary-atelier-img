@@ -1,0 +1,111 @@
+{
+ "atelier": "bestiary",
+ "card": "kodama",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kodama_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f50eea0d70c59492a9dfb4faa22f053b16003102a27a0846b1f26403af0a5013",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wake_lake",
+  "ofam": "swimwear",
+  "item": "sw_leopard_bikini",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "time": "midday",
+  "moment": "water_trail",
+  "season": "autumn",
+  "cityWeather": "windy",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "calm",
+  "preset": "board_wave",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "wrist",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "kodama_lore_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — kodama, the Japanese tree spirit heard in the returning echo, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a calm lake behind a tow boat, a long white wake curling behind it and pines along the shore.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a few water droplets trail slowly down from her collarbone.\nOutfit: a leopard-print triangle bikini with a sheer black sarong tied low at the hip, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; head tilted slightly; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a thin violet line above the lashes, light coral lips.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her kodama traits stay exactly as in the attached image — two tiny living shoots with paired leaves behind her ears and fine growth rings on her wrists.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a cut wood pendant with eccentric rings) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wooden face, a hollow mask or root limbs.",
+ "date": "2026-12-18",
+ "record": "records/kodama/lore-casual3.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8663,
+  "otherWorlds": {}
+ },
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "0fbc7f879be591f148de9ff4dd3f1603e81608e6b5f3377e2fc3ece87716c076",
+  "ref_sha256": "f50eea0d70c59492a9dfb4faa22f053b16003102a27a0846b1f26403af0a5013",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "bold",
+    "result": "blocked"
+   },
+   {
+    "level": "moderate",
+    "result": "blocked"
+   },
+   {
+    "level": "low",
+    "result": "blocked"
+   },
+   {
+    "level": "low",
+    "replanned": true,
+    "result": "completed"
+   }
+  ],
+  "replanned": true,
+  "replan_seed": 597742771,
+  "original_png_sha256": "0fbc7f879be591f148de9ff4dd3f1603e81608e6b5f3377e2fc3ece87716c076",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "registered_size": [
+   1536,
+   1024
+  ],
+  "postprocess": "none",
+  "regenerated": false,
+  "actual_reference_png_sha256": "986d43eb5448cc4a7e6629e685b47e6fba6b6023b9c540ffb2f30ed254071984",
+  "observed_deviations": "Lake, wake, autumn foliage and wave shown, but she stands aboard the tow boat holding a railing rather than balancing on a wakeboard. Front three-quarter replaces rear three-quarter. Closed downward gaze; leopard bikini and dark sheer sarong retained. New low-exposure plan yielded a more revealing result than its broad exposure label; output preserved without regeneration."
+ },
+ "imported": "2026-12-18"
+}
