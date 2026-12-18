@@ -1,0 +1,94 @@
+{
+ "atelier": "bestiary",
+ "card": "samjoko",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "samjoko_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "175aef3278c2855eb5e918daf988a2f00ec66877bfbe253ddb0123b8bbdd1f24",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_community_kitchen",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "season": "spring",
+  "own": "solarpunk",
+  "placeText": "a community kitchen opening onto a sunny terrace in a bright solarpunk city — long timber worktables, baskets of garden vegetables, and a round mirror-dish solar cooker with a pot at its focus under the skylight",
+  "ownProp": "the glass lid of a solar cooking pot",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "pensive",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a solar-cook look fitted to her body — a cropped vermilion technical-knit wrap top, short black canvas shorts, a cream half apron tied at the hip and light composite sandals",
+  "scene": "she cooks the neighbourhood lunch on the mirror-dish solar cooker, lifting the glass lid of the pot high to let a cloud of steam escape",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "samjoko_solarpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — samjoko, the three-legged crow that lives inside the sun, painted within the sun disc of the Goguryeo tomb murals of ancient Korea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a community kitchen opening onto a sunny terrace in a bright solarpunk city — long timber worktables, baskets of garden vegetables, and a round mirror-dish solar cooker with a pot at its focus under the skylight.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a solar-cook look fitted to her body — a cropped vermilion technical-knit wrap top, short black canvas shorts, a cream half apron tied at the hip and light composite sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds the glass lid of a solar cooking pot up beside her face; it is all she holds.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\nScene note: she cooks the neighbourhood lunch on the mirror-dish solar cooker, lifting the glass lid of the pot high to let a cloud of steam escape\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: bare glowing skin, a soft rose flush on her cheeks, a sheer natural-rose lip; skin marks: a delicate fine-line tattoo of a ring with three short rays on her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a white composite headband carrying a thin gold-film sun ring behind her head, three small leaf-shaped solar tabs at its top) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a sun staff) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak or bird face, bird eyes, feathers on her face, bird legs or talons, a third leg, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-18",
+ "record": "records/samjoko/solarpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "마을 부엌 태양열 조리사",
+  "level": "bold",
+  "example": false
+ },
+ "planning_note": "Before generation, time corrected from past_midnight to midday: solar cooker and neighbourhood lunch require sunlight.",
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b6e212bc8247220bb8a132bf66f53587996e7629a2edceb9c715b54fb90c0961",
+  "ref_sha256": "175aef3278c2855eb5e918daf988a2f00ec66877bfbe253ddb0123b8bbdd1f24",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "original_png_sha256": "b04045aba974b1df9d495c50ff8865242cb91486b0f9a848a751cb8f7b876a01",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "submitted_reference_png_sha256": "3cf580f0e122ae92765fe329f12014c56c0c3d1c23e6fa36bf2b590b64585f8f",
+  "observed_deviations": "Daylight solar cooker scene preserved after pre-generation time correction. Gaze looks at viewer rather than pensive working gaze.",
+  "regenerated": false,
+  "retries": [
+   {
+    "status": "ok",
+    "level": "bold"
+   }
+  ],
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional Lanczos, no crop; original preserved"
+  },
+  "planning_note": "Time corrected before generation from past_midnight to midday to match solar cooker and lunch."
+ },
+ "imported": "2026-12-18"
+}
