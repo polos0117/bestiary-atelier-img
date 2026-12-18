@@ -1,0 +1,124 @@
+{
+ "atelier": "bestiary",
+ "card": "taotie",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "taotie_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "52169a6a01aff5f582195c11404ef8b8b01e332e0d839d227f14e07950477c1c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_taotie_stall",
+  "ofam": "game_cosplay",
+  "item": "gc_lingerie__lg_tri_bralette",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "ladder_hold",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "night_out",
+  "event": "goldfish_scoop",
+  "season": "summer",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "demon_slayer",
+   "character": "Kokushibo",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__lg_tri_bralette",
+    "design": "lingerie.lg_tri_bralette",
+    "ko": "삼각 브라렛 세트",
+    "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_tri_bralette"
+    }
+   }
+  },
+  "expr": "focused",
+  "preset": "ladder_look_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "taotie_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — taotie of Chinese bronze lore, the face of unending appetite, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the walled towns and bronze foundries of ancient Zhou China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a grain stall at the gate of a walled town, level measures stacked on the counter beside a beam scale and baskets of millet.\nEVENT — the picture is about this instant, caught mid-way: at a summer night stall she is leaning over a shallow tub with a paper scoop that is just tearing as a goldfish darts away from it.\nSeason: high summer — a hot, close night, the air still warm from the day.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Kokushibo from Demon Slayer, reinterpreted as a lingerie set with a soft triangle bralette and matching mid-rise briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Kokushibo's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her taotie traits stay exactly as in the attached image — a pair of short inward-curled horns and thin bronze meanders beneath her collarbones.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beast mask over her face, tusks, extra eyes or a disembodied head. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-18",
+ "record": "records/taotie/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8639,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "216a4c56df5905d98922f299290e299695c0b64afe9d89f456a5944d2d65ba8f",
+  "ref_sha256": "52169a6a01aff5f582195c11404ef8b8b01e332e0d839d227f14e07950477c1c",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "216a4c56df5905d98922f299290e299695c0b64afe9d89f456a5944d2d65ba8f",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — taotie of Chinese bronze lore, the face of unending appetite, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the walled towns and bronze foundries of ancient Zhou China. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a grain stall at the gate of a walled town, level measures stacked on the counter beside a beam scale and baskets of millet.\nEVENT — the picture is about this instant, caught mid-way: at a summer night stall she is leaning over a shallow tub with a paper scoop that is just tearing as a goldfish darts away from it.\nSeason: high summer — a hot, close night, the air still warm from the day.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Kokushibo from Demon Slayer, reinterpreted as a lingerie set with a soft triangle bralette and matching mid-rise briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Kokushibo's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nBODY: her taotie traits stay exactly as in the attached image — a pair of short inward-curled horns and thin bronze meanders beneath her collarbones.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beast mask over her face, tusks, extra eyes or a disembodied head. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "qa_notes": [
+   "The goldfish-scooping event dominates the ladder preset, which is not depicted; the purple-black motif suggests Kokushibo, but exact source identification is limited and the fully human face is preserved."
+  ],
+  "retries": [],
+  "regenerated": false,
+  "cosplay": {
+   "source": "anime",
+   "game": "demon_slayer",
+   "character": "Kokushibo",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__lg_tri_bralette",
+    "design": "lingerie.lg_tri_bralette",
+    "ko": "삼각 브라렛 세트",
+    "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_tri_bralette"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-18"
+}
