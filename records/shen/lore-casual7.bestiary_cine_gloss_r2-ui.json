@@ -1,0 +1,84 @@
+{
+ "atelier": "bestiary",
+ "card": "shen",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shen_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7b5568aa7530f4850b9f7bea3552f392ee50590caa804f610d5541572b051a05",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "satin",
+   "layer": "cropped_jacket",
+   "acc": "belt"
+  },
+  "era": "now",
+  "place": "skate_park",
+  "ofam": "dongtan",
+  "item": "dt_leopard_bodycon",
+  "posture": "puddle_hop",
+  "support": "none",
+  "frame": "full_body",
+  "body": "back",
+  "head": "tilt",
+  "camera": "worm",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "time": "commute_am",
+  "moment": "heels_kicked",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "",
+  "preset": "puddle_hop_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "shen_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shen, the great clam of Chinese lore whose breath raises towers over the sea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a sunny concrete skate park of smooth bowls and ramps, a low ledge along the edge.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a long-sleeved leopard-print bodycon mini dress with a deep scoop back and strappy heels; styled with a soft glossy satin finish, a short cropped jacket worn open over it and a slim leather belt at the waist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: hopping over a rain puddle mid-stride, her back foot just leaving the wet ground and her front foot reaching for the far side, the puddle mirroring her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; back to the camera; head tilted slightly; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both arms are held out wide for balance.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a wash of muted peach across the cheeks, pale rose lips.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her shen traits stay exactly as in the attached image — small paired fans of nacre along her outer ears and a pearly tide line over each shoulder.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a hinged shell charm with a tiny tower inside) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, shell jaws or a fish face.",
+ "date": "2026-12-18",
+ "record": "records/shen/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8615,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "360c0b19286063daa0d7f85efd19bebdcf5278de1e72b28286b7ab7dfbd60ef9",
+  "ref_sha256": "7b5568aa7530f4850b9f7bea3552f392ee50590caa804f610d5541572b051a05",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "360c0b19286063daa0d7f85efd19bebdcf5278de1e72b28286b7ab7dfbd60ef9",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "registered_size": [
+   1024,
+   1536
+  ],
+  "postprocess": "none",
+  "regenerated": false,
+  "observed_deviations": "Puddle hop shown from rear three-quarter rather than strict rear, face visible in profile. Heels are worn and an additional pair lies on ground. Rear neckline and cropped jacket shown."
+ },
+ "imported": "2026-12-18"
+}

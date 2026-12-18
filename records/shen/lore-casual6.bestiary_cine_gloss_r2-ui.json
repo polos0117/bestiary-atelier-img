@@ -1,0 +1,82 @@
+{
+ "atelier": "bestiary",
+ "card": "shen",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shen_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7b5568aa7530f4850b9f7bea3552f392ee50590caa804f610d5541572b051a05",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "waist_tied",
+   "acc": "beret"
+  },
+  "era": "now",
+  "place": "cinema_seats",
+  "ofam": "subculture",
+  "item": "gothic_lolita",
+  "posture": "stair_down",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "midday",
+  "season": "summer",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "proud",
+  "preset": "stair_down_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "belt",
+  "hide": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "shen_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shen, the great clam of Chinese lore whose breath raises towers over the sea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a dim cinema auditorium of plush red seats in tiered rows, the big screen glowing pale in the dark ahead and its light falling across the armrests.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: gothic lolita — a black-and-white lace jumper skirt with a bonnet; styled with a shirt tied around the waist by its sleeves and a soft beret tilted to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the far distance.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a wash of muted peach across the cheeks, pale rose lips.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a draped scarf covers her ears and shoulders. Her shen traits stay tucked away out of sight except one small giveaway: a miniature roofline flickers across the scarf. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a hinged shell charm with a tiny tower inside) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, shell jaws or a fish face.",
+ "date": "2026-12-18",
+ "record": "records/shen/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8615,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "4e5ff08a1d9ce279a4db3348edd6b07b90aee0944dc71eb7c202b7b0cc8e022b",
+  "ref_sha256": "7b5568aa7530f4850b9f7bea3552f392ee50590caa804f610d5541572b051a05",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "4e5ff08a1d9ce279a4db3348edd6b07b90aee0944dc71eb7c202b7b0cc8e022b",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "registered_size": [
+   1536,
+   1024
+  ],
+  "postprocess": "none",
+  "regenerated": false,
+  "observed_deviations": "Cinema stairs and audience shown. She faces right rather than left, figure is larger than planned environmental scale, cup added, shell jewellery remains a strong clue. Face profile remains visible."
+ },
+ "imported": "2026-12-18"
+}
