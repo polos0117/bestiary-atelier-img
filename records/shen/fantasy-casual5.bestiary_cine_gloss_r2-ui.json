@@ -1,0 +1,139 @@
+{
+ "atelier": "bestiary",
+ "card": "shen",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shen_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f1b56358d4d4e0fd434008beb97547ac068a169558c703479e8ee1226384cfea",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_academy_lounge",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__sailor_stage",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "low_shelf",
+  "left": "lap",
+  "use": "",
+  "legs": "squat_heels",
+  "gaze": "down",
+  "time": "past_midnight",
+  "season": "autumn",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "layered",
+  "view": "foreground",
+  "situ": "waist_tied",
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Laplace",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__sailor_stage",
+    "design": "cosplay.idol.sailor_stage",
+    "ko": "크롭 재킷 + 플리츠 미니",
+    "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "sailor_stage"
+    }
+   }
+  },
+  "expr": "wink",
+  "preset": "shelf_low_squat",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a common room of the wizards' academy dormitory",
+   "layout": "in a bay window corner",
+   "details": [
+    "worn armchairs by a stone hearth",
+    "shelves of spellbooks",
+    "floor cushions"
+   ]
+  }
+ },
+ "file": "shen_fantasy_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — shen, the great clam of Chinese lore whose breath raises towers over the sea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a common room of the wizards' academy dormitory, in a bay window corner — worn armchairs by a stone hearth, shelves of spellbooks and floor cushions.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Laplace from Goddess of Victory: NIKKE, reinterpreted as a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Laplace's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark). Her back is turned toward the camera here, so show it only through what can be seen from behind — a hair ornament, a back emblem, a cape, a carried or slung item — never by twisting her front toward the lens.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters away from the camera; head turned to the side; camera slightly above, looking down at her; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand reaches into a low shelf beside her near the floor, drawing out a book or a small box.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, shell jaws or a fish face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-18",
+ "record": "records/shen/fantasy-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8723,
+  "otherWorlds": {
+   "lore": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "38b80be353e464cfbccfaa19743570c257cc8f8e43aa4959634f81913cfeeafa",
+  "ref_sha256": "f1b56358d4d4e0fd434008beb97547ac068a169558c703479e8ee1226384cfea",
+  "webp": {
+   "quality": 90
+  },
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Laplace",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__sailor_stage",
+    "design": "cosplay.idol.sailor_stage",
+    "ko": "크롭 재킷 + 플리츠 미니",
+    "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+    "features": [
+     "act_stage",
+     "allure",
+     "cleavage",
+     "collar",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "sailor_stage"
+    }
+   }
+  },
+  "tool": "built-in image_gen",
+  "original_file": "fantasy-casual5-original.png",
+  "original_sha256": "38b80be353e464cfbccfaa19743570c257cc8f8e43aa4959634f81913cfeeafa",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "registration_size": [
+   1024,
+   1536
+  ],
+  "resized_without_crop": false,
+  "observed_deviations": "Laplace idol costume fidelity limited: blue-white-gold stagewear and lightning motifs rather than exact costume; braid and earrings remain despite request to omit signature accessories; three-quarter back crouch and waist-tied outer layer present.",
+  "retries": []
+ },
+ "imported": "2026-12-18"
+}
