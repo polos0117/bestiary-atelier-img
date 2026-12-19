@@ -1,0 +1,46 @@
+{
+ "creature": "kui",
+ "ko": "기(夔)",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "duelist",
+ "hair": "lob",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the kui, the hornless one-footed thunder beast of Mount Liubo in Chinese lore, reimagined as an adult woman — a thunder-pass sentinel who guards the silent gate of a mountain kingdom.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hammered silver scatters cold glints across rain-dark leather and the taut pearl drum membrane glows around its central boss.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; long almond-shaped garnet-red eyes, fully open with the iris clearly visible; soft, feathered brows; a slim, refined nose; soft, medium pale peach lips; fair skin with a cool sheen.\nMakeup: soft beige eyeliner with a subtle ivory inner glint and pale peach lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck and soft shoulders; deep plum-purple hair with a single fork of pale mint at the roots, cut to a shoulder-length lob, with long side-swept bangs.\nCreature motif, worn rather than grown: a small hammered silver disk crest with one pearl boss pinned above her temple; a pearl membrane resonance disk mounted over her sternum in a rain-dark silver harness. Her weapon carries the third sign: a circular thunder drum shield with a pearl-white drumhead and a solitary silver boss that sends one concentric shock ring through the air. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: a measured leader who can quiet a whole hall with one beat.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a fitted, high-collared duelist's coat cut away at the front into long tails, a corset and tall boots.\nDetails: Rain-dark suede is set with silver rivets arranged as expanding thunder rings. Small ivory cloud inlays and one pearl clasp mark the origin of each embroidered wave.\nColours: warm ivory with rain-dark plum, brushed silver fittings and tiny sea-green enamel accents.\nExposure (bold): the coat open over a corset cut into a deep neckline with natural cleavage, the front cut away to show bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: A mountain gate cut from pale stone stands above a sea of mist. One great suspended bronze bell hangs between the towers, with jagged cliffs receding into the evening sky.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left forearm bracing the circular drum shield beside her ribs, her right hand pressing its single silver boss with two fingers; a gentle, composed closed-lip smile with calm watchful eyes.\nLight: The last low sun casts a warm line across her cheek and silver fittings, while cool violet light rises from the cloud-filled ravine.\nComposition: her whole figure from the top of her enamel crest to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and her complete thunder weapon within the margins; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, ox or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, an ox muzzle, horns, hooves or missing limbs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a thunder-pass sentinel who guards the silent gate of a mountain kingdom.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "almond",
+  "brows": "feathered",
+  "nose": "slim",
+  "lips": "soft_medium",
+  "eye_color": "garnet-red",
+  "lip": "pale peach",
+  "hair": {
+   "main": "deep plum-purple",
+   "accent": "pale mint"
+  }
+ },
+ "makeup": "soft beige eyeliner with a subtle ivory inner glint and pale peach lips",
+ "expression": "a gentle, composed closed-lip smile with calm watchful eyes",
+ "file": "kui_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "ba27cb32f136918d79d7ab4a3aaac038fcb9de0bb151b7ee2f05d0efe6336401",
+  "webp": {
+   "quality": 90
+  },
+  "observations": [
+   "Selected world candidate 6 (gpt2) preserved without regeneration. The generated outfit is an ivory-and-plum fitted armour coat rather than the exact duelist coat silhouette; visual output is authoritative for reference identity."
+  ]
+ },
+ "imported": "2026-12-19"
+}
