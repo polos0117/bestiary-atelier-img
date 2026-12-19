@@ -1,0 +1,43 @@
+{
+ "creature": "yeongno",
+ "ko": "영노",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "tailcoat",
+ "hair": "side_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yeongno of Korean mask theatre, hunting for the hundredth noble to earn her ascent, reimagined as an adult woman — a pneumatic court archivist exposing fraudulent titles in the elevated city registry.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: ivory enamel gleams beside brushed bronze teeth, wine-red velvet absorbs the light and leather grips retain a soft polish.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped misty violet eyes, fully open with the iris clearly visible; thin, straight brows; a small, straight nose; soft, medium pale rose lips; sun-warmed beige skin.\nMakeup: fine brown lash definition, faint rose cheeks and pale rose lips.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a compact frame with rounded shoulders; springy dusty wisteria-purple hair with loops of soft copper-red near the temples, gathered into one thick braid over her shoulder, with light, wispy bangs.\nCreature motif, worn rather than grown: a bronze theatrical crest of two backward-swept hinged vanes, visibly fastened to a hair comb; enameled half-mask shoulder plates with tiny exhaust chimneys and articulated cheek-shaped flanges. Her weapon carries the third sign: a long bronze pincer sword, a hinged upper blade and toothed lower blade closing by an exposed pneumatic piston. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick to puncture a boast, she always leaves a chance to tell the truth.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped tailcoat with long split tails, a waistcoat-corset and a short ruffled skirt with thigh-high stockings.\nDetails: Ivory enamel teeth line wine-red velvet edges; interlocking bronze clasps resemble a laughing mask, and translucent parchment pockets carry blank punched seals.\nColours: wine-red velvet, ivory cloth, brushed bronze and minute deep violet accents.\nExposure (bold): the waistcoat-corset cut into a deep neckline with natural cleavage, bare arms, the ruffled skirt short over bare thighs above the stockings. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: A circular pneumatic archive rises around a central open shaft. Brass document tubes converge above a sorting desk, and blank embossed title seals lie beneath a glass magnifying arm.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the pincer sword upright beside her boot, her left hand lifting a blank embossed seal toward the daylight; a composed searching gaze with a tiny closed-mouth smile.\nLight: Late afternoon light enters the high round windows, brightening her braid and enamel edges against the shaded archive shelves.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the complete weapon inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, masked dancer or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a mask covering her face, animal jaws or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a pneumatic court archivist exposing fraudulent titles in the elevated city registry.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "straight_thin",
+  "nose": "petite_straight",
+  "lips": "soft_medium",
+  "eye_color": "misty violet",
+  "lip": "pale rose",
+  "hair": {
+   "main": "dusty wisteria-purple",
+   "accent": "soft copper-red"
+  }
+ },
+ "makeup": "fine brown lash definition, faint rose cheeks and pale rose lips",
+ "expression": "a composed searching gaze with a tiny closed-mouth smile",
+ "file": "yeongno_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "409d150dde8f1a3c0eff335edb2fab86f60b9c69c9fe36d88652643b78c9d300",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-19"
+}
