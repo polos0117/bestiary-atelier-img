@@ -1,0 +1,121 @@
+{
+ "atelier": "bestiary",
+ "card": "kui",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kui_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "316970a007e9ba84b4041cdd9f1b0703dc278ac1f984615c6ac31e7a1c4ef067",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_festival",
+  "ofam": "game_cosplay",
+  "item": "gc_corset__front_lace_corset",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "spring",
+  "cityWeather": "drizzle",
+  "light": "back",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "naruto_boruto_era",
+   "character": "Itachi Uchiha (Akatsuki cloak)",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__front_lace_corset",
+    "design": "cosplay.corset.front_lace_corset",
+    "ko": "앞 끈 코르셋 + 플레어 미니",
+    "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "front_lace_corset"
+    }
+   }
+  },
+  "expr": "relieved",
+  "preset": "lean_in_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "kui_cyberpunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — kui, the hornless one-footed thunder beast of Mount Liubo in Chinese lore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a festival street beneath layered walkways, glowing lanterns, food stalls and paper decorations strung overhead.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Itachi Uchiha (Akatsuki cloak) from Naruto (Boruto-era adult looks), reinterpreted as a front-lacing corset bustier with a sweetheart neckline and a short flared skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Itachi Uchiha (Akatsuki cloak)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ox muzzle, horns, hooves or missing limbs, animal ears or a tail on her.",
+ "date": "2026-12-20",
+ "record": "records/kui/cyberpunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9011,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b76ebb9d5f124a1cfc216429158a8cf4051e98bbc0aec5dd3bddbd0196c6fdd1",
+  "ref_sha256": "316970a007e9ba84b4041cdd9f1b0703dc278ac1f984615c6ac31e7a1c4ef067",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "304ed30f43c24e91da4bfea18b1b410cbe8d7dd706103f44957e9820ef5fb825",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "regenerated": false,
+  "observed_deviations": "Akatsuki red-cloud cloak/corset interpretation; neck motif present; hairstyle retained from reference rather than copying Itachi.",
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "naruto_boruto_era",
+   "character": "Itachi Uchiha (Akatsuki cloak)",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__front_lace_corset",
+    "design": "cosplay.corset.front_lace_corset",
+    "ko": "앞 끈 코르셋 + 플레어 미니",
+    "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "front_lace_corset"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-20"
+}

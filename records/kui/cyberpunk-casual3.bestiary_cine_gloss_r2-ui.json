@@ -1,0 +1,106 @@
+{
+ "atelier": "bestiary",
+ "card": "kui",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kui_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "316970a007e9ba84b4041cdd9f1b0703dc278ac1f984615c6ac31e7a1c4ef067",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "wide_hat"
+  },
+  "era": "now",
+  "place": "neon_roof",
+  "ofam": "swimwear",
+  "item": "sw_resort_widepants",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "parcel_take",
+  "kind": "both",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "past_midnight",
+  "moment": "ar_window",
+  "season": "autumn",
+  "cityWeather": "windy",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "sensual",
+  "preset": "cp_drone",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "iridescent",
+   "tech_gloves"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a rain-slick rooftop under holographic billboards",
+   "layout": "by a vent",
+   "details": [
+    "coiled cables",
+    "a satellite dish"
+   ]
+  }
+ },
+ "file": "kui_cyberpunk_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — kui, the hornless one-footed thunder beast of Mount Liubo in Chinese lore, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rain-slick rooftop under holographic billboards, by a vent — coiled cables and a satellite dish.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a small translucent AR window floats in the air beside her.\nOutfit: a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk; styled with a wide-brimmed hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: swimwear is glossy neoprene or wet-look holographic fabric with glowing piping along the edges, magnetic clasps and cut-out straps. Small touches of her world: iridescent highlighter on her cheekbones and fingerless techwear gloves. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she takes a small parcel just delivered by a hovering drone from a hovering delivery drone — her own right hand supports the parcel from one side, her own left hand supports it from the other side.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a circular vibration damper strapped to her sternum with a flexible circuit mesh) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: soft silver liner, a faint apricot cheek tint and pale peach lips.\n\nHEAD ORNAMENT: her headpiece from the attached image (a smooth round crest with a single raised boss in edge-lit black glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a drum shield with a central striker that releases a wave of thunder) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ox muzzle, horns, hooves or missing limbs, animal ears or a tail on her.",
+ "date": "2026-12-20",
+ "record": "records/kui/cyberpunk-casual3.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9011,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "4a9a961a71ebd3de9fb97ccb8173edf2fe7509f60cd839f155842217e412a634",
+  "ref_sha256": "316970a007e9ba84b4041cdd9f1b0703dc278ac1f984615c6ac31e7a1c4ef067",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "314bea4ef3c6788b9a8f52e81714445c10a82fbe522a0ff0d024833556db6ca2",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "regenerated": false,
+  "observed_deviations": "Parcel receiving retained; wide trousers cropped by square waist-up frame; large decorative visor/hat added.",
+  "retries": [],
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "crop": false
+  }
+ },
+ "imported": "2026-12-20"
+}
