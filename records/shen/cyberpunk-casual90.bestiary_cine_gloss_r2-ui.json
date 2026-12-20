@@ -1,0 +1,82 @@
+{
+ "atelier": "bestiary",
+ "card": "shen",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shen_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "cab1acdf4cfbe22fdfc729e0a0dcf8b914a43713c981b68d5fd40826405168d8",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_sky_balcony",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "season": "winter",
+  "own": "cyberpunk",
+  "placeText": "a balcony garden high on an arcology — potted plants under grow lights, the glowing city falling away below — beside a display of tiny projected piers",
+  "ownProp": "a floating pier model",
+  "spot": "right_third",
+  "expr": "wistful",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "lagoon-teal asymmetric crop top in reflective mesh over opaque lining, utility shorts and ankle boots, nacre buttons and a trim of nested arcs of surf",
+  "scene": "she raises a floating pier model high to align its miniature arches with the real shore",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wcol": true
+ },
+ "file": "shen_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — shen, the great clam of Chinese lore whose breath raises towers over the sea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a balcony garden high on an arcology — potted plants under grow lights, the glowing city falling away below — beside a display of tiny projected piers.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: lagoon-teal asymmetric crop top in reflective mesh over opaque lining, utility shorts and ankle boots, nacre buttons and a trim of nested arcs of surf, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — vivid lagoon-teal, cool pearl-white and lilac, chrome fittings, with small accents of coral. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a floating pier model up beside her face; it is all she holds.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\nScene note: she raises a floating pier model high to align its miniature arches with the real shore\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: soft taupe around the eyes, dusty pink lips.\n\nHEAD ORNAMENT: her headpiece from the attached image (a crescent comb of overlapping valves in edge-lit black glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a bladed fan with a ribbed shell guard that casts a false skyline) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, shell jaws or a fish face, animal ears or a tail on her.",
+ "date": "2026-12-20",
+ "record": "records/shen/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "수상도시 설계사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "ChatGPT-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e6fd9b40896feacfb4bd5904411e60479183b1184a470a955bf21956b3b2a6f9",
+  "ref_sha256": "cab1acdf4cfbe22fdfc729e0a0dcf8b914a43713c981b68d5fd40826405168d8",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_file": "/workspace/scratch/e56702533803/generated_images/exec-8c8b3cc3-bf31-4331-91b4-be009e84234d.png",
+  "original_png_sha256": "16bdd6e3458e2d0df67b1db84bcd622ff8a6c457911f5a10e68e5e6d58611e0a",
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — shen, the great clam of Chinese lore whose breath raises towers over the sea, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a balcony garden high on an arcology — potted plants under grow lights, the glowing city falling away below — beside a display of tiny projected piers.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: lagoon-teal asymmetric crop top in reflective mesh over opaque lining, utility shorts and ankle boots, nacre buttons and a trim of nested arcs of surf, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — vivid lagoon-teal, cool pearl-white and lilac, chrome fittings, with small accents of coral. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a floating pier model up beside her face; it is all she holds.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\nScene note: she raises a floating pier model high to align its miniature arches with the real shore\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: soft taupe around the eyes, dusty pink lips.\n\nHEAD ORNAMENT: her headpiece from the attached image (a crescent comb of overlapping valves in edge-lit black glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a bladed fan with a ribbed shell guard that casts a false skyline) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, shell jaws or a fish face, animal ears or a tail on her.",
+  "reference_png_sha256": "c7986d5c35a6809a7c00355432e8ab6a7fab52b021bae915db7fe0ccb3e871ba",
+  "retries": [],
+  "regenerated": false,
+  "reviewed": true,
+  "observed_deviations": "The balcony garden, projected pier model raised in her right hand, cropped reflective outfit, shorts and winter daylight appear. The shot extends a little below the planned above-knee crop; blooming potted branches and additional clothing panels are present.",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ]
+ },
+ "imported": "2026-12-20"
+}
