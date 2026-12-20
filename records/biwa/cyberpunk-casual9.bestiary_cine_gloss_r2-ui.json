@@ -1,0 +1,90 @@
+{
+ "atelier": "bestiary",
+ "card": "biwa",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "biwa_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "0529fbcd8fb8280aacd1a70a3534bcd69bb37afe3d50ac3e105d6a858ab36fd6",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "belted",
+   "layer": "cardigan",
+   "acc": "beret",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "orchard_pick",
+  "ofam": "retro",
+  "item": "rt_flapper",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "prop",
+  "left": "lap",
+  "use": "phone_look",
+  "legs": "squat_heels",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "midday",
+  "moment": "grass_skirt",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "vivid",
+  "shade": "tangerine",
+  "situ": "wet",
+  "expr": "confident",
+  "preset": "squat_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "graphic_liner",
+   "led_cuffs"
+  ],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "biwa_cyberpunk_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — biwa-bokuboku, a Japanese lute awakened after long neglect, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rooftop hydroponic orchard at harvest high above the megacity — low branches heavy with fruit, a sleek folding picking ladder, stacked smart crates to sit on and a glowing-rimmed basket.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a 1920s fringed flapper dress with a beaded headband — in bright tangerine orange with lighter and deeper shades of it layered together; the outfit colour reads clearly at first glance; styled with cinched at the waist with a tie belt, a light fine-knit cardigan layered over it and a soft beret tilted to one side; right now — a sudden rain shower or a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. Small touches of her world: sharp graphic eyeliner with a small glowing dot under one eye and LED ear cuffs. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she holds a holographic phone screen projected from her wrist at chest height, screen toward her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pear-shaped resonator fitted at the hip with a flexible circuit mesh) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a light bloom of coral on the cheeks, soft coral lips.\n\nHEAD ORNAMENT: her headpiece from the attached image (a comb of four miniature tuning pegs in edge-lit black glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a four-string lute cannon with a flared sound port and a plectrum trigger) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an instrument for a head or a wooden face, animal ears or a tail on her.",
+ "date": "2026-12-20",
+ "record": "records/biwa/cyberpunk-casual9.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9011,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "ChatGPT-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "ead0ebb1c666062f9ef28b6b2aa291e6bdebd3f6ac654f2e1cbceb7a3ea762ac",
+  "ref_sha256": "0529fbcd8fb8280aacd1a70a3534bcd69bb37afe3d50ac3e105d6a858ab36fd6",
+  "webp": {
+   "quality": 90
+  },
+  "observed_deviations": "The low crouch, orange flapper fringe, holographic wrist display, wet orchard and beret are visible. Added fruit in the low hand makes the harvest context explicit; the eye direction follows the display.",
+  "reviewed": true,
+  "original_preserved": true,
+  "regenerated": false,
+  "original_png_sha256": "ead0ebb1c666062f9ef28b6b2aa291e6bdebd3f6ac654f2e1cbceb7a3ea762ac",
+  "retries": []
+ },
+ "imported": "2026-12-20"
+}
