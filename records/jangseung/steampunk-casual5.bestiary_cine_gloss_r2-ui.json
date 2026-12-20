@@ -1,0 +1,121 @@
+{
+ "atelier": "bestiary",
+ "card": "jangseung",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jangseung_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "011e87b545773ef26aa512bf6d91a83c2285f907a84fe06518e153807bb72996",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "pc_bang",
+  "ofam": "game_cosplay",
+  "item": "gc_cutout_dress__pt_cutout_mini",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "lap",
+  "use": "lipstick_hold",
+  "kind": "hold",
+  "legs": "cross_legs",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "summer",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "fullmetal_alchemist",
+   "character": "Rebecca Catalina",
+   "cut": "cutout_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_cutout_dress__pt_cutout_mini",
+    "design": "party.pt_cutout_mini",
+    "ko": "사이드 컷아웃 미니",
+    "en": "a fitted mini dress with small side cutouts and pointed heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_cutout_mini"
+    }
+   }
+  },
+  "expr": "curious",
+  "preset": "chair_cross_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "jangseung_steampunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — jangseung, the carved guardian of Korean village boundaries, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a booth in a clockwork gaming parlour — a padded leather chair before twin glowing lantern lenses and a brass typewriter keyboard, rows of booths behind in soft blue gaslight.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Rebecca Catalina from Fullmetal Alchemist, reinterpreted as a fitted mini dress with small side cutouts and pointed heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Rebecca Catalina's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: seated on a chair.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds a gilt-cased stick of deep-red rouge with a tiny mirror lid, uncapped, just below her chin.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a rigid carved face, protruding teeth or bulging eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-20",
+ "record": "records/jangseung/steampunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 8927,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11
+  }
+ },
+ "generation": {
+  "model": "ChatGPT-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "a23b6e6fb4a4d2783413c757bd44cd40cd860ed71317f8841a1a0223d2a87720",
+  "ref_sha256": "011e87b545773ef26aa512bf6d91a83c2285f907a84fe06518e153807bb72996",
+  "webp": {
+   "quality": 90
+  },
+  "original_file": "/workspace/scratch/9c8fd6dde4a2/generated_images/exec-514f20fc-7c79-4aff-8cdd-53dfab46fb34.png",
+  "original_png_sha256": "d747176f5dca7139ca0b680873b23ad14343a148d62941e1ad2f2509ba6ce6e8",
+  "submitted_prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — jangseung, the carved guardian of Korean village boundaries, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a booth in a clockwork gaming parlour — a padded leather chair before twin glowing lantern lenses and a brass typewriter keyboard, rows of booths behind in soft blue gaslight.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Rebecca Catalina from Fullmetal Alchemist, reinterpreted as a fitted mini dress with small side cutouts and pointed heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Rebecca Catalina's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: seated on a chair.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds a gilt-cased stick of deep-red rouge with a tiny mirror lid, uncapped, just below her chin.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a rigid carved face, protruding teeth or bulging eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "reference_png_sha256": "abdd16c984f142f33fc03cc27f1d0ae0af166ca353d847683b2100726aa0b063",
+  "retries": [],
+  "regenerated": false,
+  "reviewed": true,
+  "observed_deviations": "The retained adult face and hair appear with a navy cutout military-inspired dress in a clockwork gaming parlour, applying rouge while holding a mirror. Exact Rebecca Catalina cosplay identity is not verified; the side-view profile is softened to front three-quarter.",
+  "cosplay": {
+   "source": "anime",
+   "game": "fullmetal_alchemist",
+   "character": "Rebecca Catalina",
+   "cut": "cutout_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_cutout_dress__pt_cutout_mini",
+    "design": "party.pt_cutout_mini",
+    "ko": "사이드 컷아웃 미니",
+    "en": "a fitted mini dress with small side cutouts and pointed heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_cutout_mini"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-20"
+}
