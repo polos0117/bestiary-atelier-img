@@ -1,0 +1,48 @@
+{
+ "creature": "taotie",
+ "ko": "도철",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "halter_skirt",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the taotie of Chinese bronze lore, the face of unending appetite, reimagined as an adult woman — a nutrient recovery architect balancing the intake of a vertical farm.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: frosted bioglass, pale ceramic and clean photovoltaic mesh.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a smooth oval face with a gently tapered chin; large, round clear coral-pink eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped pale peach lips; soft tan skin with a golden undertone.\nMakeup: soft apricot blush, subtle warm beige eyelids and pale peach lips.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a long neck and soft shoulders; soft pearl-white hair with mirrored copper-orange streaks, woven into a single long braid down her back, with light, wispy bangs.\nCreature motif, worn rather than grown: a slim ceramic diadem with paired inward bioglass scrolls; a clavicle harness with two mirrored eye-shaped solar collectors and a split beast-face chest plate. Her weapon carries the third sign: a crescent double axe with opposing jaws of white ceramic and copper solar cells around a hollow central mouth. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: an exacting host, she sets aside the last portion before tasting anything herself.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted halter top and a long asymmetric overskirt over fitted shorts.\nDetails: Fine cast-mould square patterns cross the starch-resin fabric; twin green inlays face each other across polished aluminium buckles.\nColours: ivory-white and pale jade, charcoal seams, aluminium edges and small vermilion details.\nExposure (bold): the halter cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, the overskirt open at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: A suspended nutrient bridge passes through stacked hydroponic orchards. Clear pipes curve around white ceramic recovery drums, with photovoltaic canopies and distant planted apartment terraces.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the axe upright at her side, her left hand cupping a transparent nutrient capsule above a waist-high intake port; a quiet attentive gaze and a faint closed-mouth smile.\nLight: Clear morning sunlight grazes the white collectors and draws a warm rim along her braid.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the entire weapon visible within the image; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, ravenous beast or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beast mask over her face, tusks or extra eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a nutrient recovery architect balancing the intake of a vertical farm.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "round_large",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "clear coral-pink",
+  "lip": "pale peach",
+  "hair": {
+   "main": "soft pearl-white",
+   "accent": "copper-orange"
+  }
+ },
+ "makeup": "soft apricot blush, subtle warm beige eyelids and pale peach lips",
+ "expression": "a quiet attentive gaze and a faint closed-mouth smile",
+ "file": "taotie_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "d2c4aca52e285291a3af2cda289b0fd82407817ecd6df26d04d98f1f861ba27b",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 5,
+  "observed_deviations": [
+   "Generated face and hair retained exactly as selected; eye hue reads warmer than specified coral-pink.",
+   "Body silhouette has stronger bust volume than the prompt; accepted original selection preserved without regeneration."
+  ]
+ },
+ "imported": "2026-12-20"
+}
