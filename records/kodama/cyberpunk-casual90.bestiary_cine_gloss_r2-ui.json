@@ -1,0 +1,85 @@
+{
+ "atelier": "bestiary",
+ "card": "kodama",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kodama_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "899d8cbc39c2c1c31a80ce0f047095e0a7d75b6cea30a9ca18aad58efba25b51",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_roof_shrine",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "prop",
+  "left": "out",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "rainy",
+  "cityWeather": "downpour",
+  "own": "cyberpunk",
+  "placeText": "a tiny rooftop shrine among antenna masts — a red gate of carbon fibre, offering lamps under a clear canopy, wet tiles and the city glowing far below — beside a display of sound-wave traces",
+  "ownProp": "a leaf-shaped recorder",
+  "light": "side",
+  "expr": "pensive",
+  "preset": "raise_chest",
+  "prop": "0",
+  "outfit": "moss-green asymmetric crop top in reflective mesh over opaque lining, utility shorts and ankle boots, cedar bead ties and a trim of eccentric growth rings",
+  "scene": "she raises a leaf-shaped recorder beside her face to catch a faint echo among the towers",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "kodama_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — kodama, the Japanese tree spirit heard in the returning echo, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a tiny rooftop shrine among antenna masts — a red gate of carbon fibre, offering lamps under a clear canopy, wet tiles and the city glowing far below — beside a display of sound-wave traces.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: moss-green asymmetric crop top in reflective mesh over opaque lining, utility shorts and ankle boots, cedar bead ties and a trim of eccentric growth rings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she holds a leaf-shaped recorder up beside her face; it is all she holds.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\nScene note: she raises a leaf-shaped recorder beside her face to catch a faint echo among the towers\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a thin violet line above the lashes, rose beige lips.\n\nHEAD ORNAMENT: her headpiece from the attached image (a wreath of paired shoots in edge-lit black glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an echo bow with a hollow limb that repeats the note of the string) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wooden face, a hollow mask or root limbs, animal ears or a tail on her.",
+ "date": "2026-12-20",
+ "record": "records/kodama/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "소리 수집가",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "ChatGPT-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "32ca0488658d3e3d121fa789bacc81fa9f69fc6e8993f0fbcaa4668370deb1e0",
+  "ref_sha256": "899d8cbc39c2c1c31a80ce0f047095e0a7d75b6cea30a9ca18aad58efba25b51",
+  "webp": {
+   "quality": 90
+  },
+  "original_file": "/workspace/scratch/227331518f4a/generated_images/exec-58b73350-7e2e-4af0-9301-e8c18a3ae43d.png",
+  "original_png_sha256": "265e408af9fe677a8f2ce8734309983c4511672b657dcbc0f5076806edd8676f",
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — kodama, the Japanese tree spirit heard in the returning echo, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a tiny rooftop shrine among antenna masts — a red gate of carbon fibre, offering lamps under a clear canopy, wet tiles and the city glowing far below — beside a display of sound-wave traces.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: moss-green asymmetric crop top in reflective mesh over opaque lining, utility shorts and ankle boots, cedar bead ties and a trim of eccentric growth rings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she holds a leaf-shaped recorder up beside her face; it is all she holds.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\nScene note: she raises a leaf-shaped recorder beside her face to catch a faint echo among the towers\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a thin violet line above the lashes, rose beige lips.\n\nHEAD ORNAMENT: her headpiece from the attached image (a wreath of paired shoots in edge-lit black glass) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an echo bow with a hollow limb that repeats the note of the string) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wooden face, a hollow mask or root limbs, animal ears or a tail on her.",
+  "reference_png_sha256": "73091b2e24375dc7a8cfcdc6f3eabd59dd0e208583168830c4ec382c39d0ccc6",
+  "retries": [
+   {
+    "level": "bold",
+    "result": "blocked",
+    "stage": "output",
+    "image_returned": false
+   },
+   {
+    "level": "bold",
+    "result": "success",
+    "same_prompt": true
+   }
+  ],
+  "regenerated": false,
+  "reviewed": true,
+  "observed_deviations": "The leaf-shaped recorder beside her face, rain and rooftop shrine are visible. The crop extends below the bust to the waist instead of the specified chest-up framing, and the mouth is slightly parted rather than lightly pressed."
+ },
+ "imported": "2026-12-20"
+}
