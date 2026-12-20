@@ -1,0 +1,47 @@
+{
+ "creature": "shen",
+ "ko": "신(蜃)",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "corset_cargo",
+ "hair": "lob",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the shen, the great clam of Chinese lore whose breath raises towers over the sea, reimagined as an adult woman — a coastal light-signal curator calibrating mirage beacons above an ocean research garden.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: satin mycelium leather, pearl bioceramic, clear solar prisms and pale brushed aluminium.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large, round clear cobalt-blue eyes, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin rose beige lips with a defined cupid's bow; sun-warmed beige skin.\nMakeup: soft taupe eyeliner, delicate beige blush and rose beige lips.\nBody and hair: a petite, compact figure, curvaceous on a small frame — a full bust and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, gently sloping shoulders; deep sea-lavender purple hair with undulating pale coral ribbons of colour, cut to a shoulder-length lob, swept back off her forehead.\nCreature motif, worn rather than grown: a low crescent crown of two interlocking pearl bioceramic valves; two slim clamshell reflector panels suspended on an aluminium back frame, each lined with living algae photobioreactor channels. Her weapon carries the third sign: a bladed fan of transparent prism ribs and shell-shaped solar cells, its refracted light assembling a tiny floating tower mirage. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient and precise, she can tell a true harbour by the gaps between its lights.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a structured corset top and long cargo trousers with knee pads and boots.\nDetails: Precision-bonded mycelium leather bears fine pearl hinge motifs; translucent resin buckles and shaped bioceramic fastenings echo the paired valves of a clam. Recycled prism inlays sparkle along clean seams..\nColours: pearl-white and lagoon-teal, brushed aluminium accents with small coral details.\nExposure (bold): the corset cut into a deep neckline with natural cleavage and bare shoulders, a band of bare waist above the low-slung trousers. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: A circular marine observation deck extends over a clear tidal lagoon, with bioglass light beacons aligned along white railings. Below, curved reef gardens meet planted research pavilions under open skies.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand presenting the open prism fan toward a light beacon, her left hand steadying a compact optical calibration puck above the railing; a serene, thoughtful look and a soft closed-mouth smile.\nLight: Late afternoon light reflects from the lagoon, warm rim accents tracing her hair while cool reflected light illuminates the fan ribs.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, fan and feet fully visible with breathing room; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, giant clam or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, shell jaws or a fish face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a coastal light-signal curator calibrating mirage beacons above an ocean research garden.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "clear cobalt-blue",
+  "lip": "rose beige",
+  "hair": {
+   "main": "deep sea-lavender purple",
+   "accent": "pale coral"
+  }
+ },
+ "makeup": "soft taupe eyeliner, delicate beige blush and rose beige lips",
+ "expression": "a serene, thoughtful look and a soft closed-mouth smile",
+ "file": "shen_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "tool-managed",
+  "by": "gpt-session",
+  "png_sha256": "a5b929bdac561e979ebdfea35017eed1f7a232ed1fce58abf288559ac82e54f4",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selection": 6,
+  "preserved_without_regeneration": true,
+  "observed_deviations": []
+ },
+ "imported": "2026-12-20"
+}
