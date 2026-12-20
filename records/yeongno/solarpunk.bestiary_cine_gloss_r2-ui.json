@@ -1,0 +1,43 @@
+{
+ "creature": "yeongno",
+ "ko": "영노",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "halter_skirt",
+ "hair": "side_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yeongno of Korean mask theatre, hunting for the hundredth noble to earn her ascent, reimagined as an adult woman — a floodplain restoration engineer opening clean water channels above a terraced urban wetland.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearlescent bioglass, smooth mycelium leather and photovoltaic mesh catching cool river reflections.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped clear jade-green eyes, fully open with the iris clearly visible; softly arched brows; a small, straight nose; soft, medium peach beige lips; soft tan skin with a golden undertone.\nMakeup: fine brown lash definition, a soft apricot cheek tint and peach beige lips.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a poised carriage with relaxed shoulders; springy misty wisteria-purple hair with loops of pale mint-green near the temples, gathered into one thick braid over her shoulder, with light, wispy bangs.\nCreature motif, worn rather than grown: a low crescent crest of translucent solar glass with two swept-back mask-like tips; a segmented white composite shoulder collar engraved with abstract opening-jaw arcs. Her weapon carries the third sign: a long pruning glaive with two hinged crescent blades forming a mechanical open jaw, its solar-powered hinge separating invasive root barriers. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick to puncture a boast, she always leaves a chance to tell the truth.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted halter top and a long asymmetric overskirt over fitted shorts.\nDetails: Pearl composite edging traces interlocking jaw arcs across indigo technical knit. Reclaimed translucent resin fasteners hold small water-quality capsules at the belt.\nColours: deep indigo and pearl white with lacquer-red fasteners and restrained lime-green instrument lights.\nExposure (bold): the halter cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, the overskirt open at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: A white pedestrian platform floats above planted water-filtration terraces. Transparent sluice fins guide clear water beneath arching green towers and suspended photovoltaic leaves, with a clean opened root barrier beside her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the pruning glaive upright beside her shoulder, her left hand lifting a transparent water-quality capsule above the channel; calm attentive eyes and a subtle closed-mouth smile.\nLight: Clear afternoon light rebounds from the channel onto her cheeks while the solar leaves cast delicate patterns across the platform.\nComposition: her whole figure from the topmost tip of her glass crest to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the whole glaive and the capsule completely inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, masked dancer or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a mask covering her face, animal jaws or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a floodplain restoration engineer opening clean water channels above a terraced urban wetland.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "soft_medium",
+  "eye_color": "clear jade-green",
+  "lip": "peach beige",
+  "hair": {
+   "main": "misty wisteria-purple",
+   "accent": "pale mint-green"
+  }
+ },
+ "makeup": "fine brown lash definition, a soft apricot cheek tint and peach beige lips",
+ "expression": "calm attentive eyes and a subtle closed-mouth smile",
+ "file": "yeongno_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "559538292222a36d59522d77f00dee2c347e6cf3e81a6e995a94e13181734ec8",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-20"
+}
