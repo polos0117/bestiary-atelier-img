@@ -1,0 +1,48 @@
+{
+ "creature": "yeongno",
+ "ko": "영노",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_api25",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the yeongno of Korean mask theatre, hunting for the hundredth noble to earn her ascent, reimagined as an adult woman — an inspector of rigged industrial weighbridges along the steam port's customs line.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: hammered brass beside recessed rivets, buffed leather on the gripping surfaces and a thin film of oil between working jaws.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large warm garnet-red doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows, a small nose with an upturned tip, small, bow-shaped peach pink lips; sun-warmed beige skin.\nMakeup: soft shading at the outer lashes, peach pink lips.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a compact frame with rounded shoulders; springy smoky lacquer-black hair with loops of warm chilli-red near the temples, tied in two long tails high on her head, parted in the centre with no bangs.\nCreature motif, worn rather than grown: a dancer's crest with two backswept prongs in riveted metal; a pair of carved half-mask pauldrons with miniature pressure valves. Her weapon carries the third sign: a pincer sword whose upper blade closes against a serrated lower jaw — a cam and steam ram close the toothed blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick to puncture a boast, she always leaves a chance to tell the truth.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: an explorer's outfit — a fitted short-sleeved field jacket, a wide belt with pouches and a compass, a short pleated skirt, gaiters and boots.\nDetails: A double row of toothed catches bites into red saddle leather. Punched eyebrows arch over each pocket slit, and a short watch chain carries a hollow counterfeit weight.\nColours: muted lacquer-red, deep indigo and ivory, brass fittings, with small accents of saffron.\nExposure (bold): the jacket open over a low-cut camisole with natural cleavage, a bare midriff, the short skirt over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: A weighbridge spans the canal lock between bonded warehouses. Its great balance arm has slewed to one side although the freight cradle is empty, exposing a hidden counterweight among the girders.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand keeping the open jaw blade level beside a scale pan, her left hand tipping a hollow brass weight to show its false bottom, quietly amused eyes and a faint closed-lip smile.\nLight: Noon shines through the iron lattice, drawing alternating bars across the scale pan and the hollow test weight.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, masked dancer or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a mask covering her face, animal jaws or fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1120,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1120
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1463
+  },
+  "seconds": 19.423,
+  "png_sha256": "a32064cce52b4faee44b46597bd8b1be3e82ffe2c208c06048d068ae320554ff",
+  "prompt_sha256": "c2c717215286b1708293ea9b5e2e6c04f1769a2dae16480b0aa9345cf2e606b9",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-21",
+  "design": "ours1",
+  "sil": "explorer",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "file": "yeongno_steampunk_bestiary_api25_f.webp",
+ "imported": "2026-12-21"
+}
