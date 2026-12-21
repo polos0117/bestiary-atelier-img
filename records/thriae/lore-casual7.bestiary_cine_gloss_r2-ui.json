@@ -1,0 +1,89 @@
+{
+ "atelier": "bestiary",
+ "card": "thriae",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "thriae_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "a5ccf1642eb6f50cb9ecfe8124af4bd625187c97f4d3c123f77e579e56806d30",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "sunglasses_hooked",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "sports_gym",
+  "ofam": "active",
+  "item": "boxing_set",
+  "posture": "box_jab",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "move_arms",
+  "left": "move_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "wear_box_wrap",
+  "season": "rainy",
+  "hair": "braid",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "block",
+  "shade": "block_red",
+  "expr": "determined",
+  "preset": "box_jab_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "thriae_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Thriae bee-nymph of Mount Parnassus in Greek myth, who keeps the wild bees and taught young Apollo to foretell by cast pebbles, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a training gym with a heavy bag, ring ropes, a fencing strip and racks of weights.\nEVENT — the picture is about this instant, caught mid-way: she is winding a hand wrap round her knuckles, the loose end pinned against her palm with her thumb, eyes on the bag ahead.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a sports top, boxing shorts and wrapped hands or gloves — colour-blocked in red, navy and white with a soft ombré fade into a deeper tone, bold separate panels of each; every colour reads clearly at first glance; styled with matte, smooth performance fabric and sunglasses hooked into the front of her neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: sun-warmed skin, a soft golden shimmer on her lids, a natural apricot-pink lip; skin marks: a tiny bee-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her thriae traits stay exactly as in the attached image — a fine shimmer of golden pollen on her shoulders, forearms and the backs of her hands, and faint narrow honey-gold bands like a bee's stripes across the small of her back and her hips. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her pebble pouch — a small woven wool pouch of smooth red, white and grey river pebbles, its cord threaded with a single tiny gold bee) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bee face, compound eyes, antennae, mandibles, extra arms, an insect abdomen, wings of any kind, a stinger.",
+ "date": "2026-12-21",
+ "record": "records/thriae/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9563,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "548c4bf034ede5879f438d936d655de4a7c9db99c36ec9b3198cacd60b2c4d40",
+  "ref_sha256": "a5ccf1642eb6f50cb9ecfe8124af4bd625187c97f4d3c123f77e579e56806d30",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "8f6045e885111fb33e0d3e8c805dd5a35e350d0e20ab14d276a18591e02f3c32",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "normalized_dimensions": [
+   1024,
+   1024
+  ],
+  "normalization": "proportional resize without crop; original preserved",
+  "reference_input_sha256": "cc1d4d37a6bed6aef486abd89a7829a45d481e72e0521e7ef09f75c05e4fd35f",
+  "reference_input_format": "original PNG of selected world 2; equivalent registered WebP ref_sha256 is retained separately",
+  "observed_deviations": "The hand-wrapping event supersedes the planned jab posture. The crop ends near the hips rather than just above the knees, and her face turns toward the bag rather than reading as a full side profile. Original retained.",
+  "retries": []
+ },
+ "imported": "2026-12-21"
+}
