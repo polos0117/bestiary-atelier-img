@@ -1,0 +1,103 @@
+{
+ "atelier": "bestiary",
+ "card": "yagwanggwi",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "yagwanggwi_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "25921054b3a55f1fcf107c6b13c0db06ca9e085c3ff226fde2647a76ef2264e1",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_yagwanggwi_shoe_maker",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe__night_robe",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "box_shelf",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "turn": "left",
+  "time": "midday",
+  "event": "ygg_shoe_pair_gift",
+  "season": "winter",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "devil_may_cry_5",
+   "character": "Nico Goldstein",
+   "cut": "sheer_robe",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sheer_robe__night_robe",
+    "design": "cosplay.sheer_robe.night_robe",
+    "ko": "시폰 숏 로브 + 레이스 세트",
+    "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "night_robe"
+    }
+   }
+  },
+  "expr": "surprised",
+  "preset": "hang_line",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "yagwanggwi_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Yagwanggwi, the shoe-stealing night spirit of Korean New Year's Eve, with a small lamp-glow on her crown, who cannot stop counting the holes in a sieve, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snowy lanes, shut paper doors and empty shoe-steps of a Joseon village on the night of the lunar New Year. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a Joseon shoemaker's shop — rows of wooden lasts, rolls of dyed silk and leather, half-finished embroidered flower shoes on the bench and a small charcoal brazier.\nEVENT — the picture is about this instant, caught mid-way: someone has made her a pair of new flower shoes to fit her own feet and offered them to her, and she has taken them in both hands and hugged them to her chest, speechless, the glow above her crown brightening.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Nico Goldstein from Devil May Cry 5, reinterpreted as an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Nico Goldstein's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a tiny crescent birthmark on the back of her left shoulder, flat on the skin.\n\nBODY: her yagwanggwi traits stay exactly as in the attached image — a small, steady flame-coloured glow, like the light of a tiny oil lamp, hovering just above the crown of her head and lighting her hair from above; and faint ash-grey smudges on her fingertips. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the maker scratches his head and grins at the ground — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a translucent, floating or legless ghost body, charred or burnt skin, a head of fire, claws, horns, a tail, a hunched or monstrous pose. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/yagwanggwi/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9443,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "1b6a1446021ea0d0ce690c71bfed05a442a58a75e59e29b7e9982581a36e5718",
+  "ref_sha256": "25921054b3a55f1fcf107c6b13c0db06ca9e085c3ff226fde2647a76ef2264e1",
+  "webp": {
+   "quality": 90
+  },
+  "original_path": "/workspace/scratch/f24cbf87787a/generated_images/exec-beceda40-48ae-4549-8be7-b39f7fa4b85a.png",
+  "original_png_sha256": "1b6a1446021ea0d0ce690c71bfed05a442a58a75e59e29b7e9982581a36e5718",
+  "original_size": "1024x1536",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Yagwanggwi, the shoe-stealing night spirit of Korean New Year's Eve, with a small lamp-glow on her crown, who cannot stop counting the holes in a sieve, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the snowy lanes, shut paper doors and empty shoe-steps of a Joseon village on the night of the lunar New Year. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a Joseon shoemaker's shop — rows of wooden lasts, rolls of dyed silk and leather, half-finished embroidered flower shoes on the bench and a small charcoal brazier.\nEVENT — the picture is about this instant, caught mid-way: someone has made her a pair of new flower shoes to fit her own feet and offered them to her, and she has taken them in both hands and hugged them to her chest, speechless, the glow above her crown brightening.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Nico Goldstein from Devil May Cry 5, reinterpreted as an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Nico Goldstein's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a tiny crescent birthmark on the back of her left shoulder, flat on the skin.\n\nBODY: her yagwanggwi traits stay exactly as in the attached image — a small, steady flame-coloured glow, like the light of a tiny oil lamp, hovering just above the crown of her head and lighting her hair from above; and faint ash-grey smudges on her fingertips. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the maker scratches his head and grins at the ground — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a translucent, floating or legless ghost body, charred or burnt skin, a head of fire, claws, horns, a tail, a hunched or monstrous pose. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "transformation": "none",
+  "observed_deviations": "New flower shoes hugged with both hands; adult shoemaker in background; modern goggles and belt added despite old-place constraint. Nico identification is approximate.",
+  "regenerated": false,
+  "cosplay": {
+   "source": "game",
+   "game": "devil_may_cry_5",
+   "character": "Nico Goldstein",
+   "cut": "sheer_robe"
+  }
+ },
+ "imported": "2026-12-21"
+}
