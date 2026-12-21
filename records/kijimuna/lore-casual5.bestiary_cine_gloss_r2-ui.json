@@ -1,0 +1,111 @@
+{
+ "atelier": "bestiary",
+ "card": "kijimuna",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "kijimuna_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4375468b2d08e62d5a092bdae3bcd9c0a8800e1290b5e6a10345a57b900bbb23",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "home_bedroom",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_offshoulder",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "autumn",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "layered",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "John Constantine",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_offshoulder",
+    "design": "cosplay.festival.yukata_offshoulder",
+    "ko": "오프숄더 유카타",
+    "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "wink",
+  "preset": "stand_window",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "kijimuna_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Kijimuna, the Okinawan sprite of the gajumaru banyan, a peerless seaside fisher who eats only one eye of every fish she catches, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: her bedroom, an unmade bed and soft window light.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of John Constantine from DC Comics, reinterpreted as a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep John Constantine's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small cluster of sun freckles on her right shoulder, flat on the skin.\n\nBODY: her kijimuna traits stay exactly as in the attached image — wild, wind-tossed, naturally red hair that no dye could give; and small, slightly pointed ear tips half hidden in it. Her skin is a natural sun-warmed human tone, and her face and body are those of a full-grown woman.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a small or doll-like body, a big head, red fur on her body or face, bark skin, leaves growing from her body, a tree-trunk body, claws, a tail, a hunched or monstrous pose.",
+ "date": "2026-12-21",
+ "record": "records/kijimuna/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9479,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "3842cb43fc8db934a5546a6edac50464e824edaba77c974918321bff64f895b6",
+  "ref_sha256": "4375468b2d08e62d5a092bdae3bcd9c0a8800e1290b5e6a10345a57b900bbb23",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "imagegen",
+  "original_path": "/workspace/scratch/f0f4ce313bd9/bestiary-atelier/pack/kijimuna/casual/lore-casual5-original.png",
+  "original_sha256": "3842cb43fc8db934a5546a6edac50464e824edaba77c974918321bff64f895b6",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "ref_sent": {
+   "file": "/workspace/scratch/f0f4ce313bd9/bestiary-atelier/pack/kijimuna/lore-1.png",
+   "sha256": "3bc3a721ddbf1f40e0f1dac6885f1b5f39c01462aa7e3da1de50c49ecc4f83b7"
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "ok"
+   }
+  ],
+  "regenerated": false,
+  "observed_deviations": [
+   "Constantine motifs include tan coat-inspired yukata, white collar, red tie and lighter; exact source likeness is limited by the festival reinterpretation.",
+   "Her face turns toward the viewer with a wink rather than the planned leftward, downward gaze. Original retained."
+  ],
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "John Constantine",
+   "cut": "festival"
+  }
+ },
+ "imported": "2026-12-21"
+}
