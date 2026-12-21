@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "feitian",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "feitian_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "8b45f890681f13e03653e59fb3e6bfd3afbff7a37b1d6a3e1a1962bca3265fd0",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "lodge_terrace",
+  "ofam": "roleplay",
+  "item": "rp_maid_crop_set",
+  "posture": "hammock_lie",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "top",
+  "right": "behind_head",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "dawn",
+  "moment": "grass_skirt",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "wistful",
+  "preset": "hammock_lie_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "feitian_lore_bestiary_cine_gloss_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a maid costume cut as a cropped top with a short skirt or hot pants — black and white, a frilled apron and a lace headpiece; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying back in a woven hammock slung between two posts, swaying gently.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; head turned so the tip of her nose points toward the right of the frame; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm bends behind her head, the hand cradling the back of her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a soft red blush high on her cheeks in the Tang manner, finely drawn brows, a small soft rose lip; skin marks: a small cloud-scroll birthmark on her left ankle, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her feitian traits stay exactly as in the attached image — two long celestial scarves of sheer silk that float and ripple around her shoulders and arms of their own accord; her bare feet resting a finger's breadth above the ground; and tiny painted petals drifting after her. She has no wings. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her scarf — a small enamel pin of a streaming ribbon in malachite-green and cinnabar-red) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings or feathers, a halo, a third eye, extra arms, gold or blue skin, a statue-like body.",
+ "date": "2026-12-21",
+ "record": "records/feitian/lore-casual4.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9455,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "818e0fd4ccf99a176fd5668af464dbdfdd3e9d1e69976701b1c730e04a24d8ba",
+  "ref_sha256": "8b45f890681f13e03653e59fb3e6bfd3afbff7a37b1d6a3e1a1962bca3265fd0",
+  "webp": {
+   "quality": 90
+  },
+  "original_path": "/workspace/scratch/0fe2108902a8/generated_images/exec-97314fb7-3f53-434a-aba0-4f92014a68cd.png",
+  "original_png_sha256": "818e0fd4ccf99a176fd5668af464dbdfdd3e9d1e69976701b1c730e04a24d8ba",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a maid costume cut as a cropped top with a short skirt or hot pants — black and white, a frilled apron and a lace headpiece; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying back in a woven hammock slung between two posts, swaying gently.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; head turned so the tip of her nose points toward the right of the frame; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm bends behind her head, the hand cradling the back of her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a soft red blush high on her cheeks in the Tang manner, finely drawn brows, a small soft rose lip; skin marks: a small cloud-scroll birthmark on her left ankle, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her feitian traits stay exactly as in the attached image — two long celestial scarves of sheer silk that float and ripple around her shoulders and arms of their own accord; her bare feet resting a finger's breadth above the ground; and tiny painted petals drifting after her. She has no wings. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her scarf — a small enamel pin of a streaming ribbon in malachite-green and cinnabar-red) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings or feathers, a halo, a third eye, extra arms, gold or blue skin, a statue-like body.",
+  "preserved_without_regeneration": true,
+  "observed_deviations": "Reclining in hammock, upper body raised. Sleeves and high-cut skirt rendered with ornate world-like trim."
+ },
+ "imported": "2026-12-21"
+}
