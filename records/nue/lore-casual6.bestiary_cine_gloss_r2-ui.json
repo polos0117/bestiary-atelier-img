@@ -1,0 +1,95 @@
+{
+ "atelier": "bestiary",
+ "card": "nue",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "nue_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "bdab943bc011e813a4feeea5acf32bf227812deda43f3abb914845ffbcd362d8",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "sequin"
+  },
+  "era": "now",
+  "place": "ul_crosswalk_crowd",
+  "ofam": "party",
+  "item": "pt_ruched_mini",
+  "posture": "shoe_change",
+  "support": "hip_edge",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "shoe_on",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "commute_pm",
+  "moment": "heels_kicked",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "hair": "tucked",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "pensive",
+  "preset": "shoe_change_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true,
+  "wcol": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a busy crosswalk at night",
+   "layout": "at the curb on the corner",
+   "details": [
+    "a crowd waiting for the light",
+    "steam rising from a street vent"
+   ]
+  }
+ },
+ "file": "nue_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — nue, the night chimera of the Heike tales, who came over the Heian palace roofs in a black cloud with a thrush-like cry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a busy crosswalk at night, at the curb on the corner — a crowd waiting for the light and steam rising from a street vent.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a ruched one-shoulder mini dress that hugs the figure, with strappy heels; styled with scattered sequins that catch the light, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — ink-black and storm-cloud grey, deep indigo, moon-white, silver, with small accents of tiger-orange. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: perched on an edge or step, one foot raised and crossed over her other knee as she slips her high-heeled shoe back on.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the left of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand slips a high-heeled shoe onto her foot, her heel lifted.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the far distance.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a fine black line at the outer corners of her eyes, a soft muted rose lip; skin marks: a small crescent-moon birthmark on the inside of her right wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — long sleeves and dark leg-wraps cover the faint tiger stripes on her forearms and calves, and she goes out only on clear nights so that no cloud follows her. Her nue traits stay tucked away out of sight except one small giveaway: a thin thread of black cloud slips out from under her sleeve and curls around her wrist whenever she is startled. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her cloud — a small black lacquer charm shaped like a curling storm cloud with a tiny tiger-striped tassel) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a monkey, tanuki or tiger face, fur, a real tail, claws, scales on her skin, slit pupils, fangs, a monstrous body.",
+ "date": "2026-12-21",
+ "record": "records/nue/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9539,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "6bad480fd2164578616dfad7b5b408010fde3262a8a29903c71b646d4c76368c",
+  "ref_sha256": "bdab943bc011e813a4feeea5acf32bf227812deda43f3abb914845ffbcd362d8",
+  "webp": {
+   "quality": 90
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — nue, the night chimera of the Heike tales, who came over the Heian palace roofs in a black cloud with a thrush-like cry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a busy crosswalk at night, at the curb on the corner — a crowd waiting for the light and steam rising from a street vent.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a ruched one-shoulder mini dress that hugs the figure, with strappy heels; styled with scattered sequins that catch the light, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — ink-black and storm-cloud grey, deep indigo, moon-white, silver, with small accents of tiger-orange. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: perched on an edge or step, one foot raised and crossed over her other knee as she slips her high-heeled shoe back on.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the left of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand slips a high-heeled shoe onto her foot, her heel lifted.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the far distance.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a fine black line at the outer corners of her eyes, a soft muted rose lip; skin marks: a small crescent-moon birthmark on the inside of her right wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — long sleeves and dark leg-wraps cover the faint tiger stripes on her forearms and calves, and she goes out only on clear nights so that no cloud follows her. Her nue traits stay tucked away out of sight except one small giveaway: a thin thread of black cloud slips out from under her sleeve and curls around her wrist whenever she is startled. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her cloud — a small black lacquer charm shaped like a curling storm cloud with a tiny tiger-striped tassel) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a monkey, tanuki or tiger face, fur, a real tail, claws, scales on her skin, slit pupils, fangs, a monstrous body.",
+  "original_png_sha256": "6bad480fd2164578616dfad7b5b408010fde3262a8a29903c71b646d4c76368c",
+  "original_dimensions": [
+   1024,
+   1536
+  ],
+  "normalized_dimensions": [
+   1024,
+   1536
+  ],
+  "normalization": "none",
+  "observed_deviations": "The concealment scene still shows faint stripes on forearm and calf and a small cloud wisp by the ankle; two extra shoes appear on the step. Retained as generated.",
+  "retries": []
+ },
+ "imported": "2026-12-21"
+}

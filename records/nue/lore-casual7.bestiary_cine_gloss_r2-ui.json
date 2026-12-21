@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "nue",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "nue_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "bdab943bc011e813a4feeea5acf32bf227812deda43f3abb914845ffbcd362d8",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "cropped",
+   "acc": "hair_ribbon",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "kendo_hall",
+  "ofam": "active",
+  "item": "kendo_gi",
+  "posture": "kendo_kamae",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "move_arms",
+  "left": "move_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "midday",
+  "season": "rainy",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "flat",
+  "expr": "pensive",
+  "preset": "kendo_kamae_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "vary": 3
+ },
+ "file": "nue_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — nue, the night chimera of the Heike tales, who came over the Heian palace roofs in a black cloud with a thrush-like cry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a kendo hall — polished wooden floorboards, rows of armour and bamboo swords racked along the wall and a hanging scroll at the front.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a deep indigo kendo keikogi jacket and pleated indigo hakama, a white tenugui cloth tied over her hair; styled with a slightly cropped cut and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: in a kendo middle stance — feet in a short step, the bamboo shinai held out in both hands at her centre, its tip level with an unseen opponent's throat.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her arms are placed exactly as the move describes, firm and controlled.\nGAZE: she looks into the camera.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a fine black line at the outer corners of her eyes, a soft muted rose lip; skin marks: a small crescent-moon birthmark on the inside of her right wrist, flat on the skin.\n\nBODY: her nue traits stay exactly as in the attached image — faint tiger stripes of soft charcoal grey along her outer forearms and calves, like thin brushstrokes of ink; and a wisp of living black cloud that clings around her shoulders and ankles and drifts after her. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her cloud — a small black lacquer charm shaped like a curling storm cloud with a tiny tiger-striped tassel) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a monkey, tanuki or tiger face, fur, a real tail, claws, scales on her skin, slit pupils, fangs, a monstrous body.",
+ "date": "2026-12-21",
+ "record": "records/nue/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9539,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "92b39c3dfe4df5da3ad42dbb1f3683c90ef387c88c7be18e48224e5f718ff83d",
+  "ref_sha256": "bdab943bc011e813a4feeea5acf32bf227812deda43f3abb914845ffbcd362d8",
+  "webp": {
+   "quality": 90
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — nue, the night chimera of the Heike tales, who came over the Heian palace roofs in a black cloud with a thrush-like cry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a kendo hall — polished wooden floorboards, rows of armour and bamboo swords racked along the wall and a hanging scroll at the front.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a deep indigo kendo keikogi jacket and pleated indigo hakama, a white tenugui cloth tied over her hair; styled with a slightly cropped cut and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: in a kendo middle stance — feet in a short step, the bamboo shinai held out in both hands at her centre, its tip level with an unseen opponent's throat.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her arms are placed exactly as the move describes, firm and controlled.\nGAZE: she looks into the camera.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a fine black line at the outer corners of her eyes, a soft muted rose lip; skin marks: a small crescent-moon birthmark on the inside of her right wrist, flat on the skin.\n\nBODY: her nue traits stay exactly as in the attached image — faint tiger stripes of soft charcoal grey along her outer forearms and calves, like thin brushstrokes of ink; and a wisp of living black cloud that clings around her shoulders and ankles and drifts after her. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her cloud — a small black lacquer charm shaped like a curling storm cloud with a tiny tiger-striped tassel) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a monkey, tanuki or tiger face, fur, a real tail, claws, scales on her skin, slit pupils, fangs, a monstrous body.",
+  "original_png_sha256": "e2791db0b416259ec148b5420a1161f5dd0a0217bf800e28892a3640730e0bd7",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "normalized_dimensions": [
+   1024,
+   1024
+  ],
+  "normalization": "proportional resize without crop",
+  "observed_deviations": "Square original proportionally resized. Keikogi and hakama are substantially stylized with open neckline and thigh slit; shinai is cropped by frame.",
+  "retries": []
+ },
+ "imported": "2026-12-21"
+}
