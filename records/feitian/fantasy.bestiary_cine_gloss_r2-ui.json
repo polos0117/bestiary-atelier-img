@@ -1,0 +1,47 @@
+{
+ "creature": "feitian",
+ "ko": "비천",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "fae_petal",
+ "hair": "updo",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, reimagined as an adult woman — a wandering cloud-song archivist who gathers forgotten melodies in the ruined terraces of an airborne citadel.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-thread silk, translucent gauze, pale jade and finely hammered gold.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round moss-green eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; soft, medium pale rose lips; warm ivory skin with a soft, luminous glow.\nMakeup: soft taupe eyelid shading, a faint rose cheek flush and pale rose lips.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, lightly rounded shoulders; soft orchid pink hair with lapis-blue silk ribbons woven through it, its loose strands always lifting upward as if on a rising wind, pinned into an elegant updo, a few strands falling at her neck, with parted curtain bangs, a jade comb carved with a tiny cloud.\nSkin marks: a faint glowing cloud-scroll pattern at the small of her back — flat on the skin.\nCreature motif, worn rather than grown: a narrow cloud-scroll tiara of pale jade and gold, its curled tips carrying tiny silk streamers; two long celestial silk scarves threaded through gold arm rings, streaming behind her as separate cloth. Her weapon carries the third sign: a white-jade flute-sword, its cloud-carved flute casing enclosing a slender straight blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: light-hearted, serene and endlessly curious — she drifts wherever music is playing and can never hear a tune without joining in.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short dress of layered petal-cut panels with long sheer panels trailing behind from the waist, bare legs and soft slippers.\nDetails: cinnabar silk woven with tiny cloud curls, lapis gauze carrying pearl-thread constellations, white jade clasps and delicately chased antique gold cuffs.\nColours: cinnabar-red and ivory with lapis-blue silk and antique gold edging.\nExposure (bold): the petal bodice cut into a deep neckline with natural cleavage and bare shoulders, the petal hem high over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: an abandoned high-fantasy sky citadel terrace, curved white stone stairs winding around a dry cloud-shaped fountain, floating fragments of a broken colonnade and distant rose-lit cloud valleys.\nPower: streams of cloud and small petals swirl around her as her scarves rise.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand cradling the flute-sword horizontally at waist height, her right hand drawing a blue silk scarf into a gentle suspended loop; a faint closed-lip smile and calm, curious eyes.\nLight: late afternoon rose light washing the pale terrace, soft violet shadows under the arches and narrow gold highlights on the jade flute.\nComposition: her whole figure from the top of her cloud-scroll tiara to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the entire flute-sword and the streaming scarves fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or winged angel or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a wandering cloud-song archivist who gathers forgotten melodies in the ruined terraces of an airborne citadel.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "soft_medium",
+  "eye_color": "moss-green",
+  "lip": "pale rose",
+  "hair": {
+   "main": "soft orchid pink",
+   "accent": "lapis-blue"
+  }
+ },
+ "makeup": "soft taupe eyelid shading, a faint rose cheek flush and pale rose lips",
+ "expression": "a faint closed-lip smile and calm, curious eyes",
+ "file": "feitian_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "chatgpt-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "15483f4276be5281165b367bca0d8bf3dc3501000d64124680db261828aad20a",
+  "webp": {
+   "quality": 90
+  },
+  "original_preserved": true,
+  "observed_deviations": [
+   "Petal dress interpreted with long translucent panels; standing pose and pink hair retained, eye hue appears olive-brown instead of specified moss-green. Original selection 6 retained without regeneration."
+  ]
+ },
+ "imported": "2026-12-21"
+}
