@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "shojo",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shojo_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "642fda2137024acd927d47c69204ecfed528cbde6d3f30e9b2f959566323f483",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_shojo_moon_hill",
+  "ofam": "traditional",
+  "item": "yukata_daily",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "rail",
+  "use": "compass_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "dawn",
+  "moment": "bubbles_float",
+  "season": "autumn",
+  "cityWeather": "fog",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "situ": "sheer_light",
+  "expr": "amused",
+  "preset": "counter_cup",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "tassel",
+   "sash_pouch"
+  ],
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "shojo_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the sea coasts and port towns of Muromachi Japan — sake markets and breweries, river mouths and white beaches under pine, where the shōjō rises from the waves on moonlit nights to drink and dance. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a grassy moon-viewing hill above the sea — pampas grass waving silver, a low straw mat with a sake jar and cups, and the wide sea shining below.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: morning fog after a cold, clear night.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a light cotton summer yukata wrapped left over right with a soft obi; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. Small touches of her world: a knotted tassel ornament hanging from her sash and a small embroidered pouch at her sash. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a brass compass flat in her palm at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: subtle silver eyelids, a delicate pink cheek tint and pale pink lips; skin marks: a small wave-shaped birthmark on the back of her left hand, flat on the skin.\n\nBODY: her shōjō traits stay exactly as in the attached image — a faint rosy blush high on her cheeks and ear tips that never deepens however much she drinks; hair that moves slowly, as if drifting under water; and tiny glittering sea-foam droplets clinging to her hair and shoulders. Her skin is a natural human tone, her face stays entirely human and she has no fur.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sake cup — a tiny red-lacquered sake cup charm on a braided cord) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ape or monkey face, fur, red or flushed facial skin, a muzzle, a sloppy drunken look, a monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/shojo/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9539,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "7d8e26e2dacd7dc433eba4ff395f0cdd274190ebdb1830242dd851a4fe81f6c9",
+  "ref_sha256": "642fda2137024acd927d47c69204ecfed528cbde6d3f30e9b2f959566323f483",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "b7c2362e0f7344077f73a8e778502907378b372289a6080cc8b7482f916b62f1",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "retries": [
+   {
+    "level": "bold",
+    "result": "ok"
+   }
+  ],
+  "observed_deviations": "Yukata open shoulder and brass compass are present; scarf and robe motif closely follow reference; profile and translucency differ from the plan.",
+  "regenerated": false,
+  "registration_resize": {
+   "method": "proportional Lanczos downscale without crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the sea coasts and port towns of Muromachi Japan — sake markets and breweries, river mouths and white beaches under pine, where the shōjō rises from the waves on moonlit nights to drink and dance. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a grassy moon-viewing hill above the sea — pampas grass waving silver, a low straw mat with a sake jar and cups, and the wide sea shining below.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: morning fog after a cold, clear night.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a light cotton summer yukata wrapped left over right with a soft obi; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. Small touches of her world: a knotted tassel ornament hanging from her sash and a small embroidered pouch at her sash. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a brass compass flat in her palm at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: subtle silver eyelids, a delicate pink cheek tint and pale pink lips; skin marks: a small wave-shaped birthmark on the back of her left hand, flat on the skin.\n\nBODY: her shōjō traits stay exactly as in the attached image — a faint rosy blush high on her cheeks and ear tips that never deepens however much she drinks; hair that moves slowly, as if drifting under water; and tiny glittering sea-foam droplets clinging to her hair and shoulders. Her skin is a natural human tone, her face stays entirely human and she has no fur.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sake cup — a tiny red-lacquered sake cup charm on a braided cord) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ape or monkey face, fur, red or flushed facial skin, a muzzle, a sloppy drunken look, a monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+ },
+ "imported": "2026-12-21"
+}

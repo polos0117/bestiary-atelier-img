@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "shojo",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shojo_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "642fda2137024acd927d47c69204ecfed528cbde6d3f30e9b2f959566323f483",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "linen",
+   "layer": "cardigan"
+  },
+  "era": "now",
+  "place": "ul_karaoke_hall",
+  "ofam": "homewear",
+  "item": "hw_gingham_pj",
+  "posture": "curtsy",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "worm",
+  "right": "skirt_spread",
+  "left": "skirt_spread",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "moment": "balloon_string",
+  "season": "summer",
+  "hair": "half_up",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "sensual",
+  "preset": "curtsy_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "the corridor of a karaoke building late at night",
+   "layout": "in the lift lobby",
+   "details": [
+    "rows of doors with muffled songs",
+    "coloured ceiling lights"
+   ]
+  }
+ },
+ "file": "shojo_lore_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the corridor of a karaoke building late at night, in the lift lobby — rows of doors with muffled songs and coloured ceiling lights.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a short gingham pyjama set of a cropped button top and frilled shorts; styled with airy, slightly crumpled linen and a light fine-knit cardigan layered over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: dropping into a curtain-call curtsy — one foot slipped behind the other, both knees softly bent, her head inclined.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands lightly hold the sides of her skirt or hem out a little.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: subtle silver eyelids, a delicate pink cheek tint and pale pink lips; skin marks: a small wave-shaped birthmark on the back of her left hand, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — she twists her long bright hair up under a dark cotton head-cloth and drinks only from a covered cup, so no one counts how much she has had. Her shōjō traits stay tucked away out of sight except one small giveaway: however many cups she drains, the faint blush on her cheeks never deepens and she never sways, while everyone around her grows red-faced. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sake cup — a tiny red-lacquered sake cup charm on a braided cord) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ape or monkey face, fur, red or flushed facial skin, a muzzle, a sloppy drunken look, a monstrous body.",
+ "date": "2026-12-21",
+ "record": "records/shojo/lore-casual8.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9539,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b96e2c97cdbc6b5b0046238a2d9dde1aeb02127d78de7cd80e0261c4070b22ff",
+  "ref_sha256": "642fda2137024acd927d47c69204ecfed528cbde6d3f30e9b2f959566323f483",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "b96e2c97cdbc6b5b0046238a2d9dde1aeb02127d78de7cd80e0261c4070b22ff",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "size": [
+   1024,
+   1536
+  ],
+  "retries": [
+   {
+    "level": "bold",
+    "result": "ok"
+   }
+  ],
+  "observed_deviations": "Hiding scene retains reference-like red streaks, large patterned hair cloth and droplet motifs, stronger than the intended single subtle hint; cap, frilled gingham and cardigan remain.",
+  "regenerated": false,
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the corridor of a karaoke building late at night, in the lift lobby — rows of doors with muffled songs and coloured ceiling lights.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a short gingham pyjama set of a cropped button top and frilled shorts; styled with airy, slightly crumpled linen and a light fine-knit cardigan layered over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: dropping into a curtain-call curtsy — one foot slipped behind the other, both knees softly bent, her head inclined.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands lightly hold the sides of her skirt or hem out a little.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: subtle silver eyelids, a delicate pink cheek tint and pale pink lips; skin marks: a small wave-shaped birthmark on the back of her left hand, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — she twists her long bright hair up under a dark cotton head-cloth and drinks only from a covered cup, so no one counts how much she has had. Her shōjō traits stay tucked away out of sight except one small giveaway: however many cups she drains, the faint blush on her cheeks never deepens and she never sways, while everyone around her grows red-faced. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sake cup — a tiny red-lacquered sake cup charm on a braided cord) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ape or monkey face, fur, red or flushed facial skin, a muzzle, a sloppy drunken look, a monstrous body."
+ },
+ "imported": "2026-12-21"
+}

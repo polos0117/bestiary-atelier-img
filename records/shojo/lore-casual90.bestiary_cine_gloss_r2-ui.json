@@ -1,0 +1,95 @@
+{
+ "atelier": "bestiary",
+ "card": "shojo",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shojo_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "642fda2137024acd927d47c69204ecfed528cbde6d3f30e9b2f959566323f483",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_shojo_sake_market",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "winter",
+  "own": "lore",
+  "placeText": "the sake market of a Muromachi port town — thatched stalls of straw-wrapped casks, white sake jars on wooden racks and the sea shining beyond the beach",
+  "ownProp": "a long cedar sake ladle and a white sake jar",
+  "light": "side",
+  "spot": "right_third",
+  "expr": "half_smile",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a sake-seller look fitted to her body — a short scarlet cotton robe slipped off one shoulder over a rice-white chest band, tied low with a lacquer-black sash, bare legs and geta",
+  "scene": "she fills a white sake jar from an open cask at her stall, holding the jar steady with one hand and pouring carefully with the long cedar ladle in the other",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "shojo_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the sea coasts and port towns of Muromachi Japan — sake markets and breweries, river mouths and white beaches under pine, where the shōjō rises from the waves on moonlit nights to drink and dance. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the sake market of a Muromachi port town — thatched stalls of straw-wrapped casks, white sake jars on wooden racks and the sea shining beyond the beach.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a sake-seller look fitted to her body — a short scarlet cotton robe slipped off one shoulder over a rice-white chest band, tied low with a lacquer-black sash, bare legs and geta, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a long cedar sake ladle and a white sake jar — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: she fills a white sake jar from an open cask at her stall, holding the jar steady with one hand and pouring carefully with the long cedar ladle in the other\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: subtle silver eyelids, a delicate pink cheek tint and pale pink lips; skin marks: a small wave-shaped birthmark on the back of her left hand, flat on the skin.\n\nBODY: her shōjō traits stay exactly as in the attached image — a faint rosy blush high on her cheeks and ear tips that never deepens however much she drinks; hair that moves slowly, as if drifting under water; and tiny glittering sea-foam droplets clinging to her hair and shoulders. Her skin is a natural human tone, her face stays entirely human and she has no fur.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sake cup — a tiny red-lacquered sake cup charm on a braided cord) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ape or monkey face, fur, red or flushed facial skin, a muzzle, a sloppy drunken look, a monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/shojo/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "항구 술 장터 술장수",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "ef319ab7e12e93a5eaf026e65933aeffc0a768e94703cd8359f6c8512c7b58cf",
+  "ref_sha256": "642fda2137024acd927d47c69204ecfed528cbde6d3f30e9b2f959566323f483",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "c0e764ea77db80ec8fbf4fbbafde5887857bceec3d60f545e184c8f1f6eb0b28",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "retries": [
+   {
+    "level": "bold",
+    "result": "ok"
+   }
+  ],
+  "observed_deviations": "Both hands perform ladling and jar-steadying correctly; gaze turns toward viewer rather than toward work; time appears sunset.",
+  "regenerated": false,
+  "registration_resize": {
+   "method": "proportional Lanczos downscale without crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the sea coasts and port towns of Muromachi Japan — sake markets and breweries, river mouths and white beaches under pine, where the shōjō rises from the waves on moonlit nights to drink and dance. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the sake market of a Muromachi port town — thatched stalls of straw-wrapped casks, white sake jars on wooden racks and the sea shining beyond the beach.\nSeason: winter — cold, crisp air, breath showing in the cold.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a sake-seller look fitted to her body — a short scarlet cotton robe slipped off one shoulder over a rice-white chest band, tied low with a lacquer-black sash, bare legs and geta, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a long cedar sake ladle and a white sake jar — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: she fills a white sake jar from an open cask at her stall, holding the jar steady with one hand and pouring carefully with the long cedar ladle in the other\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: subtle silver eyelids, a delicate pink cheek tint and pale pink lips; skin marks: a small wave-shaped birthmark on the back of her left hand, flat on the skin.\n\nBODY: her shōjō traits stay exactly as in the attached image — a faint rosy blush high on her cheeks and ear tips that never deepens however much she drinks; hair that moves slowly, as if drifting under water; and tiny glittering sea-foam droplets clinging to her hair and shoulders. Her skin is a natural human tone, her face stays entirely human and she has no fur.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her sake cup — a tiny red-lacquered sake cup charm on a braided cord) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an ape or monkey face, fur, red or flushed facial skin, a muzzle, a sloppy drunken look, a monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+ },
+ "imported": "2026-12-21"
+}
