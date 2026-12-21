@@ -1,0 +1,111 @@
+{
+ "atelier": "bestiary",
+ "card": "yeongno",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_api25",
+ "ref": "yeongno_lore_bestiary_api25_f.webp",
+ "ref_sha256": "63f0d093c4ebf8a5d78431b5a3419c0f95c3a27b470291e9e13b8d9542acc022",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "satin",
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "ll_yeongno_inn",
+  "ofam": "party",
+  "item": "pt_sparkle_two",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "top",
+  "right": "lace_tie",
+  "left": "lace_tie",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "autumn",
+  "cityWeather": "windy",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "relieved",
+  "preset": "lace_stool",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "hair_cord",
+   "fan"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "yeongno_lore_bestiary_api25_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — yeongno of Korean mask theatre, hunting for the hundredth noble to earn her ascent, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mask rings, ferry landings and market villages of southern Joseon Korea. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a Joseon market inn with a raised plank floor, shallow brass bowls stacked upside down and two mismatched spoons tucked beside a rice chest.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a sparkling cropped top and matching high-waisted mini skirt set with block heels; styled with a soft glossy satin finish and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — lacquer-red, indigo and ivory, silver fittings, with small accents of saffron. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: dresses become that land's festive dress of that age — silk or fine linen with embroidered collar and hem bands, a sash or girdle and metal or jade ornaments. Small touches of her world: a ribbon tied in her hair and a folding fan tucked into her sash. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; head turned so the tip of her nose points toward the left of the frame; camera directly above her, looking straight down; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands tie the lace of one shoe, that foot drawn up toward her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a fine sweep of brown liner, soft apricot lips.\n\nBODY: her yeongno traits stay exactly as in the attached image — two short swept horns above her temples and a slim tail with a ridge of tiny lacquer-red scales curving beside one calf.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (a hinged wooden jaw charm with two knots of red thread) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mask covering her face, animal jaws or fangs. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-21",
+ "record": "records/yeongno/lore-casual8.bestiary_api25-ui.json",
+ "read": {
+  "usage": 9265,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "2e3849c84c2879326777d6e24f971e219885de818c4b63bbd97c35d906b33c60",
+  "ref_sha256": "63f0d093c4ebf8a5d78431b5a3419c0f95c3a27b470291e9e13b8d9542acc022",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2468,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1604
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2811
+  },
+  "seconds": 18.234,
+  "prompt_sha256": "8474614a1b9bc7e544a9f9ea5f519b0c79340e724f18d95e667a3f0d5a065db3",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "3710e28554cd08306eedec703971cd0fd54882703265908ea3ea0298592d721d"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-21"
+ },
+ "imported": "2026-12-21"
+}
