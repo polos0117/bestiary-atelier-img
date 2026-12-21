@@ -1,0 +1,53 @@
+{
+ "creature": "ungnyeo",
+ "ko": "웅녀",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "bustle_gown",
+ "hair": "updo",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Ungnyeo, the bear of Korea's founding myth who became a woman by enduring a dark cave on mugwort and garlic, reimagined as an adult woman — a mountain airship conservatory keeper tending medicinal mugwort beneath a glass observation dome.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: brushed brass glints along engraved edges, soft velvet absorbs the shadows and copper pipes catch warm reflections.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round mist-violet eyes, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; small, bow-shaped pale apricot lips; warm ivory skin with a light, even glow.\nMakeup: soft taupe shadow, apricot blush and pale apricot lips.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, broad, softly rounded shoulders; thick, dense moonlit silver-grey hair like a soft winter coat, with muted copper-red strands underneath, pinned into an elegant updo, a few strands falling at her neck, with light, wispy bangs, a leather tie with a small brass garlic charm.\nSkin marks: a small fine-line mugwort-sprig tattoo behind her right ear — flat on the skin.\nCreature motif, worn rather than grown: a brass filigree circlet with two rounded bear-ear-shaped perforated plates and tiny glass dew lenses; a detachable bear-brown fur shoulder mantle with a mugwort-leaf copper clasp and ceramic garlic-shaped seed capsules. Her weapon carries the third sign: a mugwort pressure staff weapon with a forked leaf nozzle and a garlic-bulb-shaped brass reservoir, secured upright in a rack beside her. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: patient, steadfast and quietly warm — she keeps a promise through any hardship, speaks little, and shares her food before she eats.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a Victorian gown with a fitted corseted bodice and a short front over a long bustled train behind.\nDetails: ivory damask with woven mugwort leaves, oxidised copper clasps, bear-brown velvet, garlic-shaped pearl beads and smoked glass pendants.\nColours: ivory and faded sage with bear-brown velvet, oxidised copper and tiny amber glass accents.\nExposure (bold): an off-shoulder neckline with natural cleavage above the bodice, the front cut high to show bare thighs above laced boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a glass-domed conservatory on a steam airship above forested Korean mountains, tiered planters of silver mugwort, riveted ribs, a copper irrigation wheel and clouds beyond curved windows.\nPower: a fine herbal vapour drifts around her and beads on the brass.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand turns the copper irrigation wheel, her left hand cradles a shallow ceramic seed tray; a patient closed-mouth smile and quietly attentive eyes.\nLight: soft morning light through the curved dome, warm copper reflections on her cheek and pale cloud light behind the train.\nComposition: her whole figure from the highest point of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, all held equipment and her complete boots visible inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bear or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a bear snout or bear face, a wide animal nose, fur on her face or cheeks, small round animal eyes, fangs or a heavy, hunched build, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a mountain airship conservatory keeper tending medicinal mugwort beneath a glass observation dome.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "feathered",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "mist-violet",
+  "lip": "pale apricot",
+  "hair": {
+   "main": "moonlit silver-grey",
+   "accent": "muted copper-red"
+  }
+ },
+ "makeup": "soft taupe shadow, apricot blush and pale apricot lips",
+ "expression": "a patient closed-mouth smile and quietly attentive eyes",
+ "file": "ungnyeo_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "1c5317084c140b9272ed730be9f1e5a30b533578a5c76af4a1917958f9c1ccf4",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selected_number": 5,
+  "regenerated": false,
+  "source_png": "steampunk-5.png"
+ },
+ "imported": "2026-12-21",
+ "visual_review": {
+  "reference_identity": "Selected source image retained; daily scenes use this exact PNG as reference.",
+  "observed_deviations": [
+   "Iris appears warm brown in the generated source rather than the requested mist-violet; preserve the selected appearance."
+  ]
+ }
+}
