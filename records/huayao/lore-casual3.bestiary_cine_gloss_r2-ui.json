@@ -1,0 +1,93 @@
+{
+ "atelier": "bestiary",
+ "card": "huayao",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "huayao_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4553a3c5fa239810bfaab92ac70c3dfb92aac7480d90d75f1fb20de15b442744",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "spa_sauna",
+  "ofam": "swimwear",
+  "item": "cutout_onepiece",
+  "posture": "lie_front",
+  "support": "front_floor",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "feet_up",
+  "gaze": "camera",
+  "time": "commute_am",
+  "moment": "foam_shoulder",
+  "season": "summer",
+  "hair": "tucked",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "color": "neutral",
+  "shade": "taupe",
+  "expr": "candid",
+  "preset": "lie_front_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "huayao_lore_bestiary_cine_gloss_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — the white peony spirit of Mount Lao from the Liaozhai tales, who loved a scholar and bloomed again because of his devotion, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a wooden sauna and cold plunge with a cooling lounge.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a few clumps of bath foam cling to her shoulder and collarbone.\nOutfit: a fully lined one-piece swimsuit with large cut-outs at the sides of the waist — in warm taupe; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying on her front.\nSUPPORT: she lies on her front, propped on her forearms.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters away from the camera; looking back over her own left shoulder — the shoulder on the image's left side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera slightly above, looking down at her; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: knees together on the ground, lower legs raised behind her, ankles loosely crossed.\nGAZE: she looks into the camera.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a pale porcelain base, a soft pink flush high on the cheeks, a small red petal-shaped mark painted between her brows, a natural rose lip; skin marks: a small petal-shaped birthmark on the inside of her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her peony spirit traits stay exactly as in the attached image — a large white peony with a blush-pink heart blooming from her hair above one ear as if it grew there; loose white petals falling from her hem as she moves; and fine pale green leaf-veins along the insides of her wrists. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her peony — a small white enamel peony brooch with a blush-pink heart) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, petals or leaves on her face, green skin, vines over her body, roots for feet, a monstrous body.",
+ "date": "2026-12-21",
+ "record": "records/huayao/lore-casual3.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9515,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "142992f9928008feef4da00bd7e5818ea006727782843d699b54a2106a955602",
+  "ref_sha256": "4553a3c5fa239810bfaab92ac70c3dfb92aac7480d90d75f1fb20de15b442744",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "imagegen",
+  "original_path": "/workspace/scratch/2a8784e741a3/bestiary-atelier/pack/huayao/casual/lore-casual3-original.png",
+  "original_sha256": "142992f9928008feef4da00bd7e5818ea006727782843d699b54a2106a955602",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "ref_sent": {
+   "file": "/workspace/scratch/2a8784e741a3/bestiary-atelier/pack/huayao/lore-3.png",
+   "sha256": "a8207a8d330d1dd2e520a8f3c1e52330a34d4adf0ea16ce4fb0ab16bf86b0605"
+  },
+  "retries": [
+   {
+    "level": "bold",
+    "result": "ok"
+   }
+  ],
+  "regenerated": false,
+  "observed_deviations": [
+   "The rear three-quarter prone pose, swimsuit and raised feet are visible. The setting reads as a modern indoor pool/spa lounge rather than a wooden sauna."
+  ]
+ },
+ "imported": "2026-12-21"
+}
