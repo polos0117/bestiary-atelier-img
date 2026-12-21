@@ -1,0 +1,91 @@
+{
+ "atelier": "bestiary",
+ "card": "jiaoren",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jiaoren_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "0db9d940977f391effef957ea3e292382ae396eb1323aa07cad1f5a5dc81067d",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "layer": "shawl",
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "ul_underpass",
+  "ofam": "traditional",
+  "item": "qipao_daily",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "full_body",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "foot_on_wall",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "summer",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "white_red",
+  "lifeMust": true,
+  "expr": "half_smile",
+  "preset": "worm_wall",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an underground pedestrian passage at night",
+   "layout": "at the foot of the stairs",
+   "details": [
+    "tiled walls",
+    "humming fluorescent tubes",
+    "a busker's song echoing"
+   ]
+  }
+ },
+ "file": "jiaoren_lore_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an underground pedestrian passage at night, at the foot of the stairs — tiled walls, humming fluorescent tubes and a busker's song echoing.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a modern daily qipao — fitted mandarin-collar dress with frog buttons and side slits — mostly crisp white with one bright cherry-red piece or trim; the single accent piece stands out clearly at first glance; styled with tone-on-tone embroidery and a soft shawl draped around the shoulders, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing, leaning back against a wall.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: sun-warmed bare skin, a soft peach flush across her cheeks and nose, a natural peach lip; skin marks: a cluster of three tiny pearl-white scales at the nape of her neck, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a plain hemp scarf wrapped high around her neck and ears hides the tiny fins behind her ears and the pale scales at her collarbones, and she keeps her eyes lowered so no one sees them glisten. Her jiaoren traits stay tucked away out of sight except one small giveaway: a single small pearl slips from her lashes when she blinks and rolls across the ground at her feet. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her pearl tear — a single small tear-shaped pearl hanging on a fine silver chain) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail, gills or scales on her face, blue or green skin, webbed hands, a fish mouth, a monstrous body.",
+ "date": "2026-12-21",
+ "record": "records/jiaoren/lore-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9455,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "5032161c208e31b6ae6c94810b1b2cdc30f49aacacd2c16c7f732454c814759b",
+  "ref_sha256": "0db9d940977f391effef957ea3e292382ae396eb1323aa07cad1f5a5dc81067d",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "original_path": "/workspace/scratch/b74fb5ccee9e/generated_images/exec-d5d6914f-011a-4dae-89eb-876b0cf883b7.png",
+  "original_preserved": true,
+  "regenerated": false,
+  "observed_deviations": [
+   "Scarf and small scale cues conceal traits; hands differ from neutral staging"
+  ],
+  "original_sha256": "5032161c208e31b6ae6c94810b1b2cdc30f49aacacd2c16c7f732454c814759b"
+ },
+ "imported": "2026-12-21"
+}
