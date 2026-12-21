@@ -1,0 +1,168 @@
+{
+ "atelier": "bestiary",
+ "card": "moon_rabbit",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_api25",
+ "ref": "moon_rabbit_mecha_bestiary_api25_f.webp",
+ "ref_sha256": "a44243491f45f1c5138b9f407d396c872f60b7cde47e7dd2b61f61eb2b4381ed",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_zero_g_pool",
+  "ofam": "game_cosplay",
+  "item": "gc_swim__triangle_bikini_micro",
+  "posture": "underwater_float",
+  "support": "underwater",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "reach",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dawn",
+  "event": "w_me_grav_flicker",
+  "season": "summer",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "glass_water",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Koala",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__triangle_bikini_micro",
+    "design": "cosplay.swim.triangle_bikini_micro",
+    "ko": "끈 마이크로 비키니",
+    "en": "an opaque-lined string micro bikini with small triangle cups and tie-side bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "dedicated",
+    "group": "bikini"
+   }
+  },
+  "expr": "surprised",
+  "preset": "uw_glass_reach",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "placeParts": {
+   "core": "a zero-g swimming sphere, a great floating globe of water in a padded white chamber",
+   "layout": "at the chamber's edge by a hatch",
+   "details": [
+    "floating droplets drifting free",
+    "water bottles in a net"
+   ]
+  }
+ },
+ "file": "moon_rabbit_mecha_bestiary_api25_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Jade Rabbit (Yutu) of Chinese moon legend, who pounds the elixir of immortality beneath the moon palace's cassia tree, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a zero-g swimming sphere, a great floating globe of water in a padded white chamber, at the chamber's edge by a hatch — floating droplets drifting free and water bottles in a net.\nEVENT — the picture is about this instant, caught mid-way: the station's gravity has just flickered for a heartbeat — her hair is lifting off her shoulders and the drink in her cup has risen into a trembling dome above the rim; she is steadying the cup with both hands, eyes on it.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Koala from One Piece (post-timeskip looks), reinterpreted as an opaque-lined string micro bikini with small triangle cups and tie-side bottoms; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Koala's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: glowing soft pink neural-link seams along her nape, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — someone nearby catches a napkin floating past — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a rabbit face, muzzle, whiskers, buck teeth or a split upper lip, animal ears or a tail on her.",
+ "date": "2026-12-21",
+ "record": "records/moon_rabbit/mecha-casual5.bestiary_api25-ui.json",
+ "read": {
+  "usage": 9193,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "moderate"
+  },
+  {
+   "from": "moderate",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "gpt-image-2.5-sunburst",
+  "by": null,
+  "png_sha256": "c2543a6acd627904b765970c596506cfa35bf1aabbf6c60069741354650d75f2",
+  "ref_sha256": "a44243491f45f1c5138b9f407d396c872f60b7cde47e7dd2b61f61eb2b4381ed",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "tools/api-draw.cjs",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2407,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1543
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2750
+  },
+  "seconds": 21.36,
+  "prompt_sha256": "644ba474de7d4db2aa2ee39d1200b87ac393b4d3b76a35d793f1f21ff522c163",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "2e916bc9228c13ffa0b855337a2c03c8d8bc7960061e85b7fb35314f662b0992"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok"
+   }
+  ],
+  "date": "2026-12-21",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Koala",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__triangle_bikini_micro",
+    "design": "cosplay.swim.triangle_bikini_micro",
+    "ko": "끈 마이크로 비키니",
+    "en": "an opaque-lined string micro bikini with small triangle cups and tie-side bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "dedicated",
+    "group": "bikini"
+   }
+  }
+ },
+ "imported": "2026-12-21"
+}
