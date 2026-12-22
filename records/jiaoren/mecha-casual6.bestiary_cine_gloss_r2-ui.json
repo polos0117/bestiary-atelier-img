@@ -1,0 +1,115 @@
+{
+ "atelier": "bestiary",
+ "card": "jiaoren",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jiaoren_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "3fc33d2f2dcd3bb8341026476dfddf8a5b507995ee33ca75eb961bc4fa3ab82b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "waist_tied"
+  },
+  "era": "now",
+  "place": "wd_mecha_crew_gym",
+  "ofam": "active",
+  "item": "boxing_set",
+  "posture": "box_jab",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "move_arms",
+  "left": "move_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "dawn",
+  "event": "sp_box_bag",
+  "season": "autumn",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "amused",
+  "preset": "box_jab_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "comm_cuff",
+   "metal_cuff_tail"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "the crew gym",
+   "layout": "in the weights corner",
+   "details": [
+    "weight racks",
+    "a bench"
+   ]
+  }
+ },
+ "file": "jiaoren_mecha_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the crew gym, in the weights corner — weight racks and a bench.\nEVENT — the picture is about this instant, caught mid-way: the heavy bag has swung back from her punch and bumped into her shoulder — she is stumbling half a step back, guard still up.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a sports top, boxing shorts and wrapped hands or gloves; styled with a shirt tied around the waist by its sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — sea-green and pearl-white, grey-blue seals, silver joints, with small accents of coral-pink marker. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: sportswear is a gym-deck kit — a compression layer with panel seams, a wrist-band monitor without readable text and grip-soled trainers. Small touches of her world: a slim comm cuff on her wrist and her hair in a sleek high ponytail held by a metal cuff. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of fin-shaped hydro-stabiliser plates at her hips and a spool-pack of glowing fibre cable on her back) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: matte skin, a soft cool contour, a fine silver line along the upper lashes; skin marks: a faint line of pearl-white neural ports down her spine just above the collar, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two fin-shaped sensor blades swept back over her ears, a pearl-white teardrop light at her temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rope dart) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fish scales or gills on her face, a fish mouth, bulging round eyes, blue, green or silver skin, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/jiaoren/mecha-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9922,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "a795834bfbc10413f89ec8f01fe64a670f621293dab792d24308d13f44d6235d",
+  "ref_sha256": "3fc33d2f2dcd3bb8341026476dfddf8a5b507995ee33ca75eb961bc4fa3ab82b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "a795834bfbc10413f89ec8f01fe64a670f621293dab792d24308d13f44d6235d",
+  "registration_png_sha256": "e61a5d3fccd9e96e157b0b77822976097e281f49e34989b713a7a27991e89f95",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "reference_input_png_sha256": "797c474f5d74fe45f7f1ba12040cc456e5169e660f042fa1b0027472668a0af4",
+  "regenerated": false,
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the crew gym, in the weights corner — weight racks and a bench.\nEVENT — the picture is about this instant, caught mid-way: the heavy bag has swung back from her punch and bumped into her shoulder — she is stumbling half a step back, guard still up.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a sports top, boxing shorts and wrapped hands or gloves; styled with a shirt tied around the waist by its sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — sea-green and pearl-white, grey-blue seals, silver joints, with small accents of coral-pink marker. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: sportswear is a gym-deck kit — a compression layer with panel seams, a wrist-band monitor without readable text and grip-soled trainers. Small touches of her world: a slim comm cuff on her wrist and her hair in a sleek high ponytail held by a metal cuff. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of fin-shaped hydro-stabiliser plates at her hips and a spool-pack of glowing fibre cable on her back) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: matte skin, a soft cool contour, a fine silver line along the upper lashes; skin marks: a faint line of pearl-white neural ports down her spine just above the collar, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two fin-shaped sensor blades swept back over her ears, a pearl-white teardrop light at her temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rope dart) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fish scales or gills on her face, a fish mouth, bulging round eyes, blue, green or silver skin, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "62a9056ff5258b99d745539b2c9ee4546010a45e4fbdab6283dcfbdd064c0e65",
+  "normalization": {
+   "method": "proportional resize; no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "original_preserved": true
+  },
+  "visual_review": {
+   "reviewed": true,
+   "findings": "Boxing gloves near chest and returning heavy bag beside shoulder; recoil shown mildly, winking expression. Connected arms and sea-green shorts/top; shirt tied at waist.",
+   "action": "preserve original; no regeneration"
+  }
+ },
+ "imported": "2026-12-22"
+}

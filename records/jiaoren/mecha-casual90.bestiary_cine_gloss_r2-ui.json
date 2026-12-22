@@ -1,0 +1,95 @@
+{
+ "atelier": "bestiary",
+ "card": "jiaoren",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jiaoren_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "3fc33d2f2dcd3bb8341026476dfddf8a5b507995ee33ca75eb961bc4fa3ab82b",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_frame_hangar",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "summer",
+  "own": "mecha",
+  "placeText": "the wet hangar of an ocean colony platform — a sea-green cable-laying frame in its gantry dripping seawater, reels of glowing fibre cable and steel walkways lit by blue guide lights",
+  "ownProp": "a glowing fibre-cable joint and its splice sleeve",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "calm",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a pilot look fitted to her body — a cropped sea-green padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots",
+  "scene": "she splices a glowing fibre cable at the open maintenance rack, turning the joint in both hands as she seats it into its sleeve",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "jiaoren_mecha_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the wet hangar of an ocean colony platform — a sea-green cable-laying frame in its gantry dripping seawater, reels of glowing fibre cable and steel walkways lit by blue guide lights.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a pilot look fitted to her body — a cropped sea-green padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a glowing fibre-cable joint and its splice sleeve — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\nScene note: she splices a glowing fibre cable at the open maintenance rack, turning the joint in both hands as she seats it into its sleeve\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: matte skin, a soft cool contour, a fine silver line along the upper lashes; skin marks: a faint line of pearl-white neural ports down her spine just above the collar, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two fin-shaped sensor blades swept back over her ears, a pearl-white teardrop light at her temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rope dart) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fish scales or gills on her face, a fish mouth, bulging round eyes, blue, green or silver skin, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/jiaoren/mecha-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "심해 광케이블 기체 정비사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "98ac96cfe0c488887c2c7a577f96cea0ddd8d95c4f540ecb44604fe7b4f3c258",
+  "ref_sha256": "3fc33d2f2dcd3bb8341026476dfddf8a5b507995ee33ca75eb961bc4fa3ab82b",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "98ac96cfe0c488887c2c7a577f96cea0ddd8d95c4f540ecb44604fe7b4f3c258",
+  "registration_png_sha256": "473f4f0c0da92988dc95b9f5b1a72e49573436e474bfd238dd2fe7e291b6669d",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "reference_input_png_sha256": "797c474f5d74fe45f7f1ba12040cc456e5169e660f042fa1b0027472668a0af4",
+  "regenerated": false,
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the wet hangar of an ocean colony platform — a sea-green cable-laying frame in its gantry dripping seawater, reels of glowing fibre cable and steel walkways lit by blue guide lights.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a pilot look fitted to her body — a cropped sea-green padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a glowing fibre-cable joint and its splice sleeve — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\nScene note: she splices a glowing fibre cable at the open maintenance rack, turning the joint in both hands as she seats it into its sleeve\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: matte skin, a soft cool contour, a fine silver line along the upper lashes; skin marks: a faint line of pearl-white neural ports down her spine just above the collar, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two fin-shaped sensor blades swept back over her ears, a pearl-white teardrop light at her temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rope dart) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fish scales or gills on her face, a fish mouth, bulging round eyes, blue, green or silver skin, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "04eea1be6ec97ba79756658f230d5a4c8cb3967c62a089022c45447de5c2c19b",
+  "normalization": {
+   "method": "proportional resize; no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "original_preserved": true
+  },
+  "visual_review": {
+   "reviewed": true,
+   "findings": "Three-quarter wet-hangar cable-splicing work view. Both connected hands handle one cable joint and sleeve, dark-blue braid and cropped sea-green pilot vest retained. Armour-like garment detailing carried from reference.",
+   "action": "preserve original; no regeneration"
+  }
+ },
+ "imported": "2026-12-22"
+}
