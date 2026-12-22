@@ -1,0 +1,85 @@
+{
+ "atelier": "bestiary",
+ "card": "feitian",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "feitian_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c29043c162e8976c6a5f221b1438cd50ef31be72c8b13fe6693855b57aab26ef",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_launch_deck",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "hip",
+  "use": "sig_hold",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "time": "commute_am",
+  "season": "summer",
+  "cityWeather": "shower",
+  "own": "mecha",
+  "placeText": "the launch deck of a floating sky colony — a slender green-and-red aerial frame on the catapult, signal masts and a sea of cloud beyond the deck edge",
+  "ownProp": "her pilot helmet with a gold visor",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "sensual",
+  "preset": "stand_hold_full",
+  "prop": "0",
+  "outfit": "a pilot look fitted to her body — a cropped malachite-green padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots",
+  "scene": "she stands on the deck after a display flight, her helmet held in one hand and her other hand on her hip",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "feitian_mecha_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the launch deck of a floating sky colony — a slender green-and-red aerial frame on the catapult, signal masts and a sea of cloud beyond the deck edge.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nOutfit: a pilot look fitted to her body — a cropped malachite-green padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests at her waist, elbow out — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds her pilot helmet with a gold visor at chest height; it is all she holds.\nLEGS: weight on one leg, the other knee softly bent.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: she stands on the deck after a display flight, her helmet held in one hand and her other hand on her hip\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a light dewy base, a soft rose flush, a natural rose lip; skin marks: glowing gold neural seams along her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with a pair of long ribbon-shaped antenna vanes streaming back from her crown) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flute-sword) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/feitian/mecha-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "곡예 비행 편대 조종사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "12fe8926815bb5cd1d2bc8c247c029ca08abce7fc139ebe30fa147622afa2117",
+  "ref_sha256": "c29043c162e8976c6a5f221b1438cd50ef31be72c8b13fe6693855b57aab26ef",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "12fe8926815bb5cd1d2bc8c247c029ca08abce7fc139ebe30fa147622afa2117",
+  "registration_png_sha256": "12fe8926815bb5cd1d2bc8c247c029ca08abce7fc139ebe30fa147622afa2117",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "reference_input_png_sha256": "d4addcf5a9bdbcf7f06d659fafe0942cd0aba49044cb4e65b45f25bdb8b492b3",
+  "regenerated": false,
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the launch deck of a floating sky colony — a slender green-and-red aerial frame on the catapult, signal masts and a sea of cloud beyond the deck edge.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nOutfit: a pilot look fitted to her body — a cropped malachite-green padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests at her waist, elbow out — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds her pilot helmet with a gold visor at chest height; it is all she holds.\nLEGS: weight on one leg, the other knee softly bent.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: she stands on the deck after a display flight, her helmet held in one hand and her other hand on her hip\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a light dewy base, a soft rose flush, a natural rose lip; skin marks: glowing gold neural seams along her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with a pair of long ribbon-shaped antenna vanes streaming back from her crown) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flute-sword) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "7f742725c7ad13d52c2daa26b0f9ab19354839255af4abc845039951ca463909",
+  "visual_review": {
+   "checked": true,
+   "observation": "Full-body pilot with helmet and aircraft on launch deck; armoured boots retained.",
+   "original_preserved": true,
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-22"
+}

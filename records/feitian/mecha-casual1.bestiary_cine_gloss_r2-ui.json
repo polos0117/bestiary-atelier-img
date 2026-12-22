@@ -1,0 +1,104 @@
+{
+ "atelier": "bestiary",
+ "card": "feitian",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "feitian_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c29043c162e8976c6a5f221b1438cd50ef31be72c8b13fe6693855b57aab26ef",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ul_convenience_store",
+  "ofam": "traditional",
+  "item": "xinzhongshi_jacket_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "flower_trim",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "winter",
+  "hair": "tied",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "layered",
+  "denier": "d80",
+  "lifeMust": true,
+  "expr": "focused",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true,
+  "wtouch": [
+   "headset",
+   "deck_boots"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a 24-hour convenience store past midnight",
+   "layout": "by the counter",
+   "details": [
+    "white fridge light",
+    "rows of snacks and instant noodles",
+    "rain-streaked glass"
+   ]
+  }
+ },
+ "file": "feitian_mecha_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a 24-hour convenience store past midnight, by the counter — white fridge light, rows of snacks and instant noodles and rain-streaked glass.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a short embroidered hanfu-style jacket with wide sleeves over a camisole and a mini skirt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — lapis-blue as the dominant colour, with malachite-green and cinnabar-red panels, brass trim and small accents of ivory marker. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. Small touches of her world: a thin headset band resting around her neck and magnetic-soled deck boots. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she trims the stems of a few loose flower stems on the worktable — her own right hand holds small shears, her own left hand holds the stems.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of long ribbon-like flexible stabiliser vanes trailing from her back unit and rippling in the wind) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a light dewy base, a soft rose flush, a natural rose lip; skin marks: glowing gold neural seams along her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with a pair of long ribbon-shaped antenna vanes streaming back from her crown) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flute-sword) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nHIDING AMONG PEOPLE: she blends into an ordinary crowd and everyday work of her world — nothing in her outfit says who she is; only her two small signs (the hair item and the small accessory) give her away. The people around her notice nothing.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/feitian/mecha-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9946,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "213f5fe1e28db430aea0ff74c005d2e3f7e659e966a9b02385f24891a9510dfd",
+  "ref_sha256": "c29043c162e8976c6a5f221b1438cd50ef31be72c8b13fe6693855b57aab26ef",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "213f5fe1e28db430aea0ff74c005d2e3f7e659e966a9b02385f24891a9510dfd",
+  "registration_png_sha256": "213f5fe1e28db430aea0ff74c005d2e3f7e659e966a9b02385f24891a9510dfd",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "reference_input_png_sha256": "d4addcf5a9bdbcf7f06d659fafe0942cd0aba49044cb4e65b45f25bdb8b492b3",
+  "regenerated": false,
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a 24-hour convenience store past midnight, by the counter — white fridge light, rows of snacks and instant noodles and rain-streaked glass.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a short embroidered hanfu-style jacket with wide sleeves over a camisole and a mini skirt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier compression-knit; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — lapis-blue as the dominant colour, with malachite-green and cinnabar-red panels, brass trim and small accents of ivory marker. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. Small touches of her world: a thin headset band resting around her neck and magnetic-soled deck boots. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she trims the stems of a few loose flower stems on the worktable — her own right hand holds small shears, her own left hand holds the stems.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of long ribbon-like flexible stabiliser vanes trailing from her back unit and rippling in the wind) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a light dewy base, a soft rose flush, a natural rose lip; skin marks: glowing gold neural seams along her nape, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with a pair of long ribbon-shaped antenna vanes streaming back from her crown) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flute-sword) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nHIDING AMONG PEOPLE: she blends into an ordinary crowd and everyday work of her world — nothing in her outfit says who she is; only her two small signs (the hair item and the small accessory) give her away. The people around her notice nothing.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "207aeda58844b54d3d905d8954c083dec6b4c6d24287bbf0f78e91f5a7e6d595",
+  "visual_review": {
+   "checked": true,
+   "observation": "Side-profile flower trimming at a shop counter; both hand actions visible.",
+   "original_preserved": true,
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-22"
+}
