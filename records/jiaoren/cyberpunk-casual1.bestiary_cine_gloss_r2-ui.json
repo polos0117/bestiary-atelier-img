@@ -1,0 +1,110 @@
+{
+ "atelier": "bestiary",
+ "card": "jiaoren",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jiaoren_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "e92f62a8ce649d28a7e4f1e2bbfbfa4da3d9a476bf661ba4b2f029908dbd7872",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_tech_mesh",
+   "wear": "sleeves_up",
+   "pattern": "stripe"
+  },
+  "era": "now",
+  "place": "ul_crosswalk_crowd",
+  "ofam": "streetwear",
+  "item": "st_asym_half_skirt",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "edge_brace_both",
+  "left": "edge_brace_both",
+  "use": "",
+  "legs": "dangle",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "night_out",
+  "event": "jrn_rain_dry",
+  "season": "rainy",
+  "cityWeather": "downpour",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "color": "pattern",
+  "shade": "stripe",
+  "lifeMust": true,
+  "expr": "soft_smile",
+  "preset": "edge_env_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "worn": true,
+  "wtouch": [
+   "iridescent",
+   "clear_sling"
+  ],
+  "vary": 3,
+  "placeParts": {
+   "core": "a busy crosswalk at night",
+   "layout": "at the curb on the corner",
+   "details": [
+    "steam rising from a street vent",
+    "the walk signal glowing",
+    "taxis idling at the line"
+   ]
+  }
+ },
+ "file": "jiaoren_cyberpunk_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a busy crosswalk at night, at the curb on the corner — steam rising from a street vent, the walk signal glowing and taxis idling at the line.\nEVENT — the picture is about this instant, caught mid-way: a sudden downpour has soaked the whole street, and she walks calmly through it with a fold of her sea-silk held over her head, the rain sliding off it in clear beads and leaving her perfectly dry.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: slim cargo trousers with a detachable asymmetric half-skirt wrapped over one hip, a cropped zip-up top — in bold navy-and-white stripes; the outfit colour reads clearly at first glance; styled with breathable technical mesh panels and sleeves pushed up to the elbows, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: each piece is remade as its neon-city counterpart in the same cut — matte technical cotton with a thin glowing seam, a translucent or iridescent layer piece, utility straps and a magnetic buckle. Small touches of her world: iridescent highlighter on her cheekbones and a transparent sling bag. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a translucent hydrophobic smart-fabric wrap slung around her shoulders that beads off rain and glows with faint wave lines) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare glassy base, a fine aqua line along the lower lashes, a soft natural pink gloss; skin marks: thin glowing aqua scale-pattern lines along her right collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pearl-white hair clip shaped like a fin, a glowing teardrop pearl hanging from its tip) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rope dart) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a translucent hydrophobic smart-fabric wrap slung around her shoulders that beads off rain and glows with faint wave lines) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — people huddled under the dripping eaves eye the cloth with open envy — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fish scales or gills on her face, a fish mouth, bulging round eyes, blue, green or silver skin, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/jiaoren/cyberpunk-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9814,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "11b7de9a3c52d5e5042f8f6045a939f6899bdd4d2fe312ff6737778067a80404",
+  "ref_sha256": "e92f62a8ce649d28a7e4f1e2bbfbfa4da3d9a476bf661ba4b2f029908dbd7872",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "11b7de9a3c52d5e5042f8f6045a939f6899bdd4d2fe312ff6737778067a80404",
+  "registration_png_sha256": "11b7de9a3c52d5e5042f8f6045a939f6899bdd4d2fe312ff6737778067a80404",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "reference_input_png_sha256": "286d3270f3dbd6bfc3d688bffcf9c003ffb52964994429f33765cbfe824146bf",
+  "regenerated": false,
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — jiaoren, the mermaid weaver of the Southern Sea, whose silk never gets wet and whose tears fall as pearls, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a busy crosswalk at night, at the curb on the corner — steam rising from a street vent, the walk signal glowing and taxis idling at the line.\nEVENT — the picture is about this instant, caught mid-way: a sudden downpour has soaked the whole street, and she walks calmly through it with a fold of her sea-silk held over her head, the rain sliding off it in clear beads and leaving her perfectly dry.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: slim cargo trousers with a detachable asymmetric half-skirt wrapped over one hip, a cropped zip-up top — in bold navy-and-white stripes; the outfit colour reads clearly at first glance; styled with breathable technical mesh panels and sleeves pushed up to the elbows, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: each piece is remade as its neon-city counterpart in the same cut — matte technical cotton with a thin glowing seam, a translucent or iridescent layer piece, utility straps and a magnetic buckle. Small touches of her world: iridescent highlighter on her cheekbones and a transparent sling bag. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a translucent hydrophobic smart-fabric wrap slung around her shoulders that beads off rain and glows with faint wave lines) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare glassy base, a fine aqua line along the lower lashes, a soft natural pink gloss; skin marks: thin glowing aqua scale-pattern lines along her right collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pearl-white hair clip shaped like a fin, a glowing teardrop pearl hanging from its tip) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a rope dart) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a translucent hydrophobic smart-fabric wrap slung around her shoulders that beads off rain and glows with faint wave lines) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — people huddled under the dripping eaves eye the cloth with open envy — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, fish scales or gills on her face, a fish mouth, bulging round eyes, blue, green or silver skin, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "6f993214773c383e3864d5f5b76dec8ebec1e663bef1ef42e178f7456225198c",
+  "visual_review": {
+   "reviewed": true,
+   "notes": "Downpour, overhead rain-shedding silk, striped techwear and onlookers are visible. One trouser leg is cut open at the hip rather than two complete slim cargo legs. Hand-held sea-silk is part of the required event. Headpiece is larger than a few-centimetre hair item.",
+   "original_preserved": true,
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-22"
+}
