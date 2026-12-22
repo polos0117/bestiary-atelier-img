@@ -9,25 +9,22 @@
  "ref_sha256": "eb95f55008038b46353b5da085250e6784e78d1c80a3586986541cc5b23407e0",
  "scene": {
   "treeV": 2,
-  "ostyle": {
-   "material": "embroidery",
-   "acc": "bangles"
-  },
+  "ostyle": {},
   "era": "now",
   "place": "orbit_playroom",
-  "ofam": "lingerie",
-  "item": "lg_jewel_chain",
+  "ofam": "active",
+  "item": "running_set",
   "posture": "float_flip",
   "support": "zero_g",
   "frame": "full_body",
-  "body": "side",
-  "head": "over_shoulder",
+  "body": "front_3q",
+  "head": "with_body",
   "camera": "high",
   "right": "natural",
   "left": "natural",
   "use": "",
   "legs": "",
-  "gaze": "screen_left",
+  "gaze": "camera",
   "moment": "zg_hair",
   "season": "rainy",
   "hair": "tied",
@@ -39,7 +36,7 @@
   "prop": "",
   "axes": {
    "overall_intensity": "strong",
-   "skin_exposure": "bold"
+   "skin_exposure": "low"
   },
   "aspect": "2:3",
   "unlocked": [],
@@ -50,10 +47,11 @@
   ],
   "wcol": true,
   "vary": 3,
-  "staging": "free"
+  "staging": "free",
+  "outfit": "an opaque high-neck sleeveless white sports top covering chest and abdomen, lake-blue mid-thigh training shorts, fingerless exercise gloves and white training sneakers"
  },
  "file": "baengnok_cyberpunk_bestiary_cine_gloss_r2_f_casual2.webp",
- "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Baengnok, the white deer of the crater lake on Jeju's Hallasan, where immortals came down from heaven to play, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a weightless recreation room at the top station of the city's orbital elevator — padded walls all around, soft foam balls and hoops drifting in the air, padded handrails and a wide window onto the planet far below.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: her hair drifts up and fans out softly around her head, weightless.\nOutfit: a lingerie set strung with fine pearl chains draped from the bralette across the waist; styled with tone-on-tone embroidery and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — snow-white and lake-blue, basalt-charcoal, fir-green, chrome, with small accents of neon azalea-pink. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: lingerie is glossy latex-look fabric or fine mesh with thin LED-thread trim, chrome rings and strappy harness details. Small touches of her world: sharp graphic eyeliner with a small glowing dot under one eye and fingerless techwear gloves. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: floating upside down in weightlessness relative to the camera — her head toward the bottom of the frame, her hair fanning out around her face, her body relaxed and drifting.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the left of the frame, so her own left side is toward the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long white shawl of thermal fabric printed with pale spots, with a medic's chrome satchel of vials across her body) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a cool luminous base, a pink liner flick, a glossy pink lip; skin marks: glowing pale-blue dapple dots across her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pair of small white antlers of translucent resin on a slim headband, glowing faintly blue from within) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an antler staff) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a deer snout or deer face, a black wet nose, large animal ears, fur on her face, oversized dark animal eyes, animal ears or a tail on her.",
+ "prompt": "Create the corrected replacement for Baengnok cyberpunk casual scene 2, using the attached APPROVED WORLD PORTRAIT only as the identity and illustration-style reference. She is the same Korean adult woman in her mid-twenties: the same delicate short face, pink eyes, platinum-white hair, fair skin, proportions and pale-blue flat dapple marks at the left shoulder. Keep the polished cinematic semi-realistic hand-painted illustration finish, softly modeled features and luminous skin.\n\nShe is enjoying a zero-gravity recreation room at the orbital elevator station. Curved padded walls, handrails, softly floating foam balls and hoops, a broad window showing the planet below, soft dappled interior light and pink-blue reflective trims. This is a relaxed athletic leisure moment. Change her clothing to a NORMAL OPAQUE SPORTS OUTFIT: a securely fitted high-neck sleeveless white athletic top covering the chest and abdomen, lake-blue mid-thigh training shorts with opaque lining, comfortable fingerless exercise gloves and chunky white training sneakers. Chrome fasteners and subtle pink LED seam accents translate the sports clothes into her cyberpunk world. No lingerie, transparent clothes, open neckline, exaggerated body emphasis or erotic pose. Remove the shawl, vial satchel, staff and large antler headpiece from the world portrait; keep only a tiny white antler hair clip and a small antler pendant.\n\nMOST IMPORTANT: one anatomically coherent figure in a gently curled UPSIDE-DOWN FLOAT, with her entire head and torso inverted TOGETHER. Feet are toward the top of the frame, crown of her head toward the bottom. Face and chest face the same relaxed three-quarter direction. Her face is upside-down together with her chest, not upright on an inverted torso. Imagine an ordinary coherent upright woman rotated 180 degrees as one unit. Her head, short neck, collarbones, both shoulders and ribcage must be physically continuous and clearly readable. No over-the-shoulder head rotation. No backward folding of the neck. Place the skull in line with the upper spine, chin neutral, no isolated floating face. Show the base of her neck continuously joining both shoulders. Both arms arise naturally from their respective shoulder sockets, elbows lightly bent and hands open and relaxed; each hand five fingers. Knees softly bent as she drifts, spine relaxed and not sharply arched. Her tied silver hair and a few loose strands float freely, but never obscure the neck-to-shoulder connection. She calmly looks in the same general direction as her chest, not twisting toward the viewer.\n\nVertical 2:3, 1024x1536, full body with complete head, hands and both shoes in frame and clear margins. One woman only; no text, logo, watermark, extra heads or limbs. Preserve her character identity and world while making the anatomy natural and unambiguous.",
  "date": "2026-12-22",
  "record": "records/baengnok/cyberpunk-casual2.bestiary_cine_gloss_r2-ui.json",
  "read": {
@@ -67,28 +65,95 @@
  "generation": {
   "model": "image_gen.imagegen",
   "by": "gpt-session",
-  "png_sha256": "4302a89e6b4734e09711ba464bd59171aa4fcee67d42667d7c379568cd769f7a",
+  "png_sha256": "1d781292803081d0798e74ad9887503baf3f0998b4c9c02270cd463ec094496f",
   "ref_sha256": "eb95f55008038b46353b5da085250e6784e78d1c80a3586986541cc5b23407e0",
   "webp": {
    "quality": 90
   },
   "tool": "image_gen.imagegen",
-  "original_png_sha256": "4302a89e6b4734e09711ba464bd59171aa4fcee67d42667d7c379568cd769f7a",
-  "registration_png_sha256": "4302a89e6b4734e09711ba464bd59171aa4fcee67d42667d7c379568cd769f7a",
+  "original_png_sha256": "1d781292803081d0798e74ad9887503baf3f0998b4c9c02270cd463ec094496f",
+  "registration_png_sha256": "1d781292803081d0798e74ad9887503baf3f0998b4c9c02270cd463ec094496f",
   "original_size": [
    1024,
    1536
   ],
   "reference_input_png_sha256": "f0ebe5fb78d1ccfe52d373a54646b2d9fc5fccd69a953e4bc2b9fa8d03e79e41",
-  "regenerated": false,
-  "retries": [],
-  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Baengnok, the white deer of the crater lake on Jeju's Hallasan, where immortals came down from heaven to play, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a weightless recreation room at the top station of the city's orbital elevator — padded walls all around, soft foam balls and hoops drifting in the air, padded handrails and a wide window onto the planet far below.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: her hair drifts up and fans out softly around her head, weightless.\nOutfit: a lingerie set strung with fine pearl chains draped from the bralette across the waist; styled with tone-on-tone embroidery and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — snow-white and lake-blue, basalt-charcoal, fir-green, chrome, with small accents of neon azalea-pink. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: lingerie is glossy latex-look fabric or fine mesh with thin LED-thread trim, chrome rings and strappy harness details. Small touches of her world: sharp graphic eyeliner with a small glowing dot under one eye and fingerless techwear gloves. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: floating upside down in weightlessness relative to the camera — her head toward the bottom of the frame, her hair fanning out around her face, her body relaxed and drifting.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the left of the frame, so her own left side is toward the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a long white shawl of thermal fabric printed with pale spots, with a medic's chrome satchel of vials across her body) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a cool luminous base, a pink liner flick, a glossy pink lip; skin marks: glowing pale-blue dapple dots across her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pair of small white antlers of translucent resin on a slim headband, glowing faintly blue from within) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an antler staff) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a deer snout or deer face, a black wet nose, large animal ears, fur on her face, oversized dark animal eyes, animal ears or a tail on her.",
-  "submitted_prompt_sha256": "e302a35d252235345c8a0e882283ddbffa91d5344bcbdf1195105df5de60f895",
+  "regenerated": true,
+  "reason": "User requested correction of detached face/neck anatomy and explicitly approved sports top and shorts after blocked same-outfit attempt.",
+  "user_authorized_revision": true,
+  "submitted_prompt": "Create the corrected replacement for Baengnok cyberpunk casual scene 2, using the attached APPROVED WORLD PORTRAIT only as the identity and illustration-style reference. She is the same Korean adult woman in her mid-twenties: the same delicate short face, pink eyes, platinum-white hair, fair skin, proportions and pale-blue flat dapple marks at the left shoulder. Keep the polished cinematic semi-realistic hand-painted illustration finish, softly modeled features and luminous skin.\n\nShe is enjoying a zero-gravity recreation room at the orbital elevator station. Curved padded walls, handrails, softly floating foam balls and hoops, a broad window showing the planet below, soft dappled interior light and pink-blue reflective trims. This is a relaxed athletic leisure moment. Change her clothing to a NORMAL OPAQUE SPORTS OUTFIT: a securely fitted high-neck sleeveless white athletic top covering the chest and abdomen, lake-blue mid-thigh training shorts with opaque lining, comfortable fingerless exercise gloves and chunky white training sneakers. Chrome fasteners and subtle pink LED seam accents translate the sports clothes into her cyberpunk world. No lingerie, transparent clothes, open neckline, exaggerated body emphasis or erotic pose. Remove the shawl, vial satchel, staff and large antler headpiece from the world portrait; keep only a tiny white antler hair clip and a small antler pendant.\n\nMOST IMPORTANT: one anatomically coherent figure in a gently curled UPSIDE-DOWN FLOAT, with her entire head and torso inverted TOGETHER. Feet are toward the top of the frame, crown of her head toward the bottom. Face and chest face the same relaxed three-quarter direction. Her face is upside-down together with her chest, not upright on an inverted torso. Imagine an ordinary coherent upright woman rotated 180 degrees as one unit. Her head, short neck, collarbones, both shoulders and ribcage must be physically continuous and clearly readable. No over-the-shoulder head rotation. No backward folding of the neck. Place the skull in line with the upper spine, chin neutral, no isolated floating face. Show the base of her neck continuously joining both shoulders. Both arms arise naturally from their respective shoulder sockets, elbows lightly bent and hands open and relaxed; each hand five fingers. Knees softly bent as she drifts, spine relaxed and not sharply arched. Her tied silver hair and a few loose strands float freely, but never obscure the neck-to-shoulder connection. She calmly looks in the same general direction as her chest, not twisting toward the viewer.\n\nVertical 2:3, 1024x1536, full body with complete head, hands and both shoes in frame and clear margins. One woman only; no text, logo, watermark, extra heads or limbs. Preserve her character identity and world while making the anatomy natural and unambiguous.",
+  "submitted_prompt_sha256": "4b7b72fb5233a12a2424539bd4e48327c7a42e437ebe86893b30d1266c3cd6af",
+  "replaces": {
+   "webp_sha256": "f17c4b523e0dfa4cd86fcb80692486b6470e383b3b8744c0cc9f2488e607dde2",
+   "png_sha256": "4302a89e6b4734e09711ba464bd59171aa4fcee67d42667d7c379568cd769f7a",
+   "records_commit": "49aa7fcf93c4b3694c239c591c5111f10afa2262",
+   "images_commit": "075f4c9e8c50ef1d66b2a0ab05dedc34c6c62d54"
+  },
+  "attempts": [
+   {
+    "outfit": "previous outfit",
+    "result": "blocked; no image generated"
+   },
+   {
+    "outfit": "sports top and shorts",
+    "user_approved": true,
+    "result": "generated"
+   }
+  ],
   "visual_review": {
-   "observed": "Upside-down floating pose and pearl-chain outfit retained; actual direction approximate.",
-   "original_preserved": true,
-   "regenerated": false
+   "status": "inspected",
+   "observed": "One continuous inverted figure. Face, short neck, shoulder girdle and chest share the same orientation; no detached upright head. Both arms connect to their shoulders. Opaque sports top and shorts shown.",
+   "original_preserved": true
   }
  },
- "imported": "2026-12-22"
+ "imported": "2026-12-22",
+ "user_override": {
+  "reason_ko": "얼굴과 몸이 따로 보이는 일상 2번 수정. 사용자가 스포츠 톱·숏팬츠 변경에 동의함.",
+  "previous_scene": {
+   "treeV": 2,
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles"
+   },
+   "era": "now",
+   "place": "orbit_playroom",
+   "ofam": "lingerie",
+   "item": "lg_jewel_chain",
+   "posture": "float_flip",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "use": "",
+   "legs": "",
+   "gaze": "screen_left",
+   "moment": "zg_hair",
+   "season": "rainy",
+   "hair": "tied",
+   "light": "dappled",
+   "spot": "right_third",
+   "depth": "layered",
+   "expr": "confident",
+   "preset": "zg_flip",
+   "prop": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "charm": "neck",
+   "wtouch": [
+    "graphic_liner",
+    "tech_gloves"
+   ],
+   "wcol": true,
+   "vary": 3,
+   "staging": "free"
+  },
+  "planned_bundle_exception": "Slot 2 changed from lingerie to active at user request; full original-bundle lingerie requirement intentionally superseded."
+ }
 }
