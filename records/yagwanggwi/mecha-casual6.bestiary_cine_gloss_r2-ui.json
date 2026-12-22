@@ -1,0 +1,110 @@
+{
+ "atelier": "bestiary",
+ "card": "yagwanggwi",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "yagwanggwi_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c5b9dc818bbd465fb013140f929c2d12af86da13f5b17becddaa5495c1f08ba5",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_flight_twill"
+  },
+  "era": "now",
+  "place": "wd_mecha_briefing_room",
+  "ofam": "streetwear",
+  "item": "sw_track_jacket",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "book_turn",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "turn": "right",
+  "time": "commute_pm",
+  "moment": "flour_cheek",
+  "season": "autumn",
+  "hair": "braid",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "layered",
+  "view": "foreground",
+  "expr": "half_smile",
+  "preset": "camera_shot",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "worn": true,
+  "wtouch": [
+   "comm_cuff",
+   "deck_boots"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a pilots' briefing room of tiered seats",
+   "layout": "along the side aisle",
+   "details": [
+    "helmets on seats",
+    "a dimmed light strip",
+    "a door hatch"
+   ]
+  }
+ },
+ "file": "yagwanggwi_mecha_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Yagwanggwi, the shoe-stealing night spirit of Korean New Year's Eve, with a small lamp-glow on her crown, who cannot stop counting the holes in a sieve, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a pilots' briefing room of tiered seats, along the side aisle — helmets on seats, a dimmed light strip and a door hatch.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a light smudge of flour marks her cheek.\nOutfit: a retro track jacket zipped halfway over a bralette top with wide track trousers; styled with a durable flight-suit twill, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — midnight-indigo and snow-white seals, ember-orange, straw-yellow stripes, gunmetal, with small accents of saekdong pink. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a slim comm cuff on her wrist and magnetic-soled deck boots. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she turns a page of a thin glowing e-paper slate lying open on the table — her own right hand lifts the corner of a page, her own left hand keeps the book flat.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a shoulder rack of small spare mag-boots and clamps in a row like a bandolier, beside a compact power pack) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: matte cool skin, a fine indigo liner, a soft pink lip; skin marks: glowing orange neural-link dots behind her right ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with a small round lamp unit set on the crown, glowing warm orange) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a net launcher) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a shoulder rack of small spare mag-boots and clamps in a row like a bandolier, beside a compact power pack) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost or ghoul face, charred, blackened or ash-grey skin, burn marks, hollow or glowing white eyes, sharp teeth, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/yagwanggwi/mecha-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9886,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "chatgpt-imagegen",
+  "by": "gpt-session",
+  "png_sha256": "0917040defe2c874161d10f4cd70d3daec1ff6330b49caf89d5d853b0e0a3451",
+  "ref_sha256": "c5b9dc818bbd465fb013140f929c2d12af86da13f5b17becddaa5495c1f08ba5",
+  "webp": {
+   "quality": 90
+  },
+  "source_file": "/workspace/scratch/aea5ea855ddf/generated_images/exec-f260f545-4c62-4594-9454-8898476c66e9.png",
+  "source_png_sha256": "cb1ab87a9dcefaf861befae2e8e5eaf831f46b7b3a2122d1dd6c8193d8099fb9",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Yagwanggwi, the shoe-stealing night spirit of Korean New Year's Eve, with a small lamp-glow on her crown, who cannot stop counting the holes in a sieve, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a pilots' briefing room of tiered seats, along the side aisle — helmets on seats, a dimmed light strip and a door hatch.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a light smudge of flour marks her cheek.\nOutfit: a retro track jacket zipped halfway over a bralette top with wide track trousers; styled with a durable flight-suit twill, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — midnight-indigo and snow-white seals, ember-orange, straw-yellow stripes, gunmetal, with small accents of saekdong pink. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a slim comm cuff on her wrist and magnetic-soled deck boots. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she turns a page of a thin glowing e-paper slate lying open on the table — her own right hand lifts the corner of a page, her own left hand keeps the book flat.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a shoulder rack of small spare mag-boots and clamps in a row like a bandolier, beside a compact power pack) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: matte cool skin, a fine indigo liner, a soft pink lip; skin marks: glowing orange neural-link dots behind her right ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with a small round lamp unit set on the crown, glowing warm orange) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a net launcher) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a shoulder rack of small spare mag-boots and clamps in a row like a bandolier, beside a compact power pack) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost or ghoul face, charred, blackened or ash-grey skin, burn marks, hollow or glowing white eyes, sharp teeth, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "d41d1d8cfa8289f61aff4126a5580ec9df524eba8263546e8b163dc7950d8478",
+  "observed_deviations": "Three-quarter view rendered closer to waist-up. Both hands turn the glowing book page.",
+  "retries": [],
+  "normalization": {
+   "method": "proportional Lanczos resize, no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2026-12-22"
+}
