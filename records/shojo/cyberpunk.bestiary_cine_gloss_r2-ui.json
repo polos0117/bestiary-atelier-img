@@ -1,0 +1,49 @@
+{
+ "creature": "shojo",
+ "ko": "쇼조",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "wrap_coat",
+ "hair": "high_pony",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the shōjō, the red-haired sea spirit of the Noh stage, who loves sake above all things and gave a dutiful sake-seller a jar that never runs dry, reimagined as an adult woman — the generous curator of a floating fermentation archive above the neon harbour, preserving an inexhaustible ancestral sake culture.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: lacquered polymer, reflective technical silk, brushed metal and translucent ceramic.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large, round luminous teal eyes, fully open with the iris clearly visible; thin, straight brows; a small nose with an upturned tip; small, bow-shaped peach-pink lips; fair skin with a warm, glossy sheen.\nMakeup: a luminous satin base, fine copper eyeliner, pale peach blush and peach-pink lip gloss.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft, generously rounded shoulders; very long, heavy burnished copper-orange hair that sweeps down past her hips like a slow wave, with dark burgundy strands glinting through it like sake in lamplight, tied in a high, swinging ponytail at the crown, with parted curtain bangs, thin light-fibre strands glowing at the ends, a row of tiny red stud lights along one ear.\nSkin marks: thin glowing red wave lines along her left forearm — flat on the skin.\nCreature motif, worn rather than grown: a small red lacquer cup-shaped hair ornament with a luminous ceramic rim; a translucent red endless-sake reservoir secured at her waist with an illuminated liquid level. Her weapon carries the third sign: a ladle-mace with an articulated titanium shaft and a glowing red lacquer bowl, docked upright at her hip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: merry, generous and unshakeably steady — she out-drinks any crowd without losing her composure and rewards honest people lavishly.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a short techwear wrap coat with wide sleeves over a fitted inner layer, a wide buckled sash belt.\nDetails: reflective technical silk with tiny rice-grain embossing, red lacquer toggles, translucent sleeve edging and silver wave inlays.\nColours: rice-white and scarlet, brushed silver trim, small deep cyan light accents.\nExposure (bold): the wrap crossed low into a deep neckline with natural cleavage, the hem short over bare thighs with a high slit at one side. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a glass-floored floating fermentation archive above a neon harbour at night, rows of luminous ceramic culture vessels behind her, suspended walkways and cargo ferries far below.\nPower: drops of sake hover glowing in the neon around her.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raises a shallow red tasting cup while her left hand steadies a sealed luminous culture vessel at waist height; calm attentive eyes and a gentle closed-mouth smile of welcome.\nLight: warm vessel light across her cheeks and fingers, cyan harbour reflections along her coat and a soft crimson rim from the suspended rails.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and all carried equipment fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, ape or monkey or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, an ape or monkey face, red facial skin, fur on her face or body, a flat nose, a muzzle, a drunken flushed face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the generous curator of a floating fermentation archive above the neon harbour, preserving an inexhaustible ancestral sake culture.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "round_large",
+  "brows": "straight_thin",
+  "nose": "upturned",
+  "lips": "small_bow",
+  "eye_color": "luminous teal",
+  "lip": "peach-pink",
+  "hair": {
+   "main": "burnished copper-orange",
+   "accent": "dark burgundy"
+  }
+ },
+ "makeup": "a luminous satin base, fine copper eyeliner, pale peach blush and peach-pink lip gloss",
+ "expression": "calm attentive eyes and a gentle closed-mouth smile of welcome",
+ "file": "shojo_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "b617eed50d77201793935fabb3f6d0965dda73429adfa0c1d3495a3adba89ad2",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "regenerated": false,
+  "retries": [],
+  "selected_number": 5,
+  "original_png_sha256": "b617eed50d77201793935fabb3f6d0965dda73429adfa0c1d3495a3adba89ad2",
+  "visual_review": "Short reflective wrap coat resembles a futuristic kimono; red hair-cup ornament, flask, ladle weapon, culture vessel, full human anatomy and harbour archive scene present; generated original preserved."
+ },
+ "imported": "2026-12-22"
+}
