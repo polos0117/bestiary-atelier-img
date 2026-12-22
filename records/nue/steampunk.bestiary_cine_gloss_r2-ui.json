@@ -1,0 +1,51 @@
+{
+ "creature": "nue",
+ "ko": "누에",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "officer",
+ "hair": "side_braid",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the nue, the night chimera of the Heike tales, who came over the Heian palace roofs in a black cloud with a thrush-like cry, reimagined as an adult woman — a storm-clock custodian who calibrates pressure-driven observatory instruments above the city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: woven wool, silk, smoked glass and brushed brass.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped violet eyes, fully open with the iris clearly visible; softly arched brows; a small, straight nose; small, bow-shaped pale pink lips; pale ivory skin with a wind-chilled flush.\nMakeup: delicate charcoal lash definition, faint apricot blush and pale pink lips.\nBody and hair: a tall, long-legged figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, narrow, gently sloping shoulders; silver hair that drifts around her like a wisp of storm cloud, with charcoal streaks running through it like faint tiger stripes, gathered into one thick braid over her shoulder, with parted curtain bangs, a leather tie with a tiny silver crescent charm.\nSkin marks: a small fine-line thrush tattoo on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a blackened brass cloud-shaped comb with a glass pressure dial and a tiny striped ribbon; a tiger-striped silk shoulder scarf secured with a brass serpent-scale weight. Her weapon carries the third sign: a crescent steel sickle with a coiled brass serpent-scale chain in a hip-mounted clockwork reel. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: solitary, wry and quietly curious — taken for an ill omen, she watches people from the shadows and secretly longs to be welcomed in.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped military dress jacket with brass epaulettes and frogging, a high collar, a short fitted skirt and tall riding boots.\nDetails: charcoal wool, ivory piping, silver pressure-dial clasps and fine tiger-stripe embroidery on the cuffs.\nColours: charcoal, ivory and muted violet with polished silver and tiny amber accents.\nExposure (bold): the jacket worn open over a low-cut corset with natural cleavage, the short skirt over bare thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a midnight observatory balcony above gaslit roofs, rotating brass storm vanes and a huge mechanical barometer beneath the open dome.\nPower: black storm cloud swirls around her and crackles faintly.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand turning a brass calibration key, her left hand steadying the barometer wheel; quietly focused eyes and a restrained closed-mouth smile.\nLight: cool moonlight through the dome and warm amber instrument lamps.\nComposition: her whole figure from the top of her cloud comb to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, calibration key and barometer wheel fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, monkey, tanuki, tiger, snake or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a monkey or tanuki face, a muzzle, tiger stripes on her face, fur on her face, slit snake pupils, fangs, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "Storm-clock custodian in a midnight observatory",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "violet",
+  "lip": "pale pink",
+  "hair": {
+   "main": "silver",
+   "accent": "charcoal"
+  }
+ },
+ "makeup": "delicate charcoal lash definition, faint apricot blush and pale pink lips",
+ "expression": "quietly focused eyes and a restrained closed-mouth smile",
+ "file": "nue_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "bb46cd211c7b9a936e8bf0fa7da38782d049397edca3c36395373b5ac59178dd",
+  "webp": {
+   "quality": 90
+  },
+  "visual_review": {
+   "reviewed": true,
+   "observed_deviations": [
+    "Barometer includes fine tick and symbol-like marks despite no-lettering constraint."
+   ],
+   "original_preserved": true,
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-22"
+}
