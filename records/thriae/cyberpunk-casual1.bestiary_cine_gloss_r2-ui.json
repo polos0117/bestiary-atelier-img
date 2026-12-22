@@ -1,0 +1,128 @@
+{
+ "atelier": "bestiary",
+ "card": "thriae",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "thriae_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7e422be833360f4739e63b95006e507c9d8b0bf8eda6d6f86d94738acebed559",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "half_tuck",
+   "fit": "high_waist",
+   "acc": "hair_clip"
+  },
+  "era": "now",
+  "place": "wd_cyberpunk_hydro_market",
+  "ofam": "office",
+  "item": "of_knit_suit",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "low",
+  "right": "rail",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "dawn",
+  "event": "thr_honey_spill",
+  "season": "rainy",
+  "hair": "tied",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "flat",
+  "lifeMust": true,
+  "expr": "flustered",
+  "preset": "rail_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "worn": true,
+  "wtouch": [
+   "graphic_liner",
+   "led_cuffs"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a hydroponic market under a parking deck",
+   "layout": "by the soup counter",
+   "details": [
+    "misting nozzles",
+    "crates of glowing mushrooms",
+    "a hanging price strip with no readable text"
+   ]
+  }
+ },
+ "file": "thriae_cyberpunk_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Thriae bee-nymph of Mount Parnassus in Greek myth, who keeps the wild bees and taught young Apollo to foretell by cast pebbles, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a hydroponic market under a parking deck, by the soup counter — misting nozzles, crates of glowing mushrooms and a hanging price strip with no readable text.\nEVENT — the picture is about this instant, caught mid-way: lifting the lid of an overfull hive, she has let a slab of comb slip, and now a slow river of honey runs from the back of her hand down to her elbow while she tries to catch it without dropping the rest.\nSeason: the rainy weeks of early summer — warm, humid air.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a soft knit cardigan jacket and a matching knit skirt; styled with the top half-tucked at the front, a high-waisted line and a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — beeswax-cream as the dominant colour, with glossy black techfabric, brushed chrome trim and small accents of honey-gold. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: each piece is remade as its neon-city counterpart in the same cut — matte technical cotton with a thin glowing seam, a translucent or iridescent layer piece, utility straps and a magnetic buckle. Small touches of her world: sharp graphic eyeliner with a small glowing dot under one eye and LED ear cuffs. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a cropped jacket of glossy black techfabric printed with glowing honey-gold hexagons and banded at the hem in black and gold) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare dewy look, a fine gold line along the lower lashes, a soft natural-pink gloss; skin marks: thin glowing gold hexagon lines tattooed along her left collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold-and-black ear-cuff headset with a small hexagonal lens over one eye and a tiny glowing bee-shaped light at the temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a mag-sling gauntlet) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a cropped jacket of glossy black techfabric printed with glowing honey-gold hexagons and banded at the hem in black and gold) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the bees take their chance and land along the sticky trail — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bee face, compound or all-black insect eyes, antennae growing from her head, mandibles, or yellow-and-black stripes on her face, animal ears or a tail on her.",
+ "date": "2026-12-22",
+ "record": "records/thriae/cyberpunk-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 9863,
+  "otherWorlds": {
+   "lore": 10,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "fdd3fe3ba80ef37eabd68e85ccc31dc4124a59ce07befe441257ee48b98f2b55",
+  "ref_sha256": "7e422be833360f4739e63b95006e507c9d8b0bf8eda6d6f86d94738acebed559",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "fdd3fe3ba80ef37eabd68e85ccc31dc4124a59ce07befe441257ee48b98f2b55",
+  "registration_png_sha256": "ebb34b5e511de62a9f6d1a880017c5f6341534e2f57fd4f3814038cf09867108",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "reference_input_png_sha256": "06a7a2d2dabc5d8adebf3f30e5b14d4c71e71837278f76ddc688b7222d97be71",
+  "regenerated": false,
+  "retries": [
+   {
+    "result": "rate_limit_before_image",
+    "detail": "image generation failed: http 429 Too Many Requests: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Rat"
+   },
+   {
+    "result": "rate_limit_before_image",
+    "detail": "image generation failed: http 429 Too Many Requests: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Rat"
+   }
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Thriae bee-nymph of Mount Parnassus in Greek myth, who keeps the wild bees and taught young Apollo to foretell by cast pebbles, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a hydroponic market under a parking deck, by the soup counter — misting nozzles, crates of glowing mushrooms and a hanging price strip with no readable text.\nEVENT — the picture is about this instant, caught mid-way: lifting the lid of an overfull hive, she has let a slab of comb slip, and now a slow river of honey runs from the back of her hand down to her elbow while she tries to catch it without dropping the rest.\nSeason: the rainy weeks of early summer — warm, humid air.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a soft knit cardigan jacket and a matching knit skirt; styled with the top half-tucked at the front, a high-waisted line and a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — beeswax-cream as the dominant colour, with glossy black techfabric, brushed chrome trim and small accents of honey-gold. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. For this outfit: each piece is remade as its neon-city counterpart in the same cut — matte technical cotton with a thin glowing seam, a translucent or iridescent layer piece, utility straps and a magnetic buckle. Small touches of her world: sharp graphic eyeliner with a small glowing dot under one eye and LED ear cuffs. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a cropped jacket of glossy black techfabric printed with glowing honey-gold hexagons and banded at the hem in black and gold) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare dewy look, a fine gold line along the lower lashes, a soft natural-pink gloss; skin marks: thin glowing gold hexagon lines tattooed along her left collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a slim gold-and-black ear-cuff headset with a small hexagonal lens over one eye and a tiny glowing bee-shaped light at the temple) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a mag-sling gauntlet) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a cropped jacket of glossy black techfabric printed with glowing honey-gold hexagons and banded at the hem in black and gold) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the bees take their chance and land along the sticky trail — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bee face, compound or all-black insect eyes, antennae growing from her head, mandibles, or yellow-and-black stripes on her face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "98da15b332f3fbbb76ff015c1e335affaeb7e4a1481439cebdcd0bc834123de4",
+  "normalization": {
+   "method": "proportional resize; no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "original_preserved": true
+  },
+  "visual_review": {
+   "reviewed": true,
+   "regenerated": false,
+   "notes": "Honeycomb slip and honey spill shown; exact spill direction and hand assignment differ; bees touch skin as event requests despite general separate-animal instruction."
+  }
+ },
+ "imported": "2026-12-22"
+}
