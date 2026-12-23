@@ -1,0 +1,82 @@
+{
+ "atelier": "bestiary",
+ "card": "momiji",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "momiji_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "b000127ec203f3e8b6f73582a1a6b8301ebe4369cff54650528411206ce628c9",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_momiji_banquet_ground",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "own": "lore",
+  "placeText": "a maple-viewing banquet ground — silk hangings strung between scarlet trees, red felt, black lacquer trays and stacked boxes of food",
+  "ownProp": "a lacquer tray dressed with maple leaves",
+  "view": "foreground",
+  "expr": "sensual",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a banquet-hostess look fitted to her body — a crimson brocade robe folded off both shoulders over a black chest band, high-slit dark persimmon trousers and white split-toed socks",
+  "scene": "at the serving table she arranges red leaves around a lacquer tray with both hands, turning it until the best leaf faces the guest",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "momiji_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Momiji, the lady of the Noh play Momijigari, who hosts a maple banquet on Mount Togakushi and is secretly an ogress, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountains of old Shinano in Muromachi Japan — scarlet maple valleys below the jagged ridge of Togakushi, curtained banquet grounds, stream-side paths, a hidden mansion and hunting trails. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a maple-viewing banquet ground — silk hangings strung between scarlet trees, red felt, black lacquer trays and stacked boxes of food.\nSeason: high summer — hot air and strong sunlight.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nOutfit: a banquet-hostess look fitted to her body — a crimson brocade robe folded off both shoulders over a black chest band, high-slit dark persimmon trousers and white split-toed socks, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a lacquer tray dressed with maple leaves — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: at the serving table she arranges red leaves around a lacquer tray with both hands, turning it until the best leaf faces the guest\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a red accent at the outer corners of the eyes, a natural rose lip; skin marks: a maple-leaf birthmark on the inside of her left wrist, flat on the skin.\n\nBODY: her momiji traits stay exactly as in the attached image — two small, smooth horns of dark lacquer-red at her hairline, slender as the tips of a lacquer comb; and her fingertips stained in a soft gradient of maple red, like leaves at the first frost. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her maple leaf — a red lacquer leaf on a gold cord that never fades, whatever the season) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon mask face, fangs, claws, red or blue skin, large horns, fire breath, a glaring face, a monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/momiji/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "단풍 잔치 안주인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "afe5e3dc2cf2d4b4db4eff7cf8470a5e4d97b334272de912eac6b4fedd539548",
+  "ref_sha256": "b000127ec203f3e8b6f73582a1a6b8301ebe4369cff54650528411206ce628c9",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "c3c57b254ad0b42861eb33b3f3fa938a5a98c38f29ea3be2e45a1546dfce6c8e",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Momiji, the lady of the Noh play Momijigari, who hosts a maple banquet on Mount Togakushi and is secretly an ogress, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the mountains of old Shinano in Muromachi Japan — scarlet maple valleys below the jagged ridge of Togakushi, curtained banquet grounds, stream-side paths, a hidden mansion and hunting trails. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a maple-viewing banquet ground — silk hangings strung between scarlet trees, red felt, black lacquer trays and stacked boxes of food.\nSeason: high summer — hot air and strong sunlight.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nOutfit: a banquet-hostess look fitted to her body — a crimson brocade robe folded off both shoulders over a black chest band, high-slit dark persimmon trousers and white split-toed socks, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a lacquer tray dressed with maple leaves — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: at the serving table she arranges red leaves around a lacquer tray with both hands, turning it until the best leaf faces the guest\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a red accent at the outer corners of the eyes, a natural rose lip; skin marks: a maple-leaf birthmark on the inside of her left wrist, flat on the skin.\n\nBODY: her momiji traits stay exactly as in the attached image — two small, smooth horns of dark lacquer-red at her hairline, slender as the tips of a lacquer comb; and her fingertips stained in a soft gradient of maple red, like leaves at the first frost. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her maple leaf — a red lacquer leaf on a gold cord that never fades, whatever the season) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon mask face, fangs, claws, red or blue skin, large horns, fire breath, a glaring face, a monstrous body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "ea507b495133df34833818dac2761d5ea5c50ac6bf5c88d26be2fe496c9b6544",
+  "visual_review": "Same face and braid, both arms and hands visible at maple tray; three-quarter banquet-hostess composition; planned finger arrangement partly interpreted, originals preserved.",
+  "retries": [],
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize without crop",
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-23"
+}
