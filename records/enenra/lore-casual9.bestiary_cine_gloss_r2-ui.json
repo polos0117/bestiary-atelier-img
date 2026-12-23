@@ -1,0 +1,96 @@
+{
+ "atelier": "bestiary",
+ "card": "enenra",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "enenra_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "8481fe6742626e2a44635b639eda215d5980034511f6dfa42b61b581b2dec5a6",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "lace_trim",
+   "wear": "belted",
+   "pattern": "plain",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "ll_enenra_bath_stove",
+  "ofam": "homewear",
+  "item": "oversized_shirt",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "water_trail",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "event": "gpt_shadow_bridge",
+  "season": "spring",
+  "cityWeather": "drizzle",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "layered",
+  "view": "foreground",
+  "color": "dusty",
+  "shade": "dusty_lilac",
+  "expr": "soft_smile",
+  "preset": "soak_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "sash_pouch",
+   "hair_stick"
+  ],
+  "vary": 3
+ },
+ "file": "enenra_lore_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — enenra, the gauze-like smoke spirit first drawn by Toriyama Sekien, who lives in bonfires and shows herself only to the pure of heart, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the hill country of Edo-period Japan — thatched farmhouses with sunken hearths, charcoal kilns in the oak woods, bonfires on the riverbank and stubble fields where thin blue smoke lies flat at evening. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the outdoor stove of a village bathhouse — split firewood, a low iron door, a wooden bucket and warm steam leaking from the wall.\nEVENT — the picture is about this instant, caught mid-way: a low lamp is throwing her shadow huge across the blank wall — she has brought her two raised hands together and their shadows have just joined into an arched bridge, and she is holding them perfectly still so it does not break.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: only an oversized button shirt worn like a short dress, sleeves rolled — in dusty muted lilac with lighter and deeper shades of it layered together; the outfit colour reads clearly at first glance; styled with fine lace trim along the edges and cinched at the waist with a tie belt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: loungewear is that age's inner robe or underdress — soft cotton or silk tied with a sash. Small touches of her world: a small embroidered pouch at her sash and a hair stick of carved wood, jade or silver. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft powdered base, a warm persimmon flush at the outer corners of her eyes and a persimmon-pink lip; skin marks: a tiny pale mark like a wisp on the back of her right hand, flat on the skin.\n\nBODY: her smoke spirit traits stay exactly as in the attached image — the last hand-width of her hair and the hems of her outer cloth dissolving into fine curling smoke; and a dim ember glow beneath the skin of her fingertips. Her skin is a natural human tone, her limbs are solid and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her smoke — a small pierced silver incense-ball charm on a fine chain, with a wisp of sheer grey ribbon tied to it) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost face, missing legs, a body made of smoke, a pipe, burns, a house on fire. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/enenra/lore-casual9.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10246,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "1470f4d92e25e70875628337ddafcb328aafc4d79bd8ae5ab0bdce2ec6f37c2e",
+  "ref_sha256": "8481fe6742626e2a44635b639eda215d5980034511f6dfa42b61b581b2dec5a6",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "2d2e64ba01fbd83cb186fc8d5c86124da69b9db468da4f4c56d2a5ad1d564899",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — enenra, the gauze-like smoke spirit first drawn by Toriyama Sekien, who lives in bonfires and shows herself only to the pure of heart, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the hill country of Edo-period Japan — thatched farmhouses with sunken hearths, charcoal kilns in the oak woods, bonfires on the riverbank and stubble fields where thin blue smoke lies flat at evening. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the outdoor stove of a village bathhouse — split firewood, a low iron door, a wooden bucket and warm steam leaking from the wall.\nEVENT — the picture is about this instant, caught mid-way: a low lamp is throwing her shadow huge across the blank wall — she has brought her two raised hands together and their shadows have just joined into an arched bridge, and she is holding them perfectly still so it does not break.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: only an oversized button shirt worn like a short dress, sleeves rolled — in dusty muted lilac with lighter and deeper shades of it layered together; the outfit colour reads clearly at first glance; styled with fine lace trim along the edges and cinched at the waist with a tie belt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: loungewear is that age's inner robe or underdress — soft cotton or silk tied with a sash. Small touches of her world: a small embroidered pouch at her sash and a hair stick of carved wood, jade or silver. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a soft powdered base, a warm persimmon flush at the outer corners of her eyes and a persimmon-pink lip; skin marks: a tiny pale mark like a wisp on the back of her right hand, flat on the skin.\n\nBODY: her smoke spirit traits stay exactly as in the attached image — the last hand-width of her hair and the hems of her outer cloth dissolving into fine curling smoke; and a dim ember glow beneath the skin of her fingertips. Her skin is a natural human tone, her limbs are solid and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her smoke — a small pierced silver incense-ball charm on a fine chain, with a wisp of sheer grey ribbon tied to it) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost face, missing legs, a body made of smoke, a pipe, burns, a house on fire. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "393205e6921f99f41aa43140408c4de6cd20de465487166a35fe8d905674565d",
+  "visual_review": "Two raised hands and arched shadow bridge are readable on bathhouse wall; event overrides water-immersed preset. Robe follows period loungewear interpretation. Gaze turns slightly toward viewer rather than hands; shadow has a broad joined shape. Original preserved.",
+  "retries": [],
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize without crop",
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-23"
+}
