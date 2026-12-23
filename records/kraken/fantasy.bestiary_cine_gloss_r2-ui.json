@@ -1,0 +1,46 @@
+{
+ "creature": "kraken",
+ "ko": "크라켄",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "battle_mage",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the the kraken of the Norwegian Sea, an octopus as vast as a chain of islands, over whom the fish always gather, reimagined as an adult woman — a pearl-vault sentinel who steadies enchanted salvage chains at the submerged palace gates.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Norwegian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl lacquer, brushed silver, sea-glass and densely woven silk.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped violet eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped pale peach lips; pale, cool-toned Nordic skin with a pearly deep-water glow.\nMakeup: soft violet lash shading, faint peach blush and pale peach lips.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, broad, softly sloping shoulders and long graceful arms; thick seafoam green hair whose ends roll into spirals like the arms of a resting octopus, with pearl white lining the inside of each curl, woven into a single long braid down her back, with light, wispy bangs, three brass rings holding one coiled lock.\nSkin marks: a faint double line of ring marks inside her right forearm — flat on the skin.\nCreature motif, worn rather than grown: a low silver circlet bearing eight coral-enamel curled rays, each separated by a tiny pearl; eight narrow pearl-lined seafoam silk streamers suspended from a scalloped waist clasp, clearly woven fabric. Her weapon carries the third sign: a two-fluked anchor flail of pearl lacquer and silver attached to a heavy silver chain, its curved flukes engraved with paired circular rings. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: easy-going, endlessly curious and immensely strong — she picks up whatever interests her, does eight things at once, and is hard to hurry.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a light breastplate and bracers over robe panels split from the waist — half armour, half robe.\nDetails: pearl-lacquer plates with paired ring engravings, sea-glass clasps, silver rope filigree and coral cabochons without writing.\nColours: pearl white and seafoam green, brushed silver, with tiny coral-orange accents.\nExposure (bold): a deep plunging neckline with natural cleavage, bare shoulders, the robe panels split high to the hip on both sides, showing her legs as she stands. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: water-covered alabaster steps before the sealed pearl vault of a submerged palace, tall shell-rib arches enclosing glassy water, distant drowned gardens and a single giant pearl lamp.\nPower: the water on the steps rises in slow curls around her feet and bows back down.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the anchor shaft vertically beside her thigh, her left hand lifting one loose chain loop away from her waist; a quiet closed-mouth smile and attentive eyes studying the viewer.\nLight: cool pearl light through the vault windows, silver edging on her braid and warm coral reflections across the water.\nComposition: her whole figure from the top of her coral headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the anchor and every chain loop completely visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, octopus, squid, sailor or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, an octopus or squid face, a beak, tentacles on her face, bulging eyes, slimy skin, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a pearl-vault sentinel who steadies enchanted salvage chains at the submerged palace gates.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "violet",
+  "lip": "pale peach",
+  "hair": {
+   "main": "seafoam green",
+   "accent": "pearl white"
+  }
+ },
+ "makeup": "soft violet lash shading, faint peach blush and pale peach lips",
+ "expression": "a quiet closed-mouth smile and attentive eyes studying the viewer",
+ "file": "kraken_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "fc7f16616a34d1ef72172100c189a4522186d1eb80f523f93980806216ea70be",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selection_number": 5,
+  "visual_review": "Selected world original preserved without regeneration. Human woman with coral circlet, paired-circle robe panels, two-fluked anchor and silver chain visible. Background includes small fish despite one-figure/no-other-animal constraint. User selected this original as number 5."
+ },
+ "imported": "2026-12-23"
+}
