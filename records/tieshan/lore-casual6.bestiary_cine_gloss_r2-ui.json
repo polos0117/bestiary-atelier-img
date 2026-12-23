@@ -1,0 +1,76 @@
+{
+ "atelier": "bestiary",
+ "card": "tieshan",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "tieshan_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "e0d94842aedf00faa13e62d06ce55fa11cbdf3ffa38a01d9d876b263be19bd1c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "fit": "cropped",
+   "acc": "baseball_cap",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "velodrome",
+  "ofam": "active",
+  "item": "cycling_skinsuit",
+  "posture": "cycle_sprint",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "handle_both",
+  "left": "handle_both",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "dawn",
+  "season": "spring",
+  "light": "low_warm",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "deep",
+  "shade": "ink_teal",
+  "expr": "wink",
+  "preset": "cycle_sprint_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "bag",
+  "vary": 3
+ },
+ "file": "tieshan_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Iron Fan Princess of Journey to the West, proud mistress of Plantain Cave, whose great leaf fan puts out the Flaming Mountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an indoor velodrome — a steeply banked wooden track sweeping around a bright infield, empty stands rising behind.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a sleek one-piece track-cycling skinsuit with short sleeves and padded short legs, cycling shoes and fingerless gloves — in deep ink teal; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric, a slightly cropped cut and a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: racing a track bike low over the handlebar drops around the banked track — pedalling hard, back flat, elbows bent.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera directly above her, looking straight down; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands hold the handlebars in front of her.\nGAZE: she looks toward the far distance.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a sheer luminous base, faint rose-beige lips and peach-beige cheeks; skin marks: a tiny leaf-shaped birthmark on the side of her neck, flat on the skin.\n\nBODY: her rakshasi traits stay exactly as in the attached image — fine leaf-vein lines of soft green, thin as brushstrokes, running from her wrists to her elbows; and fingernails with the smooth dark sheen of polished iron. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her fan — a small black iron charm shaped like a single plantain leaf with raised veins, hung on a jade ring) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon face, fangs, horns, green skin, a feather fan, a folding fan, flames touching her body.",
+ "date": "2026-12-23",
+ "record": "records/tieshan/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10198,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "9fea4adb8ed620f314dba14162d49dbe120834a7dbe53009e5d52676605338c3",
+  "ref_sha256": "e0d94842aedf00faa13e62d06ce55fa11cbdf3ffa38a01d9d876b263be19bd1c",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "9fea4adb8ed620f314dba14162d49dbe120834a7dbe53009e5d52676605338c3",
+  "submitted_prompt_sha256": "415441b1f992fb7d7b6867eac0c7827069c782357e4c7ec6ea90a31a62e74ee0",
+  "visual_review": "Racing a track bike with hands on drops and feet on pedals; connected limbs. View is frontal three-quarter rather than directly overhead. Outfit becomes a cropped teal two-piece rather than one-piece skinsuit. Original preserved.",
+  "retries": []
+ },
+ "imported": "2026-12-23"
+}

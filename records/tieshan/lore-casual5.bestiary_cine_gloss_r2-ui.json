@@ -1,0 +1,116 @@
+{
+ "atelier": "bestiary",
+ "card": "tieshan",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "tieshan_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "e0d94842aedf00faa13e62d06ce55fa11cbdf3ffa38a01d9d876b263be19bd1c",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "esports_arena",
+  "ofam": "game_cosplay",
+  "item": "gc_lingerie__velvet_set",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "hair_tuck",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "winter",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "flat",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Star-Lord",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__velvet_set",
+    "design": "lingerie.velvet_set",
+    "ko": "벨벳 세트",
+    "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "velvet_set"
+    }
+   }
+  },
+  "expr": "heavy_lidded",
+  "preset": "stand_high_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "tieshan_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Iron Fan Princess of Journey to the West, proud mistress of Plantain Cave, whose great leaf fan puts out the Flaming Mountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an esports arena — a stage of gaming booths under a giant LED screen, neon stage lights sweeping over the packed seats.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Star-Lord from Marvel Comics, reinterpreted as a deep-coloured velvet bralette and high-waisted bottoms; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Star-Lord's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand tucks hair behind her ear.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: heavy-lidded, half-closed eyes, lips softly parted and relaxed.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a tiny leaf-shaped birthmark on the side of her neck, flat on the skin.\n\nBODY: her rakshasi traits stay exactly as in the attached image — fine leaf-vein lines of soft green, thin as brushstrokes, running from her wrists to her elbows; and fingernails with the smooth dark sheen of polished iron. Her skin is a natural human tone and her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon face, fangs, horns, green skin, a feather fan, a folding fan, flames touching her body.",
+ "date": "2026-12-23",
+ "record": "records/tieshan/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10198,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "662123b9b4d8e032545aedd86438617f9e57c95255abcd5d20fbc57f665bf094",
+  "ref_sha256": "e0d94842aedf00faa13e62d06ce55fa11cbdf3ffa38a01d9d876b263be19bd1c",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "662123b9b4d8e032545aedd86438617f9e57c95255abcd5d20fbc57f665bf094",
+  "submitted_prompt_sha256": "f2af7b191acbd6835aa7d28bf6c3d392ea0b9de061518c37cbe792db726a8676",
+  "visual_review": "Maroon velvet Star-Lord inspired adult cosplay with recognisable red-eye helmet accessory at hip and slipped shoulder, esports arena present. Source jade hair pins remain despite cosplay instruction to leave source headpiece behind. Body and face retained; original preserved.",
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Star-Lord",
+   "cut": "lingerie",
+   "round": 1,
+   "outfit": {
+    "key": "gc_lingerie__velvet_set",
+    "design": "lingerie.velvet_set",
+    "ko": "벨벳 세트",
+    "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "velvet_set"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-23"
+}
