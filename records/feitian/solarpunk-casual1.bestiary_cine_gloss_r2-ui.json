@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "feitian",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "feitian_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "3117388a7f8dadc4ecb0f46f1919c937bdcb50292dff523f68ca842a832f6048",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "crushed_velvet",
+   "layer": "sheer_robe",
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "wd_solarpunk_turbine_meadow",
+  "ofam": "evening",
+  "item": "low_back_evening",
+  "posture": "shoe_change",
+  "support": "hip_edge",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "shoe_on",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_am",
+  "event": "ftn_sand_gust",
+  "season": "spring",
+  "cityWeather": "windy",
+  "hair": "braid",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "jewel",
+  "shade": "sapphire",
+  "lifeMust": true,
+  "expr": "mildly_annoyed",
+  "preset": "shoe_change_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "wtouch": [
+   "net_tote",
+   "leaf_cuff"
+  ],
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a meadow of slim white wind turbines, the green towers of the city on the horizon",
+   "layout": "on a gentle rise",
+   "details": [
+    "a cycle rack",
+    "a bench"
+   ]
+  }
+ },
+ "file": "feitian_solarpunk_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a meadow of slim white wind turbines, the green towers of the city on the horizon, on a gentle rise — a cycle rack and a bench.\nEVENT — the picture is about this instant, caught mid-way: a sudden gust full of sand has swept in, and she has drawn one long scarf across her face, holding it there with one hand while the other keeps her flute tucked safely against her chest.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: an evening dress, modest at the front with a deeply cut low back — in deep sapphire blue; the outfit colour reads clearly at first glance; styled with crushed velvet with a soft broken sheen, a sheer chiffon robe falling open over it and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. For this outfit: dresses are cut from flowing algae-silk or petal-layered solar-weave, with pressed-flower panels sealed in clear bio-resin and vine-like seams. Small touches of her world: a net tote of recycled fibre and a cuff of pressed leaves set in clear resin. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: inner brows drawn together, one eye slightly narrowed, mouth pressed flat to one side. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (two long light scarves of recycled silk looped over her arms and streaming in the breeze) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a whisper of taupe shadow, apricot cheeks and translucent pale apricot lip balm; skin marks: a delicate fine-line ribbon tattoo along her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a woven headband of green bamboo fibre, two long ribbons of printed silk fluttering from it) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flute-sword) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the scarves snap and stream out behind her in the wind — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-23",
+ "record": "records/feitian/solarpunk-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10054,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11,
+   "mecha": 11
+  }
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "8145fe4ad5a6d17c5a3481d4b8ba7ba66dc78a08e0c9ca487eb5be84b7a408ff",
+  "ref_sha256": "3117388a7f8dadc4ecb0f46f1919c937bdcb50292dff523f68ca842a832f6048",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "8145fe4ad5a6d17c5a3481d4b8ba7ba66dc78a08e0c9ca487eb5be84b7a408ff",
+  "submitted_prompt_sha256": "b2374b9a429a3c1d78151cbc52de350d8aabe9d726103be80f06875457267261",
+  "visual_review": "Sandstorm/face-cover event takes priority over the planned shoe-tying pose: she stands and holds a scarf across her face. Visible textile scarf remains, and the chest-held flute is not clearly present. Original retained.",
+  "retries": []
+ },
+ "imported": "2026-12-23"
+}

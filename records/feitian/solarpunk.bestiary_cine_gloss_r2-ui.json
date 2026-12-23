@@ -1,0 +1,45 @@
+{
+ "creature": "feitian",
+ "ko": "비천",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "halter_skirt",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the feitian, the wingless sky musician of the Dunhuang cave murals, who flies on streaming silk scarves while she plays, reimagined as an adult woman — an acoustic engineer who plays the aerial gardens into harmony from a solar conservatory bridge.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: pearl-white composite, translucent solar silk, smooth mycelium leather and polished bamboo.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a round, soft face with full cheeks and a small rounded chin; large, round clear violet eyes, fully open with the iris clearly visible; softly arched brows; a small, straight nose; small, bow-shaped pale apricot lips; warm ivory skin with a fresh, sun-kissed glow.\nMakeup: a whisper of taupe shadow, apricot cheeks and translucent pale apricot lip balm.\nBody and hair: a softly plush, curvy figure — a full bust, wide soft hips and full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, lightly rounded shoulders; silvery white hair with soft plum silk ribbons woven through it, its loose strands always lifting upward as if on a rising wind, woven into a single long braid down her back, with light, wispy bangs, a bamboo hairpin tipped with a tiny cloud scroll.\nSkin marks: a delicate fine-line ribbon tattoo along her left collarbone — flat on the skin.\nCreature motif, worn rather than grown: a white bio-resin cloud-scroll comb with tiny suspended bamboo-fibre ribbon tabs; two translucent solar-silk scarves clipped to her forearm cuffs, their streaming ends clearly made of cloth. Her weapon carries the third sign: a jade-green bio-resin flute-sword with bamboo acoustic chambers and a concealed white-composite blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: light-hearted, serene and endlessly curious — she drifts wherever music is playing and can never hear a tune without joining in.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a sculpted halter top and a long asymmetric overskirt over fitted shorts.\nDetails: fine acoustic wave seams in pearl technical knit, translucent solar-film scarf edges, mycelium-leather fastening tabs and tiny cloud-scroll bio-resin beads.\nColours: pearl white dominant, with soft plum, jade green and tiny warm copper fasteners.\nExposure (bold): the halter cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, the overskirt open at the front over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a clean white-composite footbridge suspended inside a tall botanical conservatory, transparent solar glazing overhead, vertical hydroponic gardens and acoustic bamboo resonators, distant terraced green city towers visible through the glass.\nPower: loose petals from the meadow spin up around her on the breeze.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, both hands cradling her flute-sword horizontally at waist height while she tests its resonance; a gentle closed-mouth smile and quietly attentive fully open eyes.\nLight: clear morning daylight filtered through solar glazing with soft leaf reflections.\nComposition: her whole figure from the uppermost cloud-scroll comb to both feet inside the frame with clear margins, about four-fifths of the image height, the complete flute-sword and both scarf tips enclosed with generous side margins; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, bird or winged angel or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a halo, wings or feathers anywhere, a third eye, gold, blue or green skin, a blank statue-like face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "태양광 온실 공중정원의 음향 기술자, 은백색 땋은 머리와 홀터 오버스커트.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "round_large",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "clear violet",
+  "lip": "pale apricot",
+  "hair": {
+   "main": "silvery white",
+   "accent": "soft plum"
+  }
+ },
+ "makeup": "a whisper of taupe shadow, apricot cheeks and translucent pale apricot lip balm",
+ "expression": "a gentle closed-mouth smile and quietly attentive fully open eyes",
+ "file": "feitian_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "892394e51c102a2a2df2448607190f6a8a5f1b7e91bfd84a3ed18c5a5aea576f",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 5,
+  "visual_review": "Selected original 5 retained. The silver braid loosens into side waves, and the material interpretation is decorative rather than visibly technical. No regeneration."
+ },
+ "imported": "2026-12-23"
+}
