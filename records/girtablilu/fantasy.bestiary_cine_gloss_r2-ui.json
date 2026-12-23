@@ -1,0 +1,46 @@
+{
+ "creature": "girtablilu",
+ "ko": "전갈 여인(기르타블릴루)",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "ranger",
+ "hair": "side_braid",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the scorpion-woman of the Epic of Gilgamesh, who keeps the gate of the sun at Mount Mashu and saw at one glance what the hero was made of, reimagined as an adult woman — the sworn escort of a hidden oasis who reads every approaching traveler before allowing passage.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Mesopotamian adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: polished lapis, fine silk and articulated bronze.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; soft, gently downturned clear coral-red eyes, fully open with the iris clearly visible; soft, feathered brows; a small nose with an upturned tip; thin natural beige lips with a defined cupid's bow; warm olive skin with a dusky desert-evening glow.\nMakeup: subtle bronze liner, warm beige cheeks and natural beige lips.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, a straight, motionless bearing and long, elegant hands; deep sea-green hair, sleek and weighty, with fine strands of carnelian orange lying through it like inlay, gathered into one thick braid over her shoulder, with parted curtain bangs, a flat bronze clasp set with one lapis.\nSkin marks: fine overlapping segment lines in pale gold paint along her spine and shoulders — flat on the skin.\nCreature motif, worn rather than grown: a narrow bronze crown with twin lapis peaks framing a small carnelian sunrise disc; a detachable belt ornament of linked bronze plates falling from her back like a long metallic ribbon. Her weapon carries the third sign: a bronze whip-sword with lapis rivets joining its short blade segments and a curved sting-shaped terminal blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: still, laconic and exact — she opens her gate on time every morning, wastes no words and sees straight through any disguise.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a short fitted leather jerkin with a hooded half-cape, a belt of pouches and tall boots — light and agile.\nDetails: cream dyed leather with lapis inlaid fasteners, bronze joint-pattern trim and carnelian cord knots.\nColours: limestone cream dominant with dark lapis blue leather, warm bronze and small carnelian accents.\nExposure (bold): the jerkin laced low into a deep neckline with natural cleavage, a bare midriff, short leather shorts over bare upper thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a hidden high-fantasy oasis causeway, pale stone stepping platforms above still turquoise water, two wind-carved cliffs and hanging blue crystal lanterns.\nPower: blue sand lifts from the steps and hangs still around her ankles.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the bronze whip-sword hilt with its linked blade curving toward the empty foreground, her left hand resting on a waist pouch; a watchful sidelong gaze and a faint closed-lip smile.\nLight: soft dawn light across the water and narrow warm highlights on her bronze links.\nComposition: her whole figure from the top of her crown to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and the entire weapon fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, scorpion, lion, bull or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a scorpion face, mandibles, extra eyes, all-black insect eyes, a beard, a shell on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the sworn escort of a hidden oasis who reads every approaching traveler before allowing passage.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "droopy",
+  "brows": "feathered",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "clear coral-red",
+  "lip": "natural beige",
+  "hair": {
+   "main": "deep sea-green",
+   "accent": "carnelian orange"
+  }
+ },
+ "makeup": "subtle bronze liner, warm beige cheeks and natural beige lips",
+ "expression": "a watchful sidelong gaze and a faint closed-lip smile",
+ "file": "girtablilu_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b399bd48052305e12ebfaa9fd3fca9d609098e8d85a84e655591ff80ffafb684",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selection_number": 6,
+  "visual_review": "User-selected original 6 preserved. Fully human adult woman with twin-peak sun crown, articulated bronze belt ornament and segmented whip-sword. No regeneration."
+ },
+ "imported": "2026-12-23"
+}
