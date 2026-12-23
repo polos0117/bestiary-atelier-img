@@ -1,0 +1,83 @@
+{
+ "atelier": "bestiary",
+ "card": "zhiyong",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "zhiyong_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4186792a2c184c0364d7880612417a89c44c158373076c3238111b6b00009e2a",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_zhiyong_candle_room",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "spring",
+  "cityWeather": "windy",
+  "own": "lore",
+  "placeText": "the candle room of the Fathomless Cave — earthen niches of red and white candles, a pot of warm wax over a clay stove and a low lacquered table",
+  "ownProp": "a bamboo rack of half-dipped red candles",
+  "light": "top",
+  "depth": "flat",
+  "expr": "proud",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a candle-maker look fitted to her body — a peach-pink silk chest wrap tied low, a pearl-white gauze robe slipping off both shoulders and a short umber wrap skirt",
+  "scene": "she works at the wax pot with both hands, dipping a rack of wicks once more to thicken a row of red candles",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "zhiyong_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Earth Flow Lady of Journey to the West, white mouse spirit of the Fathomless Cave, who won her arts by nibbling the sacred candles of Vulture Peak, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the Fathomless Cave of Journey to the West — a warm, many-roomed house dug deep beneath a mountain, its tunnels lined with hoarded candles, silks and pearls, with Black Pine Forest and a quiet market road above. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the candle room of the Fathomless Cave — earthen niches of red and white candles, a pot of warm wax over a clay stove and a low lacquered table.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a candle-maker look fitted to her body — a peach-pink silk chest wrap tied low, a pearl-white gauze robe slipping off both shoulders and a short umber wrap skirt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a bamboo rack of half-dipped red candles — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\nScene note: she works at the wax pot with both hands, dipping a rack of wicks once more to thicken a row of red candles\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a rosy powdered base, a touch of gold at the inner corners of her eyes and a soft peach-pink lip; skin marks: a small round birthmark like a pearl on the inside of her left wrist, flat on the skin.\n\nBODY: her white mouse traits stay exactly as in the attached image — a pair of small, round, pearl-white mouse ears set high in her hair, pale pink inside; and a faint candle-gold glow under the skin of her fingertips. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her candle — a tiny gold candlestick charm holding a red wax candle, tied beside a small silk pouch) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mouse face, whiskers, a snout, front teeth showing, a tail, claws, fur on her body, real mice, bones or a dungeon mood. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/zhiyong/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "무저동 초 장인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "7ee89f87cd3d219a172c25b59a6955b451781769c9292005cab836c40a5468eb",
+  "ref_sha256": "4186792a2c184c0364d7880612417a89c44c158373076c3238111b6b00009e2a",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "4c03eafd63ca355b2a72ee722b8cfca7a8e9f5fdf84775769640ad2b532ab437",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Earth Flow Lady of Journey to the West, white mouse spirit of the Fathomless Cave, who won her arts by nibbling the sacred candles of Vulture Peak, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the Fathomless Cave of Journey to the West — a warm, many-roomed house dug deep beneath a mountain, its tunnels lined with hoarded candles, silks and pearls, with Black Pine Forest and a quiet market road above. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the candle room of the Fathomless Cave — earthen niches of red and white candles, a pot of warm wax over a clay stove and a low lacquered table.\nSeason: spring — soft air, new leaves and blossoms.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a candle-maker look fitted to her body — a peach-pink silk chest wrap tied low, a pearl-white gauze robe slipping off both shoulders and a short umber wrap skirt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a bamboo rack of half-dipped red candles — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\nScene note: she works at the wax pot with both hands, dipping a rack of wicks once more to thicken a row of red candles\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a rosy powdered base, a touch of gold at the inner corners of her eyes and a soft peach-pink lip; skin marks: a small round birthmark like a pearl on the inside of her left wrist, flat on the skin.\n\nBODY: her white mouse traits stay exactly as in the attached image — a pair of small, round, pearl-white mouse ears set high in her hair, pale pink inside; and a faint candle-gold glow under the skin of her fingertips. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her candle — a tiny gold candlestick charm holding a red wax candle, tied beside a small silk pouch) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mouse face, whiskers, a snout, front teeth showing, a tail, claws, fur on her body, real mice, bones or a dungeon mood. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "b048ae684e11f194d67cb1fb4d5464232ef3ec4d74b12c7c95129b55b36e6311",
+  "visual_review": "Candle artisan holds dipping rack over red wax vessel with both hands. Square image; reference costume motifs remain strongly visible.",
+  "retries": [],
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize without crop",
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-23"
+}
