@@ -1,0 +1,95 @@
+{
+ "atelier": "bestiary",
+ "card": "cheonma",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "cheonma_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4650abba23ac29ef394957d368db282f8f781cf6e2a651e89a660a594e91578b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "belted"
+  },
+  "era": "now",
+  "place": "ul_crosswalk_crowd",
+  "ofam": "evening",
+  "item": "ev_python_slit_gown",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "clasp_both",
+  "left": "clasp_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "moment": "lipstick_fresh",
+  "season": "rainy",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "lifeMust": true,
+  "expr": "pensive",
+  "preset": "clasp_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a busy crosswalk at night",
+   "layout": "on the island between the lanes",
+   "details": [
+    "a crowd waiting for the light",
+    "open umbrellas"
+   ]
+  }
+ },
+ "file": "cheonma_lore_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cheonma, the white heavenly horse painted on a Silla birch-bark saddle-flap, running between earth and sky, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a busy crosswalk at night, on the island between the lanes — a crowd waiting for the light and open umbrellas.\nSeason: the rainy weeks of early summer — warm, humid air.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: her lips glossy with freshly applied deep-red lipstick.\nOutfit: a python-print satin slip gown in black and silver with a cowl neckline and a high leg slit; styled with cinched at the waist with a tie belt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: her fingers loosely interlaced low in front of her waist, elbows relaxed.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks into the camera.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: fresh dewy skin, a thin vermilion line at the outer corners of her eyes, a soft peach lip; skin marks: a small birthmark like a curl of vine on her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a scarf tied low over her hair holds down the rising ends, and thick socks muffle the rings of vapour at her ankles. Her cheonma traits stay tucked away out of sight except one small giveaway: the tips of her hair slowly lift and curl upward on their own whenever a wind blows or she wants to run. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her horse bell — a small round bronze bell on a vermilion cord with a jade comma bead) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face, a muzzle, horse ears, hooves, wings, a horn, a tail, fur on her skin.",
+ "date": "2026-12-23",
+ "record": "records/cheonma/lore-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10162,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "e251cf5f2415ec25cc8aa58c5a3c0786cf3447b5770fa552c079da5b15a40d3b",
+  "ref_sha256": "4650abba23ac29ef394957d368db282f8f781cf6e2a651e89a660a594e91578b",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "028d2791ea8445b8addb5156fb8b175f7bcc9690bb2eb862a5746e422e393aad",
+  "submitted_prompt_sha256": "0fdea16e9dcc77c81a0379bfe39dce48b4eb69ee65eecace25b0137ded63ff76",
+  "visual_review": "Rainy crosswalk waist-up scene with clasped hands, bag charm and patterned headscarf. Facing viewer more than strict side profile. Snake-print satin simplified to fine metallic pattern; face and hair retained.",
+  "retries": [],
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize without crop",
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-23"
+}

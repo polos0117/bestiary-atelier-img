@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "cheonma",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "cheonma_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4650abba23ac29ef394957d368db282f8f781cf6e2a651e89a660a594e91578b",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_cheonma_harness_shop",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "rainy",
+  "own": "lore",
+  "placeText": "the royal harness workshop of Seorabeol — stacks of birch bark, painted saddle-flaps with vine borders, gilt pendants on pegs and pots of white and red pigment",
+  "ownProp": "a birch-bark saddle-flap and a fine brush",
+  "light": "side",
+  "depth": "deep",
+  "expr": "pensive",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a saddle-painter look fitted to her body — a short birch-cream ramie jacket crossed low and tied loose over a white breast-band, a pleated white skirt slit to the thigh, a gilt-plate sash and soft leather shoes",
+  "scene": "at the workbench she outlines a running white horse on a birch-bark saddle-flap, one hand steadying the panel while the other draws the brush along its mane",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "cheonma_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cheonma, the white heavenly horse painted on a Silla birch-bark saddle-flap, running between earth and sky, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — Seorabeol, the capital of old Silla — harness workshops and tiled lanes, the pale road through barley fields, birch ridges to the north and spring meadows where royal horses are exercised. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the royal harness workshop of Seorabeol — stacks of birch bark, painted saddle-flaps with vine borders, gilt pendants on pegs and pots of white and red pigment.\nSeason: the rainy weeks of early summer — warm, humid air.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a saddle-painter look fitted to her body — a short birch-cream ramie jacket crossed low and tied loose over a white breast-band, a pleated white skirt slit to the thigh, a gilt-plate sash and soft leather shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a birch-bark saddle-flap and a fine brush — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together.\nScene note: at the workbench she outlines a running white horse on a birch-bark saddle-flap, one hand steadying the panel while the other draws the brush along its mane\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: fresh dewy skin, a thin vermilion line at the outer corners of her eyes, a soft peach lip; skin marks: a small birthmark like a curl of vine on her left collarbone, flat on the skin.\n\nBODY: her cheonma traits stay exactly as in the attached image — the ends of her long hair lift by themselves and curl upward into flame-shaped wisps of white vapour, like the mane in the birch-bark painting; and small ring-shaped curls of the same vapour circle her wrists and ankles. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her horse bell — a small round bronze bell on a vermilion cord with a jade comma bead) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face, a muzzle, horse ears, hooves, wings, a horn, a tail, fur on her skin. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/cheonma/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "서라벌 말다래 화공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "b2e14d57894cf82e66106f611a385cab9816326041a8122a727f4cd208512822",
+  "ref_sha256": "4650abba23ac29ef394957d368db282f8f781cf6e2a651e89a660a594e91578b",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "19fcc3eb414acd76bae3cef51c3f39a0756ce634a2deab157e747d36e2d51fb3",
+  "submitted_prompt_sha256": "4d9012d84e2a192f9ade4a979bb2feb17ede2ea4e1ae4bd8715b599d44cae412",
+  "visual_review": "Waist-up focused workshop painting scene; right hand uses fine brush and left hand steadies birch-bark panel. Hands and arms trace to natural shoulders. Source crown omitted; original scene and reference person retained.",
+  "retries": [],
+  "normalization": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize without crop",
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-23"
+}

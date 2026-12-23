@@ -1,0 +1,81 @@
+{
+ "atelier": "bestiary",
+ "card": "cheonma",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "cheonma_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4650abba23ac29ef394957d368db282f8f781cf6e2a651e89a660a594e91578b",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "pattern": "plain",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "ll_cheonma_stable_yard",
+  "ofam": "traditional",
+  "item": "hanbok_daily",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "cross_legged",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "commute_am",
+  "event": "wear_robe_fan_petal",
+  "season": "autumn",
+  "cityWeather": "fog",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "grey_pink",
+  "expr": "calm",
+  "preset": "floor_horizon",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "cloth_shoes",
+   "fan"
+  ],
+  "vary": 3
+ },
+ "file": "cheonma_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cheonma, the white heavenly horse painted on a Silla birch-bark saddle-flap, running between earth and sky, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — Seorabeol, the capital of old Silla — harness workshops and tiled lanes, the pale road through barley fields, birch ridges to the north and spring meadows where royal horses are exercised. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the stable yard of the Silla palace — swept earth, timber stalls, racks of saddles with painted flaps and a stone trough under a zelkova tree.\nEVENT — the picture is about this instant, caught mid-way: a petal has drifted down and she has caught it on the open face of her folding fan — she is holding the fan very still, looking at it.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: morning fog after a cold, clear night.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a modern daily hanbok — a short cropped jeogori-style top with a goreum tie over a simplified mid-length chima skirt — mostly dove grey with one hot-pink piece or trim; the single accent piece stands out clearly at first glance; styled with tone-on-tone embroidery, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. Small touches of her world: soft cloth or leather shoes of that land and a folding fan tucked into her sash. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: fresh dewy skin, a thin vermilion line at the outer corners of her eyes, a soft peach lip; skin marks: a small birthmark like a curl of vine on her left collarbone, flat on the skin.\n\nBODY: her cheonma traits stay exactly as in the attached image — the ends of her long hair lift by themselves and curl upward into flame-shaped wisps of white vapour, like the mane in the birch-bark painting; and small ring-shaped curls of the same vapour circle her wrists and ankles. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her horse bell — a small round bronze bell on a vermilion cord with a jade comma bead) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a horse face, a muzzle, horse ears, hooves, wings, a horn, a tail, fur on her skin. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-23",
+ "record": "records/cheonma/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10162,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "18894831992b594e3ee5d345eb8b80a67c61a41d99782f8cb1e08184d5cb530e",
+  "ref_sha256": "4650abba23ac29ef394957d368db282f8f781cf6e2a651e89a660a594e91578b",
+  "webp": {
+   "quality": 90
+  },
+  "source_png_sha256": "18894831992b594e3ee5d345eb8b80a67c61a41d99782f8cb1e08184d5cb530e",
+  "submitted_prompt_sha256": "0a0a2329456d2674e8954fd48b94aea1bc51567e6613d1da9ca5601e1351f3bb",
+  "visual_review": "Stable-yard environmental shot with fan, petal and separate horse in background. Standing beside tree instead of general ground-seated pose; event action takes priority. Face angled down toward fan; shortened hanbok-like skirt.",
+  "retries": []
+ },
+ "imported": "2026-12-23"
+}
