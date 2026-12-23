@@ -1,0 +1,43 @@
+{
+ "creature": "huayao",
+ "ko": "모란 화요",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "corset_cargo",
+ "hair": "lob",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the the white peony spirit of Mount Lao from the Liaozhai tales, who loved a scholar and bloomed again because of his devotion, reimagined as an adult woman — a climate-garden engineer tending the floating peony conservatories above a clean solar city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: technical knit has a fine silky luster, mycelium leather is supple and resin fittings refract warm daylight.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; large sea-teal doe eyes with a soft lower lid, fully open with the iris clearly visible; soft, feathered brows; a small, straight nose; thin soft peach lips with a defined cupid's bow; fair skin with a fresh, sun-kissed glow.\nMakeup: a delicate warm ivory eyelid sheen, pale apricot cheeks and soft peach lips.\nBody and hair: a voluptuous figure, generously curved at the bust, hips and thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, softly rounded, gently sloping shoulders; soft, cloud-like muted lilac-purple hair with ivory-pink strands curling at the ends like the edges of peony petals, cut to a shoulder-length lob, with parted curtain bangs, a small wooden comb carved with peony leaves.\nSkin marks: a delicate fine-line peony tattoo on the back of her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a single white peony fixed to a slim polished ceramic headband; a lightweight petal-shaped irrigation manifold attached to her belt, with clear tubes and folded white composite fins, entirely worn equipment. Her weapon carries the third sign: a straight polished composite sword with a peony-shaped openwork guard and an ivory handle, sheathed at her right hip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gentle, warm-hearted and quietly playful — she loves poetry and spring evenings, and gives her heart only once.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a structured corset top and long cargo trousers with knee pads and boots.\nDetails: pale pistachio technical knit, ivory mycelium leather, peony-vein seam patterns, translucent pink resin clasps and brushed rose-metal joints.\nColours: pale pistachio and clean ivory, small blush-pink details and brushed rose-metal fittings.\nExposure (bold): the corset cut into a deep neckline with natural cleavage and bare shoulders, a band of bare waist above the low-slung trousers. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a suspended glass conservatory above a solarpunk canal: engineered white walkways between floating peony planters, clear irrigation channels, curved solar membranes overhead and planted residential terraces receding across the water.\nPower: pink and white petals drift around her in the warm breeze.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a short ceramic irrigation probe upright, her left hand supporting a transparent nutrient reservoir near her belt; relaxed open eyes and a gentle composed closed-lip smile.\nLight: warm low afternoon sunlight through the curved glass, soft canal reflections underneath and a clean rim along her hair.\nComposition: her whole figure from the top of her peony headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, her sword, both hands and all costume panels fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, butterfly or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, petals or leaves growing on her face, green or white-tinted skin, a flower in place of her face, blank doll-like eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a climate-garden engineer tending the floating peony conservatories above a clean solar city.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "doe",
+  "brows": "feathered",
+  "nose": "petite_straight",
+  "lips": "thin_bow",
+  "eye_color": "sea-teal",
+  "lip": "soft peach",
+  "hair": {
+   "main": "muted lilac-purple",
+   "accent": "ivory-pink"
+  }
+ },
+ "makeup": "a delicate warm ivory eyelid sheen, pale apricot cheeks and soft peach lips",
+ "expression": "relaxed open eyes and a gentle composed closed-lip smile",
+ "file": "huayao_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "8deda4900b0b12e4aa1d2dde605124bc5b63895d1463c7522340eb99cd469b84",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-23"
+}
