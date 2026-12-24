@@ -1,0 +1,92 @@
+{
+ "atelier": "bestiary",
+ "card": "girtablilu",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "girtablilu_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "80bb0b08c0cae398c99cfaca49cd1686329ebc9a789e283ac698a57f30d947e0",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_lower_club",
+  "ofam": "workwear",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "rail",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "past_midnight",
+  "season": "spring",
+  "own": "cyberpunk",
+  "placeText": "a private gaming salon in a neon megacity — a crescent table of lapis-blue felt, a backlit wall of rippled sand and low bronze lamps",
+  "ownProp": "a blank-backed playing card",
+  "light": "low_warm",
+  "depth": "deep",
+  "expr": "relieved",
+  "preset": "counter_cup",
+  "prop": "0",
+  "outfit": "a dealer look fitted to her body — a night-black glossy halter bodice with a bare back, a short lapis-blue skirt, a jointed bronze belt and heeled boots",
+  "scene": "she leans at the edge of the card table with one blank-backed card held up lightly in her hand, inviting the next bet",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "girtablilu_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — scorpion-woman of the Epic of Gilgamesh, who keeps the gate of the sun at Mount Mashu and saw at one glance what the hero was made of, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a private gaming salon in a neon megacity — a crescent table of lapis-blue felt, a backlit wall of rippled sand and low bronze lamps.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a dealer look fitted to her body — a night-black glossy halter bodice with a bare back, a short lapis-blue skirt, a jointed bronze belt and heeled boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a blank-backed playing card at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she leans at the edge of the card table with one blank-backed card held up lightly in her hand, inviting the next bet\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a satin base, a bronze shimmer at the inner corners and soft beige-pink lips; skin marks: faint glowing blue segment lines across her shoulders, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a bronze-toned visor crown shaped as a gate between two peaks, raised above her brow with a thin red sun-line lit in the gap) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a segmented whip-sword) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a scorpion face, mandibles, extra eyes, all-black insect eyes, a beard, a shell on her face, animal ears or a tail on her.",
+ "date": "2026-12-24",
+ "record": "records/girtablilu/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "사막풍 카지노 딜러",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "1a6ec214076ef8f5d8e8af65dc08e926b0a0223bf86e864ffed647bc474511f6",
+  "ref_sha256": "80bb0b08c0cae398c99cfaca49cd1686329ebc9a789e283ac698a57f30d947e0",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "cf0caa230f64684fd3d919f9e25d4d469fe171f8b57ce69ac107192bd8e28377",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "reference_original_sha256": "9ee8be04786ff8d0b1c52ab3f046f23a03009422fab997cb9e06f9f272ee5cb6",
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — scorpion-woman of the Epic of Gilgamesh, who keeps the gate of the sun at Mount Mashu and saw at one glance what the hero was made of, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a private gaming salon in a neon megacity — a crescent table of lapis-blue felt, a backlit wall of rippled sand and low bronze lamps.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a dealer look fitted to her body — a night-black glossy halter bodice with a bare back, a short lapis-blue skirt, a jointed bronze belt and heeled boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a blank-backed playing card at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she leans at the edge of the card table with one blank-backed card held up lightly in her hand, inviting the next bet\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a satin base, a bronze shimmer at the inner corners and soft beige-pink lips; skin marks: faint glowing blue segment lines across her shoulders, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a bronze-toned visor crown shaped as a gate between two peaks, raised above her brow with a thin red sun-line lit in the gap) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a segmented whip-sword) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a scorpion face, mandibles, extra eyes, all-black insect eyes, a beard, a shell on her face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "a844724e45233ca9ad1f058234ba50d04cda9019fa78ee81fa624001f556493e",
+  "retries": [],
+  "generation_tool": "imagegen",
+  "visual_review": "Same adult identity retained in casino dealer role, right hand raises blank-backed card and left rests on table, both arms connected. Head and body are three-quarter profile rather than strict side profile; framing extends below waist to upper hips. No usable weapon; small earrings and head clip visible.",
+  "registration_resize": {
+   "method": "proportional downscale, no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-24"
+}
