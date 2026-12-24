@@ -1,0 +1,105 @@
+{
+ "atelier": "bestiary",
+ "card": "hudie",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "hudie_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c8669300fced9389c030e9b0e240c04d57a05ab7343e4839373aa7cee5c300eb",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "sheer_layer",
+   "fit": "high_waist",
+   "acc": "hair_scarf"
+  },
+  "era": "now",
+  "place": "orbit_lounge",
+  "ofam": "resort",
+  "item": "sarong_set",
+  "posture": "float_zg",
+  "support": "zero_g",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "low",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "float_drift",
+  "gaze": "horizon",
+  "turn": "left",
+  "moment": "zg_hair",
+  "season": "winter",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "layered",
+  "view": "foreground",
+  "situ": "wet",
+  "expr": "half_smile",
+  "preset": "zg_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "headset",
+   "metal_cuff_tail"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a weightless lounge at the top station of the city's orbital elevator",
+   "layout": "near the hatchway",
+   "details": [
+    "a round window onto the planet",
+    "a floating cushion"
+   ]
+  }
+ },
+ "file": "hudie_mecha_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Zhu Yingtai of the Butterfly Lovers, who studied three years in a gentleman's clothes and became a butterfly, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a weightless lounge at the top station of the city's orbital elevator, near the hatchway — a round window onto the planet and a floating cushion.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nSmall moment: her hair drifts up and fans out softly around her head, weightless.\nOutfit: a knotted sarong skirt with a matching halter crop top and a shell anklet; styled with a translucent chiffon overlayer, a high-waisted line and a printed scarf tied as a headband; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — wisteria-violet as the dominant colour, with rice-white and peach-pink, chrome trim and small accents of ink-black. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: a thin headset band resting around her neck and her hair in a sleek high ponytail held by a metal cuff. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: floating weightless in mid-air with nothing beneath her — her body drifts at a gentle tilt, her feet touch no floor, and loose hair and fabric drift softly around her as if underwater.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the far distance.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of short sheer vane panels fixed to the shoulder armour, veined like butterfly wings and glowing faintly) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a cool powdered base, a soft mauve line on the lids, a light coral lip; skin marks: a ring of tiny violet link-ports behind her right shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two silver butterfly-shaped sensor tabs on fine trembling stalks, lit softly in lilac) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (twin butterfly swords) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a pair of short sheer vane panels fixed to the shoulder armour, veined like butterfly wings and glowing faintly) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an insect face, compound eyes, antennae growing from her brow, wing patterns painted across her face, animal ears or a tail on her.",
+ "date": "2026-12-24",
+ "record": "records/hudie/mecha-casual9.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10617,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e170edff48229fc65dfcfe96081f0e35ff913e6309dd5c5f28b6b03332284189",
+  "ref_sha256": "c8669300fced9389c030e9b0e240c04d57a05ab7343e4839373aa7cee5c300eb",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "e170edff48229fc65dfcfe96081f0e35ff913e6309dd5c5f28b6b03332284189",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "registration_size": [
+   1024,
+   1536
+  ],
+  "reference_original_sha256": "a1bc667f043b94b8ce3ce6f6ed4179c04f88a0ea8826a3dea09167faadbb6eda",
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Zhu Yingtai of the Butterfly Lovers, who studied three years in a gentleman's clothes and became a butterfly, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a weightless lounge at the top station of the city's orbital elevator, near the hatchway — a round window onto the planet and a floating cushion.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nSmall moment: her hair drifts up and fans out softly around her head, weightless.\nOutfit: a knotted sarong skirt with a matching halter crop top and a shell anklet; styled with a translucent chiffon overlayer, a high-waisted line and a printed scarf tied as a headband; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — wisteria-violet as the dominant colour, with rice-white and peach-pink, chrome trim and small accents of ink-black. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck. Small touches of her world: a thin headset band resting around her neck and her hair in a sleek high ponytail held by a metal cuff. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: floating weightless in mid-air with nothing beneath her — her body drifts at a gentle tilt, her feet touch no floor, and loose hair and fabric drift softly around her as if underwater.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the far distance.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a pair of short sheer vane panels fixed to the shoulder armour, veined like butterfly wings and glowing faintly) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a cool powdered base, a soft mauve line on the lids, a light coral lip; skin marks: a ring of tiny violet link-ports behind her right shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (an armoured headset with two silver butterfly-shaped sensor tabs on fine trembling stalks, lit softly in lilac) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (twin butterfly swords) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a pair of short sheer vane panels fixed to the shoulder armour, veined like butterfly wings and glowing faintly) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an insect face, compound eyes, antennae growing from her brow, wing patterns painted across her face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "19c536bbd8de6dc6cf68a25859946611f04708152161ee5d1b388d4fea4fa902",
+  "retries": [],
+  "generation_tool": "imagegen",
+  "visual_review": "Weightless lounge, sarong outfit, damp sheen and floating feet retained. Raised right hand gathers hair; frontal view rather than turned-left torso and gaze. Original preserved."
+ },
+ "imported": "2026-12-24"
+}
