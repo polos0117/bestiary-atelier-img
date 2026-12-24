@@ -1,0 +1,41 @@
+{
+ "creature": "momiji",
+ "ko": "모미지",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "ours2",
+ "sil": "tactical",
+ "hair": "pixie",
+ "bangs": "centre",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Momiji, the lady of the Noh play Momijigari, who hosts a maple banquet on Mount Togakushi and is secretly an ogress, reimagined as an adult woman — a face-mask restorer in the under-levels, who repairs performers' expression masks and keeps one of every mood.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: liquid satin, reactive brocade, black polymer and warm gold.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; large, wide-set mocha-brown eyes, fully open with the iris clearly visible; thick, straight brows, a straight, narrow nose, softly full pearl pink lips; smooth porcelain-ivory skin with a warm sake flush.\nMakeup: a cool glass-skin base, a violet haze on the lids, a pearl pink lip.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, elegant sloping shoulders and a poised dancer's neck; heavy, lustrous dusty amethyst-violet hair, with pale gold strands turning through it like the first leaves of autumn, cut into a short, tousled pixie cut, parted in the centre with no bangs, thin light-fibre strands glowing at the ends, a lacquer tube bead glowing at the tip of one side lock.\nSkin marks: fingertips dipped in a gradient of glowing red nail lacquer — flat on the skin.\nCreature motif, worn rather than grown: two slender horn-shaped lacquer hair forks with a red filament inside, a spray of glowing maple leaves clipped between them; a wide sash of animated maple brocade tied at the back with two long ends — cloth, not part of her body. Her weapon carries the third sign: a maple tachi — a long curved monoblade sword with a leaf-cut guard and a red plasma ripple running along its edge. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: gracious, theatrical and dangerous to underestimate — she is generous with wine, sparing with truth, and dances faster when crossed.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a fitted tactical vest with plates and pouches over a sleeveless top, cargo shorts, gloves and combat boots.\nDetails: crimson liquid satin and orange reactive brocade whose woven leaves drift when she moves, black lacquered polymer plates, warm gold micro-chains, ivory contact pearls and a slow red pulse light at the sash knot.\nColours: lacquer-black polymer as the dominant colour, with maple-orange and ivory-white, gilt trim and small accents of crimson light.\nExposure (bold): the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, a bare midriff, short cargo shorts over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a cramped mask workshop beneath a theatre district: rows of smooth unlit masks on hooks, trays of lens eyes, a magnifier arm, a red paper lantern without writing and rain blurring the neon in a street-level window.\nPower: faint expressions of light pass across the empty masks behind her, one after another.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand tracing a seam with a fine light-pen, her left hand cradling a blank white half-mask at eye level, composed, knowing eyes and a slow closed-lip smile, the perfect hostess.\nLight: a tight white bench light on the mask, soft red lantern fill and pink neon crawling across the ceiling.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, warrior, attendant, deer or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, a demon-mask face, bulging eyes, fangs, a wide mouth, red skin, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "file": "momiji_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "ours2",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "b73ae730dc464713e35b17f84d2a686ebd7c5724f3c2798bba1e3724ee9dcaba",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 4,
+  "reference_original": "pack/momiji/cyberpunk-4.png",
+  "retries": [],
+  "visual_review": "Selected original preserved. The generated tachi appears unsheathed at her hip, although the prompt requests a sheathed sword; short violet hair is slightly longer than the planned pixie cut. No regeneration.",
+  "casual_omissions": [
+   {
+    "n": 1,
+    "status": "blocked_no_file_returned",
+    "tool": "imagegen",
+    "reason": "output safety rejection",
+    "resubmitted": false,
+    "prompt_changed": false
+   }
+  ]
+ },
+ "imported": "2026-12-24"
+}
