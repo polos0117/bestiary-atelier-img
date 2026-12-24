@@ -1,0 +1,119 @@
+{
+ "atelier": "bestiary",
+ "card": "tieshan",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "tieshan_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "998f788561b740ad3d134ec59373eaeff135cf5a81c2bfb5939c5fab518e2660",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "half_tuck",
+   "fit": "high_waist",
+   "pattern": "houndstooth"
+  },
+  "era": "now",
+  "place": "wd_mecha_spaceport",
+  "ofam": "office",
+  "item": "of_knit_suit",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "camera_shoot",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "past_midnight",
+  "event": "tsn_blown_guest",
+  "season": "spring",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "flat",
+  "color": "pastel",
+  "shade": "powder_pink",
+  "lifeMust": true,
+  "expr": "proud",
+  "preset": "counter_work",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist",
+  "worn": true,
+  "wtouch": [
+   "shell_pouch",
+   "headset"
+  ],
+  "vary": 3,
+  "placeParts": {
+   "core": "a busy spaceport concourse",
+   "layout": "in the main hall",
+   "details": [
+    "travellers",
+    "light boards with no readable text",
+    "bench rows"
+   ]
+  }
+ },
+ "file": "tieshan_mecha_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Iron Fan Princess of Journey to the West, proud mistress of Plantain Cave, whose great leaf fan puts out the Flaming Mountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a busy spaceport concourse, in the main hall — travellers, light boards with no readable text and bench rows.\nEVENT — the picture is about this instant, caught mid-way: the guest she blew over the horizon has walked all the way back, dusty and far more polite, and with one lifted hand she finally offers the seat she refused before.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a soft knit cardigan jacket and a matching knit skirt — in soft pastel powder pink with a small houndstooth weave; the outfit colour reads clearly at first glance; styled with the top half-tucked at the front and a high-waisted line, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a compact hard-shell sling pouch and a thin headset band resting around her neck. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (an armoured waist ring of iron leaf plates with raised cooling veins, two of them opened to vent white vapour) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare matte base, a soft grey shadow and a pale terracotta-pink lip; skin marks: glowing green neural seams like a leaf vein at the base of her throat, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a jade-green helmet crest shaped like a plantain leaf, clipped to a slim headset with an orange heat sensor) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a plantain-leaf war fan as long as her body) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (an armoured waist ring of iron leaf plates with raised cooling veins, two of them opened to vent white vapour) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a single leaf is still stuck to the guest's shoulder — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon face, fangs, horns, an ox face, green or red skin, leaves growing from her face, animal ears or a tail on her.",
+ "date": "2026-12-24",
+ "record": "records/tieshan/mecha-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10641,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "71371e1d9ba8b11fd96baae09adce8985849e5d15c1d89d50dac9daa47fc67b2",
+  "ref_sha256": "998f788561b740ad3d134ec59373eaeff135cf5a81c2bfb5939c5fab518e2660",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "50e84b17b64e77b852fb30255e7e6a5995c152c2ee58144083691814731c40da",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "reference_original_sha256": "4aa3200085282c39dd594ba45482ec25645f88e1b59ff07a4255fb56cd8e65dd",
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Iron Fan Princess of Journey to the West, proud mistress of Plantain Cave, whose great leaf fan puts out the Flaming Mountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a busy spaceport concourse, in the main hall — travellers, light boards with no readable text and bench rows.\nEVENT — the picture is about this instant, caught mid-way: the guest she blew over the horizon has walked all the way back, dusty and far more polite, and with one lifted hand she finally offers the seat she refused before.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a soft knit cardigan jacket and a matching knit skirt — in soft pastel powder pink with a small houndstooth weave; the outfit colour reads clearly at first glance; styled with the top half-tucked at the front and a high-waisted line, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons. Small touches of her world: a compact hard-shell sling pouch and a thin headset band resting around her neck. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (an armoured waist ring of iron leaf plates with raised cooling veins, two of them opened to vent white vapour) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare matte base, a soft grey shadow and a pale terracotta-pink lip; skin marks: glowing green neural seams like a leaf vein at the base of her throat, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a jade-green helmet crest shaped like a plantain leaf, clipped to a slim headset with an orange heat sensor) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a plantain-leaf war fan as long as her body) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (an armoured waist ring of iron leaf plates with raised cooling veins, two of them opened to vent white vapour) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a single leaf is still stuck to the guest's shoulder — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon face, fangs, horns, an ox face, green or red skin, leaves growing from her face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "2d32c6e130b770a77dd114ef87de61d9953321cc68b93f2733062da2434326bf",
+  "retries": [],
+  "generation_tool": "imagegen",
+  "visual_review": "Guest-return event and seat-offering gesture read clearly. Framing extends below the waist, rather than strict waist-up. Pink knit and small leaf wrist charm visible; original retained.",
+  "registration_resize": {
+   "method": "proportional downscale, no crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-24"
+}
