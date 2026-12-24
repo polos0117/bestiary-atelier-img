@@ -1,0 +1,111 @@
+{
+ "atelier": "bestiary",
+ "card": "zhiyong",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "zhiyong_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7111331b93f0347f7202003e0c8469943b4cf3796da31e90c4f06561e59636de",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_heathered_tweed",
+   "acc": "brooch",
+   "pattern": "lace"
+  },
+  "era": "now",
+  "place": "wd_steampunk_pigeon_loft",
+  "ofam": "evening",
+  "item": "halter_evening",
+  "posture": "walk",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "heels_dangle",
+  "legs": "walk_pause",
+  "gaze": "camera",
+  "time": "past_midnight",
+  "moment": "heels_kicked",
+  "season": "summer",
+  "cityWeather": "downpour",
+  "hair": "braid",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "dusty",
+  "shade": "mushroom",
+  "expr": "sensual",
+  "preset": "walk_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "button_boots",
+   "pocket_watch"
+  ],
+  "vary": 3,
+  "placeParts": {
+   "core": "a rooftop message-pigeon loft, chimney pots all around",
+   "layout": "on a narrow roof walk",
+   "details": [
+    "a white-painted timber loft",
+    "pigeons on the landing board",
+    "a perch ladder"
+   ]
+  }
+ },
+ "file": "zhiyong_steampunk_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — Earth Flow Lady of Journey to the West, white mouse spirit of the Fathomless Cave, who won her arts by nibbling the sacred candles of Vulture Peak, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a rooftop message-pigeon loft, chimney pots all around, on a narrow roof walk — a white-painted timber loft, pigeons on the landing board and a perch ladder.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a halter-neck evening dress tied behind the neck — in mushroom greige with delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance; styled with a fine heathered tweed with small brass buttons and a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean. For this outfit: dresses follow the bustle-era line — a boned bodice with visible seams, a gathered back drape or bustle bow, lace cuffs and a cameo at the throat or waist. Small touches of her world: buttoned heeled ankle boots and a pocket watch on a fine chain clipped at her waist. Any print or colour is rendered the way her world makes it — pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nPROP: with her own right hand she dangles a pair of buttoned leather heeled boots with brass eyelets from two fingers by their straps; it is all she holds.\nLEGS: paused mid-walk, weight on the front foot.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a gold watch-chain belt strung with small silk pouches, a wax seal, a tiny snuffer and a bunch of keys) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a stage-ready matte base, a fine black liner and a soft coral lip; skin marks: a small fine-line candle tattoo behind her left ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pair of round pearl-enamel hair discs like small mouse ears, a brass miniature candle with a glass chimney between them) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a candlestick spear) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a gold watch-chain belt strung with small silk pouches, a wax seal, a tiny snuffer and a bunch of keys) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mouse or rat face, a snout, whiskers, buck teeth, a gold-painted nose, fur on her face, all-black eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-24",
+ "record": "records/zhiyong/steampunk-casual9.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10438,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "ffa0a61a891116f3724e08256675e75fcfcbb104b2fe9b3c01e1856fe464310c",
+  "ref_sha256": "7111331b93f0347f7202003e0c8469943b4cf3796da31e90c4f06561e59636de",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_png_sha256": "fbf052f2d6f1cf2435710b3f1ba07b14797a57710e2a499bc5b9e53fa757e379",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — Earth Flow Lady of Journey to the West, white mouse spirit of the Fathomless Cave, who won her arts by nibbling the sacred candles of Vulture Peak, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a rooftop message-pigeon loft, chimney pots all around, on a narrow roof walk — a white-painted timber loft, pigeons on the landing board and a perch ladder.\nSeason: high summer — a hot, close night, the air still warm from the day.\nWeather: a heavy downpour — warm rain bouncing off every surface.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a halter-neck evening dress tied behind the neck — in mushroom greige with delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance; styled with a fine heathered tweed with small brass buttons and a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean. For this outfit: dresses follow the bustle-era line — a boned bodice with visible seams, a gathered back drape or bustle bow, lace cuffs and a cameo at the throat or waist. Small touches of her world: buttoned heeled ankle boots and a pocket watch on a fine chain clipped at her waist. Any print or colour is rendered the way her world makes it — pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own right shoulder — the shoulder on the image's right side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — her far arm, on the image's left side, mostly hidden behind her body — at most its hand shows beside her hip.\nPROP: with her own right hand she dangles a pair of buttoned leather heeled boots with brass eyelets from two fingers by their straps; it is all she holds.\nLEGS: paused mid-walk, weight on the front foot.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a gold watch-chain belt strung with small silk pouches, a wax seal, a tiny snuffer and a bunch of keys) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a stage-ready matte base, a fine black liner and a soft coral lip; skin marks: a small fine-line candle tattoo behind her left ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a pair of round pearl-enamel hair discs like small mouse ears, a brass miniature candle with a glass chimney between them) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a candlestick spear) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a gold watch-chain belt strung with small silk pouches, a wax seal, a tiny snuffer and a bunch of keys) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mouse or rat face, a snout, whiskers, buck teeth, a gold-painted nose, fur on her face, all-black eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "prompt_sha256": "2b47598c3459cef0316812598a0849c7ffeb1b7e111d27e5d77f8f885bfd4bd9",
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Rear three-quarter with boots held at side, rainy pigeon loft. Boots rather than modern high heels as world tailoring. Three-quarter crop omits feet as planned.",
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional Lanczos downscale; no crop; original retained"
+  }
+ },
+ "imported": "2026-12-24"
+}
