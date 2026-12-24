@@ -1,0 +1,99 @@
+{
+ "atelier": "bestiary",
+ "card": "gangcheori",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "gangcheori_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f07c6484d5746772e3f28ee02b55e4a653dad05c5fdd3b9e25492b753e83d4eb",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "waist_tied",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "wd_cyberpunk_farm_lift",
+  "ofam": "subculture",
+  "item": "sc_cyber_y2k",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "prop",
+  "left": "down",
+  "use": "camera_carry",
+  "legs": "walk_stride",
+  "gaze": "window",
+  "turn": "left",
+  "time": "midday",
+  "season": "winter",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "flat",
+  "color": "dusty",
+  "shade": "dusty_sage",
+  "situ": "strap",
+  "expr": "amused",
+  "preset": "walk_side_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "wtouch": [
+   "iridescent",
+   "visor"
+  ],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a glass freight lift rising through a vertical farm",
+   "layout": "at the lift door",
+   "details": [
+    "tiers of glowing grow beds passing outside",
+    "a control panel of soft lights"
+   ]
+  }
+ },
+ "file": "gangcheori_cyberpunk_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — gangcheori, the scorched-iron calamity of a Korean proverb, blamed wherever drought, hail or flood turns autumn as bare as spring, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glass freight lift rising through a vertical farm, at the lift door — tiers of glowing grow beds passing outside and a control panel of soft lights.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a metallic cropped top with a low-rise cargo skirt and chunky platform sneakers — in dusty grey-sage green with lighter and deeper shades of it layered together; the outfit colour reads clearly at first glance; styled with a shirt tied around the waist by its sleeves; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. Small touches of her world: iridescent highlighter on her cheekbones and a slim cyber-visor pushed up into her hair. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she carries a palm-sized camera drone by its grip at her side.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a one-sided shoulder guard of overlapping black heat-sink scales, strung with loops of frosted white bead lights) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: soft umber eyeliner, a faint apricot cheek tint and pale apricot lip balm; skin marks: hairline orange light tattoos along her outer right forearm like cooling metal, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a black iron headset band with two short crooked antenna stubs, a hairline orange light glowing through a crack in the metal) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a ploughshare axe) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon face, a muzzle, scales or fur on her face, horns growing from her forehead, fangs, animal ears or a tail on her.",
+ "date": "2026-12-24",
+ "record": "records/gangcheori/cyberpunk-casual8.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10486,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "0615c70fdf0c2f58a06018e7301b0c83e30876adbea7b6b39e80f7df6130944a",
+  "ref_sha256": "f07c6484d5746772e3f28ee02b55e4a653dad05c5fdd3b9e25492b753e83d4eb",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — gangcheori, the scorched-iron calamity of a Korean proverb, blamed wherever drought, hail or flood turns autumn as bare as spring, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glass freight lift rising through a vertical farm, at the lift door — tiers of glowing grow beds passing outside and a control panel of soft lights.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a metallic cropped top with a low-rise cargo skirt and chunky platform sneakers — in dusty grey-sage green with lighter and deeper shades of it layered together; the outfit colour reads clearly at first glance; styled with a shirt tied around the waist by its sleeves; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. Small touches of her world: iridescent highlighter on her cheekbones and a slim cyber-visor pushed up into her hair. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she carries a palm-sized camera drone by its grip at her side.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a one-sided shoulder guard of overlapping black heat-sink scales, strung with loops of frosted white bead lights) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: soft umber eyeliner, a faint apricot cheek tint and pale apricot lip balm; skin marks: hairline orange light tattoos along her outer right forearm like cooling metal, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a black iron headset band with two short crooked antenna stubs, a hairline orange light glowing through a crack in the metal) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a ploughshare axe) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon face, a muzzle, scales or fur on her face, horns growing from her forehead, fangs, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "98fa73541e3af21eba80d330ee6c3ba280f2f423e5a80fa1056820b1b5d42960",
+  "original_png_sha256": "0615c70fdf0c2f58a06018e7301b0c83e30876adbea7b6b39e80f7df6130944a",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "original_path": "/workspace/scratch/8cdf189a6542/generated_images/exec-7ba693d7-15e4-46a8-9bc3-960277a8222d.png",
+  "reference_image_sha256": "f0aeb032e950503144f30b54359ddc7f8a79d2ae3d9145f07a79c30ea66d34fb",
+  "observed_deviations": "Camera drone is in her left hand and bag strap in right rather than planned camera in right; standing/paused stance.",
+  "regenerated": false
+ },
+ "imported": "2026-12-24"
+}
