@@ -1,0 +1,92 @@
+{
+ "atelier": "bestiary",
+ "card": "hudie",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "hudie_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c80eab46fbcef3784f1c2f7aa9658b4fab44fdfe19e169b6a9283ad747c973fc",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_blossom_canal",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "midday",
+  "season": "spring",
+  "own": "cyberpunk",
+  "placeText": "a glowing canal walk between neon towers — hair-thin cables overhead, arched footbridges, covered market boats and coloured shapes without readable text on the wet walls",
+  "ownProp": "a ribbon of violet light",
+  "light": "side",
+  "spot": "right_third",
+  "expr": "half_smile",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "an aerialist look fitted to her body — a cropped iridescent violet film top cut low at the front, short black performance shorts, silver ankle cuffs and soft grip shoes",
+  "scene": "on the landing platform she winds a ribbon of violet light around both hands, testing its glow before the evening's first flight",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "hudie_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Zhu Yingtai of the Butterfly Lovers, who studied three years in a gentleman's clothes and became a butterfly, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glowing canal walk between neon towers — hair-thin cables overhead, arched footbridges, covered market boats and coloured shapes without readable text on the wet walls.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: an aerialist look fitted to her body — a cropped iridescent violet film top cut low at the front, short black performance shorts, silver ankle cuffs and soft grip shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a ribbon of violet light — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: on the landing platform she winds a ribbon of violet light around both hands, testing its glow before the evening's first flight\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a flawless glassy base, a graphic violet wing line, a sheer pink gloss; skin marks: thin ultraviolet vein-line tattoos over both shoulders, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver hairpin with two holographic butterflies flickering in and out above it on hair-thin wires) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (twin butterfly swords) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an insect face, compound eyes, antennae growing from her brow, wing patterns painted across her face, animal ears or a tail on her.",
+ "date": "2026-12-24",
+ "record": "records/hudie/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "빛 줄 공중 무용수",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "gpt-image",
+  "by": "gpt-session",
+  "png_sha256": "6507effb206cbcb3eb748e89c6ad2ad7da6878342ca906114870b2a0db1ab118",
+  "ref_sha256": "c80eab46fbcef3784f1c2f7aa9658b4fab44fdfe19e169b6a9283ad747c973fc",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "original_path": "/workspace/scratch/d2f08daa0fd9/generated_images/exec-10cb58eb-4c31-4818-b239-fd2b5654f9f3.png",
+  "original_png_sha256": "0fb41e3d32b5f9656d9e1ffe82d23c10b1484edb76cd3b19eb52233fbc43d48a",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Zhu Yingtai of the Butterfly Lovers, who studied three years in a gentleman's clothes and became a butterfly, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glowing canal walk between neon towers — hair-thin cables overhead, arched footbridges, covered market boats and coloured shapes without readable text on the wet walls.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: an aerialist look fitted to her body — a cropped iridescent violet film top cut low at the front, short black performance shorts, silver ankle cuffs and soft grip shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a ribbon of violet light — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: on the landing platform she winds a ribbon of violet light around both hands, testing its glow before the evening's first flight\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a flawless glassy base, a graphic violet wing line, a sheer pink gloss; skin marks: thin ultraviolet vein-line tattoos over both shoulders, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver hairpin with two holographic butterflies flickering in and out above it on hair-thin wires) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (twin butterfly swords) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an insect face, compound eyes, antennae growing from her brow, wing patterns painted across her face, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "7e2b35053abfbe6b22ca6a01c37d487f777116708ba3eb05f49a09511fe22d6f",
+  "retries": [],
+  "visual_review": "Both hands manipulate a violet light ribbon at canal platform. Violet performance top and black shorts retained. Body faces viewer more directly than requested three-quarter direction; shoulder ornament reduced. Original preserved.",
+  "conversion": {
+   "method": "proportional-resize-without-crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "original_preserved": true
+  }
+ },
+ "imported": "2026-12-24"
+}
