@@ -1,0 +1,141 @@
+{
+ "atelier": "bestiary",
+ "card": "zhiyong",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "zhiyong_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "946d593fe40cde7f5166299e7b3fc0d3828b11eb38b5245cdbb03d28645468e0",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "dr_season_corridor",
+  "ofam": "game_cosplay",
+  "item": "gc_knit__dongtan_knit_mini",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "chin_rail",
+  "left": "rail",
+  "use": "",
+  "legs": "",
+  "gaze": "window",
+  "turn": "right",
+  "time": "commute_am",
+  "light": "two_tone",
+  "spot": "right_third",
+  "depth": "layered",
+  "situ": "wet",
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Medusa (Rider)",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__dongtan_knit_mini",
+    "design": "dongtan.dongtan_knit_mini",
+    "ko": "몸에 붙는 니트 미니 원피스",
+    "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "dongtan",
+     "item": "dongtan_knit_mini"
+    }
+   }
+  },
+  "expr": "nostalgic",
+  "preset": "window_chin",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an endless corridor of doors",
+   "layout": "at a window",
+   "details": [
+    "windows of other seasons",
+    "a window of autumn leaves",
+    "a window of blossom"
+   ]
+  }
+ },
+ "file": "zhiyong_solarpunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — Earth Flow Lady of Journey to the West, white mouse spirit of the Fathomless Cave, who won her arts by nibbling the sacred candles of Vulture Peak, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: an endless corridor of doors, at a window — windows of other seasons, a window of autumn leaves and a window of blossom.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Medusa (Rider) from Fate/Grand Order, reinterpreted as a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Medusa (Rider)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand cups her chin, that elbow resting on the sill.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a delicate fine-line candle tattoo on the inside of her left forearm, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mouse or rat face, a snout, whiskers, buck teeth, a gold-painted nose, fur on her face, all-black eyes, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-25",
+ "record": "records/zhiyong/solarpunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10749,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11,
+   "mecha": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "tool": "image_gen",
+  "original_source": "/workspace/scratch/7d31d93f03bc/generated_images/exec-25b078af-a063-479f-895f-7c8d943ab81c.png",
+  "png_sha256": "ac3192001e4fe616e8a06c0a7d529fffd68db2706fc62772170c77ac12bc5650",
+  "ref_sha256": "946d593fe40cde7f5166299e7b3fc0d3828b11eb38b5245cdbb03d28645468e0",
+  "ref_sent": {
+   "path": "/workspace/scratch/7d31d93f03bc/bestiary-atelier/pack/zhiyong/solarpunk-1.png",
+   "sha256": "9258ac63716cc4b7df5bfad9a580fa771afe07c66ab067a65349139c944eb3bb"
+  },
+  "submitted_prompt_sha256": "f99491275936563a3e8c1a53847fe44694ea12b84a96bf4374a8fac64c774afd",
+  "submitted_prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — Earth Flow Lady of Journey to the West, white mouse spirit of the Fathomless Cave, who won her arts by nibbling the sacred candles of Vulture Peak, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: a dream of her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: an endless corridor of doors, at a window — windows of other seasons, a window of autumn leaves and a window of blossom.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Medusa (Rider) from Fate/Grand Order, reinterpreted as a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Medusa (Rider)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand cups her chin, that elbow resting on the sill.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a delicate fine-line candle tattoo on the inside of her left forearm, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a mouse or rat face, a snout, whiskers, buck teeth, a gold-painted nose, fur on her face, all-black eyes, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "registered_size": [
+   1024,
+   1536
+  ],
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "regenerated": false,
+  "cosplay": {
+   "source": "game",
+   "game": "fate_grand_order",
+   "character": "Medusa (Rider)",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__dongtan_knit_mini",
+    "design": "dongtan.dongtan_knit_mini",
+    "ko": "몸에 붙는 니트 미니 원피스",
+    "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "dongtan",
+     "item": "dongtan_knit_mini"
+    }
+   }
+  },
+  "visual_review": "Wet purple knit cosplay dress and chin-on-hand pose retained; crop includes upper thighs rather than strict waist-up. Source costume accuracy not independently verified."
+ },
+ "imported": "2026-12-25"
+}
