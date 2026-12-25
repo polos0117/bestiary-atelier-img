@@ -1,0 +1,96 @@
+{
+ "atelier": "bestiary",
+ "card": "amabie",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "amabie_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "6921d0d512d5e3068731ba384ab1a518536ecbe6dd6128c9d268cfbc836f7372",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ll_amabie_official_post",
+  "ofam": "halloween",
+  "item": "hw2_mummy_sculpt",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "top",
+  "right": "floor_brace",
+  "left": "lap",
+  "use": "",
+  "legs": "legs_bent_side",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "dawn",
+  "event": "wear_mummy_unravel",
+  "season": "summer",
+  "hair": "tucked",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "lifeMust": true,
+  "expr": "amused",
+  "preset": "floor_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "ear",
+  "wtouch": [
+   "jade_bracelet",
+   "petal_lips"
+  ],
+  "vary": 3
+ },
+ "file": "amabie_lore_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — amabie, the shining sea-prophet of old Higo Province, who foretold six good harvests and asked only that her picture be drawn and shown, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the coast of Higo Province in Edo-period Kyushu — black rocks and glowing night bays, fishing hamlets hung with nets, stepped rice fields and a castle town full of woodblock print shops. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a coast watch post — a timber platform, a pole lantern, a folded stool and a path worn through the beach grass.\nEVENT — the picture is about this instant, caught mid-way: a loose end of her mummy wrapping has snagged and is quietly unravelling behind her as she walks — she has just noticed and is gathering it up.\nSeason: high summer — hot air and strong sunlight.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a mummy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — layered cream gauze bandage strips; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. Small touches of her world: a jade or bead bracelet and lips tinted with a petal stain and a light powder. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a clean powdered base, a thin brown line and natural light rose lips; skin marks: a diamond-shaped pale birthmark on her left collarbone, flat on the skin.\n\nBODY: her amabie traits stay exactly as in the attached image — faint, smooth diamond-shaped scales, pearly and small, running only along the outer sides of her waist and shins; and the last hand-width of her hair glowing softly like night surf. Her skin is a natural human tone, she has two human legs and feet, and her face with its human mouth stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her likeness — a small folded paper with a simple ink drawing of a long-haired sea creature, tucked in a sea-jade case strung with one coral bead) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, three legs, a fish tail, gills, webbed hands, a seaweed body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-25",
+ "record": "records/amabie/lore-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10917,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "fe2b51e1dbe1a62deae9a8e9167ca7fd7a932dfed94e88fc0b91102edcebe818",
+  "ref_sha256": "6921d0d512d5e3068731ba384ab1a518536ecbe6dd6128c9d268cfbc836f7372",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "original_source": "/workspace/scratch/771a7d289ac9/generated_images/exec-edeab3b3-cdb2-463f-b28c-669b436eb1a7.png",
+  "original_png_sha256": "fe2b51e1dbe1a62deae9a8e9167ca7fd7a932dfed94e88fc0b91102edcebe818",
+  "staged_png_sha256": "fe2b51e1dbe1a62deae9a8e9167ca7fd7a932dfed94e88fc0b91102edcebe818",
+  "ref_sent": {
+   "path": "/workspace/scratch/771a7d289ac9/bestiary-atelier/pack/amabie/lore-3.png",
+   "sha256": "c050a628b596e59b0377101bd7e9ba769a1ec2a940e5ce351b6a611a746b9817"
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — amabie, the shining sea-prophet of old Higo Province, who foretold six good harvests and asked only that her picture be drawn and shown, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the coast of Higo Province in Edo-period Kyushu — black rocks and glowing night bays, fishing hamlets hung with nets, stepped rice fields and a castle town full of woodblock print shops. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a coast watch post — a timber platform, a pole lantern, a folded stool and a path worn through the beach grass.\nEVENT — the picture is about this instant, caught mid-way: a loose end of her mummy wrapping has snagged and is quietly unravelling behind her as she walks — she has just noticed and is gathering it up.\nSeason: high summer — hot air and strong sunlight.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a mummy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — layered cream gauze bandage strips; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. Small touches of her world: a jade or bead bracelet and lips tinted with a petal stain and a light powder. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a clean powdered base, a thin brown line and natural light rose lips; skin marks: a diamond-shaped pale birthmark on her left collarbone, flat on the skin.\n\nBODY: her amabie traits stay exactly as in the attached image — faint, smooth diamond-shaped scales, pearly and small, running only along the outer sides of her waist and shins; and the last hand-width of her hair glowing softly like night surf. Her skin is a natural human tone, she has two human legs and feet, and her face with its human mouth stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her likeness — a small folded paper with a simple ink drawing of a long-haired sea creature, tucked in a sea-jade case strung with one coral bead) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, three legs, a fish tail, gills, webbed hands, a seaweed body. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "7e847bf4a3bad3a4ca1e503cbdcfd3c481cc92901e592e0ed8a5f19e0b0a1f38",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "registered_size": [
+   1024,
+   1536
+  ],
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Bandage-gathering event takes precedence over the basic seated preset; standing at ordinary camera height rather than directly overhead. Extra waist charm and coral hairpin retained."
+ },
+ "imported": "2026-12-25"
+}

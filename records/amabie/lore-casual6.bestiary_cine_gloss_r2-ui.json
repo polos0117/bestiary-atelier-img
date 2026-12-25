@@ -1,0 +1,97 @@
+{
+ "atelier": "bestiary",
+ "card": "amabie",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "amabie_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "6921d0d512d5e3068731ba384ab1a518536ecbe6dd6128c9d268cfbc836f7372",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "fit": "oversized",
+   "acc": "hair_scarf",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "playground",
+  "ofam": "active",
+  "item": "ac_dance_set",
+  "posture": "seesaw_sit",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "seesaw_both",
+  "left": "seesaw_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "commute_pm",
+  "moment": "balloon_string",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "tonal",
+  "shade": "tonal_grey",
+  "denier": "d40",
+  "expr": "wistful",
+  "preset": "seesaw_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "amabie_lore_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — amabie, the shining sea-prophet of old Higo Province, who foretold six good harvests and asked only that her picture be drawn and shown, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a neighbourhood playground in the late afternoon — swings, a slide, a seesaw and a climbing frame over soft rubber ground, benches around the edge.\nPeople: no one else is in the scene — the playground is empty around her; no children or other people anywhere.\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a cropped wrap top over high-waisted dance leggings with leg warmers — in layered greys — dove, slate and charcoal, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with matte, smooth performance fabric, a relaxed oversized fit and a printed scarf tied as a headband, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on one end of a seesaw, that end low, her feet planted to push off.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, her face in profile too — only her eyes turn toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands grip the handle of the seesaw in front of her.\nGAZE: she looks into the camera.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a clean powdered base, a thin brown line and natural light rose lips; skin marks: a diamond-shaped pale birthmark on her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her amabie traits stay exactly as in the attached image — faint, smooth diamond-shaped scales, pearly and small, running only along the outer sides of her waist and shins; and the last hand-width of her hair glowing softly like night surf. Her skin is a natural human tone, she has two human legs and feet, and her face with its human mouth stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her likeness — a small folded paper with a simple ink drawing of a long-haired sea creature, tucked in a sea-jade case strung with one coral bead) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, three legs, a fish tail, gills, webbed hands, a seaweed body.",
+ "date": "2026-12-25",
+ "record": "records/amabie/lore-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10917,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "cc33a10ea14c11c8f02f8bb2b0badefc55fe3d4c7eeb3cfd127ce1963aac88ae",
+  "ref_sha256": "6921d0d512d5e3068731ba384ab1a518536ecbe6dd6128c9d268cfbc836f7372",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "original_source": "/workspace/scratch/771a7d289ac9/generated_images/exec-4ff869de-2326-4130-aecd-575b104605c8.png",
+  "original_png_sha256": "cc33a10ea14c11c8f02f8bb2b0badefc55fe3d4c7eeb3cfd127ce1963aac88ae",
+  "staged_png_sha256": "cc33a10ea14c11c8f02f8bb2b0badefc55fe3d4c7eeb3cfd127ce1963aac88ae",
+  "ref_sent": {
+   "path": "/workspace/scratch/771a7d289ac9/bestiary-atelier/pack/amabie/lore-3.png",
+   "sha256": "c050a628b596e59b0377101bd7e9ba769a1ec2a940e5ce351b6a611a746b9817"
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — amabie, the shining sea-prophet of old Higo Province, who foretold six good harvests and asked only that her picture be drawn and shown, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a neighbourhood playground in the late afternoon — swings, a slide, a seesaw and a climbing frame over soft rubber ground, benches around the edge.\nPeople: no one else is in the scene — the playground is empty around her; no children or other people anywhere.\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a cropped wrap top over high-waisted dance leggings with leg warmers — in layered greys — dove, slate and charcoal, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with matte, smooth performance fabric, a relaxed oversized fit and a printed scarf tied as a headband, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on one end of a seesaw, that end low, her feet planted to push off.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, her face in profile too — only her eyes turn toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands grip the handle of the seesaw in front of her.\nGAZE: she looks into the camera.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a clean powdered base, a thin brown line and natural light rose lips; skin marks: a diamond-shaped pale birthmark on her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her amabie traits stay exactly as in the attached image — faint, smooth diamond-shaped scales, pearly and small, running only along the outer sides of her waist and shins; and the last hand-width of her hair glowing softly like night surf. Her skin is a natural human tone, she has two human legs and feet, and her face with its human mouth stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her likeness — a small folded paper with a simple ink drawing of a long-haired sea creature, tucked in a sea-jade case strung with one coral bead) — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beak, three legs, a fish tail, gills, webbed hands, a seaweed body.",
+  "submitted_prompt_sha256": "b324d30ccd6d70c0c939862049cb526e9b22c5bcc0a984800636fecfc8928326",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "registered_size": [
+   1024,
+   1536
+  ],
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Seesaw and wrist balloon string visible. Body and face in three-quarter view rather than strict profile; balloon itself extends outside frame. Original preserved."
+ },
+ "imported": "2026-12-25"
+}
