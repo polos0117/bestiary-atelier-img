@@ -1,0 +1,41 @@
+{
+ "creature": "ungaikyo",
+ "ko": "운외경",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "ours1",
+ "sil": "karaori_hakama",
+ "hair": "long_loose",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the ungaikyo, the mirror beyond the clouds drawn by Toriyama Sekien, an old truth-showing mirror that woke and began to walk, reimagined as an adult woman — the hundred-year-old mirror of a lord's storehouse, walking the corridors on a full-moon night to see what each old treasure truly is.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: stiff brocade, glazed black satin, polished bronze and lacquer.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large deep murasaki-purple doe eyes with a soft lower lid, fully open with the iris clearly visible; thick, straight brows, a gently sloped nose with a soft, natural tip, soft mauve-pink lips with a softly M-shaped upper lip; a tiny beauty mark below the left corner of her mouth; pale skin with a cool, polished moonlight sheen.\nMakeup: a white-powdered base, a thin wash of purple at the outer corners of her eyes and a soft mauve-pink lip.\nBody and hair: a statuesque, tall figure with a long neck, gracefully broad shoulders and full curves, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, level shoulders and still, precise hands; lacquer-black hair as smooth as a polished surface, with one clean sheen of mirror-silver sliding along it, worn long and loose down her back, with light, wispy bangs, a black lacquer comb inlaid with a thin silver crescent.\nSkin marks: a small round pale mark like a moon at the nape of her neck — flat on the skin.\nMirror spirit traits, part of her own body: a thin ring of silver around each iris, like the rim of a mirror; and pale cloud patterns that surface on the backs of her hands with a soft mirror-like sheen. Her skin is a natural human tone and her face stays entirely human.\nPersonality: teasing, observant and incurably honest — she cannot let a lie pass, but she always tells the truth with a wink.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the silver rings in her irises and the faint cloud patterns on her hands are the only unusual parts.\n\n3. COSTUME AND EQUIPMENT — EDO JAPAN\nSilhouette: a stiff brocade outer robe folded open wide at the neck and shoulders over very long, full divided trousers whose hems trail on the floor.\nCostume: an Edo-period noble household's dress for a moonlit night — a stiff outer layer of murasaki brocade woven with silver cloud scrolls and round mirrors, under-layers in moon-yellow and white at the collar, trailing hem-cloth of black silk satin glazed like lacquer, a twisted purple tie-cord with long tassels and white split-toed socks.\nColours: murasaki purple, lacquer black, moon yellow, mirror silver, with small accents of cloud white.\nExposure (bold): the brocade pushed open wide from both bare shoulders, the top open at both sides from the underarm, showing the side curve of her bust, no cleavage line, and a glimpse of one bare calf where the long hems part. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the upstairs corridor of a daimyo's storehouse in Edo-period Japan: camphor chests with iron corners, black-lacquer mirror stands draped in silk, a rolled folding screen, a small barred window thrown open and a full moon coming out from behind torn cloud.\nPower: coins of reflected light drift over the walls although nothing is moving.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding up a round bronze hand mirror that reflects only the moon and a strand of cloud, her left hand drawing its purple silk cover aside by the cord, clear, level eyes and a small knowing closed-lip smile.\nLight: one broad beam of cold moonlight through the window, a round patch of light thrown by the mirror onto the beams and deep violet shadow around the chests.\nComposition: her whole figure from the top of her head to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tanuki, fox, moth or other animal. No captions, lettering, logo, watermark or frame border. Edo-period Japanese clothing, lacquer and storehouse interiors only — no shrine ritual, nothing modern, no readable letters; every mirror shows only light, moon or cloud, never a face.\nAvoid: a face or figure inside a mirror, a mirror for a head, cracked skin, a sticking-out tongue, a tanuki, a glass body, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "file": "ungaikyo_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "ours1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "13e8aa3133e597606396a4c4e3e53a5dd58ba03bb288bdd887d7280cde0309c8",
+  "webp": {
+   "quality": 90
+  },
+  "selected_candidate": 1,
+  "tool": "image_gen.imagegen",
+  "regenerated": false,
+  "retries": [
+   {
+    "result": "blocked",
+    "stage": "output"
+   },
+   {
+    "result": "success",
+    "same_prompt": true
+   }
+  ],
+  "visual_review": "Selected original preserved. Black hair, purple mirror-cloud brocade, hand mirror showing moon and cloud, subtle cloud marks on hands. The planned divided trailing trousers appear as a long satin skirt, and the left hand holds hanging brocade rather than clearly opening a separate mirror cover. No regeneration."
+ },
+ "imported": "2026-12-25"
+}
