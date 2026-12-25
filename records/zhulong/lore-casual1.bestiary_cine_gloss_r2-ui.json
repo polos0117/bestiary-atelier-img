@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "zhulong",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "zhulong_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "b987cd79bf4bbcbe7bd8ad81dd79576adb2604ef61bca8db091f222516a52040",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "ul_underpass",
+  "ofam": "costume",
+  "item": "ballroom_gown",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "top",
+  "right": "prop",
+  "left": "lap",
+  "use": "phone_look",
+  "legs": "cross_legs",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "winter",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "lifeMust": true,
+  "expr": "relieved",
+  "preset": "chair_cross_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "hide": true,
+  "wcol": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an underground pedestrian passage at night",
+   "layout": "at the foot of the stairs",
+   "details": [
+    "humming fluorescent tubes",
+    "late commuters hurrying past"
+   ]
+  }
+ },
+ "file": "zhulong_lore_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Zhulong, the crimson Torch Dragon of the Classic of Mountains and Seas, whose open eyes make day and whose breath turns the seasons, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an underground pedestrian passage at night, at the foot of the stairs — humming fluorescent tubes and late commuters hurrying past.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a flowing ballroom gown with a fitted bodice; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — midnight navy as the dominant colour, with cinnabar-red, antique gold trim and small accents of frost-white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: seated on a chair.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; head turned so the tip of her nose points toward the left of the frame; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds a smartphone at chest height, screen toward her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: heat-flushed cheeks, a sheer orange wash on the lids, a soft apricot-rose lip; skin marks: a small red birthmark like a candle flame on her left shoulder blade, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a soft fringe or a silk band covers the slim gold line on her forehead, and a high-backed top hides the pale red scale pattern on her shoulders. Her zhulong traits stay tucked away out of sight except one small giveaway: whenever she closes her eyes for more than a moment, every light in the room goes dim. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her shutter lamp — a thumb-sized bronze lamp with two lids that stay half closed, on a cord half gold and half navy) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a third eye, dragon horns, antlers, whiskers, a snake tail or serpent body, slit pupils, flames on her skin, clouds under her feet.",
+ "date": "2026-12-25",
+ "record": "records/zhulong/lore-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 10905,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "tool": "image_gen",
+  "original_source": "/workspace/scratch/cfdaa5744f47/generated_images/exec-dde28f42-fa84-4c6a-b11e-42926ecce993.png",
+  "png_sha256": "ea8b94a16a1888e92c3e062c2ff8fcb94ada9ca253ff94be13691855332e621e",
+  "ref_sha256": "b987cd79bf4bbcbe7bd8ad81dd79576adb2604ef61bca8db091f222516a52040",
+  "ref_sent": {
+   "path": "/workspace/scratch/cfdaa5744f47/bestiary-atelier/pack/zhulong/lore-3.png",
+   "sha256": "8ee25ffc6d4ff9e678108cb2f54b089f7ae66a8d8b1481d3e481f6d02a49c861"
+  },
+  "submitted_prompt_sha256": "44f9276bdbfbfc34a4e3dcde3c15df561e500233e09647d05552df459d3227a5",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Zhulong, the crimson Torch Dragon of the Classic of Mountains and Seas, whose open eyes make day and whose breath turns the seasons, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an underground pedestrian passage at night, at the foot of the stairs — humming fluorescent tubes and late commuters hurrying past.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a flowing ballroom gown with a fitted bodice; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — midnight navy as the dominant colour, with cinnabar-red, antique gold trim and small accents of frost-white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: seated on a chair.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; head turned so the tip of her nose points toward the left of the frame; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds a smartphone at chest height, screen toward her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: heat-flushed cheeks, a sheer orange wash on the lids, a soft apricot-rose lip; skin marks: a small red birthmark like a candle flame on her left shoulder blade, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — a soft fringe or a silk band covers the slim gold line on her forehead, and a high-backed top hides the pale red scale pattern on her shoulders. Her zhulong traits stay tucked away out of sight except one small giveaway: whenever she closes her eyes for more than a moment, every light in the room goes dim. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her shutter lamp — a thumb-sized bronze lamp with two lids that stay half closed, on a cord half gold and half navy) — a small charm hanging from her bag — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a third eye, dragon horns, antlers, whiskers, a snake tail or serpent body, slit pupils, flames on her skin, clouds under her feet.",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "regenerated": false,
+  "normalization": "Proportional resize without crop; original unchanged",
+  "visual_review": "Seated phone use preserved; camera closer and near eye level rather than overhead. Forehead mark hidden; shoulder scales mostly hidden. Dress retains more reference costume trim than requested."
+ },
+ "imported": "2026-12-25"
+}
