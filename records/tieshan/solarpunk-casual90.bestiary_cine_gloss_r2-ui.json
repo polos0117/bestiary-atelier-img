@@ -1,0 +1,86 @@
+{
+ "atelier": "bestiary",
+ "card": "tieshan",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "tieshan_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "33772e5efc5802d61d29b7f8446ddbf0386525adc102f7420baf5ce3b5997fe5",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_turbine_meadow",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "own": "solarpunk",
+  "placeText": "a breezy meadow of slender turbines above a solarpunk city — timber masts, leaf-shaped test sails and long grass bending in waves",
+  "ownProp": "a small leaf-shaped test sail",
+  "light": "side",
+  "depth": "deep",
+  "expr": "relieved",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a wind-architect look fitted to her body — a flame-orange linen halter top tied above a bare waist, short plantain-green shorts, a tool belt and flat trail shoes",
+  "scene": "she adjusts the ribs of a small leaf-shaped test sail with both hands before it goes up its mast",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "tieshan_solarpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — Iron Fan Princess of Journey to the West, proud mistress of Plantain Cave, whose great leaf fan puts out the Flaming Mountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: a breezy meadow of slender turbines above a solarpunk city — timber masts, leaf-shaped test sails and long grass bending in waves.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a wind-architect look fitted to her body — a flame-orange linen halter top tied above a bare waist, short plantain-green shorts, a tool belt and flat trail shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a small leaf-shaped test sail — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she adjusts the ribs of a small leaf-shaped test sail with both hands before it goes up its mast\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: sun-fresh skin, a soft brick flush and a sheer light brick-rose lip; skin marks: a fine-line plantain leaf tattoo on her left shoulder blade, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a light crown of pale green bio-glass shaped as two plantain leaves, one still half rolled) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a plantain-leaf fan as tall as she is) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon face, fangs, horns, an ox face, green or red skin, leaves growing from her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-25",
+ "record": "records/tieshan/solarpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "바람 돛 설계사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "tool": "image_gen",
+  "original_source": "/workspace/scratch/01e2b932fcc8/generated_images/exec-a9442b5e-dadd-4921-8237-396d3219c378.png",
+  "png_sha256": "eda480b8a0aa866bb0550c45705cf323fc078b44a115c2dac20c65e00b9d016e",
+  "ref_sha256": "33772e5efc5802d61d29b7f8446ddbf0386525adc102f7420baf5ce3b5997fe5",
+  "ref_sent": {
+   "path": "/workspace/scratch/01e2b932fcc8/bestiary-atelier/pack/tieshan/solarpunk-2.png",
+   "sha256": "0a4b9decd20ab6d14d1619633d0b073b435f4710c4ed6c3a95998c1a64bcb2b4"
+  },
+  "submitted_prompt_sha256": "785f5208a31c061dfe6532b99283e1cde647bcbd6353a2371662e6d8dbca60d5",
+  "submitted_prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — Iron Fan Princess of Journey to the West, proud mistress of Plantain Cave, whose great leaf fan puts out the Flaming Mountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: a breezy meadow of slender turbines above a solarpunk city — timber masts, leaf-shaped test sails and long grass bending in waves.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a wind-architect look fitted to her body — a flame-orange linen halter top tied above a bare waist, short plantain-green shorts, a tool belt and flat trail shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a small leaf-shaped test sail — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\nScene note: she adjusts the ribs of a small leaf-shaped test sail with both hands before it goes up its mast\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: sun-fresh skin, a soft brick flush and a sheer light brick-rose lip; skin marks: a fine-line plantain leaf tattoo on her left shoulder blade, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a light crown of pale green bio-glass shaped as two plantain leaves, one still half rolled) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a plantain-leaf fan as tall as she is) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a demon face, fangs, horns, an ox face, green or red skin, leaves growing from her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "regenerated": false,
+  "normalization": "Proportional resize without crop; original unchanged",
+  "visual_review": "Same adult woman in an orange halter and green shorts working with both hands on a leaf-shaped test sail in a frosty wind-sail meadow at night. The sail is larger than the planned small test piece; original retained without regeneration."
+ },
+ "imported": "2026-12-25"
+}
