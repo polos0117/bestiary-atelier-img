@@ -1,0 +1,85 @@
+{
+ "atelier": "bestiary",
+ "card": "girtablilu",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "girtablilu_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "419bec0aa7a85203891cc0a749d24342a2a84b18676dbe1303ec376e9b8b9c1f",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_solarpunk_turbine_meadow",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "summer",
+  "own": "solarpunk",
+  "placeText": "a hillside control point above a desert solarpunk energy field — rows of slim mirrors, tall white turbines and rose-coloured mountains",
+  "ownProp": "a small round signal mirror",
+  "light": "back",
+  "expr": "candid",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a field-operator look fitted to her body — a cream canvas halter top with a bare back, short lapis-blue linen shorts, a jointed ceramic belt and flat sandals",
+  "scene": "she raises a small round signal mirror in one hand, catching the first ray to wake the field",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "girtablilu_solarpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — scorpion-woman of the Epic of Gilgamesh, who keeps the gate of the sun at Mount Mashu and saw at one glance what the hero was made of, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: a hillside control point above a desert solarpunk energy field — rows of slim mirrors, tall white turbines and rose-coloured mountains.\nSeason: high summer — a hot, close night, the air still warm from the day.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a field-operator look fitted to her body — a cream canvas halter top with a bare back, short lapis-blue linen shorts, a jointed ceramic belt and flat sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a small round signal mirror up beside her face; it is all she holds.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\nScene note: she raises a small round signal mirror in one hand, catching the first ray to wake the field\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: clean sun-warm skin, a soft brick flush and a natural rose-beige lip; skin marks: a fine-line sun-between-two-peaks tattoo on her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a light crown of bronze-toned bio-ceramic shaped as a gate between two peaks, a red glass sun set in the gap) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a segmented whip-sword) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a scorpion face, mandibles, extra eyes, all-black insect eyes, a beard, a shell on her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-25",
+ "record": "records/girtablilu/solarpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "거울 밭 새벽 운전원",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "53af0677cb2e72a8dec6460d1dc4770a001eaed88dd019a6a5c5bbdbadbe53b5",
+  "ref_sha256": "419bec0aa7a85203891cc0a749d24342a2a84b18676dbe1303ec376e9b8b9c1f",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "original_source": "/workspace/scratch/8b9df9877b3f/generated_images/exec-f7a1b850-7ec6-477f-98ec-42ad0ac6ef92.png",
+  "original_png_sha256": "02397388ae033b23af87c8915c63a7b32c1bc418b1e7af8c551f981d8322e8de",
+  "ref_sent": {
+   "path": "/workspace/scratch/8b9df9877b3f/bestiary-atelier/pack/girtablilu/solarpunk-2.png",
+   "sha256": "e4250f43f2e7960098e42db95e822eb9a6d7aae323d772062d966ab918767c2c"
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — scorpion-woman of the Epic of Gilgamesh, who keeps the gate of the sun at Mount Mashu and saw at one glance what the hero was made of, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below. At night the city stays calm, safe and welcoming: clear warm lamplight, softly glowing planters and lit windows among the greenery — hopeful, never grim or neon.\n\nPlace: a hillside control point above a desert solarpunk energy field — rows of slim mirrors, tall white turbines and rose-coloured mountains.\nSeason: high summer — a hot, close night, the air still warm from the day.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a field-operator look fitted to her body — a cream canvas halter top with a bare back, short lapis-blue linen shorts, a jointed ceramic belt and flat sandals, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a small round signal mirror up beside her face; it is all she holds.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\nScene note: she raises a small round signal mirror in one hand, catching the first ray to wake the field\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: clean sun-warm skin, a soft brick flush and a natural rose-beige lip; skin marks: a fine-line sun-between-two-peaks tattoo on her left shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a light crown of bronze-toned bio-ceramic shaped as a gate between two peaks, a red glass sun set in the gap) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a segmented whip-sword) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a scorpion face, mandibles, extra eyes, all-black insect eyes, a beard, a shell on her face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+  "submitted_prompt_sha256": "300ed0964a9ea90fa9fab18d969621aeafbb609dcdb1620bfba0829da6730256",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Signal mirror beside her face, halter top and shorts at a night-time energy field. Bright glint in the mirror illustrates the source scene note despite the fixed past-midnight sky; original preserved.",
+  "normalization": "Proportional resize without crop; original unchanged"
+ },
+ "imported": "2026-12-25"
+}
