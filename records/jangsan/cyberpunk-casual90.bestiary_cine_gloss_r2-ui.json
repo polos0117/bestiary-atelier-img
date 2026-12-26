@@ -1,0 +1,87 @@
+{
+ "atelier": "bestiary",
+ "card": "jangsan",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jangsan_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "020aa674972a2699693dfca0145f62a6dd60eca6a082078efdc98b3baa2bc916",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_sky_balcony",
+  "ofam": "workwear",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "rail",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "commute_pm",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "own": "cyberpunk",
+  "placeText": "a planted balcony outside a small broadcast booth high above a megacity — cables taped along the rail, a folding stool and blurred city lights far below",
+  "ownProp": "a silver hand microphone",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "half_smile",
+  "preset": "counter_cup",
+  "prop": "0",
+  "outfit": "a late-night host look fitted to her body — a cropped white fuzzy cardigan open over an ash-pink bra top, a short pine-green skirt and platform boots",
+  "scene": "on a break between calls she leans at the rail with a silver microphone in one hand, turning it over and thinking about the last caller",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "jangsan_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Jangsan Beom, the white long-haired mimic of a modern Korean urban legend, who calls from Mount Jangsan in borrowed voices, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a planted balcony outside a small broadcast booth high above a megacity — cables taped along the rail, a folding stool and blurred city lights far below.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a late-night host look fitted to her body — a cropped white fuzzy cardigan open over an ash-pink bra top, a short pine-green skirt and platform boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a silver hand microphone at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: on a break between calls she leans at the rail with a silver microphone in one hand, turning it over and thinking about the last caller\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a glassy base, a wash of cool pink across the lids, a sheer mauve-pink lip; skin marks: a faint waveform light tattoo running along her right collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver ear-clip headset from which a sheet of fine white light-fibre fur falls over one side of her hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of silver claw gauntlets) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a tiger face, tiger ears, whiskers, stripes on her face, fur on her face, slit pupils, fangs, animal ears or a tail on her.",
+ "date": "2026-12-26",
+ "record": "records/jangsan/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "심야 상담 전화 진행자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e073206a1d4f4b9021575d6405be16f7911ca382d1c440968b9ba06cbbcb7582",
+  "ref_sha256": "020aa674972a2699693dfca0145f62a6dd60eca6a082078efdc98b3baa2bc916",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "f00a6440176678eaf4a2b5cfb9ccfb3b7693237b6c3e7b5ad0718c46b3b84c9b",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "registration_transform": "proportional resize without crop",
+  "input_reference": {
+   "file": "cyberpunk-2.png",
+   "sha256": "dd38edd437dfff2a1eaf56d73438840363d5e831ae26955ed0964ebcd158fcea",
+   "kind": "selected original PNG"
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Jangsan Beom, the white long-haired mimic of a modern Korean urban legend, who calls from Mount Jangsan in borrowed voices, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a planted balcony outside a small broadcast booth high above a megacity — cables taped along the rail, a folding stool and blurred city lights far below.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, icy-blue sky and sharp cold light.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a late-night host look fitted to her body — a cropped white fuzzy cardigan open over an ash-pink bra top, a short pine-green skirt and platform boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a silver hand microphone at chest height; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: on a break between calls she leans at the rail with a silver microphone in one hand, turning it over and thinking about the last caller\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a glassy base, a wash of cool pink across the lids, a sheer mauve-pink lip; skin marks: a faint waveform light tattoo running along her right collarbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver ear-clip headset from which a sheet of fine white light-fibre fur falls over one side of her hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of silver claw gauntlets) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a tiger face, tiger ears, whiskers, stripes on her face, fur on her face, slit pupils, fangs, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "e63b4c194ff0ed2ad9f3bc4ba22e2aff46fbf914438089b5a6656f415b86a7e0",
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Original retained. Profile host portrait with handheld microphone and other hand on rail. Slightly more torso and skirt shown than waist-up framing; another studio microphone remains in the background. Snow and flowering branches coexist. No regeneration."
+ },
+ "imported": "2026-12-26"
+}
