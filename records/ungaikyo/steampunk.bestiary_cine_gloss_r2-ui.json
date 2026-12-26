@@ -1,0 +1,43 @@
+{
+ "creature": "ungaikyo",
+ "ko": "운외경",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "tailcoat",
+ "hair": "back_braid",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the ungaikyo, the mirror beyond the clouds drawn by Toriyama Sekien, an old truth-showing mirror that woke and began to walk, reimagined as an adult woman — a keeper of a steam-powered theatre illusion vault, exposing false backdrops with a clockwork mirror before the curtain rises.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: brushed silver returns cool glints, violet silk holds a soft sheen, brass mechanisms catch warm pinpoints and black lacquer reflects narrow ribbons of light.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face; no facial lines.\nFace: a gently long oval face with a slender jaw; large, wide-set clear midnight-blue eyes, fully open with the iris clearly visible; faint, pale brows; a small nose with an upturned tip; thin light pink lips with a defined cupid's bow; fair skin with a neutral, softly powdered finish.\nMakeup: muted champagne eyelid shimmer, a soft rose cheek wash and light pink lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slim, level shoulders and still, precise hands; muted copper-orange hair as smooth as a polished surface, with one clean sheen of pearl white sliding along it, woven into a single long braid down her back, swept back off her forehead, a pair of thin silver spectacle chains used as a hair tie.\nSkin marks: a fine tattooed circle on the inside of her right wrist — flat on the skin.\nCreature motif, worn rather than grown: a black lacquer mirror-stand comb bearing a tiny round bronze lens inside a crescent silver frame; a folded plum silk mirror-cover stole attached with silver gear clasps across one shoulder, the long purple cords looped neatly at her waist. Her weapon carries the third sign: a mirror halberd with a round cloud-and-moon bronze mirror encircled by a crescent blade, a black lacquer shaft and exposed brass tilt gears beneath the rim. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: teasing, observant and incurably honest — she cannot let a lie pass, but she always tells the truth with a wink.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a cropped tailcoat with long split tails, a waistcoat-corset and a short ruffled skirt with thigh-high stockings.\nDetails: black velvet edged in pale lilac piping, plum silk jacquard cloud medallions, polished silver frog fasteners and small brass lens bezels stitched along the cuffs.\nColours: lacquer black and pale lilac with plum silk lining, silver trim and tiny cream highlights.\nExposure (bold): the waistcoat-corset cut into a deep neckline with natural cleavage, bare arms, the ruffled skirt short over bare thighs above the stockings. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the empty backstage illusion vault of a grand steam-age theatre, with rolled cloud backdrops, rope pulleys, brass lighting shutters and wheeled mirror frames covered in dark cloth, a narrow stage entrance glowing beyond.\nPower: hairline cracks and hidden repairs glow faintly wherever her light passes.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand holding the mirror halberd vertically beside her boot, her right hand drawing back one corner of a dark velvet mirror cover; attentive open eyes and a faint amused closed-lip smile.\nLight: warm stage footlights reflecting across silver fittings, cool violet skylight on her braid and a thin amber rim from the stage doorway.\nComposition: her whole figure from the top of her mirror comb to both feet inside the frame with clear margins, about four-fifths of the image height, her complete mirror weapon and both hands kept comfortably inside the image; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, tanuki, fox, moth or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a second face inside a mirror, a face made of glass, cracked or mirrored skin, a sticking-out tongue, a tanuki face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a keeper of a steam-powered theatre illusion vault, exposing false backdrops with a clockwork mirror before the curtain rises.",
+ "person": {
+  "face_shape": "long",
+  "eyes": "wide_set",
+  "brows": "faint",
+  "nose": "upturned",
+  "lips": "thin_bow",
+  "eye_color": "clear midnight-blue",
+  "lip": "light pink",
+  "hair": {
+   "main": "muted copper-orange",
+   "accent": "pearl white"
+  }
+ },
+ "makeup": "muted champagne eyelid shimmer, a soft rose cheek wash and light pink lips",
+ "expression": "attentive open eyes and a faint amused closed-lip smile",
+ "file": "ungaikyo_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "44b27b1a2cca14d392193b6d992a7a12ed0861f84cf15348be38eccbb6eb5cbe",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-26"
+}
