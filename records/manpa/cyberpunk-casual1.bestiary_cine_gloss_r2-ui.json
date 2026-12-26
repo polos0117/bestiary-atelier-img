@@ -1,0 +1,107 @@
+{
+ "atelier": "bestiary",
+ "card": "manpa",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "manpa_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "26eae13b14d62d6e29c6074b51593a59b3a411a805a165979511028e2aee2e42",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain",
+   "placement": "piping"
+  },
+  "era": "now",
+  "place": "wd_cyberpunk_hover_ferry",
+  "ofam": "traditional",
+  "item": "hanbok_formal",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "top",
+  "right": "edge_brace_both",
+  "left": "edge_brace_both",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "event": "mps_storm_boat",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "lifeMust": true,
+  "expr": "determined",
+  "preset": "edge_brace",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "glow_choker",
+   "chrome_nails"
+  ],
+  "vary": 3,
+  "placeParts": {
+   "core": "a hover-ferry crossing the black bay",
+   "details": [
+    "bench seats",
+    "a cabin window"
+   ]
+  }
+ },
+ "file": "manpa_cyberpunk_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Manpasikjeok, the Silla flute that calms ten thousand waves, cut from a sea-borne bamboo that split by day and closed by night, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a hover-ferry crossing the black bay — bench seats and a cabin window.\nEVENT — the picture is about this instant, caught mid-way: boats are still out beyond the bar and the sea has turned ugly, so she has run to the very end of the pier with her two half-staves, clapped them into one and set it to the wind; a smooth lane is unrolling across the waves.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a formal Korean hanbok — short jeogori with goreum bow and white dongjeong collar over a full high-wrapped chima; not hanfu, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. Small touches of her world: a thin glowing choker and chrome-tipped nails. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a belt of square black jade-like resonator plaques joined by silver links) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a luminous sheer base, a fine violet lash line, a faint rose cheek tint and soft rose-pink lips; skin marks: narrow ring tattoos of green light spaced along her right forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a forked headset spine of green light-tube, two thin stems that split over her hair and rejoin at a single point of light) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of split-bamboo half-staves) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a belt of square black jade-like resonator plaques joined by silver links) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the first small lamp swings into the calm lane — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wooden or bamboo face, bark on her face, leaves growing from her skin, green face skin, animal ears or a tail on her.",
+ "date": "2026-12-26",
+ "record": "records/manpa/cyberpunk-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11217,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "f79241e5966a8a86769f1e40fe9cb1d54c960bca7b936dccca33ab28dc5cdad2",
+  "ref_sha256": "26eae13b14d62d6e29c6074b51593a59b3a411a805a165979511028e2aee2e42",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "27a3f9ad9276e7b9db9d6fe54a740757a9878293af6c5eb0a7053a9149d9d7b2",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "registration_transform": "proportional resize without crop",
+  "input_reference": {
+   "file": "cyberpunk-5.png",
+   "sha256": "568280472bb6ccba7f8c51a57faed609cd1fb95e35124746c600573c6781b05d",
+   "kind": "selected original PNG"
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Manpasikjeok, the Silla flute that calms ten thousand waves, cut from a sea-borne bamboo that split by day and closed by night, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a hover-ferry crossing the black bay — bench seats and a cabin window.\nEVENT — the picture is about this instant, caught mid-way: boats are still out beyond the bar and the sea has turned ugly, so she has run to the very end of the pier with her two half-staves, clapped them into one and set it to the wind; a smooth lane is unrolling across the waves.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a formal Korean hanbok — short jeogori with goreum bow and white dongjeong collar over a full high-wrapped chima; not hanfu, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots. Small touches of her world: a thin glowing choker and chrome-tipped nails. Any print or colour is rendered the way her world makes it — glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a belt of square black jade-like resonator plaques joined by silver links) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a luminous sheer base, a fine violet lash line, a faint rose cheek tint and soft rose-pink lips; skin marks: narrow ring tattoos of green light spaced along her right forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a forked headset spine of green light-tube, two thin stems that split over her hair and rejoin at a single point of light) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of split-bamboo half-staves) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a belt of square black jade-like resonator plaques joined by silver links) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the first small lamp swings into the calm lane — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a wooden or bamboo face, bark on her face, leaves growing from her skin, green face skin, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "2b6c16b0d60969b43829a71dc4672db51214b8c472b7166aa9d0d4315293bcf7",
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Character event takes precedence: she plays the joined flute at a pier rail instead of sitting inside the hover ferry; full-size flute remains despite ordinary off-duty accessory rule, and jade belt resembles world equipment. Three-quarter crop and angled overhead view. Original preserved."
+ },
+ "imported": "2026-12-26"
+}
