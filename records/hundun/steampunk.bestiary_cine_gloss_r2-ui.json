@@ -1,0 +1,46 @@
+{
+ "creature": "hundun",
+ "ko": "혼돈",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "gear_gown",
+ "hair": "updo",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the hundun, the not-yet-shaped one of the oldest Chinese books, lord of the centre, who knows song and dance and spoils every guest, reimagined as an adult woman — the pressure-tuner of a rooftop steam observatory, who sets its wandering weather bells into time.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: brushed copper ribs, lavender silk, pearl enamel and softly worn leather.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; large, round sea-green eyes, fully open with the iris clearly visible; softly arched brows; a small button nose with a rounded tip; small, bow-shaped peach-beige lips; fair skin with a rosy warmth from the boiler heat.\nMakeup: soft green-brown liner, light peach blush and peach-beige lips.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, soft rounded shoulders and a dancer's loose, easy sway; dusty rose-pink hair that never settles into one shape, its loose ends curling round into burnt orange, pinned into an elegant updo, a few strands falling at her neck, with light, wispy bangs, two short braids tied off with valve washers.\nSkin marks: a small inked spiral on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a smooth oval cinnabar enamel mask without openings, clipped beside her temple and clear of her human face, with a brass pressure-release rosette; a waist harness carrying four round-ended leather bellows flaps in paired rows, their seams picked out in orange thread. Her weapon carries the third sign: a wind-sack hammer with an oak handle, inflated orange leather head, bronze valve cage and a little glass chamber of swirling orange mist. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: easygoing, muddling in speech and exact in dance — she answers questions sideways and has a seat ready before anyone knocks.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: an evening gown whose bodice is an open framework of brass ribs and small gears over silk, with a smooth skirt slit high on both sides.\nDetails: lavender silk with circular cloud embroidery, copper seam bindings, pearl enamel valve knobs and small cinnabar tassels.\nColours: mist lavender silk, brushed copper, warm ivory and cinnabar orange accents.\nExposure (bold): the silk beneath the brass ribs cut into a deep neckline with natural cleavage, bare shoulders, both slits open to the upper thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a rooftop weather observatory above a steam-age city, with suspended bronze weather bells, a revolving copper dome, glass wind chambers and distant chimney silhouettes under a pale evening sky.\nPower: the escaping air curls into orange rings that drift in time with the organ.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the hammer handle upright beside her, its inflated head resting on the floor, her left hand turning a copper tuning wheel at waist height; quietly attentive eyes and a gentle, closed-lip smile.\nLight: soft sunset along the copper dome, warm gas lamps at her feet and a pale sky reflection across the silk.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the complete hammer and her boots fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, winged sack creature, dog, bird or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a blank or featureless face, missing eyes or mouth, a mask covering her face, extra eyes, a dog face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the pressure-tuner of a rooftop steam observatory, who sets its wandering weather bells into time.",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "round_large",
+  "brows": "soft_arch",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "sea-green",
+  "lip": "peach-beige",
+  "hair": {
+   "main": "dusty rose-pink",
+   "accent": "burnt orange"
+  }
+ },
+ "makeup": "soft green-brown liner, light peach blush and peach-beige lips",
+ "expression": "quietly attentive eyes and a gentle, closed-lip smile",
+ "file": "hundun_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "2cf6985219d40e236cc40d310fdb1dedd8c6c2bd8d6440ab1cb68d56770d721f",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 5,
+  "regenerated": false,
+  "visual_review": "사용자 선택 5번 gpt1 원본 그대로. 관측소·전신·두 팔·두 손과 바람자루 망치 표현. 머리 가면·허리 표지는 생성 모델 해석을 유지."
+ },
+ "imported": "2026-12-26"
+}
