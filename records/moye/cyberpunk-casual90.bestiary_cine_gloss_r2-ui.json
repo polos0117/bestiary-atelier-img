@@ -1,0 +1,86 @@
+{
+ "atelier": "bestiary",
+ "card": "moye",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "moye_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "6806aec972445634ac5408257c48d240fd2dc2ab1a3980c205119d5e431b99c3",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_cyberpunk_mod_shop",
+  "ofam": "workwear",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "dawn",
+  "season": "summer",
+  "own": "cyberpunk",
+  "placeText": "a glass-fronted booth in a stacked night market — a miniature furnace, drawers of coloured metal powder, a rack of gleaming nail tips and a white ring lamp",
+  "ownProp": "a fine brush and a bronze nail plate",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "expr": "confident",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "a metal-artist look fitted to her body — a cropped black mesh top over a teal bra top, short grey-blue utility shorts, a tool harness and platform boots",
+  "scene": "sitting sideways on her stool under the ring lamp she brushes liquid bronze onto a tiny nail plate, one hand painting and the other holding the peg",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "moye_cyberpunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Moye, the woman swordsmith of ancient Wu who cut her hair and nails into the cold furnace, and the sword that bears her name, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glass-fronted booth in a stacked night market — a miniature furnace, drawers of coloured metal powder, a rack of gleaming nail tips and a white ring lamp.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a metal-artist look fitted to her body — a cropped black mesh top over a teal bra top, short grey-blue utility shorts, a tool harness and platform boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a fine brush and a bronze nail plate — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: sitting sideways on her stool under the ring lamp she brushes liquid bronze onto a tiny nail plate, one hand painting and the other holding the peg\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a soft satin base, fine grey eyeliner, pale apricot cheeks and pale peach balm; skin marks: a teal light tattoo of three ripples on the inside of her right wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a bronze hairpin in the form of an oval sword guard with a glowing rim, one short lock bound to it with red wire) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (the sword Moye) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, metal skin on her face, a mask, cracks on her face, glowing eyes, animal ears or a tail on her.",
+ "date": "2026-12-26",
+ "record": "records/moye/cyberpunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "야시장 금속 손톱 장인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "41d2506bf4e588b81809967b5fb280aa0c54e4f60678bf03f303c06917aa7995",
+  "ref_sha256": "6806aec972445634ac5408257c48d240fd2dc2ab1a3980c205119d5e431b99c3",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "e51dfd63039e1f1671464e5fa4329b3b5a7f2814b4cc1aaec5eddda901d957d0",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "registration_transform": "proportional resize without crop",
+  "input_reference": {
+   "file": "cyberpunk-6.png",
+   "sha256": "1bd69104e011302a51735a0c3ffb028d43c2f8d9ddd472a7932c83d9186a426e",
+   "kind": "selected original PNG"
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Moye, the woman swordsmith of ancient Wu who cut her hair and nails into the cold furnace, and the sword that bears her name, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glass-fronted booth in a stacked night market — a miniature furnace, drawers of coloured metal powder, a rack of gleaming nail tips and a white ring lamp.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a metal-artist look fitted to her body — a cropped black mesh top over a teal bra top, short grey-blue utility shorts, a tool harness and platform boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a fine brush and a bronze nail plate — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: sitting sideways on her stool under the ring lamp she brushes liquid bronze onto a tiny nail plate, one hand painting and the other holding the peg\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a soft satin base, fine grey eyeliner, pale apricot cheeks and pale peach balm; skin marks: a teal light tattoo of three ripples on the inside of her right wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a bronze hairpin in the form of an oval sword guard with a glowing rim, one short lock bound to it with red wire) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (the sword Moye) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, metal skin on her face, a mask, cracks on her face, glowing eyes, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "34ea1c5b60401f7d6cf2e38f674b83913a25aa086fc515bf0e33da65d196b6a3",
+  "retries": [],
+  "regenerated": false,
+  "visual_review": "Two connected arms, brush and small metal nail plate on peg clearly visible; face and body connected naturally. Crossed-leg seated pose, closer crop than above-knee framing and working surface as requested."
+ },
+ "imported": "2026-12-26"
+}

@@ -1,0 +1,46 @@
+{
+ "creature": "moye",
+ "ko": "막야",
+ "world": "cyberpunk",
+ "world_ko": "사이버펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "corset_trousers",
+ "hair": "bob",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Moye, the woman swordsmith of ancient Wu who cut her hair and nails into the cold furnace, and the sword that bears her name, reimagined as an adult woman — a contract witness checking matched blade signatures in a skybridge arbitration archive.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: oxidized bronze, ceramic insulators, woven conductive fabric and rain-polished steel.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a small, delicate face with a short, softly rounded chin; large, wide-set crimson-red eyes, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; thin pale peach lips with a defined cupid's bow; light warm-ivory skin with a furnace-side flush across the cheeks.\nMakeup: a soft satin base, fine grey eyeliner, pale apricot cheeks and pale peach balm.\nBody and hair: a willowy, long-limbed figure with soft curves — a gentle bust, a slender waist and softly rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, firm, level shoulders and capable forearms softened by smooth curves; dense, straight-grained archive indigo-blue hair, its cut ends and copper orange strands glinting like filed metal, cut into a chin-length bob, swept back off her forehead, thin light-fibre strands glowing at the ends, a crimson wire wrapped five times round one strand.\nSkin marks: a teal light tattoo of three ripples on the inside of her right wrist — flat on the skin.\nCreature motif, worn rather than grown: an oval bronze sword-guard hairpin with two concentric light rings, a short lock fastened to its stem by red wire; a narrow magnetic waist cradle carrying one empty scabbard with a softly pulsing paired-signal sensor. Her weapon carries the third sign: Moye, a broad bronze-alloy sword with flowing water-pattern circuitry moving across its blade. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: sparing with words, stubborn and exact — she trusts her hands more than speeches and never leaves a pair unmatched.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — CYBERPUNK\nSilhouette: a waist-cinching corset vest over wide pleated suit trousers, a long narrow neck scarf and pointed heels.\nDetails: ivory conductive suiting with bronze river-damascene inlays, teal folded pocket tabs, etched copper fasteners and a translucent grey narrow scarf.\nColours: hemp ivory as the dominant colour with muted teal, quench grey-blue and polished copper.\nExposure (bold): the corset vest cut into a deep neckline with natural cleavage, bare shoulders and arms. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a private glass skybridge archive between two megacity towers, vertical drawers of matched metal samples, a floating comparison lens and rain streaming across the high windows above distant traffic.\nPower: iron filings on the ground stand up and lean the same way as her blade.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her left hand supporting the broad sword diagonally downward clear of her legs, her right hand lifting its empty scabbard beside a circular comparison lens; steady observant eyes and a calm closed mouth with a slight softened lift.\nLight: a soft ivory archive lamp defines her face while teal traffic reflections and copper instrument lights separate her silhouette.\nComposition: her whole figure from the top of her hairpin to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the sword and the scabbard completely within the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon or other animal. No captions, lettering, logo, watermark or frame border. No readable text on signs or clothing — glyph-like shapes only.\nAvoid: animal ears, real tails, horns, wings, scales or any fur growing from her body, metal skin on her face, a mask, cracks on her face, glowing eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a contract witness checking matched blade signatures in a skybridge arbitration archive.",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "wide_set",
+  "brows": "straight_thin",
+  "nose": "button",
+  "lips": "thin_bow",
+  "eye_color": "crimson-red",
+  "lip": "pale peach",
+  "hair": {
+   "main": "archive indigo-blue",
+   "accent": "copper orange"
+  }
+ },
+ "makeup": "a soft satin base, fine grey eyeliner, pale apricot cheeks and pale peach balm",
+ "expression": "steady observant eyes and a calm closed mouth with a slight softened lift",
+ "file": "moye_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "1bd69104e011302a51735a0c3ffb028d43c2f8d9ddd472a7932c83d9186a426e",
+  "webp": {
+   "quality": 90
+  },
+  "selected_sheet_number": 6,
+  "regenerated": false,
+  "visual_review": "User selected world sheet 6. Original PNG preserved. Full human figure with two arms and two legs; bronze sword, empty scabbard and sword-guard pin present. Tattoo appears on outer right forearm rather than inner wrist. Blade is left-hand and scabbard right-hand as planned."
+ },
+ "imported": "2026-12-26"
+}
