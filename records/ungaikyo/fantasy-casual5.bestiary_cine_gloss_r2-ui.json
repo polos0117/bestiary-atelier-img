@@ -1,0 +1,127 @@
+{
+ "atelier": "bestiary",
+ "card": "ungaikyo",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "ungaikyo_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "39bd59f0b20561c8f44b2ceb973fd2e94dc5ff2c6db1589c2ee4f4452717a2cd",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_midsummer_green",
+  "ofam": "game_cosplay",
+  "item": "gc_backless__satin_bodycon",
+  "posture": "jump_up",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "commute_pm",
+  "season": "summer",
+  "cityWeather": "shower",
+  "light": "back",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "foreground",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Ajak",
+   "cut": "backless",
+   "round": 1,
+   "outfit": {
+    "key": "gc_backless__satin_bodycon",
+    "design": "cosplay.backless.satin_bodycon",
+    "ko": "등 파인 새틴 홀터 미니",
+    "en": "a fitted satin halter mini dress open at the back down to the waist",
+    "features": [
+     "allure",
+     "heels",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "knowing_smirk",
+  "preset": "jump_up_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a midsummer festival on the town green",
+   "details": [
+    "food stalls",
+    "a fiddler on a barrel"
+   ]
+  }
+ },
+ "file": "ungaikyo_fantasy_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — ungaikyo, the mirror beyond the clouds drawn by Toriyama Sekien, an old truth-showing mirror that woke and began to walk, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a midsummer festival on the town green — food stalls and a fiddler on a barrel.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Ajak from Marvel Comics, reinterpreted as a fitted satin halter mini dress open at the back down to the waist; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Ajak's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: caught at the top of a joyful jump, both feet off the ground and her knees tucked up behind her, hair lifting.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly above, looking down at her; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a small silver ring painted between her collarbones, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a second face inside a mirror, a face made of glass, cracked or mirrored skin, a sticking-out tongue, a tanuki face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-26",
+ "record": "records/ungaikyo/fantasy-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11049,
+  "otherWorlds": {
+   "lore": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "e3e0b188002e46fc6c180375e5238027a547ade5bee48b601a2eb4568d7f03bc",
+  "ref_sha256": "39bd59f0b20561c8f44b2ceb973fd2e94dc5ff2c6db1589c2ee4f4452717a2cd",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "regenerated": false,
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Ajak",
+   "cut": "backless",
+   "round": 1,
+   "outfit": {
+    "key": "gc_backless__satin_bodycon",
+    "design": "cosplay.backless.satin_bodycon",
+    "ko": "등 파인 새틴 홀터 미니",
+    "en": "a fitted satin halter mini dress open at the back down to the waist",
+    "features": [
+     "allure",
+     "heels",
+     "strap"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "source_png_sha256": "e3e0b188002e46fc6c180375e5238027a547ade5bee48b601a2eb4568d7f03bc",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "registration_size": [
+   1024,
+   1536
+  ],
+  "resized_without_crop": false,
+  "visual_review": "Jump retained, figure larger than environmental framing target. Source cosplay recognition and signature item not independently verified; original retained.",
+  "submitted_prompt_sha256": "05386b03510588918b0c254fa78887d42e7aaec335c5da1f9a4bd41eac3ff45d"
+ },
+ "imported": "2026-12-26"
+}
