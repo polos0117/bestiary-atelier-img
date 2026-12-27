@@ -1,0 +1,148 @@
+{
+ "atelier": "bestiary",
+ "card": "minotaur",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "minotaur_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "27b8c9c9d27c5db49d7b14bf80209855a66d378783396c71f401d3dc4091a62f",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_zero_g_pool",
+  "ofam": "game_cosplay",
+  "item": "gc_swim__triangle_bikini",
+  "posture": "underwater_float",
+  "support": "underwater",
+  "frame": "environmental",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "float_drift",
+  "gaze": "camera",
+  "time": "dawn",
+  "season": "autumn",
+  "light": "low_warm",
+  "spot": "low_small",
+  "depth": "deep",
+  "view": "glass_water",
+  "cosplay": {
+   "source": "game",
+   "game": "dead_or_alive_5",
+   "character": "Brad Wong",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__triangle_bikini",
+    "design": "swimwear.triangle_bikini",
+    "ko": "트라이앵글 비키니",
+    "en": "a triangle bikini with slider cups and tie-side bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "triangle_bikini"
+    },
+    "group": "bikini"
+   }
+  },
+  "expr": "curious",
+  "preset": "uw_glass_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "placeParts": {
+   "core": "a zero-g swimming sphere, a great floating globe of water in a padded white chamber",
+   "layout": "on a handrail ring around the globe",
+   "details": [
+    "floating droplets drifting free",
+    "water bottles in a net"
+   ]
+  }
+ },
+ "file": "minotaur_mecha_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — the Minotaur of Crete, called Asterion, the starry one, who lives at the heart of the Labyrinth and knows its every turn, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a zero-g swimming sphere, a great floating globe of water in a padded white chamber, on a handrail ring around the globe — floating droplets drifting free and water bottles in a net.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Brad Wong from Dead or Alive 5, reinterpreted as a triangle bikini with slider cups and tie-side bottoms; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Brad Wong's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: floating fully underwater, suspended weightless in the clear water with her lips gently closed, hair and loose fabric drifting softly around her, a few small bubbles rising from her.\nSUPPORT: the water surrounds her completely — she hangs weightless below the surface, nothing else supports her.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, facing the right of the frame, so her own right side is toward the camera; head turned back over her shoulder; camera at her eye level; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her near arm, on the camera side.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the side away from the camera.\nLEGS: legs drifting loosely apart behind her, toes softly pointed.\nGAZE: she looks into the camera.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a star-shaped link-port glow at the base of her throat, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bull or cow face, a muzzle, a nose ring, cow ears, fur on her face, horizontal pupils, animal ears or a tail on her.",
+ "date": "2026-12-27",
+ "record": "records/minotaur/mecha-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11397,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "a73abd97c11c322ac1a0ee7ec577bf6fbd8bf14fbd56edcca81fe6ba53bab23a",
+  "ref_sha256": "27b8c9c9d27c5db49d7b14bf80209855a66d378783396c71f401d3dc4091a62f",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "source_path": "/workspace/scratch/fe773feb1827/generated_images/exec-5f6f063b-586c-49d6-9390-de8785f5df21.png",
+  "source_sha256": "99629f7818688e1d6a7f48504d49286266a7a7a5e3cbf89258250265d4aa8ca0",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "registration_size": [
+   1024,
+   1536
+  ],
+  "conversion": "lossless image copy",
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — the Minotaur of Crete, called Asterion, the starry one, who lives at the heart of the Labyrinth and knows its every turn, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a zero-g swimming sphere, a great floating globe of water in a padded white chamber, on a handrail ring around the globe — floating droplets drifting free and water bottles in a net.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Brad Wong from Dead or Alive 5, reinterpreted as a triangle bikini with slider cups and tie-side bottoms; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Brad Wong's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: floating fully underwater, suspended weightless in the clear water with her lips gently closed, hair and loose fabric drifting softly around her, a few small bubbles rising from her.\nSUPPORT: the water surrounds her completely — she hangs weightless below the surface, nothing else supports her.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, facing the right of the frame, so her own right side is toward the camera; head turned back over her shoulder; camera at her eye level; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her near arm, on the camera side.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the side away from the camera.\nLEGS: legs drifting loosely apart behind her, toes softly pointed.\nGAZE: she looks into the camera.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a star-shaped link-port glow at the base of her throat, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a bull or cow face, a muzzle, a nose ring, cow ears, fur on her face, horizontal pupils, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "1215ad22d4ae1e44634ceb01209fd4990436306099dc339e82eb01a3a58b19d4",
+  "reference_source_sha256": "1e7e0d02666209e90725e23cb17b323ea753402ec6e2971e190b228a5093d522",
+  "reference_image": "/workspace/scratch/fe773feb1827/pack/minotaur/mecha-4.png",
+  "retries": [],
+  "observations": [
+   "Underwater scene and triangle bikini rendered; source cosplay identity is not independently clear beyond palette and scarf."
+  ],
+  "original_preserved": true,
+  "cosplay": {
+   "source": "game",
+   "game": "dead_or_alive_5",
+   "character": "Brad Wong",
+   "cut": "swim",
+   "round": 1,
+   "outfit": {
+    "key": "gc_swim__triangle_bikini",
+    "design": "swimwear.triangle_bikini",
+    "ko": "트라이앵글 비키니",
+    "en": "a triangle bikini with slider cups and tie-side bottoms",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "swimwear",
+     "item": "triangle_bikini"
+    },
+    "group": "bikini"
+   }
+  }
+ },
+ "imported": "2026-12-27"
+}
