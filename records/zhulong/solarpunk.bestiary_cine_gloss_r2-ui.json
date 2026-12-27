@@ -1,0 +1,43 @@
+{
+ "creature": "zhulong",
+ "ko": "촉룡",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "light_gown",
+ "hair": "lob",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Zhulong, the crimson Torch Dragon of the Classic of Mountains and Seas, whose open eyes make day and whose breath turns the seasons, reimagined as an adult woman — the custodian of a rooftop seasonal weather garden, directing stored sunlight toward frost-sensitive trees at the edge of the city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: translucent solar mesh glows along its edges, pearl ceramic reflects the sky, and lacquered plant-fibre panels carry soft red highlights.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a slim V-line face with a neat pointed chin; soft, gently downturned clear rose-pink eyes, fully open with the iris clearly visible; short, straight brows; a small, straight nose; soft, medium pale rose-pink lips; smooth ivory skin with a slow warm glow, as if lit from within.\nMakeup: a faint champagne eyelid sheen, soft rose cheeks and pale rose-pink balm.\nBody and hair: a slender-limbed figure with a full bust, a narrow waist and rounded hips, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, long, unhurried limbs and broad, relaxed shoulders; heavy soft moon-silver grey hair with a satin weight, warm carmine strands glowing in it like the edge of dawn, cut to a shoulder-length lob, with blunt straight bangs, a small red felt flower at the end of a strand.\nSkin marks: a fine-line half-sun tattoo on the inside of her right wrist — flat on the skin.\nCreature motif, worn rather than grown: an open bronze eyelid-shaped diadem with a narrow upright gold ray held in a small white ceramic bracket, no painted eye; a two-toned gold and navy solar-silk band crossing one shoulder and extending to her ankles with clean magnetic end weights. Her weapon carries the third sign: a slender red composite torch-spear whose paired bronze shutters open around a luminous day-storage chamber. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: vast, unhurried and warm — she yawns and it is evening, and she sees no reason why anyone should rush.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a floor-length column gown with a sculpted bodice and a sheer overlayer.\nDetails: precise dawn-ray microperforations in ceramic-fibre panels, thin cinnabar edge seals, frost-white solar mesh and polished gold bio-resin connectors.\nColours: soft cinnabar-red as the dominant colour, with frost-white solar mesh, satin gold fittings and narrow midnight-navy insets.\nExposure (bold): the bodice cut into a deep plunging neckline with natural cleavage, bare shoulders, a long front slit to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a stepped rooftop weather garden above a fjord city: curved white composite windbreaks, glazed winter tree beds, clean solar collectors and bridges of planted terraces rising between luminous towers.\nPower: frost lifts off the railings in curls wherever the beam goes.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding the red torch-spear at its balanced midpoint beside her body, her left hand resting on the lever of a low bronze thermal reflector; a calm closed-mouth smile with bright, patient eyes.\nLight: clear dawn light arriving between the towers, pale gold on her shoulders and red panels with soft blue reflections from the fjord.\nComposition: her whole figure from the highest tip of her bronze solar diadem to both feet inside the frame with clear margins, about four-fifths of the image height, both feet, the whole torch-spear and her left hand on the thermal lever visible within clear margins; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, dragon, snake or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dragon face, a third eye, horns, whiskers, scales on her face, slit pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "the custodian of a rooftop seasonal weather garden, directing stored sunlight toward frost-sensitive trees at the edge of the city.",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "droopy",
+  "brows": "straight_short",
+  "nose": "petite_straight",
+  "lips": "soft_medium",
+  "eye_color": "clear rose-pink",
+  "lip": "pale rose-pink",
+  "hair": {
+   "main": "soft moon-silver grey",
+   "accent": "warm carmine"
+  }
+ },
+ "makeup": "a faint champagne eyelid sheen, soft rose cheeks and pale rose-pink balm",
+ "expression": "a calm closed-mouth smile with bright, patient eyes",
+ "file": "zhulong_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e91941d132f0406aff1453248ba3409ec30717d2a96f7544cc4953feb0ae8e9a",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-27"
+}

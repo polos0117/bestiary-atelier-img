@@ -1,0 +1,130 @@
+{
+ "atelier": "bestiary",
+ "card": "zhulong",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "zhulong_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "1449c72cd08366aac27b974c9fb4ffd2f01abc36c10ea24e64c6fa4e6ba6d10c",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "belted",
+   "fit": "tailored",
+   "acc": "fedora"
+  },
+  "era": "now",
+  "place": "wd_solarpunk_sky_bridge",
+  "ofam": "evening",
+  "item": "velvet_evening",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "rail",
+  "use": "compass_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "commute_pm",
+  "event": "stopped_working.camera",
+  "season": "autumn",
+  "cityWeather": "drizzle",
+  "hair": "one_side",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "mildly_annoyed",
+  "preset": "counter_cup",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "resin_earrings",
+   "dewy"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a sky bridge between forest towers at dusk",
+   "layout": "at the railing",
+   "details": [
+    "wind in the planted railings",
+    "lamps"
+   ]
+  }
+ },
+ "file": "zhulong_solarpunk_bestiary_cine_gloss_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — Zhulong, the crimson Torch Dragon of the Classic of Mountains and Seas, whose open eyes make day and whose breath turns the seasons, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a sky bridge between forest towers at dusk, at the railing — wind in the planted railings and lamps.\nEVENT — the picture is about this instant, caught mid-way: her palm-sized camera drone has just stopped working — she is shaking it and holding it up to the light with a frown.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a heavy velvet evening dress with a deep sheen; styled with cinched at the waist with a tie belt, a close, neatly tailored fit and a felt fedora worn at a slight tilt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. For this outfit: dresses are cut from flowing algae-silk or petal-layered solar-weave, with pressed-flower panels sealed in clear bio-resin and vine-like seams. Small touches of her world: earrings of clear bio-resin with a pressed flower inside and dewy natural makeup with a soft green eyeliner. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: inner brows drawn together, one eye slightly narrowed, mouth pressed flat to one side. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a floor-length silk sash, sunrise gold on one half and night-navy on the other, tied over one shoulder) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a faint champagne eyelid sheen, soft rose cheeks and pale rose-pink balm; skin marks: a fine-line half-sun tattoo on the inside of her right wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a light bronze hair crown like a half-lowered eyelid, one upright gold ray at its centre) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an eyelid torch-spear) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a floor-length silk sash, sunrise gold on one half and night-navy on the other, tied over one shoulder) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon face, a third eye, horns, whiskers, scales on her face, slit pupils, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-27",
+ "record": "records/zhulong/solarpunk-casual6.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11445,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11,
+   "mecha": 11
+  }
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "850e59f003cd65702cf666883ddad8f4f2cf97cd9bef80b02a2e9e10b0599dde",
+  "ref_sha256": "1449c72cd08366aac27b974c9fb4ffd2f01abc36c10ea24e64c6fa4e6ba6d10c",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "submitted_prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — Zhulong, the crimson Torch Dragon of the Classic of Mountains and Seas, whose open eyes make day and whose breath turns the seasons, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a sky bridge between forest towers at dusk, at the railing — wind in the planted railings and lamps.\nEVENT — the picture is about this instant, caught mid-way: her palm-sized camera drone has just stopped working — she is shaking it and holding it up to the light with a frown.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a fine drizzle — a soft grey veil over everything.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a heavy velvet evening dress with a deep sheen; styled with cinched at the waist with a tie belt, a close, neatly tailored fit and a felt fedora worn at a slight tilt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — its dominant colour as the main colour of this outfit, the other colours on secondary pieces and the accent colour only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. For this outfit: dresses are cut from flowing algae-silk or petal-layered solar-weave, with pressed-flower panels sealed in clear bio-resin and vine-like seams. Small touches of her world: earrings of clear bio-resin with a pressed flower inside and dewy natural makeup with a soft green eyeliner. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: inner brows drawn together, one eye slightly narrowed, mouth pressed flat to one side. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a floor-length silk sash, sunrise gold on one half and night-navy on the other, tied over one shoulder) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a faint champagne eyelid sheen, soft rose cheeks and pale rose-pink balm; skin marks: a fine-line half-sun tattoo on the inside of her right wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a light bronze hair crown like a half-lowered eyelid, one upright gold ray at its centre) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (an eyelid torch-spear) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a floor-length silk sash, sunrise gold on one half and night-navy on the other, tied over one shoulder) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon face, a third eye, horns, whiskers, scales on her face, slit pupils, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+  "submitted_prompt_sha256": "da30ec4594e0012cb4a796b73be0937e9f7516cfa0d2caeda1603dc19b8eab1c",
+  "original_png_sha256": "db445975c4641d4cbe8ce5a4cd8987acebd02f6221ac37a630d5050047b168ca",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "original_preserved": true,
+  "regenerated_after_success": false,
+  "visual_review": {
+   "observed": "Same face with mildly annoyed expression, velvet dress and fedora; raised compact camera drone and empty opposite palm. Event takes precedence over planned compass and railing hand. Front three-quarter rather than strict side view.",
+   "regenerated": false
+  },
+  "ref_sent": {
+   "source": "selected world original PNG, selection 6",
+   "sha256": "e91941d132f0406aff1453248ba3409ec30717d2a96f7544cc4953feb0ae8e9a",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "conversion": {
+   "method": "proportional resize without crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2026-12-27"
+}
