@@ -1,0 +1,100 @@
+{
+ "atelier": "bestiary",
+ "card": "jangsan",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jangsan_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "b4368171ac335f8f585d4b576644fe8ba47d573e7d1d4a778cade5b111ffd994",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_parts_shop",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "night_out",
+  "season": "spring",
+  "own": "mecha",
+  "placeText": "a parts workshop beside the hangar — trays of silver bell-shaped emitters, a sensor mane hanging from a rack like combed white hair and a strip of cold work light",
+  "ownProp": "fine silver tweezers and a sensor fibre",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "wistful",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a sensor-technician look fitted to her body — a white work bodysuit unzipped low over an ash-pink band top, sleeves tied at the waist, and armoured boots",
+  "scene": "she stands at the rack working a loose sensor fibre back into its socket with a pair of tweezers, both hands close together",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear"
+ },
+ "file": "jangsan_mecha_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Jangsan Beom, the white long-haired mimic of a modern Korean urban legend, who calls from Mount Jangsan in borrowed voices, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a parts workshop beside the hangar — trays of silver bell-shaped emitters, a sensor mane hanging from a rack like combed white hair and a strip of cold work light.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nOutfit: a sensor-technician look fitted to her body — a white work bodysuit unzipped low over an ash-pink band top, sleeves tied at the waist, and armoured boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with fine silver tweezers and a sensor fibre — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\nScene note: she stands at the rack working a loose sensor fibre back into its socket with a pair of tweezers, both hands close together\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a clean cold base, a thin white line on the lids, a neutral soft pink lip; skin marks: a small link-port shaped like a ripple behind her left ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a white armoured temple plate from which a long curtain of sensor fibre falls over one side of her hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of silver claw gauntlets) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a tiger face, tiger ears, whiskers, stripes on her face, fur on her face, slit pupils, fangs, animal ears or a tail on her.",
+ "date": "2026-12-27",
+ "record": "records/jangsan/mecha-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "소리 탐지기 정비사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "1a8ec815944ff1bf6af8154a03168e6252bc23aa999981844cc588650d8aac58",
+  "ref_sha256": "b4368171ac335f8f585d4b576644fe8ba47d573e7d1d4a778cade5b111ffd994",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Jangsan Beom, the white long-haired mimic of a modern Korean urban legend, who calls from Mount Jangsan in borrowed voices, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a parts workshop beside the hangar — trays of silver bell-shaped emitters, a sensor mane hanging from a rack like combed white hair and a strip of cold work light.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nOutfit: a sensor-technician look fitted to her body — a white work bodysuit unzipped low over an ash-pink band top, sleeves tied at the waist, and armoured boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with fine silver tweezers and a sensor fibre — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\nScene note: she stands at the rack working a loose sensor fibre back into its socket with a pair of tweezers, both hands close together\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a clean cold base, a thin white line on the lids, a neutral soft pink lip; skin marks: a small link-port shaped like a ripple behind her left ear, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a white armoured temple plate from which a long curtain of sensor fibre falls over one side of her hair) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of silver claw gauntlets) appears only as one small accessory modelled on its shape and colours — a pair of small drop earrings — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a tiger face, tiger ears, whiskers, stripes on her face, fur on her face, slit pupils, fangs, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "dd4a127ee1fbaa738ccc7176769104765e999a638e05fa71ed93a2b40b5c9361",
+  "original_source": "/workspace/scratch/d5bb7cd6c747/generated_images/exec-3275ee88-3b35-45a9-ad7d-98d19d28975f.png",
+  "original_png_sha256": "ff5318b780beab8e5aeaca028c0c9f3a81cf62f7d0ec737f729627248a9a07e2",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "original_retained": true,
+  "reference_source_png_sha256": "78c76726b37a93d89e7e9d07c70012260072fd6d9dc1108dcbc0708ace35006a",
+  "reference_input": "user-selected original PNG 1",
+  "retries": [],
+  "visual_review": {
+   "observed_deviations": [
+    "Looks toward viewer rather than concentrating on fibre. Repair tweezers and fibre held with both hands; work outfit is a short fitted suit with tied layer and visible armoured thigh boots."
+   ],
+   "regenerated": false,
+   "anatomy_review": "two human arms and two hands visibly attached; no observed disconnected head/body"
+  },
+  "size_conversion": {
+   "method": "proportional resize without crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2026-12-27"
+}
