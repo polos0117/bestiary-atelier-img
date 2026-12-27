@@ -1,0 +1,53 @@
+{
+ "creature": "adze",
+ "ko": "아제",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "cropped_jacket",
+ "hair": "high_pony",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the adze, the firefly being of Ewe tales from Togo and Ghana, who slips through keyholes at night and turns human when caught, reimagined as an adult woman — a rooftop light-harvesting engineer who guides quiet living-light networks through a vertical garden city.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined West African adult woman's face interpreted naturally from the Face design below: softly modeled features, nuanced eyes, elegant natural nose and lips, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: recycled glass, photovoltaic technical knit, white biocomposite and satin brass.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a smooth oval face with a gently tapered chin; long almond-shaped violet eyes, fully open with the iris clearly visible; thin, straight brows; a small button nose with a rounded tip; soft, medium light peach-beige lips; deep brown skin with a fresh, dewy glow.\nMakeup: soft champagne lids, a subtle peach cheek glow and light peach-beige balm.\nBody and hair: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line from hip to knee tapering gradually with no sudden narrowing, and slender lower legs — never thick or heavy, with a soft, smooth stomach and slender, softly rounded arms, slender shoulders and light, quick limbs; silver white hair flecked through with tiny points of teal, like fireflies over a dark field, tied in a high, swinging ponytail at the crown, with long side-swept bangs, a small green clay bead at the end of one thin strand.\nSkin marks: a fine-line drawing of a grass stem and one spark on her right forearm — flat on the skin.\nCreature motif, worn rather than grown: a small polished brass keyhole brow clip with two curved gold-wire feeler ornaments; a technical teal shoulder sash with terracotta and gold striped inlays and tiny recycled brass keys. Her weapon carries the third sign: a slim recycled-glass light blowpipe clipped to her sash, containing a line of harmless pale green light. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: endlessly curious, light-footed and polite — no lock can keep her out, yet she only looks around, touches nothing and leaves.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a cropped structured jacket over a fitted crop top, tailored high-waisted shorts and sleek composite boots.\nDetails: photovoltaic technical knit with terracotta seam inlays, tiny brass key charms, translucent green microbeads and keyhole perforations.\nColours: ivory composite, deep teal panels, satin brass edging and small terracotta and firefly green accents.\nExposure (bold): the jacket open over a crop top with a deep neckline and natural cleavage, a bare midriff, short shorts over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a rooftop photonic garden above a bright clean city of planted towers, transparent solar canopies and white composite walkways, a tidy light-distribution cabinet beside her.\nPower: the fireflies around her begin to blink in unison.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand aligning a glass light fibre at the cabinet, her left hand holding its small translucent coupling; calm interested eyes and a small courteous closed-mouth smile.\nLight: clear late afternoon sunlight with warm edge light and soft green reflections from the glass fibres.\nComposition: her whole figure from the top of her headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the coupling and her boots fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, firefly, moth, bat or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, insect eyes, antennae growing from her head, mandibles, fangs, glowing eyes, face paint, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a rooftop light-harvesting engineer who guides quiet living-light networks through a vertical garden city",
+ "person": {
+  "face_shape": "oval",
+  "eyes": "almond",
+  "brows": "straight_thin",
+  "nose": "button",
+  "lips": "soft_medium",
+  "eye_color": "violet",
+  "lip": "light peach-beige",
+  "hair": {
+   "main": "silver white",
+   "accent": "teal"
+  }
+ },
+ "makeup": "soft champagne lids, a subtle peach cheek glow and light peach-beige balm",
+ "expression": "calm interested eyes and a small courteous closed-mouth smile",
+ "file": "adze_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "71f9d7fc65fb9adf4b8e23e37e4731f8ddab785ef40d7878a771f21325a61245",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selected_number": 5,
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [],
+  "source_path": "/workspace/scratch/96bd4080c3c5/bestiary-atelier/pack/adze/solarpunk-5.png",
+  "visual_review": {
+   "status": "reviewed",
+   "notes": "Human body and two arms; original source retained. Facial stylization, shorter sleeves and proportionally larger figure than four-fifths instruction."
+  }
+ },
+ "imported": "2026-12-27"
+}
