@@ -1,0 +1,122 @@
+{
+ "atelier": "bestiary",
+ "card": "ungaikyo",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "solarpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "ungaikyo_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "7db25b398f31880a3e8f48f3f2b43365a9612a1de0617871d79e288a72a0bf76",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "layer_peek",
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "wd_solarpunk_bike_coop",
+  "ofam": "subculture",
+  "item": "biker",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "arms_crossed",
+  "left": "arms_crossed",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "midday",
+  "event": "ugk_other_tools",
+  "season": "summer",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "denier": "d80",
+  "lifeMust": true,
+  "expr": "gentle",
+  "preset": "crossed_tilt_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist",
+  "worn": true,
+  "wtouch": [
+   "seed_bracelet",
+   "vine_braid"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a bicycle repair co-op in a bright workshop",
+   "layout": "by the long wall of tools",
+   "details": [
+    "bikes clamped on work stands",
+    "a bench of bamboo frames in progress"
+   ]
+  }
+ },
+ "file": "ungaikyo_solarpunk_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — ungaikyo, the mirror beyond the clouds drawn by Toriyama Sekien, an old truth-showing mirror that woke and began to walk, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a bicycle repair co-op in a bright workshop, by the long wall of tools — bikes clamped on work stands and a bench of bamboo frames in progress.\nEVENT — the picture is about this instant, caught mid-way: the forgotten umbrella and the old lute in the loft have started rattling at the sight of her, asking how she managed to wake up and walk, so she takes them up one by one and tells them the story while she wipes the dust off.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: biker — a fitted leather riding jacket open over a bandeau top, leather trousers; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier plant-fibre; shorts, skirts, leather and other heavy materials stay opaque; styled with an inner layer peeking out at the hem and cuffs and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — murasaki twill purple, bio-lacquer black, moon-yellow stitching, recycled silver, with small accents of cloud white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. Small touches of her world: a seed-bead bracelet and a small green vine braided into her hair. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a mirror-cover shawl of light purple-dyed silk over one shoulder, tied with a long tasselled cord) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare, bright base, a light sun-flush and a light rose balm; skin marks: a fine-line drawing of a crescent and cloud on her inner forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a gloss-black bio-lacquer comb shaped like a mirror stand, holding one coin-sized mirror full of sky) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a mirror halberd) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a mirror-cover shawl of light purple-dyed silk over one shoulder, tied with a long tasselled cord) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a paper lantern in the corner sways without any wind — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a second face inside a mirror, a face made of glass, cracked or mirrored skin, a sticking-out tongue, a tanuki face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+ "date": "2026-12-27",
+ "record": "records/ungaikyo/solarpunk-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11493,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11,
+   "mecha": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "921b60fff74b7680b068b585630803c590fe051e3f8d65646a957df4a08bf1a5",
+  "ref_sha256": "7db25b398f31880a3e8f48f3f2b43365a9612a1de0617871d79e288a72a0bf76",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "reference_input": "/workspace/scratch/5c1f7eec05f6/bestiary-atelier/pack/ungaikyo/solarpunk-1.png",
+  "reference_input_sha256": "bbae72084b545b0deb6fb5af4024d04bc09f0f3628af2779054b8fcb88ace416",
+  "original_path": "/workspace/scratch/5c1f7eec05f6/generated_images/exec-834bfb55-8aaf-4187-ab10-39dda05cff05.png",
+  "original_png_sha256": "d06102f796de119b4ff213c33dfb23d87a39fd8aea132c0e4a13b98e94133201",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Solarpunk world picture: the same adult woman — ungaikyo, the mirror beyond the clouds drawn by Toriyama Sekien, an old truth-showing mirror that woke and began to walk, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; keep it clean, green and hopeful — no neon, grime, decay, rustic or medieval things. The light itself follows the time of day and weather given below.\n\nPlace: a bicycle repair co-op in a bright workshop, by the long wall of tools — bikes clamped on work stands and a bench of bamboo frames in progress.\nEVENT — the picture is about this instant, caught mid-way: the forgotten umbrella and the old lute in the loft have started rattling at the sight of her, asking how she managed to wake up and walk, so she takes them up one by one and tells them the story while she wipes the dust off.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: biker — a fitted leather riding jacket open over a bandeau top, leather trousers; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier plant-fibre; shorts, skirts, leather and other heavy materials stay opaque; styled with an inner layer peeking out at the hem and cuffs and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — murasaki twill purple, bio-lacquer black, moon-yellow stitching, recycled silver, with small accents of cloud white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered. Small touches of her world: a seed-bead bracelet and a small green vine braided into her hair. Any print or colour is rendered the way her world makes it — botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a mirror-cover shawl of light purple-dyed silk over one shoulder, tied with a long tasselled cord) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a bare, bright base, a light sun-flush and a light rose balm; skin marks: a fine-line drawing of a crescent and cloud on her inner forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a gloss-black bio-lacquer comb shaped like a mirror stand, holding one coin-sized mirror full of sky) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a mirror halberd) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a mirror-cover shawl of light purple-dyed silk over one shoulder, tied with a long tasselled cord) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a paper lantern in the corner sways without any wind — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a second face inside a mirror, a face made of glass, cracked or mirrored skin, a sticking-out tongue, a tanuki face, animal ears or a tail on her. Nothing from our present day in her world: neon, neon sign, grime, grimy, rust, rusty, soot, sooty, dystopian, rustic, peasant, medieval, hand-woven.",
+  "submitted_prompt_sha256": "3a602b4376c2065c14580f5ad431a455d9cbdea3b27543259a7e6200e418f4f7",
+  "retries": [],
+  "regenerated_after_success": false,
+  "original_preserved": true,
+  "registration_resize": {
+   "method": "ImageMagick proportional resize",
+   "crop": false,
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  },
+  "visual_review": "Same selected woman with two naturally connected arms cleaning the lute, umbrella and bicycle co-op visible. Event action takes precedence over folded-arms preset; waist-up crop extends below waist, arm mark mirrored, extra drawn motion lines around umbrella and background technical sketch present; original retained."
+ },
+ "imported": "2026-12-27"
+}
