@@ -1,0 +1,50 @@
+{
+ "creature": "mengpo",
+ "ko": "맹파",
+ "world": "fantasy",
+ "world_ko": "판타지",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "puff_coatdress",
+ "hair": "back_braid",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet, reimagined as an adult woman — a discreet emissary who carries the five flavours of forgetting between rival river kingdoms.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: cutwork velvet, moon-silver bridge filigree, porcelain glaze and brushed bronze.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a slim V-line face with a neat pointed chin; long almond-shaped ink black eyes, fully open with the iris clearly visible; soft, feathered brows; a small button nose with a rounded tip; small, bow-shaped muted brick-rose lips; clear, pale-ivory skin kept soft by years of steam, a mild rose at the cheeks.\nMakeup: fine charcoal lashes, a subtle apricot cheek tint and muted brick-rose lips.\nBody and hair: a pear-shaped figure — narrow sloping shoulders, a small bust and a narrow waist over clearly wider full hips and full thighs, with a smooth, natural line from hip to knee, relaxed, gently sloping shoulders and graceful wrists; smooth, heavy deep lagoon teal hair with pale flax yellow strands that sway like slow water, woven into a single long braid down her back, with light, wispy bangs, a twist of blue thread knotted three times.\nSkin marks: a pale ripple mark below her right collarbone — flat on the skin.\nCreature motif, worn rather than grown: a silver arched-bridge comb of fine interlocking ribs with one miniature lantern suspended beneath its centre; five small lidded white porcelain jars fastened separately to an embroidered hip belt. Her weapon carries the third sign: a bronze kettle-spear with a ribbed kettle body, a long narrow spear-like spout and a pale steam blade at its tip. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, unhurried and discreet; she knows a great many secrets and has never told one.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — HIGH FANTASY\nSilhouette: a fitted brocade coat-dress with huge puffed sleeves and a short flared hem, over stockings and heeled boots.\nDetails: petal-shaped cutwork holes backed with contrasting velvet, embroidered five-flavour seeds, silver bridge clasps and porcelain buttons with no writing.\nColours: deep sapphire blue and dark ruby red as two dark jewel tones, with a restrained silver trim.\nExposure (bold): the coat-dress cut into a deep square neckline with natural cleavage, the flared hem short over bare thighs above the stockings. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the empty deck of a high-fantasy river embassy vessel, with a carved prow, folded silk pennants without writing, coils of rope, a lacquered treaty chest and distant palace walls beyond the water.\nPower: a thin steam blade unrolls from the spout and drifts like a scarf.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand resting the kettle-spear over her right shoulder, her left hand gathering the embroidered hem clear of the deck; slightly shy with her lips gently closed.\nLight: moonlight alone falling across the deck planks and catching the silver comb and porcelain lids.\nComposition: her whole figure from the top of her bridge-comb headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, all five porcelain jars and the complete kettle-spear visible inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, ghost, traveller or other animal. No captions, lettering, logo, watermark or frame border. High-fantasy armour, architecture and magic only — no modern objects.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, wrinkles, a pale ghost face, empty eyes, steam covering her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "달빛 외교선의 망각 사절",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "almond",
+  "brows": "feathered",
+  "nose": "button",
+  "lips": "small_bow",
+  "eye_color": "ink black",
+  "lip": "muted brick-rose",
+  "hair": {
+   "main": "deep lagoon teal",
+   "accent": "pale flax yellow"
+  }
+ },
+ "makeup": "fine charcoal lashes, a subtle apricot cheek tint and muted brick-rose lips",
+ "expression": "slightly shy with her lips gently closed",
+ "file": "mengpo_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "274e296cc1aaf8addcdedf9c929a69a2f067e8d64d464caebc074d09d9d7864d",
+  "webp": {
+   "quality": 90
+  },
+  "selected_candidate": 5,
+  "original_preserved": true,
+  "regenerated": false,
+  "visual_review": {
+   "reviewed": true,
+   "notes": "Moonlit embassy vessel, adult human emissary, braid, bridge-comb, jar belt and kettle-spear visible; coat-dress hem pinched by left hand. Colour rendering is dark blue-black teal rather than fully saturated lagoon teal."
+  }
+ },
+ "imported": "2026-12-28"
+}
