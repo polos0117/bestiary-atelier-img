@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "shangui",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shangui_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c0b5fee11db41d114d4c6b44e1a57588e1360ff319a117b2f4e222e5a3d15dac",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_elven_silk",
+   "acc": "bangles",
+   "pattern": "plain",
+   "placement": "contrast_trim"
+  },
+  "era": "now",
+  "place": "hair_salon",
+  "ofam": "bridal",
+  "item": "open_back_gown",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "down",
+  "use": "",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "event": "wear_train_stepped",
+  "season": "spring",
+  "light": "two_tone",
+  "spot": "right_third",
+  "depth": "layered",
+  "color": "pop",
+  "shade": "navy_yellow",
+  "expr": "flustered",
+  "preset": "walk_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "belt",
+  "wtouch": [
+   "rune_cuff",
+   "bone_pin"
+  ],
+  "vary": 3
+ },
+ "file": "shangui_fantasy_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a bright dressing parlour — a row of silver mirrors above carved chairs, a copper wash basin at the back and a cart of combs, brushes and jewelled clips.\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has stepped on the end of her long hem — she has been tugged to a stop mid-stride and is looking back over her shoulder at the foot pinning it.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: an open-back wedding gown — mostly navy with one sunflower-yellow piece or trim; the single accent piece stands out clearly at first glance; styled with a fine elven-silk sheen with a faint pearly shimmer and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: dresses are cut from silk, velvet or brocade, with a laced back, embroidered vines along the hems and a jewelled girdle at the waist. Small touches of her world: a leather wrist cuff stamped with a small rune and a carved wooden hairpin. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a sash of trailing lichen threads falling to the knee, one large magnolia blossom pinned at the hip) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a satin base, a brown-pink blur on the lids, a warm peach-nectar lip; skin marks: a leaf-vein birthmark on the back of her right hand, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a crown woven of glossy creeping-spindle leaves with long pale threads of beard lichen hanging at both temples) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a cassia banner-spear) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, cat whiskers, leaves covering her eyes, a spotted face, slit pupils, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/shangui/fantasy-casual8.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11721,
+  "otherWorlds": {
+   "lore": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "8c867b9ef3d247347bed098fe809882931b931d7b883a8a8f3e958606b42aa37",
+  "ref_sha256": "c0b5fee11db41d114d4c6b44e1a57588e1360ff319a117b2f4e222e5a3d15dac",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "8c867b9ef3d247347bed098fe809882931b931d7b883a8a8f3e958606b42aa37",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: a bright dressing parlour — a row of silver mirrors above carved chairs, a copper wash basin at the back and a cart of combs, brushes and jewelled clips.\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has stepped on the end of her long hem — she has been tugged to a stop mid-stride and is looking back over her shoulder at the foot pinning it.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: an open-back wedding gown — mostly navy with one sunflower-yellow piece or trim; the single accent piece stands out clearly at first glance; styled with a fine elven-silk sheen with a faint pearly shimmer and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: dresses are cut from silk, velvet or brocade, with a laced back, embroidered vines along the hems and a jewelled girdle at the waist. Small touches of her world: a leather wrist cuff stamped with a small rune and a carved wooden hairpin. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a sash of trailing lichen threads falling to the knee, one large magnolia blossom pinned at the hip) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a satin base, a brown-pink blur on the lids, a warm peach-nectar lip; skin marks: a leaf-vein birthmark on the back of her right hand, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a crown woven of glossy creeping-spindle leaves with long pale threads of beard lichen hanging at both temples) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a cassia banner-spear) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, cat whiskers, leaves covering her eyes, a spotted face, slit pupils, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "8ae10c95bde8f5f04ef17a5cdfe0508d86d80a7ae15193b90e93884ef26fee4c",
+  "reference_original_sha256": "4833ce48b2ddd8af59afdea18ee1047cf2ab0937ea3eacb7755565a7d5385a05",
+  "reference_used": "selected original world PNG, fantasy candidate 4",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "visual_review": {
+   "reviewed": true,
+   "notes": "Walking flinch and long train are visible; person pinning the train remains outside the frame.",
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-28"
+}
