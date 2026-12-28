@@ -1,0 +1,96 @@
+{
+ "atelier": "bestiary",
+ "card": "golem",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "golem_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "c8aab7e9432c95cf87964cde29fa52aa41e5dcd4d75053448e568ead8357cfbc",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_fantasy_market_square",
+  "ofam": "workwear",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "winter",
+  "cityWeather": "clear_cold",
+  "own": "fantasy",
+  "placeText": "an open pottery booth on a high-fantasy market square — a heavy wheel on a table, planks of drying jars, buckets of blue glaze and a tiled fountain behind",
+  "ownProp": "a tall wet clay jar and a wooden rib",
+  "light": "dappled",
+  "spot": "left_third",
+  "expr": "gentle",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a potter look fitted to her body — a sleeveless terracotta wrap top crossed low, a short brown skirt tucked at the belt, a leather apron and low boots",
+  "scene": "at the worktable she smooths the shoulder of a tall wet jar, one hand inside the neck and the other drawing a wooden rib around it",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wcol": true
+ },
+ "file": "golem_fantasy_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: an open pottery booth on a high-fantasy market square — a heavy wheel on a table, planks of drying jars, buckets of blue glaze and a tiled fountain behind.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a potter look fitted to her body — a sleeveless terracotta wrap top crossed low, a short brown skirt tucked at the belt, a leather apron and low boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — river-clay brown as the dominant colour, with terracotta orange and slip white, burnished gold trim and small accents of glaze teal. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a tall wet clay jar and a wooden rib — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\nScene note: at the worktable she smooths the shoulder of a tall wet jar, one hand inside the neck and the other drawing a wooden rib around it\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a powder-soft base, a gold-brown touch, a gentle quince-pink lip; skin marks: a small kiln-kiss freckle on her right cheekbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a plain headband of smooth unmarked terracotta plates linked with gold wire) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of clay war gauntlets) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, writing or a mark on her forehead, a stone or clay face, cracks on her face, glowing eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/golem/fantasy-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "산마을 가마 도공",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "cc588fb63c3cdf16e3448d5496c650ef770460b72ec737a8c00bb9169e9259bf",
+  "ref_sha256": "c8aab7e9432c95cf87964cde29fa52aa41e5dcd4d75053448e568ead8357cfbc",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "1116aff38fd3df0351d641b44128dfa47cb6f6fe864b5ee8fc89cd7466dcff54",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: an open pottery booth on a high-fantasy market square — a heavy wheel on a table, planks of drying jars, buckets of blue glaze and a tiled fountain behind.\nSeason: winter — cold, crisp air, breath showing in the cold.\nWeather: a clear, frozen night sky and sharp, still cold air.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a potter look fitted to her body — a sleeveless terracotta wrap top crossed low, a short brown skirt tucked at the belt, a leather apron and low boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — river-clay brown as the dominant colour, with terracotta orange and slip white, burnished gold trim and small accents of glaze teal. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a tall wet clay jar and a wooden rib — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\nScene note: at the worktable she smooths the shoulder of a tall wet jar, one hand inside the neck and the other drawing a wooden rib around it\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a powder-soft base, a gold-brown touch, a gentle quince-pink lip; skin marks: a small kiln-kiss freckle on her right cheekbone, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a plain headband of smooth unmarked terracotta plates linked with gold wire) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of clay war gauntlets) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, writing or a mark on her forehead, a stone or clay face, cracks on her face, glowing eyes, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "2ced81902f8bfed476be0b44605e6f61e837d12de481db61859b199140149e96",
+  "reference_original_sha256": "a17b305c51d25143223ec9d405cb5db82f557d7a8ae3125027b9949fb8d4c3c8",
+  "reference_used": "selected original world PNG, fantasy candidate 3",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize, no crop"
+  },
+  "visual_review": "Potter job cut uses one hand inside jar and wooden rib in the other; winter midnight booth and fountain retained. Square framing includes hips beyond a strict waist-up crop; body and arms continuous."
+ },
+ "imported": "2026-12-28"
+}
