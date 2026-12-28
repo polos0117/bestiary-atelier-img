@@ -1,0 +1,101 @@
+{
+ "atelier": "bestiary",
+ "card": "shangui",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shangui_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "3c1bdbac79df7e01c42a92709a240f0a11edcbf6a1223b806c7e8ea9f35bba99",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "oversized",
+   "pattern": "plain",
+   "placement": "accent_repeat"
+  },
+  "era": "now",
+  "place": "skylight_attic",
+  "ofam": "winter_knit",
+  "item": "wk_knit_dress",
+  "posture": "lie_front",
+  "support": "front_floor",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "chin_both",
+  "left": "chin_both",
+  "use": "",
+  "legs": "feet_up",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "midday",
+  "season": "spring",
+  "hair": "tucked",
+  "light": "top",
+  "spot": "low_small",
+  "depth": "layered",
+  "color": "tonal",
+  "shade": "tonal_blue",
+  "expr": "gentle",
+  "preset": "lie_front_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a cosy attic bedroom under a sloped ceiling",
+   "layout": "by the bed under the skylight",
+   "details": [
+    "a large skylight window above a low bed",
+    "a floor cushion",
+    "a string of paper lanterns"
+   ]
+  }
+ },
+ "file": "shangui_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a cosy attic bedroom under a sloped ceiling, by the bed under the skylight — a large skylight window above a low bed, a floor cushion and a string of paper lanterns.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a long ribbed turtleneck knit dress with slouchy boots — in layered blues — sky, cornflower and navy, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a relaxed oversized fit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying on her front.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands cup her chin, her forearms propped beneath her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: bare misted skin, a natural pink flush, a fresh petal-pink lip; skin marks: a small leaf-shaped birthmark under her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her mountain-spirit traits stay exactly as in the attached image — a faint pattern of reddish leopard rosettes on the outer shoulders and the outsides of her thighs; and a few tiny green leaves growing among the strands of her hair. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her vine charm — a tiny wreath of creeper leaves on a green thread with one carved magnolia bud hanging in it) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, cat ears, a tail, fur, claws, whiskers, bark or moss for skin, a leopard or wildcat beside her.",
+ "date": "2026-12-28",
+ "record": "records/shangui/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11625,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "754689e9fa52cfd94baf928fc74f3f6f482df10da71c837418cc0b1ca36366d5",
+  "ref_sha256": "3c1bdbac79df7e01c42a92709a240f0a11edcbf6a1223b806c7e8ea9f35bba99",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "model_note": "Provider model identifier is not exposed by the tool.",
+  "original_png_sha256": "754689e9fa52cfd94baf928fc74f3f6f482df10da71c837418cc0b1ca36366d5",
+  "tool_reference_png_sha256": "e6fc0a992bd66147ad525d60776bb4409f309d4ed13b63a27df4a2e307558c0a",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a cosy attic bedroom under a sloped ceiling, by the bed under the skylight — a large skylight window above a low bed, a floor cushion and a string of paper lanterns.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a long ribbed turtleneck knit dress with slouchy boots — in layered blues — sky, cornflower and navy, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a relaxed oversized fit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: lying on her front.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands cup her chin, her forearms propped beneath her.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: bare misted skin, a natural pink flush, a fresh petal-pink lip; skin marks: a small leaf-shaped birthmark under her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her mountain-spirit traits stay exactly as in the attached image — a faint pattern of reddish leopard rosettes on the outer shoulders and the outsides of her thighs; and a few tiny green leaves growing among the strands of her hair. Her skin is a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her vine charm — a tiny wreath of creeper leaves on a green thread with one carved magnolia bud hanging in it) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, cat ears, a tail, fur, claws, whiskers, bark or moss for skin, a leopard or wildcat beside her.",
+  "submitted_prompt_sha256": "7c624b67271f43ebb8d8e6341070524341aab4c8341804be7592e892ecb99b8d",
+  "source_dimensions": [
+   1536,
+   1024
+  ],
+  "registration_dimensions": [
+   1536,
+   1024
+  ],
+  "registration_resized_without_crop": false,
+  "retries": [],
+  "visual_review": [
+   "Reference face and colours, two supporting forearms, two bent legs and the attic setting verified. The long turtleneck dress is interpreted as a shorter off-shoulder knit with separate sleeves, and the figure occupies more of the frame than the planned distant framing. Original retained."
+  ]
+ },
+ "imported": "2026-12-28"
+}
