@@ -1,0 +1,128 @@
+{
+ "atelier": "bestiary",
+ "card": "jigwi",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jigwi_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "87ecea792a249c84cf0111af113c16af9b40f532e243e91b61863835cad1ad58",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "boardgame_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_corset__front_lace_corset",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "cards_fan",
+  "legs": "walk_stride",
+  "gaze": "window",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "winter",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "the_remarried_empress",
+   "character": "Heinrey Alles Lazlo",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__front_lace_corset",
+    "design": "cosplay.corset.front_lace_corset",
+    "ko": "앞 끈 코르셋 + 플레어 미니",
+    "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "front_lace_corset"
+    }
+   }
+  },
+  "expr": "relieved",
+  "preset": "stride_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "jigwi_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Jigwi, the fire spirit of Silla whose faithful longing caught light around a golden bracelet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a board-game café — tall shelves stacked with game boxes, a wooden table spread with cards and dice under a warm pendant lamp.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Heinrey Alles Lazlo from The Remarried Empress, reinterpreted as a front-lacing corset bustier with a sweetheart neckline and a short flared skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Heinrey Alles Lazlo's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she holds a fanned hand of plain game cards fanned close to her chest.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a pale ring-shaped birthmark on her left wrist, flat on the skin.\n\nBODY: her jigwi traits stay exactly as in the attached image — a faint ember-coloured pattern, like the glow inside charcoal, spreading from over her heart to her collarbones; and tiny harmless sparks at the ends of her hair. Her skin is a natural human tone, unburnt, and her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, burns, scars or charred skin, her whole body on fire, wings or feathers, a skull or ghost face.",
+ "date": "2026-12-28",
+ "record": "records/jigwi/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11625,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "d80adde0e37983b24cdaa4ce94c3e6ab1eb8e6edf6cc0a925d6d28f79352d1dc",
+  "ref_sha256": "87ecea792a249c84cf0111af113c16af9b40f532e243e91b61863835cad1ad58",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "model_note": "Provider model identifier is not exposed by the tool.",
+  "original_png_sha256": "d80adde0e37983b24cdaa4ce94c3e6ab1eb8e6edf6cc0a925d6d28f79352d1dc",
+  "tool_reference_png_sha256": "0632899935c359db87546a8ffd5d5fc90e6fa6a6e6ec0a95bcf9e4b81573b91f",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Jigwi, the fire spirit of Silla whose faithful longing caught light around a golden bracelet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a board-game café — tall shelves stacked with game boxes, a wooden table spread with cards and dice under a warm pendant lamp.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Heinrey Alles Lazlo from The Remarried Empress, reinterpreted as a front-lacing corset bustier with a sweetheart neckline and a short flared skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Heinrey Alles Lazlo's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she holds a fanned hand of plain game cards fanned close to her chest.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a pale ring-shaped birthmark on her left wrist, flat on the skin.\n\nBODY: her jigwi traits stay exactly as in the attached image — a faint ember-coloured pattern, like the glow inside charcoal, spreading from over her heart to her collarbones; and tiny harmless sparks at the ends of her hair. Her skin is a natural human tone, unburnt, and her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, burns, scars or charred skin, her whole body on fire, wings or feathers, a skull or ghost face.",
+  "submitted_prompt_sha256": "6c37e51263547050cf18a12e0c65e02c8dd3e10faec9e4fa8ab8875f81754459",
+  "source_dimensions": [
+   1024,
+   1536
+  ],
+  "registration_dimensions": [
+   1024,
+   1536
+  ],
+  "registration_resized_without_crop": false,
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "the_remarried_empress",
+   "character": "Heinrey Alles Lazlo",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__front_lace_corset",
+    "design": "cosplay.corset.front_lace_corset",
+    "ko": "앞 끈 코르셋 + 플레어 미니",
+    "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "front_lace_corset"
+    }
+   }
+  },
+  "visual_review": [
+   "Cosplay is interpreted as an ornate purple-and-gold corset outfit; exact source-costume identity is not independently verifiable from the generated image. No distinct third-party face replaces Jigwi."
+  ]
+ },
+ "imported": "2026-12-28"
+}
