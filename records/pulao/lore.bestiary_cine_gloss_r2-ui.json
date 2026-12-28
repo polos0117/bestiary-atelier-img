@@ -1,0 +1,47 @@
+{
+ "creature": "pulao",
+ "ko": "포뢰",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "wound_robe",
+ "hair": "side_braid",
+ "bangs": "side",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the pulao, the small loud dragon cast on top of Chinese bells, one of the nine sons of the dragon, who roars best when a whale frightens her, reimagined as an adult woman — a ceremonial bell-ringing contest referee who presents the whale-shaped judging block to entrants at a harbour market.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: patchworked silk glows softly, old bell bronze carries narrow highlights, and carved boxwood remains matte.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; soft, gently downturned green eyes, fully open with the iris clearly visible; soft, rounded brows; a slim, refined nose; a cat-like mouth with upturned corners, lips of milky pink; fair skin with a salt-air pink flush.\nMakeup: fine brown lashes, a pale apricot cheek wash and milky pink lips.\nBody and hair: a short, compact adult figure, about six and a half heads high, with small shoulders and short limbs, curvaceous on a small frame — a full bust and rounded hips, with a smooth, natural line from hip to knee, a singer's open posture and a light, eager stance; springy deep sapphire blue hair that flares outward at the ends like a bell mouth, streaked with pale copper, gathered into one thick braid over her shoulder, with long side-swept bangs, a few thin plaits tipped with bronze bell-studs.\nSkin marks: a small round birthmark like a bell boss on her left collarbone — flat on the skin.\nPulao traits, part of her own body: a pair of small, rounded bronze-coloured horns curving up from her hair above the temples; and a faint scatter of verdigris-tinted scales, fine as lacquer flecks, along the sides of her neck and over her shoulders. Her face stays entirely human.\nPersonality: big-voiced, easily startled and warm to the core — she jumps first, rings out second, then checks that everyone is safe.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the two small horns and the pale scales at her neck and shoulders are her only dragon marks; she has two arms and two legs.\n\n3. COSTUME AND EQUIPMENT — QING HARBOUR CHINA\nSilhouette: a long robe whose curved front panel winds spirally around the body, cinched by a sash, with wide sleeves and a flaring hem.\nCostume: a historical Chinese curved-front silk robe assembled from large patchwork panels, bell-mouth seam motifs and a bronze bell clasp, embroidered cloth shoes.\nColours: a black ground with one vivid cinnabar-red accent panel.\nExposure (bold): a deep neckline with natural cleavage and a high walking slit exposing one thigh, the fitted under-wrap securely covering the bust. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a Chinese harbour market after a bell contest, empty cloth stalls and a giant uninscribed bronze bell on a timber frame, folded judging mats and baskets of whale-shaped wooden blocks.\nPower: the air around the bell shivers in fine rings that push the fog back a step at a time.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, both hands extending a single whale-shaped boxwood judging block forward at chest height; a focused closed mouth as she concentrates on her task.\nLight: strong backlight from behind through sea haze outlines the silhouette, with neutral daylight keeping her face readable.\nComposition: her whole figure from the top of her small horns to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the entire judging block and the robe hem fully visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, small sea-shore dragon or other animal. No captions, lettering, logo, watermark or frame border. Historical Chinese clothing, bells and timber towers only — no worship, nothing modern, no readable inscription on any bell.\nAvoid: a dragon head, a long serpent body, a tail, claws, large antlers, a living whale, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a ceremonial bell-ringing contest referee who presents the whale-shaped judging block to entrants at a harbour market.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "droopy",
+  "brows": "soft_round",
+  "nose": "slim",
+  "lips": "cat_mouth",
+  "eye_color": "green",
+  "lip": "milky pink",
+  "hair": {
+   "main": "deep sapphire blue",
+   "accent": "pale copper"
+  }
+ },
+ "makeup": "fine brown lashes, a pale apricot cheek wash and milky pink lips",
+ "expression": "a focused closed mouth as she concentrates on her task",
+ "file": "pulao_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "13d37adbf243bdf7565e3521d4cbdbee592fcfe58ef28063d313b1865d7e2649",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 5,
+  "original_preserved": true,
+  "regenerated": false,
+  "submitted_prompt_sha256": "c74d44855a14ee4abd3f511b5e4ebd0b0eaf1137a13d8ff2dd3dd640b7384a31"
+ },
+ "imported": "2026-12-28"
+}

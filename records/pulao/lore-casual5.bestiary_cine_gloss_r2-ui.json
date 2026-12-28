@@ -1,0 +1,139 @@
+{
+ "atelier": "bestiary",
+ "card": "pulao",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "pulao_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "f4335269875f177c6dce2ff21afce4fb2d002b3b12e70b186e8d7f18314589ae",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_lore_lotus_pavilion",
+  "ofam": "game_cosplay",
+  "item": "gc_knit__dongtan_knit_mini",
+  "posture": "stepping_stones",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "left",
+  "time": "dawn",
+  "event": "plo_quiet_words",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "game",
+   "game": "league_of_legends",
+   "character": "Shyvana",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__dongtan_knit_mini",
+    "design": "dongtan.dongtan_knit_mini",
+    "ko": "몸에 붙는 니트 미니 원피스",
+    "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "dongtan",
+     "item": "dongtan_knit_mini"
+    }
+   }
+  },
+  "expr": "soft_smile",
+  "preset": "stepping_stones_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "placeParts": {
+   "core": "a painted wooden pavilion over a lotus pond",
+   "layout": "in the pavilion corner above the water",
+   "details": [
+    "broad leaves crowding the still water",
+    "a stone table with stools"
+   ]
+  }
+ },
+ "file": "pulao_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — pulao, the small loud dragon cast on top of Chinese bells, one of the nine sons of the dragon, who roars best when a whale frightens her, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the Chinese coast of the old bell stories — harbour bell towers over foggy water, foundry yards beside slow rivers, timber gate towers hung with green bronze and beaches where she listens for whales before she dares step out. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a painted wooden pavilion over a lotus pond, in the pavilion corner above the water — broad leaves crowding the still water and a stone table with stools.\nEVENT — the picture is about this instant, caught mid-way: she has something to say and is terrified of saying it at full volume, so she has pressed her tiny silent bell into someone's palm and points to her own ear, asking them to lift it and listen instead.\nSeason: high summer — hot air and strong sunlight.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Shyvana from League of Legends, reinterpreted as a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Shyvana's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small round birthmark like a bell boss on her left collarbone, flat on the skin.\n\nBODY: her pulao traits stay exactly as in the attached image — a pair of small, rounded bronze-coloured horns curving up from her hair above the temples; and a faint scatter of verdigris-tinted scales, fine as lacquer flecks, along the sides of her neck and over her shoulders. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — inside the bell a very small warm hum is waiting — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon head, a long serpent body, a tail, claws, large antlers, a living whale. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/pulao/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11661,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "0d078a0450620ec8be9b265a65db6427ddb2cfb81d1f68d7ae347bacaa097d98",
+  "ref_sha256": "f4335269875f177c6dce2ff21afce4fb2d002b3b12e70b186e8d7f18314589ae",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "0d078a0450620ec8be9b265a65db6427ddb2cfb81d1f68d7ae347bacaa097d98",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — pulao, the small loud dragon cast on top of Chinese bells, one of the nine sons of the dragon, who roars best when a whale frightens her, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the Chinese coast of the old bell stories — harbour bell towers over foggy water, foundry yards beside slow rivers, timber gate towers hung with green bronze and beaches where she listens for whales before she dares step out. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a painted wooden pavilion over a lotus pond, in the pavilion corner above the water — broad leaves crowding the still water and a stone table with stools.\nEVENT — the picture is about this instant, caught mid-way: she has something to say and is terrified of saying it at full volume, so she has pressed her tiny silent bell into someone's palm and points to her own ear, asking them to lift it and listen instead.\nSeason: high summer — hot air and strong sunlight.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Shyvana from League of Legends, reinterpreted as a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Shyvana's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small round birthmark like a bell boss on her left collarbone, flat on the skin.\n\nBODY: her pulao traits stay exactly as in the attached image — a pair of small, rounded bronze-coloured horns curving up from her hair above the temples; and a faint scatter of verdigris-tinted scales, fine as lacquer flecks, along the sides of her neck and over her shoulders. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — inside the bell a very small warm hum is waiting — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Animals of this place appear only in the background — behind glass, fences or at a distance, at natural scale, never touching or merged with her.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon head, a long serpent body, a tail, claws, large antlers, a living whale. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "81e8a8416b1caf9fab90fc72e16e219db1ab57ad053cb83424c3f06c9fe649c6",
+  "reference_original_sha256": "13d37adbf243bdf7565e3521d4cbdbee592fcfe58ef28063d313b1865d7e2649",
+  "reference_used": "selected original world PNG, lore candidate 5",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "cosplay": {
+   "source": "game",
+   "game": "league_of_legends",
+   "character": "Shyvana",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__dongtan_knit_mini",
+    "design": "dongtan.dongtan_knit_mini",
+    "ko": "몸에 붙는 니트 미니 원피스",
+    "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "dongtan",
+     "item": "dongtan_knit_mini"
+    }
+   }
+  },
+  "visual_review": {
+   "reviewed": true,
+   "note": "The bell hand-over event is depicted at the pavilion; the stepping-stone crossing base action is not visible. Two protagonist arms and a separate adult foreground hand are visible.",
+   "regenerated": false
+  }
+ },
+ "imported": "2026-12-28"
+}
