@@ -1,0 +1,98 @@
+{
+ "atelier": "bestiary",
+ "card": "mengpo",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "mengpo_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "8bde189270fba8fca37822bbe659376a7e835b87413d37d68681aad419816283",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ul_convenience_store",
+  "ofam": "resort",
+  "item": "rs_tiered_maxi",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "flower_trim",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "rainy",
+  "hair": "pinned_up",
+  "light": "top",
+  "spot": "low_small",
+  "depth": "layered",
+  "view": "foreground",
+  "color": "tonal",
+  "shade": "tonal_brown",
+  "expr": "serious",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "neck",
+  "hide": true,
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a 24-hour convenience store past midnight",
+   "layout": "by the counter",
+   "details": [
+    "rows of snacks and instant noodles",
+    "rain-streaked glass"
+   ]
+  }
+ },
+ "file": "mengpo_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a 24-hour convenience store past midnight, by the counter — rows of snacks and instant noodles and rain-streaked glass.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a tiered cotton maxi skirt with a knotted bandeau top — in layered browns — sand, camel and chocolate, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she trims the stems of a few loose flower stems on the worktable — her own right hand holds small shears, her own left hand holds the stems.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a smooth pale base, a fine brown line drawn softly downward, a red-bean rose lip; skin marks: a small round birthmark on the inside of her right wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — thin gloves or a warm cup in both hands explain away the steam at her fingertips, and she lowers her lashes when someone looks too long at the rings in her eyes. Her mengpo traits stay tucked away out of sight except one small giveaway: people who tell her their troubles walk away unable to remember what the trouble was. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her five-jar charm — five lidded white porcelain jars, each no bigger than a hazelnut, strung on a mist-blue cord) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an old or wrinkled face, blank white eyes, skeletons, chains, green poison smoke.",
+ "date": "2026-12-28",
+ "record": "records/mengpo/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11649,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "77873e0adde927104c232e36ac77b8ffbaef2f0eb939a77e92f68a5ff4ba404d",
+  "ref_sha256": "8bde189270fba8fca37822bbe659376a7e835b87413d37d68681aad419816283",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "77873e0adde927104c232e36ac77b8ffbaef2f0eb939a77e92f68a5ff4ba404d",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a 24-hour convenience store past midnight, by the counter — rows of snacks and instant noodles and rain-streaked glass.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a tiered cotton maxi skirt with a knotted bandeau top — in layered browns — sand, camel and chocolate, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she trims the stems of a few loose flower stems on the worktable — her own right hand holds small shears, her own left hand holds the stems.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a smooth pale base, a fine brown line drawn softly downward, a red-bean rose lip; skin marks: a small round birthmark on the inside of her right wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — thin gloves or a warm cup in both hands explain away the steam at her fingertips, and she lowers her lashes when someone looks too long at the rings in her eyes. Her mengpo traits stay tucked away out of sight except one small giveaway: people who tell her their troubles walk away unable to remember what the trouble was. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her five-jar charm — five lidded white porcelain jars, each no bigger than a hazelnut, strung on a mist-blue cord) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, an old or wrinkled face, blank white eyes, skeletons, chains, green poison smoke.",
+  "submitted_prompt_sha256": "59b409a447a37292f58ec2fc6f021e4b60574e7bd8a0dad625494a335501f7c0",
+  "reference_original_sha256": "d2750a5bd4a474376eaefdcebd98e2d822c0109fda0c79d113c62059173632b7",
+  "reference_used": "selected original world PNG, lore candidate 1",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "visual_review": "Two separate arms trim flower stems at the counter. Mundane modern setting and concealed supernatural traits are retained; package markings remain background detail."
+ },
+ "imported": "2026-12-28"
+}
