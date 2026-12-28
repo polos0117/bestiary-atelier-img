@@ -1,0 +1,114 @@
+{
+ "atelier": "bestiary",
+ "card": "jacheong",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jacheong_fantasy_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "0ac253e43c6bc51f4e712bee3b76ddd4cf861ed6c884dba1918c91de784bd8ce",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "linen"
+  },
+  "era": "now",
+  "place": "potion_lab",
+  "ofam": "adventure",
+  "item": "ad_treasure",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "prop",
+  "left": "prop",
+  "use": "spellbook_read",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "right",
+  "time": "midday",
+  "moment": "goggles_up",
+  "season": "autumn",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "flat",
+  "situ": "sleeves_up",
+  "expr": "half_smile",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "belt",
+  "worn": true,
+  "wtouch": [
+   "berry_lips",
+   "bone_pin"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "an alchemist's potion workshop",
+   "layout": "in a cluttered corner",
+   "details": [
+    "shelves of glowing bottles",
+    "a long worktable"
+   ]
+  }
+ },
+ "file": "jacheong_fantasy_bestiary_cine_gloss_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — Jacheongbi, the Jeju heroine who set out in a man's clothes and brought the five grains down from the sky, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: an alchemist's potion workshop, in a cluttered corner — shelves of glowing bottles and a long worktable.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a pool of light from above, the surroundings dimmer.\nSmall moment: safety goggles are pushed up on her forehead.\nOutfit: a weathered waistcoat over a loose shirt, fitted trousers and a satchel strap across the chest; styled with airy, slightly crumpled linen; right now — mid-task she has pushed her sleeves up above the elbows and opened one more button at the collar, baring her forearms and collarbones, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — Jeju-sea teal as the dominant colour, with persimmon-dye orange and basalt grey, copper trim and small accents of barley-straw yellow. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: each piece is remade as its storybook counterpart in the same cut — a top becomes a laced linen chemise-top with an embroidered edge, trousers become fitted suede breeches, a jacket becomes a short wool jerkin, with a tooled leather belt and a small pouch. Small touches of her world: faintly berry-stained lips and a touch of kohl and a carved wooden hairpin. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she reads a glowing spellbook with drifting rune light held open in both hands — her own right hand holds the right page, her own left hand holds the left page.\nLEGS: knees together, feet slightly apart.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a woven belt hung with five seed pouches, one each in yellow, orange, teal, grey and white) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a soft floured base, a pink wash on the lids, a gentle honey-rose lip; skin marks: a small crescent mark, like a hoe blade, on her right forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a black horsehair hat with a wide brim, worn pushed back, five bronze-tipped barley ears bound along its chin cord) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a hoe-glaive) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a woven belt hung with five seed pouches, one each in yellow, orange, teal, grey and white) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beard, straw or leaves on her face, a mask, face paint, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/jacheong/fantasy-casual8.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11721,
+  "otherWorlds": {
+   "lore": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "2268ab481786bf53bb052e54df9d2d236e6393319abcb0963a6bea27d8f35899",
+  "ref_sha256": "0ac253e43c6bc51f4e712bee3b76ddd4cf861ed6c884dba1918c91de784bd8ce",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "visual_review": "Reviewed: two natural arms and hands holding opposite sides of an open glowing book; head and torso connect naturally. High oblique view rather than directly overhead, and gaze raised to the camera instead of down to the book. Goggles, potion shelves and rolled linen sleeves are visible. Original square output retained; registration resized without crop.",
+  "original_png_sha256": "2ff4a1a57c65b3f0964319ae70119edd80ba5fbc62ba16f3e400631dee577595",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Fantasy world picture: the same adult woman — Jacheongbi, the Jeju heroine who set out in a man's clothes and brought the five grains down from the sky, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them.\n\nPlace: an alchemist's potion workshop, in a cluttered corner — shelves of glowing bottles and a long worktable.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a pool of light from above, the surroundings dimmer.\nSmall moment: safety goggles are pushed up on her forehead.\nOutfit: a weathered waistcoat over a loose shirt, fitted trousers and a satchel strap across the chest; styled with airy, slightly crumpled linen; right now — mid-task she has pushed her sleeves up above the elbows and opened one more button at the collar, baring her forearms and collarbones, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — Jeju-sea teal as the dominant colour, with persimmon-dye orange and basalt grey, copper trim and small accents of barley-straw yellow. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos. For this outfit: each piece is remade as its storybook counterpart in the same cut — a top becomes a laced linen chemise-top with an embroidered edge, trousers become fitted suede breeches, a jacket becomes a short wool jerkin, with a tooled leather belt and a small pouch. Small touches of her world: faintly berry-stained lips and a touch of kohl and a carved wooden hairpin. Any print or colour is rendered the way her world makes it — embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she reads a glowing spellbook with drifting rune light held open in both hands — her own right hand holds the right page, her own left hand holds the left page.\nLEGS: knees together, feet slightly apart.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a woven belt hung with five seed pouches, one each in yellow, orange, teal, grey and white) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a soft floured base, a pink wash on the lids, a gentle honey-rose lip; skin marks: a small crescent mark, like a hoe blade, on her right forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a black horsehair hat with a wide brim, worn pushed back, five bronze-tipped barley ears bound along its chin cord) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a hoe-glaive) appears only as one small accessory modelled on its shape and colours — a small charm clipped at her belt or waistband — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a woven belt hung with five seed pouches, one each in yellow, orange, teal, grey and white) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beard, straw or leaves on her face, a mask, face paint, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "7650eb9f54fc387e500e5e7bf71a6d4af528e78c861e92b627f90f37e37e4a40",
+  "reference_original_sha256": "36db2527448d7befc0803fa5b166d23c3657434962777d2e5b561d1d5ea46c55",
+  "reference_used": "selected original world PNG, fantasy candidate 4",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize, no crop"
+  }
+ },
+ "imported": "2026-12-28"
+}
