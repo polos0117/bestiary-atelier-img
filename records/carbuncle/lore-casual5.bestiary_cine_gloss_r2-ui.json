@@ -1,0 +1,128 @@
+{
+ "atelier": "bestiary",
+ "card": "carbuncle",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "carbuncle_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "4bb7d103aff1f8dcb8dc0a40f4a89b844c12ef66c84092f1783c74bb8d785ae8",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_carbuncle_silver_stalls",
+  "ofam": "game_cosplay",
+  "item": "gc_knit__knit_dress_home",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "ladder_hold",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "cbc_metal_colours",
+  "season": "autumn",
+  "cityWeather": "windy",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "baldurs_gate_3",
+   "character": "Minthara",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__knit_dress_home",
+    "design": "cosplay.knit.knit_dress_home",
+    "ko": "오프숄더 니트 미니",
+    "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "homewear",
+     "item": "knit_dress_home"
+    }
+   }
+  },
+  "expr": "surprised",
+  "preset": "ladder_look_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "carbuncle_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — carbuncle, the shy light-bearer of Chilean mining lore, a small shelled creature whose brow holds a jewel like a live coal and goes dark at any sound, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the dry north of Chile in miners' tales — mine mouths open to the stars, white salt lakes under volcanoes, mule roads between adobe halts, thorny calafate bushes and dunes where a small red light goes on and off. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a plaza market in a mining town — silver pins on dark cloth, woven belts, copper pots and a dry fountain.\nEVENT — the picture is about this instant, caught mid-way: she has laid out a copper bowl, a silver pin and a brass bell in a row and is moving from one to the next in front of a mirror, fascinated, because the light at her brow keeps turning the colour of whichever is closest.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Minthara from Baldur's Gate 3, reinterpreted as an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Minthara's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a sprinkle of pale freckles across her upper back like a small constellation, flat on the skin.\n\nBODY: her carbuncle traits stay exactly as in the attached image — a small oval garnet-red jewel set in the middle of her forehead, glowing like a coal; and faint overlapping shell-like plates, pale as mother-of-pearl, along her shoulders and the outsides of her arms, with a thin line of light at each joint. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — at the last one she tries standing between two — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, rabbit ears, a green furry animal, a tail, a full body shell, extra limbs, several jewels on her face. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/carbuncle/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11709,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "01aa42a6ca25fe928ac95bd72a809078b94dd0e6853f0626559eb206ff828ed5",
+  "ref_sha256": "4bb7d103aff1f8dcb8dc0a40f4a89b844c12ef66c84092f1783c74bb8d785ae8",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "visual_review": "Cosplay knit silhouette with adult reference face; metals and reflected jewel glow are visible; event takes priority over ladder preset, no regeneration.",
+  "original_png_sha256": "01aa42a6ca25fe928ac95bd72a809078b94dd0e6853f0626559eb206ff828ed5",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — carbuncle, the shy light-bearer of Chilean mining lore, a small shelled creature whose brow holds a jewel like a live coal and goes dark at any sound, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the dry north of Chile in miners' tales — mine mouths open to the stars, white salt lakes under volcanoes, mule roads between adobe halts, thorny calafate bushes and dunes where a small red light goes on and off. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a plaza market in a mining town — silver pins on dark cloth, woven belts, copper pots and a dry fountain.\nEVENT — the picture is about this instant, caught mid-way: she has laid out a copper bowl, a silver pin and a brass bell in a row and is moving from one to the next in front of a mirror, fascinated, because the light at her brow keeps turning the colour of whichever is closest.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a brisk wind — clouds racing and loose things fluttering.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Minthara from Baldur's Gate 3, reinterpreted as an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Minthara's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a sprinkle of pale freckles across her upper back like a small constellation, flat on the skin.\n\nBODY: her carbuncle traits stay exactly as in the attached image — a small oval garnet-red jewel set in the middle of her forehead, glowing like a coal; and faint overlapping shell-like plates, pale as mother-of-pearl, along her shoulders and the outsides of her arms, with a thin line of light at each joint. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — at the last one she tries standing between two — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, rabbit ears, a green furry animal, a tail, a full body shell, extra limbs, several jewels on her face. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "9b614a1a1c6297b5b79ee57fc23ebce234e302caf8991ec8e92800e7b7bd5052",
+  "reference_original_sha256": "399cbdad7faa9c066a490cfa432abbbea1635f5e65bf55182e967cd7ed05e53f",
+  "reference_used": "selected original world PNG, lore candidate 4",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "cosplay": {
+   "source": "game",
+   "game": "baldurs_gate_3",
+   "character": "Minthara",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__knit_dress_home",
+    "design": "cosplay.knit.knit_dress_home",
+    "ko": "오프숄더 니트 미니",
+    "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "homewear",
+     "item": "knit_dress_home"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-28"
+}
