@@ -1,0 +1,48 @@
+{
+ "creature": "karakasa",
+ "ko": "카라카사",
+ "world": "lore",
+ "world_ko": "전승",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "waist_tied_robe",
+ "hair": "low_pony",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the karakasa, the prankish Japanese spirit of an old oil-paper umbrella, who startles people in the rain and then shelters them all the way home, reimagined as an adult woman — a street conjurer who coaxes rain into a paper cup after pretending to steal it from the clouds.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Japanese adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: oiled paper, rain-dark cotton, polished bamboo and finely pleated hemp.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; large, round clear teal eyes, fully open with the iris clearly visible; thick, straight brows; a gently sloped nose with a soft, natural tip; soft, medium light apricot lips; fair skin with a rain-fresh pink tint.\nMakeup: fine brown lash definition, a pale apricot cheek tint and light apricot lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, with a smooth, natural line from hip to knee, a springy, long-legged bounce and light, quick feet; lively deep aubergine purple hair with thin faded copper orange streaks set at even spaces like umbrella ribs, tied in a low ponytail at the nape, with light, wispy bangs, a loop of red umbrella thread strung with one glass bead.\nSkin marks: a small red-brown freckle on the outside of her left knee — flat on the skin.\nKarakasa traits, part of her own body: fine, straight lines like bamboo umbrella ribs, pale red-brown, fanning from each shoulder across her upper back; and small round droplet spots on her shoulders and forearms that shine faintly wherever rain touches them. Her face, with two clear eyes, stays entirely human.\nPersonality: impish, restless and soft-hearted — rain puts her in high spirits, and no one she frightens ever walks home wet.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers; the fine rib lines and the faint droplet spots are her only uncanny marks; she has two eyes, two arms and two legs.\n\n3. COSTUME AND EQUIPMENT — EDO JAPAN\nSilhouette: a slim wrapped under-robe with a second, wider robe slipped off the shoulders and tied around the waist, its body and sleeves hanging like a great open overskirt behind her.\nCostume: a fitted Edo cotton under-robe with a low crossed neckline and a high side slit, with translucent thin ramie layers on the outer robe tied at the waist; a closed old paper umbrella leans against an unmarked timber post.\nColours: two dark jewel tones, deep garnet cloth and midnight sapphire layers, with blackened bamboo fittings.\nExposure (bold): bare shoulders, a deep neckline with natural cleavage, open sides at the waist, and one bare upper thigh through the high slit. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a quiet Edo river wharf before the day begins, wet timber dock planks, tied cargo boats, folded reed mats and a single low stone mooring post; no other people.\nPower: raindrops pause for a blink around her before they decide to fall.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand pours a thin stream of rainwater from a small bamboo spout while her left hand supports a plain shallow ceramic bowl beneath it; one corner of her closed mouth lifted just a little.\nLight: blue dawn before sunrise, cool rain haze and a narrow pale horizon outlining her silhouette.\nComposition: her whole figure from the top of her hair to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and all props fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, old paper umbrella spirit or other animal. No captions, lettering, logo, watermark or frame border. Edo-period townspeople's clothing, paper umbrellas, timber bridges and shopfronts only — no worship, nothing modern, no writing on lanterns or shop curtains.\nAvoid: a one-eyed face, a single leg, a lolling tongue, an umbrella for a body, a missing arm, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a street conjurer who coaxes rain into a paper cup after pretending to steal it from the clouds.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "round_large",
+  "brows": "straight_thick",
+  "nose": "soft_tip",
+  "lips": "soft_medium",
+  "eye_color": "clear teal",
+  "lip": "light apricot",
+  "hair": {
+   "main": "deep aubergine purple",
+   "accent": "faded copper orange"
+  }
+ },
+ "makeup": "fine brown lash definition, a pale apricot cheek tint and light apricot lips",
+ "expression": "one corner of her closed mouth lifted just a little",
+ "file": "karakasa_lore_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "6948cfd4b5cc8452e0a77f911d69351fed8c7d792e00050533db8ea9e41e45a7",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selected_number": 6,
+  "original_preserved": true,
+  "regenerated": false,
+  "visual_review": "Selected original candidate 6 preserved. The model renders the planned purple hair as very dark purple with copper streaks and the planned teal eyes as cool blue-grey; face/body identity uses this actual selected image for casual references."
+ },
+ "imported": "2026-12-28"
+}
