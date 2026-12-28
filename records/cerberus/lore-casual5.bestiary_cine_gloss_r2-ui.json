@@ -1,0 +1,128 @@
+{
+ "atelier": "bestiary",
+ "card": "cerberus",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "cerberus_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9366d53fad0af6af2faf7147bcbd33474e6aaefcb51aba56bdd94890a6381438",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_cerberus_honey_hearth",
+  "ofam": "game_cosplay",
+  "item": "gc_knit__knit_dress_longboots",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "night_out",
+  "event": "cbr_three_opinions",
+  "season": "spring",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "cosplay": {
+   "source": "game",
+   "game": "wuthering_waves",
+   "character": "Phoebe",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__knit_dress_longboots",
+    "design": "cosplay.knit.knit_dress_longboots",
+    "ko": "등 파인 니트 미니 + 롱부츠",
+    "en": "a backless halter knit mini dress with knee-high suede boots",
+    "features": [
+     "allure",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "everyday",
+     "item": "knit_dress_longboots"
+    }
+   }
+  },
+  "expr": "relieved",
+  "preset": "worm_stand_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "cerberus_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the edge of the Greek underworld — a sea cave with green bronze doors under a dark cape, meadows of pale asphodel, pomegranate orchards beside a slow black river and the first village up in the sunlight. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a stone kitchen with a domed oven — flat round cakes cooling in rows, honey jars, sesame bowls and bay leaves drying.\nEVENT — the picture is about this instant, caught mid-way: it was supposed to be a simple choice, but the three of her cannot agree on supper, so after a long silent argument with herself she has ordered one of each and lined them up to be tasted strictly in turn.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Phoebe from Wuthering Waves, reinterpreted as a backless halter knit mini dress with knee-high suede boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Phoebe's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: three short parallel freckles on her right shoulder, flat on the skin.\n\nBODY: her cerberus traits stay exactly as in the attached image — a pair of black hound ears set high in her hair, their tips softly folded over; and a short, smooth, close-coated black tail at the base of her spine. She has one head and one face, and that face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — she takes exactly one bite from each, left to right — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra heads, a dog face, snakes, wolf features, fur on her body, a leash, chains on her limbs. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/cerberus/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11685,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "35fc558f890301430d35298a34b6fe849f52981b9baf71726ccba997a0cd1cbf",
+  "ref_sha256": "9366d53fad0af6af2faf7147bcbd33474e6aaefcb51aba56bdd94890a6381438",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "visual_review": "One head, two arms and two legs; one hand takes a bite and other rests on table, three cake choices visible. Source blue-white-gold motifs retained, knit mini interpreted as draped woven fabric and boots. Original retained.",
+  "original_png_sha256": "35fc558f890301430d35298a34b6fe849f52981b9baf71726ccba997a0cd1cbf",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the edge of the Greek underworld — a sea cave with green bronze doors under a dark cape, meadows of pale asphodel, pomegranate orchards beside a slow black river and the first village up in the sunlight. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a stone kitchen with a domed oven — flat round cakes cooling in rows, honey jars, sesame bowls and bay leaves drying.\nEVENT — the picture is about this instant, caught mid-way: it was supposed to be a simple choice, but the three of her cannot agree on supper, so after a long silent argument with herself she has ordered one of each and lined them up to be tasted strictly in turn.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Phoebe from Wuthering Waves, reinterpreted as a backless halter knit mini dress with knee-high suede boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Phoebe's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: three short parallel freckles on her right shoulder, flat on the skin.\n\nBODY: her cerberus traits stay exactly as in the attached image — a pair of black hound ears set high in her hair, their tips softly folded over; and a short, smooth, close-coated black tail at the base of her spine. She has one head and one face, and that face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — she takes exactly one bite from each, left to right — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra heads, a dog face, snakes, wolf features, fur on her body, a leash, chains on her limbs. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "d994416cb0195fa0fe0fdc3d3f76fe3a29c01ddedb99470de42ef33c77b41f00",
+  "reference_original_sha256": "fd59791d1669805c0bf5f57adf1ce30381ceff05d57d2c90863c95051c2a922a",
+  "reference_used": "selected original world PNG, lore candidate 1",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "cosplay": {
+   "source": "game",
+   "game": "wuthering_waves",
+   "character": "Phoebe",
+   "cut": "knit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_knit__knit_dress_longboots",
+    "design": "cosplay.knit.knit_dress_longboots",
+    "ko": "등 파인 니트 미니 + 롱부츠",
+    "en": "a backless halter knit mini dress with knee-high suede boots",
+    "features": [
+     "allure",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "everyday",
+     "item": "knit_dress_longboots"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-28"
+}

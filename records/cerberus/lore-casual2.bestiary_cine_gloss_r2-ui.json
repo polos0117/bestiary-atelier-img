@@ -1,0 +1,105 @@
+{
+ "atelier": "bestiary",
+ "card": "cerberus",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "cerberus_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9366d53fad0af6af2faf7147bcbd33474e6aaefcb51aba56bdd94890a6381438",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "wear": "off_shoulder",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "boudoir_set",
+  "ofam": "lingerie",
+  "item": "garter_set",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "chin_knee",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "commute_am",
+  "moment": "balloon_string",
+  "season": "rainy",
+  "hair": "tied",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "pop",
+  "shade": "ivory_teal",
+  "expr": "wink",
+  "preset": "floor_knee",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "cerberus_lore_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a boudoir photo set — a satin-draped chaise, a gilt mirror, sheer curtains glowing with window light and a scatter of rose petals.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a lingerie set with decorative garter straps — mostly ivory with one deep-teal piece or trim; the single accent piece stands out clearly at first glance; styled with tone-on-tone embroidery and worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand cups her chin, that elbow resting on her raised knee.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a bare satin base, a fine smudge of charcoal along her lashes and a muted rosewood-pink lip; skin marks: three short parallel freckles on her right shoulder, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her cerberus traits stay exactly as in the attached image — a pair of black hound ears set high in her hair, their tips softly folded over; and a short, smooth, close-coated black tail at the base of her spine. She has one head and one face, and that face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her neck strap — three thin black leather bands joined at one bronze ring, a tiny round door-pull hanging from it) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra heads, a dog face, snakes, wolf features, fur on her body, a leash, chains on her limbs.",
+ "date": "2026-12-28",
+ "record": "records/cerberus/lore-casual2.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11685,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "7cdc38858bd438deee05977b04d0a9c53808b055d7aa22fa9cb9082f980e2c7d",
+  "ref_sha256": "9366d53fad0af6af2faf7147bcbd33474e6aaefcb51aba56bdd94890a6381438",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "visual_review": "One head, two naturally attached arms and two legs. Floor-seated lingerie pose and wrist charm visible; body and gaze are turned more to camera rather than the specified left profile. One palm cups cheek while the other rests on floor; original retained.",
+  "original_png_sha256": "0447a31b2ce67303651cefd9638915792bed730bf1f4f83a08c0cf0e74954249",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a boudoir photo set — a satin-draped chaise, a gilt mirror, sheer curtains glowing with window light and a scatter of rose petals.\nSeason: the rainy weeks of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; morning light slanting through the window across the floor.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a lingerie set with decorative garter straps — mostly ivory with one deep-teal piece or trim; the single accent piece stands out clearly at first glance; styled with tone-on-tone embroidery and worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand cups her chin, that elbow resting on her raised knee.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a bare satin base, a fine smudge of charcoal along her lashes and a muted rosewood-pink lip; skin marks: three short parallel freckles on her right shoulder, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her cerberus traits stay exactly as in the attached image — a pair of black hound ears set high in her hair, their tips softly folded over; and a short, smooth, close-coated black tail at the base of her spine. She has one head and one face, and that face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her neck strap — three thin black leather bands joined at one bronze ring, a tiny round door-pull hanging from it) — a charm bracelet on her wrist — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, extra heads, a dog face, snakes, wolf features, fur on her body, a leash, chains on her limbs.",
+  "submitted_prompt_sha256": "8317e8da56cb21887ce53a4aed3f6846919642c3d7a12989c2c70a7806681427",
+  "reference_original_sha256": "fd59791d1669805c0bf5f57adf1ce30381ceff05d57d2c90863c95051c2a922a",
+  "reference_used": "selected original world PNG, lore candidate 1",
+  "original_preserved": true,
+  "regenerated": false,
+  "retries": [
+   {
+    "level": "bold",
+    "result": "generated"
+   }
+  ],
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize, no crop"
+  }
+ },
+ "imported": "2026-12-28"
+}
