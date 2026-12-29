@@ -1,0 +1,124 @@
+{
+ "atelier": "bestiary",
+ "card": "pulao",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "pulao_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "22cadc3e2936273729b84f34e9c153030a5f7d191f5a7fe8d3705cff5ae9afd8",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "hm_pulao_mecha_dry_dock_mouth",
+  "ofam": "homewear",
+  "item": "offshoulder_knit",
+  "posture": "float_cross",
+  "support": "zero_g",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "book_read",
+  "kind": "both",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "dawn",
+  "event": "hidden_inside.book",
+  "season": "winter",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "glass_space",
+  "color": "vivid",
+  "shade": "tangerine",
+  "lifeMust": true,
+  "expr": "",
+  "preset": "zg_read",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "bag",
+  "worn": true,
+  "wtouch": [
+   "flight_gloves",
+   "mag_clip"
+  ],
+  "vary": 3
+ },
+ "file": "pulao_mecha_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — pulao, the small loud dragon cast on top of Chinese bells, one of the nine sons of the dragon, who roars best when a whale frightens her, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a glass control blister at the mouth of an orbital dry dock — weightless air, a frosted freighter hull close outside, splinters of ice glittering loose, ring-shaped tuning pylons and a blue planet.\nEVENT — the picture is about this instant, caught mid-way: she has just found something unexpected tucked inside her thin glowing e-paper slate — she is holding it up to the light, her eyes widening a little.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: an off-shoulder knit top slipping from one shoulder over shorts — in bright tangerine orange; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: loungewear is a soft crew-quarters set — a seamless knit top and shorts with piping and a small ship's-colour tab. Small touches of her world: fingerless flight gloves and a magnetic hair clip in her ship's colour. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; seen from outside in space: the camera hangs in the dark beyond the hull, looking in at her through a thick curved window — its metal rim frames the shot, faint reflections of stars and the planet's glow lie on the glass, and she floats inside the lit cabin.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a hip ring of domed bronze resonator plates in close rows, one small bell-shaped beacon hanging from it) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a fresh sheer base, a slim brown line and natural beige-pink lips; skin marks: a small printed ring-wave mark at the side of her neck, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a small arched sensor crown shaped like a bell's hanging loop, bronze ceramic with two simplified dragon heads) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a whale bell-hammer) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a hip ring of domed bronze resonator plates in close rows, one small bell-shaped beacon hanging from it) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout, scales on her face, whiskers, slit pupils, a wide-open shouting mouth, animal ears or a tail on her.",
+ "date": "2026-12-29",
+ "record": "records/pulao/mecha-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12081,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "4d3b6721497415950b3c347ba576c099c68b3240656e0ae715cdef77e38682e9",
+  "ref_sha256": "22cadc3e2936273729b84f34e9c153030a5f7d191f5a7fe8d3705cff5ae9afd8",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "914357a62b820b5edb3d133e5791ca41f542b16189d1d5ba18c247f5231ec70d",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "actual_reference_png_sha256": "5628e7ae8d37b88cfb66c82c34eb26b2e380b00ad3e543946d846df77554fbe2",
+  "actual_reference_path": "/workspace/scratch/26410867a634/bestiary-atelier/pack/pulao/mecha-3.png",
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — pulao, the small loud dragon cast on top of Chinese bells, one of the nine sons of the dragon, who roars best when a whale frightens her, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a glass control blister at the mouth of an orbital dry dock — weightless air, a frosted freighter hull close outside, splinters of ice glittering loose, ring-shaped tuning pylons and a blue planet.\nEVENT — the picture is about this instant, caught mid-way: she has just found something unexpected tucked inside her thin glowing e-paper slate — she is holding it up to the light, her eyes widening a little.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: an off-shoulder knit top slipping from one shoulder over shorts — in bright tangerine orange; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: loungewear is a soft crew-quarters set — a seamless knit top and shorts with piping and a small ship's-colour tab. Small touches of her world: fingerless flight gloves and a magnetic hair clip in her ship's colour. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; seen from outside in space: the camera hangs in the dark beyond the hull, looking in at her through a thick curved window — its metal rim frames the shot, faint reflections of stars and the planet's glow lie on the glass, and she floats inside the lit cabin.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a hip ring of domed bronze resonator plates in close rows, one small bell-shaped beacon hanging from it) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a fresh sheer base, a slim brown line and natural beige-pink lips; skin marks: a small printed ring-wave mark at the side of her neck, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a small arched sensor crown shaped like a bell's hanging loop, bronze ceramic with two simplified dragon heads) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a whale bell-hammer) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (a hip ring of domed bronze resonator plates in close rows, one small bell-shaped beacon hanging from it) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a dragon snout, scales on her face, whiskers, slit pupils, a wide-open shouting mouth, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "730a3a314fc722518dda8437ae82d23cdc9f10d5abc74621d75d74acd2685d4e",
+  "rule_verification": {
+   "remote_main": "2749c6250462c644c1272cc8e4b517b2e8f45a72",
+   "verified_files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "lib/prompt-bestiary.js": "a76a8a03355c8b440b8af9484d5beea57ef2516dff00acec678bb28da628866c",
+    "lib/prompt-casual-bestiary.js": "e6fc874ae6c2fa9dbd49f419a2bf8bf76ab51a7ee09e8f411046ae389feeb8ca",
+    "lib/casual-text.js": "412d28edb6608f744ec5a6d0c9e1304ebebda79252e4d6b91628ebe3fe760be3",
+    "tools/casual-plan.cjs": "30938085eded5e74b5536bbbc701c5125b484b2f42fdb8be0ad91b2c5b9113b9",
+    "tools/prompt-pack.cjs": "19fa7e6f4ca26524abfea5909ffedadbe1e6ffa6fdb4cb946ba8b2285d932095",
+    "data/bestiary-design.json": "3698a919f3e7855f4f458ff6198e4f117dd07288738649afa3b186ecc3958056",
+    "data/bestiary-casual.json": "fd787964c27618d13a19a6b182dfe2a0ba092c9381f356c9f29e035a214ebe1a"
+   }
+  },
+  "retries": [],
+  "visual_review": "Standing/braced in window rather than visibly floating; slate graphics have no legible text. Original preserved.",
+  "registration_resize": {
+   "method": "proportional downscale without cropping; original PNG preserved",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2026-12-29"
+}
