@@ -1,0 +1,45 @@
+{
+ "creature": "cerberus",
+ "ko": "케르베로스",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "ulster_cape",
+ "hair": "chignon",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake, reimagined as an adult woman — a back-alley courier smuggling honey cakes through the steam port, who knows which locked passage opens for a single sweet crumb.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: cold bronze edges, quilted scarlet satin, glazed porcelain and damp black cobbles.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a slim V-line face with a neat pointed chin; clear leaf-green cat eyes with a clear upward flick at the outer corners, fully open with the iris clearly visible; soft, feathered brows; a gently sloped nose with a soft, natural tip; small, bow-shaped cool mauve-pink lips; light olive skin with a gentle gaslit warmth.\nMakeup: soft taupe lids, a faint peach cheek tint and cool mauve-pink lip colour.\nBody and hair: a tall figure, about eight heads high, long in the leg, with a full bust, a narrow waist and rounded hips, with a smooth, natural line from hip to knee, a planted, steady stance and squared, soft-lined shoulders; sleek pale wheat yellow hair with three slim plaits side by side, each bound in black velvet cord, gathered into a low chignon at the nape, with parted curtain bangs, a plain bronze washer slipped over the end of each plait.\nSkin marks: a tiny inked keyhole on the back of her left shoulder — flat on the skin.\nCreature motif, worn rather than grown: a narrow bronze diadem with three hound silhouettes cut in overlapping fretted plates; three quilted leather neck bands joining at a single bronze clasp shaped like a door knocker. Her weapon carries the third sign: a bronze gate-bar staff with three hound-head locking catches, carried diagonally in a back bracket. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: blunt, loyal and strict about rules — she counts everyone in and out, but music shuts her eyes and honey cake opens any door.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long ulster coat with a tiered shoulder cape, worn open over a short fitted dress and buttoned gaiters.\nDetails: deeply quilted red satin, thick black leather seams, bronze hound clasps and a honeycomb-patterned porcelain cake tin suspended at her hip.\nColours: clear primary red, blue and yellow in balanced separate cloth panels, with bronze fittings.\nExposure (bold): the dress beneath cut into a deep neckline with natural cleavage, bare thighs between its short hem and the gaiters. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a rain-washed alley behind a steam-port confectionery, narrow steps between riveted iron walls, a barred delivery hatch, pipe bends above cobblestones and a shallow tray of honey-cake crumbs beside a sealed parcel.\nPower: every lock in the tunnel clicks shut and open again as she walks by.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand lightly tossing a small bronze key above her palm, her left hand reaching behind her back to grip the gate-bar staff; a newly relieved expression, her lips softly closed and her eyes relaxing.\nLight: clear cold morning side light cuts along the wet steps, picking out the quilted seams and tiny bronze hound profiles.\nComposition: her whole figure from the top of her bronze headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, her boots and her entire weapon fully within the margins; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, three-headed guard hound or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dog snout, a second or third face, bared teeth, whiskers, a dog muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "벌꿀 케이크 밀수꾼 — 누빔 케이프와 차가운 아침 골목.",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "cat",
+  "brows": "feathered",
+  "nose": "soft_tip",
+  "lips": "small_bow",
+  "eye_color": "clear leaf-green",
+  "lip": "cool mauve-pink",
+  "hair": {
+   "main": "pale wheat yellow",
+   "accent": "black velvet"
+  }
+ },
+ "makeup": "soft taupe lids, a faint peach cheek tint and cool mauve-pink lip colour",
+ "expression": "a newly relieved expression, her lips softly closed and her eyes relaxing",
+ "file": "cerberus_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "094f1b8b8fcf964972a52d4bb63a07d7a66173929b8bef549d78d6b1070976fb",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 5,
+  "visual_review": "Selected original 5 preserved without change. Full human anatomy, quilted cape, tossed key and three hound heads on bronze staff."
+ },
+ "imported": "2026-12-29"
+}
