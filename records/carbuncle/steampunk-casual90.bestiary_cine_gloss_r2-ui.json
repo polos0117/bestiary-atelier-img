@@ -1,0 +1,98 @@
+{
+ "atelier": "bestiary",
+ "card": "carbuncle",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "carbuncle_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "dce74e9b3a992591d8e92d4b462ef441d2e73b18fae19da8d96779f2ad0e0db5",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_steampunk_engine_hangar",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "winter",
+  "own": "steampunk",
+  "placeText": "the lamp landing of a copper mine — a lift cage with folding gates, pumping rods, tub rails and a shelf of brass lamps",
+  "ownProp": "a caged brass safety lamp",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "amused",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a lamp-inspector look fitted to her body — a blue leather work bodice laced at the sides and bare at the shoulders, wide leather trousers slung low and heavy boots",
+  "scene": "she raises a caged brass safety lamp in one hand and waits for the flame to settle",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "carbuncle_steampunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — carbuncle, the shy light-bearer of Chilean mining lore, a small shelled creature whose brow holds a jewel like a live coal and goes dark at any sound, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the lamp landing of a copper mine — a lift cage with folding gates, pumping rods, tub rails and a shelf of brass lamps.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a lamp-inspector look fitted to her body — a blue leather work bodice laced at the sides and bare at the shoulders, wide leather trousers slung low and heavy boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a caged brass safety lamp up beside her face; it is all she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\nScene note: she raises a caged brass safety lamp in one hand and waits for the flame to settle\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a silver-grey shadow and natural soft rose lips; skin marks: a tiny inked lantern on the inside of her left forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver brow band with a single garnet lens and a spring-hinged shutter shaped like a shell) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a gem-headed war pick) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, rabbit ears, a cat or fox face, a gem replacing an eye, a second glowing eye, whiskers, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-29",
+ "record": "records/carbuncle/steampunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "구리 광산 등불 검사관",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "992b1dbb56c49a2bd6492810aaae6bdc22ecdd9eb4377bb1c32b51a5239d3587",
+  "ref_sha256": "dce74e9b3a992591d8e92d4b462ef441d2e73b18fae19da8d96779f2ad0e0db5",
+  "webp": {
+   "quality": 90
+  },
+  "date": "2026-12-29",
+  "endpoint": "image_gen edit",
+  "original_path": "/workspace/scratch/9176615422b5/generated_images/exec-2249f3db-84c7-4586-af5d-2f5cabb4f724.png",
+  "original_png_sha256": "6aef5a72bd85d6b66c6d43fb3bf9b0ef8249a3c1a8d94fce4500adec265145fc",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — carbuncle, the shy light-bearer of Chilean mining lore, a small shelled creature whose brow holds a jewel like a live coal and goes dark at any sound, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the lamp landing of a copper mine — a lift cage with folding gates, pumping rods, tub rails and a shelf of brass lamps.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a lamp-inspector look fitted to her body — a blue leather work bodice laced at the sides and bare at the shoulders, wide leather trousers slung low and heavy boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a caged brass safety lamp up beside her face; it is all she holds.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\nScene note: she raises a caged brass safety lamp in one hand and waits for the flame to settle\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a pale powdered base, a silver-grey shadow and natural soft rose lips; skin marks: a tiny inked lantern on the inside of her left forearm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a silver brow band with a single garnet lens and a spring-hinged shutter shaped like a shell) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a gem-headed war pick) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, rabbit ears, a cat or fox face, a gem replacing an eye, a second glowing eye, whiskers, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "prompt_sha256": "fde1fcf0f63bad2bbbe649acb1d9c64e845ae808649e93ed970adab8785eff55",
+  "retries": [],
+  "ref_sent": {
+   "path": "/workspace/scratch/9176615422b5/bestiary-atelier/pack/carbuncle/steampunk-4.png",
+   "sha256": "b9b651d1743eab606fe3e9e86120f8d545aa404a3dd760b5d7f06fd539531f23",
+   "format": "original selected PNG; registered WebP reference is the same selected image"
+  },
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional resize without crop; original preserved"
+  },
+  "visual_review": "Reviewed returned image: mine landing, safety lamp raised beside face, relaxed left arm, pink braid and small shell hair clip. Work bodice and trousers interpreted with high open hip panels; face looks forward instead of tilted. Original preserved."
+ },
+ "imported": "2026-12-29"
+}
