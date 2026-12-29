@@ -1,0 +1,125 @@
+{
+ "atelier": "bestiary",
+ "card": "shangui",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shangui_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "67fcd879aeb5fa84a671b612bbecfa5202cbb4d7110a9b6f0307c14667b2d578",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "wd_mecha_parts_shop",
+  "ofam": "drape",
+  "item": "roman_stola",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "ladder_hold",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "event": "cm_desk_nod",
+  "season": "summer",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "layered",
+  "lifeMust": true,
+  "expr": "sleepy",
+  "preset": "ladder_look_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "worn": true,
+  "wtouch": [
+   "comm_cuff",
+   "metal_cuff_tail"
+  ],
+  "wcol": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "a parts workshop beside the hangar",
+   "layout": "in the work bay",
+   "details": [
+    "armour plates on racks",
+    "a diagnostics tablet",
+    "a hoist"
+   ]
+  }
+ },
+ "file": "shangui_mecha_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a parts workshop beside the hangar, in the work bay — armour plates on racks, a diagnostics tablet and a hoist.\nEVENT — the picture is about this instant, caught mid-way: she has nodded off over her work, cheek resting on the desk, pencil still in hand.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a Roman-style draped stola in a jewel tone, wrapped low across the back and pinned at one shoulder, with a gold collar necklace; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — leopard vermilion and wet-moss green, magnolia pink, bronze, with small accents of rain-mist grey. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. Small touches of her world: a slim comm cuff on her wrist and her hair in a sleek high ponytail held by a metal cuff. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: heavy drooping eyelids, soft unfocused eyes, softened slack mouth, brow low and relaxed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (an armoured waist sash of long flexible green sensor threads, one magnolia-shaped emitter at the hip) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a storm-fresh base, a red-brown line, a soft hibiscus-pink lip; skin marks: a rosette-shaped port on her right shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a head-guard wreath of overlapping leaf-shaped plates with fine antenna threads hanging like lichen at the temples) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a cassia banner-spear) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nWORN SIGN: one detail of her outfit echoes her worn equipment from the attached image (an armoured waist sash of long flexible green sensor threads, one magnolia-shaped emitter at the hip) — a single trim, print, cut line or small attached piece in its colours and motif, woven into the everyday clothes; not the equipment itself.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a coworker's finger is about to tap her shoulder — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, cat whiskers, leaves covering her eyes, a spotted face, slit pupils, animal ears or a tail on her.",
+ "date": "2026-12-29",
+ "record": "records/shangui/mecha-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11985,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen (exact backend model not exposed)",
+  "by": "gpt-session",
+  "png_sha256": "5ecccf0420a02caff768cdbf102532764d73e8b5c23fabe0765c8605da8910ba",
+  "ref_sha256": "67fcd879aeb5fa84a671b612bbecfa5202cbb4d7110a9b6f0307c14667b2d578",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "70ca3a1470a41424d77b0aa94bd68f3e62d1b934ad1574347b3f2cf7122b9c6e",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt_sha256": "d92f7e2089539dffea279c80581d388ded6cd11f006f8c3ace24ff76a2a475ae",
+  "actual_attachment_sha256": "fa4e6e8d86631bdbe13c7663e89cf4671a7171c70c0baa92cb90d615ab414775",
+  "actual_attachment_path": "/workspace/scratch/8794b04813dc/bestiary/pack/shangui/mecha-1.png",
+  "rule_verification": {
+   "remote_main": "643ee4785fa755ce893faa79bcba88eabf630700",
+   "files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "lib/prompt-casual-bestiary.js": "e6fc874ae6c2fa9dbd49f419a2bf8bf76ab51a7ee09e8f411046ae389feeb8ca",
+    "lib/casual-text.js": "412d28edb6608f744ec5a6d0c9e1304ebebda79252e4d6b91628ebe3fe760be3",
+    "lib/casual-tree-v2.js": "201bd47d6718b62ad5630ddfb4641f870ecd59259c86250d9ba473245abcedad",
+    "data/bestiary-casual.json": "fd787964c27618d13a19a6b182dfe2a0ba092c9381f356c9f29e035a214ebe1a",
+    "data/casual-own.json": "d99fcb5f6805fa75b56320bc360ccebfe6af044bdc16d7fccf519f111b9ef3a7",
+    "tools/casual-plan.cjs": "30938085eded5e74b5536bbbc701c5125b484b2f42fdb8be0ad91b2c5b9113b9",
+    "tools/prompt-pack.cjs": "19fa7e6f4ca26524abfea5909ffedadbe1e6ffa6fdb4cb946ba8b2285d932095"
+   }
+  },
+  "retries": [],
+  "visual_review": "Sleeping-at-desk event dominates; ladder pose omitted. A background coworker arm points from the left edge; it is separate from her body. Diagram marks are not intended readable text.",
+  "registration_resize": {
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ],
+   "method": "proportional downscale without crop; original retained"
+  }
+ },
+ "imported": "2026-12-29"
+}

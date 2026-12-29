@@ -1,0 +1,89 @@
+{
+ "atelier": "bestiary",
+ "card": "shangui",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "shangui_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "67fcd879aeb5fa84a671b612bbecfa5202cbb4d7110a9b6f0307c14667b2d578",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_hydro_farm",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "out",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "midday",
+  "season": "spring",
+  "own": "mecha",
+  "placeText": "the air garden of a deep-space hauler — tall glass columns of moss and fern, a console of small coloured vials, condensation on the walls and a round port of stars",
+  "ownProp": "a small scent vial",
+  "light": "side",
+  "expr": "proud",
+  "preset": "light_check",
+  "prop": "0",
+  "outfit": "a scent-engineer look fitted to her body — a moss-green work bodysuit unzipped low over a pink band top, sleeves pushed up, and magnetic boots",
+  "scene": "she holds one small vial up against a glowing moss column in one hand to compare the two greens",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "shangui_mecha_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: the air garden of a deep-space hauler — tall glass columns of moss and fern, a console of small coloured vials, condensation on the walls and a round port of stars.\nSeason: spring — soft air, new leaves and blossoms.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a scent-engineer look fitted to her body — a moss-green work bodysuit unzipped low over a pink band top, sleeves pushed up, and magnetic boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame — her far arm, on the side away from the camera.\nPROP: with her own right hand she holds a small scent vial up beside her face; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: brows level, eyes bright and steady, closed-lip smile with a firm mouth.\nScene note: she holds one small vial up against a glowing moss column in one hand to compare the two greens\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: a storm-fresh base, a red-brown line, a soft hibiscus-pink lip; skin marks: a rosette-shaped port on her right shoulder, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a head-guard wreath of overlapping leaf-shaped plates with fine antenna threads hanging like lichen at the temples) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a cassia banner-spear) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, cat whiskers, leaves covering her eyes, a spotted face, slit pupils, animal ears or a tail on her.",
+ "date": "2026-12-29",
+ "record": "records/shangui/mecha-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "함선 향기 기술자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen (exact backend model not exposed)",
+  "by": "gpt-session",
+  "png_sha256": "684f5b83e27b442fdd055ca18e76778b9fc4d22235c8bf7d5db22fff1d30f586",
+  "ref_sha256": "67fcd879aeb5fa84a671b612bbecfa5202cbb4d7110a9b6f0307c14667b2d578",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "684f5b83e27b442fdd055ca18e76778b9fc4d22235c8bf7d5db22fff1d30f586",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt_sha256": "357f870b575f3819f102efbcb417918602d7dcc49d848b961ab590cb45a552b8",
+  "actual_attachment_sha256": "fa4e6e8d86631bdbe13c7663e89cf4671a7171c70c0baa92cb90d615ab414775",
+  "actual_attachment_path": "/workspace/scratch/8794b04813dc/bestiary/pack/shangui/mecha-1.png",
+  "rule_verification": {
+   "remote_main": "643ee4785fa755ce893faa79bcba88eabf630700",
+   "files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "lib/prompt-casual-bestiary.js": "e6fc874ae6c2fa9dbd49f419a2bf8bf76ab51a7ee09e8f411046ae389feeb8ca",
+    "lib/casual-text.js": "412d28edb6608f744ec5a6d0c9e1304ebebda79252e4d6b91628ebe3fe760be3",
+    "lib/casual-tree-v2.js": "201bd47d6718b62ad5630ddfb4641f870ecd59259c86250d9ba473245abcedad",
+    "data/bestiary-casual.json": "fd787964c27618d13a19a6b182dfe2a0ba092c9381f356c9f29e035a214ebe1a",
+    "data/casual-own.json": "d99fcb5f6805fa75b56320bc360ccebfe6af044bdc16d7fccf519f111b9ef3a7",
+    "tools/casual-plan.cjs": "30938085eded5e74b5536bbbc701c5125b484b2f42fdb8be0ad91b2c5b9113b9",
+    "tools/prompt-pack.cjs": "19fa7e6f4ca26524abfea5909ffedadbe1e6ffa6fdb4cb946ba8b2285d932095"
+   }
+  },
+  "retries": [],
+  "visual_review": "Vial raised in right hand with visible continuous arm; camera shows three-quarter portrait rather than strict side profile. Green work outfit rendered with more ornamental trim than brief."
+ },
+ "imported": "2026-12-29"
+}

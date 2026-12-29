@@ -1,0 +1,44 @@
+{
+ "creature": "shangui",
+ "ko": "산귀",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "ours1",
+ "sil": "half_cape_plates",
+ "hair": "chignon",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves, reimagined as an adult woman — the scout pilot of a storm planet, who walks the cloud forests ahead of the survey fleet and marks where it is safe to land.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: perforated plate, flex-weave, bronze couplers and rain-slick leaf.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a smooth oval face with a gently tapered chin; soft cinnabar red peach-blossom eyes with a curved lower lid, fully open with the iris clearly visible; gracefully high-arched brows, a straight, narrow nose, a cat-like mouth with upturned corners, lips of soft hibiscus-pink; fair, cool-ivory skin beaded with fine mist, a fresh pink at the cheeks and fingertips.\nSeen first in her face: soft peach-blossom eyes with a curved lower lid, and a cat-like mouth with upturned corners.\nMakeup: a storm-fresh base, a red-brown line, a soft hibiscus-pink lip.\nBody and hair: a willowy, lean figure with long thin limbs — a small, gentle bust, a slender waist and narrow, only slightly rounded hips, with a smooth, natural line from hip to knee, slim, rounded shoulders and a light, sure-footed poise; long, rain-heavy dark-fern green hair with loose mist white strands that curl like tendrils, gathered into a low chignon at the nape, with light, wispy bangs, a slim sensor band at her temple, a strand of green signal thread left hanging loose.\nSkin marks: a rosette-shaped port on her right shoulder — flat on the skin.\nCreature motif, worn rather than grown: a head-guard wreath of overlapping leaf-shaped plates with fine antenna threads hanging like lichen at the temples; an armoured waist sash of long flexible green sensor threads, one magnolia-shaped emitter at the hip — armour, not part of her body. Her weapon carries the third sign: a cassia banner-spear — a tall spear with a leafy branch-shaped antenna shaft and vine-like signal tassels. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: shy at first and quick to smile with her eyes; her patience has no bottom.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: slim armour with a half-cape of long overlapping plates falling from the left shoulder to the calf.\nDetails: vermilion plating with dark rosette perforations, moss-green flex-weave, magnolia-pink sensor petals, bronze root-shaped couplers and mist-grey rain channels.\nColours: leopard vermilion and wet-moss green, magnolia pink, bronze, with small accents of rain-mist grey.\nExposure (bold): the armour open by design at an underbust opening, the lower curve of her bust showing below the plate edge, no cleavage line, and at bare upper thighs; everywhere else fully covered. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a landing shelf on a jungle storm planet: a slender spotted scout frame crouched under giant leaves, ribbons of rain, mushrooms as tall as masts, a cloud sea tearing open below and the lights of a slow ship feeling its way down.\nPower: the cloud opens in a ring above the landing shelf.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand raising the cassia banner-spear as a landing beacon, her left hand brushing the rain from a small folded chart-lens, clear smiling eyes and a small, shy closed mouth.\nLight: greenish storm light, a flash of far lightning behind the leaves and a steady pink beacon glow on her raised arm.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, leopard, wildcat or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, cat whiskers, leaves covering her eyes, a spotted face, slit pupils, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "file": "shangui_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "ours1",
+  "model": "image_gen (exact backend model not exposed)",
+  "by": "gpt-session",
+  "png_sha256": "fa4e6e8d86631bdbe13c7663e89cf4671a7171c70c0baa92cb90d615ab414775",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 1,
+  "rule_verification": {
+   "remote_main": "643ee4785fa755ce893faa79bcba88eabf630700",
+   "files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "lib/prompt-bestiary.js": "a76a8a03355c8b440b8af9484d5beea57ef2516dff00acec678bb28da628866c",
+    "lib/look-bestiary.js": "f11033554754185792f2ac4cd93578b954a91cbbc6250425147428367e1bf0c6",
+    "data/bestiary-design.json": "3698a919f3e7855f4f458ff6198e4f117dd07288738649afa3b186ecc3958056",
+    "data/gpt-deal.json": "75eb237b41fb59ef3f77d54e7d9fa348157662ebf07037ff060aa4ac627baa38",
+    "tools/gpt-deal.cjs": "78724c0ac4039b5a3624159b5e09ba471f1b80c1274db632bdf22768ee43aede",
+    "tools/prompt-pack.cjs": "19fa7e6f4ca26524abfea5909ffedadbe1e6ffa6fdb4cb946ba8b2285d932095"
+   }
+  },
+  "visual_review": "Selected original preserved. Rendered bust is fuller than the slim-body brief; shoulder is exposed and skin rendered rain-glossed. No grown animal traits. No regeneration.",
+  "submitted_prompt_sha256": "af6cb1d57f6e84cdbd20816f13dbcb4be8f1f03b67fe65012fcea8a7b50293b8"
+ },
+ "imported": "2026-12-29"
+}
