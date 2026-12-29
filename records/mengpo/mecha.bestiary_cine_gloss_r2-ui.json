@@ -1,0 +1,43 @@
+{
+ "creature": "mengpo",
+ "ko": "맹파",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "ours1",
+ "sil": "petal_plates",
+ "hair": "back_braid",
+ "bangs": "back",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet, reimagined as an adult woman — the pilot of a veil frame that lays fog between two fleets until both of them forget why they came.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Chinese adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: ripple-cut ceramic, joint silk, visor glass and frozen vapour.\n\n2. CHARACTER\nAge: late twenties — a clear adult face; no wrinkles, folds or under-eye bags.\nFace: a small, delicate face with a short, softly rounded chin; soft cloud-white silver peach-blossom eyes with a curved lower lid, fully open with the iris clearly visible; thin, straight brows, a gently sloped nose with a soft, natural tip, small, bow-shaped muted cherry-milk pink lips; clear, pale-ivory skin kept soft by years of steam, a mild rose at the cheeks.\nSeen first in her face: soft peach-blossom eyes with a curved lower lid, and thin, straight brows.\nMakeup: a flawless pale base, a silver haze, a muted cherry-milk pink lip.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, with a smooth, natural line from hip to knee, relaxed, gently sloping shoulders and graceful wrists; smooth, heavy spider-lily scarlet hair with ceramic white strands that sway like slow water, woven into a single long braid down her back, swept back off her forehead, a slim sensor band at her temple, a coolant-green cord wound round one side lock.\nSkin marks: a pale ring-shaped port at the back of her left hand — flat on the skin.\nCreature motif, worn rather than grown: a silver head-guard piece in the form of an arched bridge with a small lantern sensor hanging beneath it; an armoured belt carrying five little lidded ceramic canisters — armour, not part of her body. Her weapon carries the third sign: a kettle-spear — a long-spouted kettle-shaped vapour lance whose blade is a ribbon of freezing steam. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: warm, unhurried and discreet; she knows a great many secrets and has never told one.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: slim armour with layered petal-shaped plates opening around both shoulders and again around the hips.\nDetails: porcelain-white plating with hairline ripple grooves, spider-lily red joint silk, river-mist blue visor glass, silver lid-shaped vents and mugwort-green coolant lines.\nColours: porcelain white and spider-lily red, river-mist blue, silver, with small accents of mugwort green.\nExposure (bold): the armour open by design at a deep neckline window with cleavage and at bare upper thighs; everywhere else fully covered. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the outer deck of a white carrier in deep space: a slender frame pouring curtains of glittering fog from its long arms, two far lines of ships fading out of sight, a red nebula like a field of lilies and a narrow bridge of light.\nPower: the fog closes behind her without a seam.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand levelling the long kettle-spear as white vapour pours from its tip, her left hand closing the valve ring on its handle, calm, kind eyes and a faint closed-mouth smile.\nLight: cold white starlight scattered through fog, a red nebula glow from below and a green flicker at the valve.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, ghost, traveller or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, wrinkles, a pale ghost face, empty eyes, steam covering her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "file": "mengpo_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "ours1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "72f457518e5ba94d9aa18d3993d59768456a26c30b1999ad214462413952c0cc",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen.imagegen",
+  "selected_number": 2,
+  "prompt_sha256": "75b44c02a1f7610163e15b74ec3c1fae6ccc7ea3893fc791f339c036cf90fd1d",
+  "rule_verification": {
+   "rules_commit": "2749c6250462c644c1272cc8e4b517b2e8f45a72",
+   "reference_png_sha256": "72f457518e5ba94d9aa18d3993d59768456a26c30b1999ad214462413952c0cc",
+   "reference_webp_sha256": "bc8b92fb9a543988d1ea6a7e3c8b60f50c6ae5b28e2a87a2098d104bb6788883",
+   "files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "tools/casual-plan.cjs": "30938085eded5e74b5536bbbc701c5125b484b2f42fdb8be0ad91b2c5b9113b9",
+    "lib/prompt-casual-bestiary.js": "e6fc874ae6c2fa9dbd49f419a2bf8bf76ab51a7ee09e8f411046ae389feeb8ca",
+    "data/bestiary-design.json": "3698a919f3e7855f4f458ff6198e4f117dd07288738649afa3b186ecc3958056"
+   }
+  }
+ },
+ "imported": "2026-12-29"
+}
