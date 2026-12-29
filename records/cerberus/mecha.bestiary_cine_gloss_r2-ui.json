@@ -1,0 +1,43 @@
+{
+ "creature": "cerberus",
+ "ko": "케르베로스",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "ours2",
+ "sil": "bridge_uniform",
+ "hair": "double_buns",
+ "bangs": "centre",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake, reimagined as an adult woman — the docking controller of a crossroads station, who talks three ships in at the same moment and has never mixed up their names.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Greek adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: layered ceramic, insulation quilting, frosted alloy and bronze.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; bright clear violet eyes with a clear double-eyelid crease, fully open with the iris clearly visible; short, straight brows, a slim, refined nose, small, bow-shaped natural muted coral lips; clear light olive skin with a calm matte tone.\nSeen first in her face: short, straight brows, and small, bow-shaped lips.\nMakeup: a light even base, a thin plum line and natural muted coral lips.\nBody and hair: a softly plush, curvy figure — soft round shoulders, a full bust, wide hips and full soft thighs, while her face, neck and waist stay slim, with a smooth, natural line from hip to knee, a planted, steady stance and squared, soft-lined shoulders; sleek honey-cake cream hair with three slim plaits side by side, each bound in pomegranate red cord, twisted into two buns high on her head, parted in the centre with no bangs, a slim sensor band at her temple, a small bronze lug nut threaded on each plait.\nSkin marks: a printed mark of three nested arcs on her right collarbone — flat on the skin.\nCreature motif, worn rather than grown: a bronze ceramic brow band with three small hound profiles in a row, each a separate sensor; a triple armoured neck strap closing in one ring, a heavy bronze docking ring hanging from it. Her weapon carries the third sign: a gate-bar staff — a full-height bronze alloy bolt with a hound-head clamp at each end and one at its centre, telescoping to jam any hatch. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: blunt, loyal and strict about rules — she counts everyone in and out, but music shuts her eyes and honey cake opens any door.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: a fitted long uniform coat with armoured shoulders, collar and cuffs, worn over plated thigh-high boots.\nDetails: gate-black layered ceramic, pomegranate-red pressure cloth, honey-cream insulation, bronze locking lugs in threes and verdigris-green seal lights.\nColours: pomegranate red as the dominant colour, with honey-cake cream and verdigris green, old copper trim and small accents of gate black.\nExposure (bold): the uniform coat unfastened into a deep neckline with natural cleavage, its front parting over bare upper thighs above the boots. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a round control room at the hub of a crossroads station: a curved table of floating flight lines, three padded chairs with only one used, a lunch tin, a slow ceiling of stars and three ships gliding past a panoramic window.\nPower: the three ships dip their lamps to her one after another.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand sliding three points of light along a curved glass table, her left hand spread flat above it to hold one ship back, level, watchful eyes and a firmly closed mouth, softening just a little at one corner.\nLight: crimson, green and cream flight lines lighting her face from below, soft starlight above and a dim blue ring around the wall.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and everything she holds fully inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, three-headed guard hound or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a dog snout, a second or third face, bared teeth, whiskers, a dog muzzle, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "file": "cerberus_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "ours2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "2d395dc7e988b09bf56c377256fca785fcbd16936c7cd8f79279b069050eb433",
+  "webp": {
+   "quality": 90
+  },
+  "rule_verification": {
+   "remote_main": "1797ea0ab040744b2ff40eb19b2e5a874a8dcb0a",
+   "files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "lib/prompt-bestiary.js": "a76a8a03355c8b440b8af9484d5beea57ef2516dff00acec678bb28da628866c",
+    "lib/prompt-casual-bestiary.js": "e6fc874ae6c2fa9dbd49f419a2bf8bf76ab51a7ee09e8f411046ae389feeb8ca",
+    "tools/casual-plan.cjs": "30938085eded5e74b5536bbbc701c5125b484b2f42fdb8be0ad91b2c5b9113b9",
+    "tools/prompt-pack.cjs": "19fa7e6f4ca26524abfea5909ffedadbe1e6ffa6fdb4cb946ba8b2285d932095",
+    "data/bestiary-design.json": "3698a919f3e7855f4f458ff6198e4f117dd07288738649afa3b186ecc3958056",
+    "data/bestiary-casual.json": "fd787964c27618d13a19a6b182dfe2a0ba092c9381f356c9f29e035a214ebe1a"
+   }
+  },
+  "selected_sheet_number": 3,
+  "visual_review": "Selected original preserved; both hands, feet, bronze gate-bar and human anatomy visible."
+ },
+ "imported": "2026-12-29"
+}
