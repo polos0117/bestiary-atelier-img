@@ -1,0 +1,109 @@
+{
+ "atelier": "bestiary",
+ "card": "golem",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "golem_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "64241e0fdf56cea7a93038e51a4161ac51fa4681014c4ad0e22017d8eb21b30e",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_mecha_parts_shop",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_work",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "time": "commute_pm",
+  "season": "summer",
+  "own": "mecha",
+  "placeText": "a ceramics bay beside a hangar — a drum kiln with a round glass door, racks of black and white heat tiles, a clay-stained stool and coiled hoses",
+  "ownProp": "a fresh heat tile and a trimming wire",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "flat",
+  "expr": "candid",
+  "preset": "camera_shot",
+  "prop": "0",
+  "outfit": "a tile-maker look fitted to her body — a brown work bodysuit unzipped low with its sleeves tied at the waist over a white band top, and magnetic boots",
+  "scene": "she shapes a fresh heat tile in its frame with both hands, one pressing the clay and the other trimming the edge with a wire",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "wrist"
+ },
+ "file": "golem_mecha_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a ceramics bay beside a hangar — a drum kiln with a round glass door, racks of black and white heat tiles, a clay-stained stool and coiled hoses.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a tile-maker look fitted to her body — a brown work bodysuit unzipped low with its sleeves tied at the waist over a white band top, and magnetic boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a fresh heat tile and a trimming wire — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\nScene note: she shapes a fresh heat tile in its frame with both hands, one pressing the clay and the other trimming the edge with a wire\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: soft pearl lash accents, pale dusty cheeks and cool mauve-pink lips; skin marks: a square flat port on her left upper arm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a head-guard band of smooth blank terracotta-toned plates with copper joints) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of clay war gauntlets) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, writing or a mark on her forehead, a stone or clay face, cracks on her face, glowing eyes, animal ears or a tail on her.",
+ "date": "2026-12-29",
+ "record": "records/golem/mecha-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "내열 타일 굽는 기술자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "73aea17eea38269426387a6e5e569da05fd7eac984137ce99902450d0fb86115",
+  "ref_sha256": "64241e0fdf56cea7a93038e51a4161ac51fa4681014c4ad0e22017d8eb21b30e",
+  "webp": {
+   "quality": 90
+  },
+  "tool": "image_gen",
+  "registered_png_sha256": "eb193f86818a9deb0124d72d5056882c8133af10c61cdd80799e0b5a7da273d4",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a ceramics bay beside a hangar — a drum kiln with a round glass door, racks of black and white heat tiles, a clay-stained stool and coiled hoses.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; low gold light through the window, long warm stripes across the walls.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a tile-maker look fitted to her body — a brown work bodysuit unzipped low with its sleeves tied at the waist over a white band top, and magnetic boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she works with a fresh heat tile and a trimming wire — her own right hand does the work exactly as the scene note describes, her own left hand helps or steadies exactly as the scene note describes.\nLEGS: weight even on both legs.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\nScene note: she shapes a fresh heat tile in its frame with both hands, one pressing the clay and the other trimming the edge with a wire\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: soft pearl lash accents, pale dusty cheeks and cool mauve-pink lips; skin marks: a square flat port on her left upper arm, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a head-guard band of smooth blank terracotta-toned plates with copper joints) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a pair of clay war gauntlets) appears only as one small accessory modelled on its shape and colours — a charm bracelet on her wrist — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, writing or a mark on her forehead, a stone or clay face, cracks on her face, glowing eyes, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "cc982aaaf8566bd176234155e768d29a010b8df2d062bb98f3b5158da8c234e5",
+  "ref_sent": {
+   "file": "reference.png",
+   "sha256": "27faff74f244da81654bfdd9c540811764edb0f217c6133f25df4981ef63025b"
+  },
+  "rule_verification": {
+   "remote_main": "9789a7bcb89883ea704415ab6e3103ce9664b415",
+   "rules_read": [
+    "AGENTS.md",
+    "IMAGE_RULES.md",
+    "docs/GPT_WORLD.md"
+   ],
+   "selected_number": 5,
+   "design": "gpt1",
+   "actual_reference_png_sha256": "27faff74f244da81654bfdd9c540811764edb0f217c6133f25df4981ef63025b",
+   "registered_reference_webp_sha256": "64241e0fdf56cea7a93038e51a4161ac51fa4681014c4ad0e22017d8eb21b30e"
+  },
+  "retries": [
+   {
+    "attempt": 1,
+    "result": "success"
+   }
+  ],
+  "visual_review": {
+   "original_preserved": true,
+   "identity_consistent": true,
+   "anatomy_reviewed": true,
+   "intimate_areas_covered": true,
+   "notes": [
+    "Tile-trimming action and workshop shown; sunset light more prominent than the clean colony background."
+   ]
+  }
+ },
+ "imported": "2026-12-29"
+}

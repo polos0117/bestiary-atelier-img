@@ -1,0 +1,43 @@
+{
+ "creature": "golem",
+ "ko": "골렘",
+ "world": "mecha",
+ "world_ko": "메카",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "binder_long",
+ "hair": "chignon",
+ "bangs": "curtain",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe, reimagined as an adult woman — a clay-armoured envoy carrying the colony families' promise of safe passage to a winter trading market.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Czech adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: chalky ceramic, pleated heat foil and satin glaze.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a heart-shaped face, softly wide at the brow and tapering to a small pointed chin; bright forest green eyes with a clear double-eyelid crease, fully open with the iris clearly visible; gracefully high-arched brows; a small button nose with a rounded tip; thin cool mauve-pink lips with a defined cupid's bow; even, light-beige skin with a warm clay undertone and a soft matte calm.\nMakeup: soft pearl lash accents, pale dusty cheeks and cool mauve-pink lips.\nBody and hair: a tall figure, about eight heads high, long in the leg, with a full bust, a narrow waist and rounded hips, with a smooth, natural line from hip to knee, broad, steady shoulders softened by round curves and large, gentle hands; thick, weighty silver white hair with muted copper strands set through it like bands of glaze, gathered into a low chignon at the nape, with parted curtain bangs, a slim sensor band at her temple, a heat-proof clay bead on one side lock.\nSkin marks: a square flat port on her left upper arm — flat on the skin.\nCreature motif, worn rather than grown: a slender blank terracotta plate circlet with inset pale ceramic hinges; a broad waist plate of small muted glaze tiles. Her weapon carries the third sign: paired river-clay ceramic power gauntlets with warm gold-filled seams. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: almost wordless, warm-handed and utterly dependable; she keeps every request to the letter.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nSilhouette: long rigid binder plates hanging from the shoulders to the ankles behind slim front armour.\nDetails: razor-sharp pleats embossed into ceramic laminate, thin layered heat-resistant textile joints, blank clay bead fasteners.\nColours: almost entirely slip white with one dark terracotta chest panel.\nExposure (bold): the front armour open by design at a deep neckline window with cleavage and at bare upper thighs between the binders. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a winter market inside a grounded colony freight terminal, low stalls of sealed supply crates, a frosted pressure window and a heavy gate recessed behind her.\nPower: the crack closes under her palm like wet clay.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right gauntleted hand extended sideways to indicate the open passage, her left gauntlet held low and open; slightly shy eyes and a reserved closed mouth.\nLight: clear cold morning side light through the terminal windows.\nComposition: her whole figure from the top of her ceramic circlet to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and long binder plates wholly visible; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, giant, clay statue or other animal. No captions, lettering, logo, watermark or frame border. Mecha armour only — no fabric robes, gowns or capes.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, writing or a mark on her forehead, a stone or clay face, cracks on her face, glowing eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a clay-armoured envoy carrying the colony families' promise of safe passage to a winter trading market.",
+ "person": {
+  "face_shape": "heart",
+  "eyes": "double_lid",
+  "brows": "high_arch",
+  "nose": "button",
+  "lips": "thin_bow",
+  "eye_color": "forest green",
+  "lip": "cool mauve-pink",
+  "hair": {
+   "main": "silver white",
+   "accent": "muted copper"
+  }
+ },
+ "makeup": "soft pearl lash accents, pale dusty cheeks and cool mauve-pink lips",
+ "expression": "slightly shy eyes and a reserved closed mouth",
+ "file": "golem_mecha_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "c8f73fa443b53a1d3023f1f631417cf3c9521d7724192cecdadc3d1d9a0adfaf",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-29"
+}
