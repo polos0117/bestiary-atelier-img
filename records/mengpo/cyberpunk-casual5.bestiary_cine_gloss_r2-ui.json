@@ -1,0 +1,140 @@
+{
+ "atelier": "bestiary",
+ "card": "mengpo",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "mengpo_cyberpunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "adfb24cf1797f3c540b26a99eb4ac4af9adbed603de505a43760c876ca56ef68",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "hm_mengpo_cyberpunk_soup_lab",
+  "ofam": "game_cosplay",
+  "item": "gc_sporty__running_set",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "prop",
+  "left": "natural",
+  "use": "star_lantern_carry",
+  "kind": "hold",
+  "legs": "walk_stride",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "midday",
+  "season": "spring",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "situ": "sweat",
+  "cosplay": {
+   "source": "game",
+   "game": "starcraft",
+   "character": "Abathur",
+   "cut": "sporty",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sporty__running_set",
+    "design": "cosplay.sporty.running_set",
+    "ko": "스포츠 브라 + 러닝 쇼츠",
+    "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+    "features": [
+     "act_run",
+     "allure",
+     "cleavage",
+     "collar",
+     "sportswear",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "active",
+     "item": "running_set"
+    }
+   }
+  },
+  "expr": "calm",
+  "preset": "mg_lantern",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "mengpo_cyberpunk_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a back-room flavour laboratory — five glass flasks of coloured broth over blue flames, a steel worktable, hanging dried herbs, a wall of droppers and steam caught in a violet lamp.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Abathur from StarCraft, reinterpreted as a sports bra and tiny split running shorts with an open cropped track jacket; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — the heat of the place has left a fine sheen on her skin, her top clinging lightly at the collar and the small of her back, a few damp strands at her temples; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Abathur's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she carries a star-shaped lantern glowing softly low at her side.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a thin ring of light tattooed round each wrist, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wrinkles, a pale ghost face, empty eyes, steam covering her face, animal ears or a tail on her.",
+ "date": "2026-12-29",
+ "record": "records/mengpo/cyberpunk-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 11973,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen.imagegen",
+  "by": "gpt-session",
+  "png_sha256": "57fd63db3b59a8e2e2da7daa10ffdda839c1fcd7bcb0066be4cdb0710c331776",
+  "ref_sha256": "adfb24cf1797f3c540b26a99eb4ac4af9adbed603de505a43760c876ca56ef68",
+  "webp": {
+   "quality": 90
+  },
+  "date": "2026-12-29",
+  "endpoint": "image_gen edit",
+  "original_path": "/workspace/scratch/1d88e0bcf11a/generated_images/exec-c928325f-357e-408a-b9aa-d57266022dd0.png",
+  "original_png_sha256": "57fd63db3b59a8e2e2da7daa10ffdda839c1fcd7bcb0066be4cdb0710c331776",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "size": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Cyberpunk world picture: the same adult woman — Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a back-room flavour laboratory — five glass flasks of coloured broth over blue flames, a steel worktable, hanging dried herbs, a wall of droppers and steam caught in a violet lamp.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Abathur from StarCraft, reinterpreted as a sports bra and tiny split running shorts with an open cropped track jacket; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — the heat of the place has left a fine sheen on her skin, her top clinging lightly at the collar and the small of her back, a few damp strands at her temples; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Abathur's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nPROP: she carries a star-shaped lantern glowing softly low at her side.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks toward the right of the frame.\nEXPRESSION: relaxed brow, softly open eyes, lips closed and unstrained, no smile.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — skin marks: a thin ring of light tattooed round each wrist, flat on the skin.\n\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wrinkles, a pale ghost face, empty eyes, steam covering her face, animal ears or a tail on her.",
+  "prompt_sha256": "1bdac39815611722e8f1138d10d3635b41faf822a3e1f8b921d0d67301baaddd",
+  "retries": [],
+  "source_commit": "e8cab6be742c3232a102700f7b1cb5982e2d7ad0",
+  "actual_reference_png": "/workspace/scratch/1d88e0bcf11a/bestiary-atelier/pack/mengpo/redo-e8cab6b/cyberpunk-3.png",
+  "actual_reference_png_sha256": "0745a4a10c312ca367c613ea5b704f62f11c541cf7d461c69f42fdeb478a4a58",
+  "cosplay": {
+   "source": "game",
+   "game": "starcraft",
+   "character": "Abathur",
+   "cut": "sporty",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sporty__running_set",
+    "design": "cosplay.sporty.running_set",
+    "ko": "스포츠 브라 + 러닝 쇼츠",
+    "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+    "features": [
+     "act_run",
+     "allure",
+     "cleavage",
+     "collar",
+     "sportswear",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "active",
+     "item": "running_set"
+    }
+   }
+  },
+  "visual_review": "Adult human Meng Po in purple and green Abathur-inspired sportswear with wearable glowing motifs, walking with a star lantern. Source cosplay identification is an interpretation, not an exact source costume."
+ },
+ "imported": "2026-12-29"
+}
