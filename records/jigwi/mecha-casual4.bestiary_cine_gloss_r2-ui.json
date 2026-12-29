@@ -1,0 +1,115 @@
+{
+ "atelier": "bestiary",
+ "card": "jigwi",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "jigwi_mecha_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "e9c1e544821f23e5a5138f55fb753e589ff8783e20e09b98f5a9d52c7eb05199",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "stockings_garter",
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "hm_jigwi_mecha_heat_shield_shop",
+  "ofam": "roleplay",
+  "item": "rp_star_crown",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "past_midnight",
+  "event": "jgw_fire_drill",
+  "season": "winter",
+  "hair": "half_up",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "layered",
+  "view": "foreground",
+  "expr": "serious",
+  "preset": "wall_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "charm": "bag",
+  "wtouch": [
+   "shell_pouch",
+   "comm_cuff"
+  ],
+  "wcol": true,
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "jigwi_mecha_bestiary_cine_gloss_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Jigwi, the fire spirit of Silla whose faithful longing caught light around a golden bracelet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a heat-shield repair bay — scorched curved panels leaning in a row, a workbench of brushes and sealant, a pale long mechanical arm at rest and sparks of gold leaf in the tiles.\nEVENT — the picture is about this instant, caught mid-way: the alarm had barely started when she grabbed the ends of her own hair with both hands to check them; it turns out that somebody burned the toast, and she is standing very straight in the corridor, letting go one strand at a time.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: an adult tree-top star queen costume with a five-point gold crown and a backless starburst bodysuit with a plunging front and cutaway hips; styled with sheer thigh-high stockings held by a lace garter belt and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — night violet as the dominant colour, with candle-wax ivory and cold-ash grey, pale gold trim and small accents of ember vermilion. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: costumes and uniforms are remade as fleet or colony uniforms — shoulder piping, rank-free chevron shapes, a collar tab and a magnetic belt, no real insignia. Small touches of her world: a compact hard-shell sling pouch and a slim comm cuff on her wrist. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a heavy gold armoured bracelet loose over her right gauntlet and a round ember reactor light at the breastbone) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a soft sleepless base, a pale lilac under the eyes, a pale tea-rose lip; skin marks: a small ring-shaped port under her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a head-guard ornament shaped like a small stone pagoda with a pilot flame at its tip) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flame whip) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — everybody else is still looking at her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, burns or scars on her face, flames covering her face, glowing eyes, tears, animal ears or a tail on her.",
+ "date": "2026-12-29",
+ "record": "records/jigwi/mecha-casual4.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12033,
+  "otherWorlds": {
+   "lore": 11,
+   "fantasy": 11,
+   "steampunk": 11,
+   "cyberpunk": 11
+  }
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "e6319cfaebf365467115394e1537048a25e32dd1aedfb57fe7c0e35e1aed1fd4",
+  "ref_sha256": "e9c1e544821f23e5a5138f55fb753e589ff8783e20e09b98f5a9d52c7eb05199",
+  "webp": {
+   "quality": 90
+  },
+  "original_png_sha256": "e6319cfaebf365467115394e1537048a25e32dd1aedfb57fe7c0e35e1aed1fd4",
+  "source_dimensions": [
+   1024,
+   1536
+  ],
+  "registration_dimensions": [
+   1024,
+   1536
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Mecha world picture: the same adult woman — Jigwi, the fire spirit of Silla whose faithful longing caught light around a golden bracelet, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them.\n\nPlace: a heat-shield repair bay — scorched curved panels leaning in a row, a workbench of brushes and sealant, a pale long mechanical arm at rest and sparks of gold leaf in the tiles.\nEVENT — the picture is about this instant, caught mid-way: the alarm had barely started when she grabbed the ends of her own hair with both hands to check them; it turns out that somebody burned the toast, and she is standing very straight in the corridor, letting go one strand at a time.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: an adult tree-top star queen costume with a five-point gold crown and a backless starburst bodysuit with a plunging front and cutaway hips; styled with sheer thigh-high stockings held by a lace garter belt and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — night violet as the dominant colour, with candle-wax ivory and cold-ash grey, pale gold trim and small accents of ember vermilion. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nWORLD STYLE: Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour. For this outfit: costumes and uniforms are remade as fleet or colony uniforms — shoulder piping, rank-free chevron shapes, a collar tab and a magnetic belt, no real insignia. Small touches of her world: a compact hard-shell sling pouch and a slim comm cuff on her wrist. Any print or colour is rendered the way her world makes it — geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind the outfit, armour and the weapon she wears or holds in the attached image, and her worn equipment (a heavy gold armoured bracelet loose over her right gauntlet and a round ember reactor light at the breastbone) — none of it on her back, at her waist or trailing behind her; only her signs named below carry over, each one small; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body. Nothing tail-, wing- or fin-like trails or fans out behind her.\n\nHer own look in this world carries over from the attached image — makeup: a soft sleepless base, a pale lilac under the eyes, a pale tea-rose lip; skin marks: a small ring-shaped port under her left collarbone, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHEAD ORNAMENT: her headpiece from the attached image (a head-guard ornament shaped like a small stone pagoda with a pilot flame at its tip) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a flame whip) appears only as one small accessory modelled on its shape and colours — a small charm hanging from her bag — a few centimetres long, clearly jewellery and not a usable weapon.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — everybody else is still looking at her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, burns or scars on her face, flames covering her face, glowing eyes, tears, animal ears or a tail on her.",
+  "submitted_prompt_sha256": "3ade3443bf9640fd8fcf25a80cdd1d8c9d2051ed6adc0c87f99a4db8bfdf6a5f",
+  "actual_reference_png_sha256": "b95230dac2aaf38a6044087ff09e3dc8cc6e4f7e5663f28f8f9a5345790a7b1c",
+  "rule_verification": {
+   "rule_commit": "838bb5beb3d7d0bc3c7490019aa0aea4f2f9f600",
+   "rule_files": {
+    "AGENTS.md": "fdc9c99d38d20c87feb53550b8d13d8bb467ed5bb6f745cd00872b01305b2eee",
+    "IMAGE_RULES.md": "0dc76a8c2a85f00e95f45bc6e8526321ebba5db135116c304acce9d209c9badf",
+    "docs/GPT_WORLD.md": "e1ed45f33b31d8a8189cf88439a564be99cbadc263b4b80ed7720c8ce4bf2649",
+    "lib/prompt-bestiary.js": "a76a8a03355c8b440b8af9484d5beea57ef2516dff00acec678bb28da628866c",
+    "lib/prompt-casual-bestiary.js": "e6fc874ae6c2fa9dbd49f419a2bf8bf76ab51a7ee09e8f411046ae389feeb8ca",
+    "lib/casual-text.js": "412d28edb6608f744ec5a6d0c9e1304ebebda79252e4d6b91628ebe3fe760be3",
+    "tools/casual-plan.cjs": "30938085eded5e74b5536bbbc701c5125b484b2f42fdb8be0ad91b2c5b9113b9",
+    "data/bestiary-design.json": "3698a919f3e7855f4f458ff6198e4f117dd07288738649afa3b186ecc3958056",
+    "data/bestiary-casual.json": "fd787964c27618d13a19a6b182dfe2a0ba092c9381f356c9f29e035a214ebe1a",
+    "data/casual-own.json": "d99fcb5f6805fa75b56320bc360ccebfe6af044bdc16d7fccf519f111b9ef3a7"
+   },
+   "reference_png_sha256": "b95230dac2aaf38a6044087ff09e3dc8cc6e4f7e5663f28f8f9a5345790a7b1c",
+   "registered_reference_webp_sha256": "e9c1e544821f23e5a5138f55fb753e589ff8783e20e09b98f5a9d52c7eb05199",
+   "selection": 3,
+   "design": "ours2"
+  },
+  "retries": [],
+  "visual_review": "Hair-tip alarm event present with both hands; star-queen crown not visibly rendered and bodysuit differs from the planned starburst; background adults; original preserved."
+ },
+ "imported": "2026-12-29"
+}
