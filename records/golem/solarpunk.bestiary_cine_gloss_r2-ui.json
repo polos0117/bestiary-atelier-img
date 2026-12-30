@@ -1,0 +1,48 @@
+{
+ "creature": "golem",
+ "ko": "골렘",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "knit_set",
+ "hair": "double_buns",
+ "bangs": "wispy",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe, reimagined as an adult woman — a travelling acrobat bringing the river-clay balance dance to coastal solar communities.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Czech adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: black technical knit, vivid coral bio-resin, glazed earthenware and translucent recycled composite.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a small, delicate face with a short, softly rounded chin; bright orange eyes with a clear double-eyelid crease, fully open with the iris clearly visible; softly arched brows; a small, straight nose; small, bow-shaped bright rose-pink lips; even, light-beige skin with a warm clay undertone and a soft matte calm.\nMakeup: fine cocoa lash definition, pale rose cheeks and bright rose-pink lip gloss.\nBody and hair: a short, compact torso over very long legs, the waist sitting high, with a neat bust and rounded hips, with a smooth, natural line from hip to knee, broad, steady shoulders softened by round curves and large, gentle hands; thick, weighty ink black hair with ceramic white strands set through it like bands of glaze, twisted into two buns high on her head, with light, wispy bangs, a strip of clean canvas wound round one lock.\nSkin marks: a sun-freckled band across her nose — flat on the skin.\nCreature motif, worn rather than grown: a slim terracotta disc circlet with blank polished round tiles; a wide tessellated ceramic waist panel of recycled black and coral tiles. Her weapon carries the third sign: a pair of gold-mended river-clay war gauntlets fastened to her shoulder pack. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: almost wordless, warm-handed and utterly dependable; she keeps every request to the letter.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a cropped knit cardigan and a matching knit midi skirt with a long side slit.\nDetails: engineered black technical knit with chunky cords and sculptural knots, coral bio-resin clasps, white ceramic thread beads and thin gold repairs.\nColours: a black base with one vivid coral accent.\nExposure (bold): the cardigan buttoned low into a deep neckline with natural cleavage, the side slit open to the thigh. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a surf beach beside a clean coastal solar performance pavilion, wave-energy modules beyond the shore, layered earth seating walls and planted apartment terraces.\nPower: the layers in the wall glow one by one from the ground up.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand holding a small smooth ceramic mask beside her cheek, her left hand gripping the strap of a pack slung over her shoulder; a quietly confident expression with her lips closed.\nLight: moonlight alone under a clear moonlit sky, silver illumination across the shore.\nComposition: her whole figure from the top of her paired hair buns and circlet to both feet inside the frame with clear margins, about four-fifths of the image height, her mask, shoulder pack and both hands fully visible with the surf behind her; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, giant, clay statue or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, writing or a mark on her forehead, a stone or clay face, cracks on her face, glowing eyes, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "a travelling acrobat bringing the river-clay balance dance to coastal solar communities",
+ "person": {
+  "face_shape": "petite",
+  "eyes": "double_lid",
+  "brows": "soft_arch",
+  "nose": "petite_straight",
+  "lips": "small_bow",
+  "eye_color": "orange",
+  "lip": "bright rose-pink",
+  "hair": {
+   "main": "ink black",
+   "accent": "ceramic white"
+  }
+ },
+ "makeup": "fine cocoa lash definition, pale rose cheeks and bright rose-pink lip gloss",
+ "expression": "a quietly confident expression with her lips closed",
+ "file": "golem_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "fe10057bb5bc1d69cedefdc76be2305ccbc84fccfc1aa98f0007e5daa75f28f4",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 6,
+  "rules_commit": "3f61938e129af12e42e2e0b2e95d95a67a25a5fe",
+  "source_file": "solarpunk-6.png",
+  "submitted_prompt_sha256": "978bf5004a7c00e83e4fd3b61beaa76d975905865701a85514ab7936034e1ee5",
+  "visual_review": "Selected original 6 preserved. Chunky knit interpretation differs from engineered knit; human anatomy and ceramic headband, waist tiles and pack gauntlets visible. No regeneration."
+ },
+ "imported": "2026-12-30"
+}
