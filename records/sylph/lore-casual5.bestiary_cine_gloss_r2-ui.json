@@ -1,0 +1,119 @@
+{
+ "atelier": "bestiary",
+ "card": "sylph",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "sylph_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9c2b6e4e323c2e3e5fd49d3114b9f467cf8e879aff5d390d5f0857af8808f5cb",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_coaster",
+  "ofam": "game_cosplay",
+  "item": "gc_latex__side_cutout",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "clasp_both",
+  "left": "clasp_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "event": "confetti_parade",
+  "season": "summer",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "black_clover",
+   "character": "Julius Novachrono (adult)",
+   "cut": "latex",
+   "round": 1,
+   "outfit": {
+    "key": "gc_latex__side_cutout",
+    "design": "cosplay.latex.side_cutout",
+    "ko": "옆선 컷아웃 라텍스 캣수트",
+    "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "surprised",
+  "preset": "clasp_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3
+ },
+ "file": "sylph_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sylph, the unseen spirit of air named by Paracelsus, who walks the winds as people walk a road, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the plaza at the foot of a roller coaster, its looping track rising high behind her and a railing at the exit gate.\nEVENT — the picture is about this instant, caught mid-way: a parade is passing and a cannon of confetti has just gone off right above her — she is caught in the falling paper with her arms half raised, streamers landing in her hair.\nSeason: high summer — hot air and strong sunlight.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Julius Novachrono (adult) from Black Clover, reinterpreted as a glossy latex catsuit with waist cut-outs and a sweetheart neckline; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Julius Novachrono (adult)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a scatter of pale freckles across both shoulders, flat on the skin.\n\nBODY: her sylph traits stay exactly as in the attached image — bare feet that rest a hand's breadth above the ground, a faint ring of pressed air beneath them; and a faint pale spiral of moving air, thin as a breath on glass, turning slowly around her shoulders. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — marchers and banners fill the street behind her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings of any kind, feathers, pointed ears, a see-through body, a tornado.",
+ "date": "2026-12-30",
+ "record": "records/sylph/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12333,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "0e18989128fe11a5609ab34e2c5d7906e4c3a9688dfc0c9a4b74825ca05a3e74",
+  "ref_sha256": "9c2b6e4e323c2e3e5fd49d3114b9f467cf8e879aff5d390d5f0857af8808f5cb",
+  "webp": {
+   "quality": 90
+  },
+  "rules_commit": "08196a02f95474883c0f67a0f45a8e0a9ba6d43a",
+  "original_source": "/workspace/scratch/4ce972d33b5b/generated_images/exec-b0687bdd-d5e9-4117-84d7-bb9eb8d86bab.png",
+  "original_png_sha256": "0e18989128fe11a5609ab34e2c5d7906e4c3a9688dfc0c9a4b74825ca05a3e74",
+  "original_size": [
+   1024,
+   1536
+  ],
+  "registered_size": [
+   1024,
+   1536
+  ],
+  "resized_without_crop": false,
+  "actual_reference_sha256": "9c2b6e4e323c2e3e5fd49d3114b9f467cf8e879aff5d390d5f0857af8808f5cb",
+  "actual_reference_file": "sylph_lore_bestiary_cine_gloss_r2_f.webp",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sylph, the unseen spirit of air named by Paracelsus, who walks the winds as people walk a road, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: the plaza at the foot of a roller coaster, its looping track rising high behind her and a railing at the exit gate.\nEVENT — the picture is about this instant, caught mid-way: a parade is passing and a cannon of confetti has just gone off right above her — she is caught in the falling paper with her arms half raised, streamers landing in her hair.\nSeason: high summer — hot air and strong sunlight.\nTime of day: the morning rush hour — low clean sunlight and people hurrying about their morning; fresh low sunlight, long cool shadows.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Julius Novachrono (adult) from Black Clover, reinterpreted as a glossy latex catsuit with waist cut-outs and a sweetheart neckline; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Julius Novachrono (adult)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a scatter of pale freckles across both shoulders, flat on the skin.\n\nBODY: her sylph traits stay exactly as in the attached image — bare feet that rest a hand's breadth above the ground, a faint ring of pressed air beneath them; and a faint pale spiral of moving air, thin as a breath on glass, turning slowly around her shoulders. Her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — marchers and banners fill the street behind her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings of any kind, feathers, pointed ears, a see-through body, a tornado.",
+  "submitted_prompt_sha256": "cde1d135a9d244a1d3505f50446da448df39e61fd0dd70d7d3bb69a00c1455e9",
+  "retries": [],
+  "regenerations": 0,
+  "visual_review": "Black glossy cutout catsuit, burgundy/ivory/gold cape and clover motif, confetti and coaster shown. Crop extends to upper thighs rather than waist-up. Julius-inspired costume is a reinterpretation; source recognisability limited. No source-character face replacement.",
+  "cosplay": {
+   "source": "anime",
+   "game": "black_clover",
+   "character": "Julius Novachrono (adult)",
+   "cut": "latex",
+   "round": 1,
+   "outfit": {
+    "key": "gc_latex__side_cutout",
+    "design": "cosplay.latex.side_cutout",
+    "ko": "옆선 컷아웃 라텍스 캣수트",
+    "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "imported": "2026-12-30"
+}

@@ -1,0 +1,97 @@
+{
+ "atelier": "bestiary",
+ "card": "sylph",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "sylph_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "9c2b6e4e323c2e3e5fd49d3114b9f467cf8e879aff5d390d5f0857af8808f5cb",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "repair_kiosk",
+  "ofam": "costume",
+  "item": "cs_sorceress_robe_jumpsuit",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "camera_carry",
+  "kind": "hold",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "time": "midday",
+  "season": "winter",
+  "light": "top",
+  "spot": "low_small",
+  "depth": "layered",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_forest",
+  "situ": "wet",
+  "expr": "",
+  "preset": "walk_away",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "vary": 3,
+  "placeParts": {
+   "core": "a small repair kiosk with an open shutter onto the street",
+   "layout": "under the raised shutter",
+   "details": [
+    "a cluttered workbench",
+    "spare parts in jars"
+   ]
+  }
+ },
+ "file": "sylph_lore_bestiary_cine_gloss_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sylph, the unseen spirit of air named by Paracelsus, who walks the winds as people walk a road, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a small repair kiosk with an open shutter onto the street, under the raised shutter — a cluttered workbench and spare parts in jars.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a sorceress costume cut as a fitted jumpsuit — deep velvet, a jewelled belt and a crystal staff prop — colour-blocked in forest green, pale blue and beige, bold separate panels of each; every colour reads clearly at first glance; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — on the image's right side, since her back is to the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — on the image's left side, since her back is to the camera.\nPROP: with her own right hand she carries a camera by its grip at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a dewy wind-fresh base, a whisper of lilac on the lids and a soft heather-pink lip; skin marks: a scatter of pale freckles across both shoulders, flat on the skin.\n\nBODY: her sylph traits stay exactly as in the attached image — bare feet that rest a hand's breadth above the ground, a faint ring of pressed air beneath them; and a faint pale spiral of moving air, thin as a breath on glass, turning slowly around her shoulders. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her wind-cup — a thumb-sized silver wind gauge with four cups that turns on its pin even in a closed room) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings of any kind, feathers, pointed ears, a see-through body, a tornado.",
+ "date": "2026-12-30",
+ "record": "records/sylph/lore-casual9.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12333,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "imagegen",
+  "by": "gpt-session",
+  "png_sha256": "e9e6b3abc6596dd57e08ce8c929f774c2307aa5d13e95353d67a7fe2910c1e32",
+  "ref_sha256": "9c2b6e4e323c2e3e5fd49d3114b9f467cf8e879aff5d390d5f0857af8808f5cb",
+  "webp": {
+   "quality": 90
+  },
+  "rules_commit": "08196a02f95474883c0f67a0f45a8e0a9ba6d43a",
+  "original_source": "/workspace/scratch/4ce972d33b5b/generated_images/exec-82a86c44-8414-4918-99ab-766bcd6065cc.png",
+  "original_png_sha256": "e9e6b3abc6596dd57e08ce8c929f774c2307aa5d13e95353d67a7fe2910c1e32",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "registered_size": [
+   1536,
+   1024
+  ],
+  "resized_without_crop": false,
+  "actual_reference_sha256": "9c2b6e4e323c2e3e5fd49d3114b9f467cf8e879aff5d390d5f0857af8808f5cb",
+  "actual_reference_file": "sylph_lore_bestiary_cine_gloss_r2_f.webp",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — sylph, the unseen spirit of air named by Paracelsus, who walks the winds as people walk a road, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a small repair kiosk with an open shutter onto the street, under the raised shutter — a cluttered workbench and spare parts in jars.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a sorceress costume cut as a fitted jumpsuit — deep velvet, a jewelled belt and a crystal staff prop — colour-blocked in forest green, pale blue and beige, bold separate panels of each; every colour reads clearly at first glance; right now — a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs); she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — on the image's right side, since her back is to the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side — on the image's left side, since her back is to the camera.\nPROP: with her own right hand she carries a camera by its grip at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks toward the far distance.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a dewy wind-fresh base, a whisper of lilac on the lids and a soft heather-pink lip; skin marks: a scatter of pale freckles across both shoulders, flat on the skin.\n\nBODY: her sylph traits stay exactly as in the attached image — bare feet that rest a hand's breadth above the ground, a faint ring of pressed air beneath them; and a faint pale spiral of moving air, thin as a breath on glass, turning slowly around her shoulders. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her wind-cup — a thumb-sized silver wind gauge with four cups that turns on its pin even in a closed room) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, wings of any kind, feathers, pointed ears, a see-through body, a tornado.",
+  "submitted_prompt_sha256": "b6b6b2159f61b13ef80f323a4312ba791dc2630010af61c381fdd128b1648305",
+  "retries": [],
+  "regenerations": 0,
+  "visual_review": "Rear view walking from repair shop with right-hand camera and damp colour-block costume. Jumpsuit became short romper; subject larger than planned environmental framing. No frontal chest or face shown."
+ },
+ "imported": "2026-12-30"
+}
