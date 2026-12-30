@@ -1,0 +1,84 @@
+{
+ "atelier": "bestiary",
+ "card": "gnome",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "gnome_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "43d1e8050af7d9970cfc98e0a5a265743ec14f48774eb2b986d42fca1a6090ba",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "night_bar",
+  "ofam": "gothic",
+  "item": "go_tiered_lace_ballgown",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "meal_eat",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "spring",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "heavy_lidded",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "charm": "ear",
+  "hide": true,
+  "wcol": true,
+  "vary": 3
+ },
+ "file": "gnome_lore_bestiary_cine_gloss_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gnome, the earth spirit of Paracelsus and of old German miners, who moves through solid ground as others walk through air, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a neon-lit bar counter with backlit bottles.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a dramatic tiered lace ballgown with a boned bodice, detached bell sleeves and a high lace choker, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — moss green, red-clay brown, amethyst purple, brass, with small accents of quartz white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she eats from a bowl of hot food set on the table in front of her — her own right hand lifts a bite with chopsticks or a spoon, her own left hand steadies the bowl.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: heavy-lidded, half-closed eyes, lips softly parted and relaxed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a rosy bare base, a faint golden shimmer on the lids, a natural apricot-pink lip; skin marks: a small dark freckle below her right eye like a grain of ore, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — she wears fingerless gloves over the glittering lines on her hands, never leans on walls when people are watching and says that the stones in her bag are for paperweights. Her gnome traits stay tucked away out of sight except one small giveaway: whenever a hidden gem is anywhere nearby, she stops in the middle of a sentence and turns her head exactly toward it. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her pocket geode — a walnut-sized plain grey stone on a brass chain that opens on a hinge and is full of tiny amethyst crystals) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, dwarf proportions, a tiny body, a white beard, a tall red cone hat, pointed ears, a clay or stone body.",
+ "date": "2026-12-30",
+ "record": "records/gnome/lore-casual7.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12345,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "0bb5729ff3d3b832942cd87c8e38130f33c6308c802bb5065b507b5365bb1410",
+  "ref_sha256": "43d1e8050af7d9970cfc98e0a5a265743ec14f48774eb2b986d42fca1a6090ba",
+  "webp": {
+   "quality": 90
+  },
+  "rules_commit": "421411b7eb0ddf8ff6842f670caff227d4ce1d06",
+  "original_source": "/workspace/scratch/9815dd45b55d/generated_images/exec-7ed1242c-9f1a-4fb0-aedd-51dd00240a56.png",
+  "original_png_sha256": "0bb5729ff3d3b832942cd87c8e38130f33c6308c802bb5065b507b5365bb1410",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "registered_size": [
+   1536,
+   1024
+  ],
+  "resized_without_crop": false,
+  "actual_reference_sha256": "43d1e8050af7d9970cfc98e0a5a265743ec14f48774eb2b986d42fca1a6090ba",
+  "actual_reference_file": "gnome_lore_bestiary_cine_gloss_r2_f.webp",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — gnome, the earth spirit of Paracelsus and of old German miners, who moves through solid ground as others walk through air, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a neon-lit bar counter with backlit bottles.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a dramatic tiered lace ballgown with a boned bodice, detached bell sleeves and a high lace choker, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — moss green, red-clay brown, amethyst purple, brass, with small accents of quartz white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she eats from a bowl of hot food set on the table in front of her — her own right hand lifts a bite with chopsticks or a spoon, her own left hand steadies the bowl.\nLEGS: weight even on both legs.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: heavy-lidded, half-closed eyes, lips softly parted and relaxed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a rosy bare base, a faint golden shimmer on the lids, a natural apricot-pink lip; skin marks: a small dark freckle below her right eye like a grain of ore, flat on the skin.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — she wears fingerless gloves over the glittering lines on her hands, never leans on walls when people are watching and says that the stones in her bag are for paperweights. Her gnome traits stay tucked away out of sight except one small giveaway: whenever a hidden gem is anywhere nearby, she stops in the middle of a sentence and turns her head exactly toward it. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her pocket geode — a walnut-sized plain grey stone on a brass chain that opens on a hinge and is full of tiny amethyst crystals) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, dwarf proportions, a tiny body, a white beard, a tall red cone hat, pointed ears, a clay or stone body.",
+  "submitted_prompt_sha256": "8731ebc4e00437ff7923934aff4585704bd255e9bf120cca517e9aa74c6e3aa7",
+  "retries": [],
+  "regenerations": 0,
+  "visual_review": "Bar meal, bowl and spoon with two connected arms, side profile and wide framing readable. Lace gown interpreted as layered high-low dress; partly retains unusual ore sheen despite hiding among people. Original preserved."
+ },
+ "imported": "2026-12-30"
+}
