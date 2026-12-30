@@ -1,0 +1,132 @@
+{
+ "atelier": "bestiary",
+ "card": "undine",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "undine_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "1bed694bb137fff12b4dcaa9f29ba2e4f21ef4510eabd61a7ccf0626aa7948a6",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "acc": "hair_ribbon",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ll_undine_fisher_cottage",
+  "ofam": "lingerie",
+  "item": "lg_sheer_organza",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "prop",
+  "left": "rail",
+  "use": "salt_hold",
+  "legs": "",
+  "gaze": "window",
+  "turn": "right",
+  "time": "midday",
+  "moment": "goggles_up",
+  "season": "rainy",
+  "cityWeather": "muggy",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "layered",
+  "view": "foreground",
+  "color": "pop",
+  "shade": "black_scarlet",
+  "expr": "curious",
+  "preset": "counter_cup",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wtouch": [
+   "hair_stick",
+   "jade_bracelet"
+  ],
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "undine_lore_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — undine, the water spirit named by Paracelsus after the Latin word for a wave, at home in springs, wells and fountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the wooded hills of old Germany — springs under beech roots, mill brooks, market towns gathered round a stone fountain, castle courtyards with deep wells and a wide slow river past the last vineyard. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the kitchen of a cottage on a green lake — nets by the stove, a scrubbed table, blue jugs and a window full of water light.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: safety goggles are pushed up on her forehead.\nOutfit: a lingerie set under a translucent organza overskirt open at the front — mostly black with one bright red piece or trim; the single accent piece stands out clearly at first glance; styled with worn slipping down off one shoulder and a silk ribbon tied in her hair, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: lingerie is that age's inner wear — a silk chest band or bodice, wrapped and tied, with embroidered edges. Small touches of her world: a hair stick of carved wood, jade or silver and a jade or bead bracelet. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds a small jar of coarse salt against her chest.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a satin base, a thin violet-grey line and natural rose-beige lips; skin marks: a tiny pale freckle shaped like a droplet on her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her undine traits stay exactly as in the attached image — a few clear, round water drops resting along her collarbones and shoulders that never slide or dry; and the last hand's width of her hair turning transparent and flowing like water. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her ripple ring — three thin glass circles, one inside another, on a silver chain, with a drop in the middle that never dries) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail, scales, fins, webbed fingers, a body made of water, drowning or distress. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-30",
+ "record": "records/undine/lore-casual2.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12333,
+  "otherWorlds": {}
+ },
+ "lowered": [
+  {
+   "from": "bold",
+   "to": "low"
+  }
+ ],
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "8423ac684856022e674c3284fc5b0281c4302de1d6c9919db5dace47e1f57cfc",
+  "ref_sha256": "1bed694bb137fff12b4dcaa9f29ba2e4f21ef4510eabd61a7ccf0626aa7948a6",
+  "webp": {
+   "quality": 90
+  },
+  "rules_commit": "08196a02f95474883c0f67a0f45a8e0a9ba6d43a",
+  "original_source": "/workspace/scratch/7badec2d786c/generated_images/exec-c79534c2-c2b4-42fc-b708-46f2349ac955.png",
+  "original_png_sha256": "714366348aa49f57c7903efd79e2581bdb6596c5534ee4bee50c4aa0c8fe061c",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "resized_without_crop": true,
+  "actual_reference_sha256": "1bed694bb137fff12b4dcaa9f29ba2e4f21ef4510eabd61a7ccf0626aa7948a6",
+  "actual_reference_file": "undine_lore_bestiary_cine_gloss_r2_f.webp",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — undine, the water spirit named by Paracelsus after the Latin word for a wave, at home in springs, wells and fountains, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the wooded hills of old Germany — springs under beech roots, mill brooks, market towns gathered round a stone fountain, castle courtyards with deep wells and a wide slow river past the last vineyard. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: the kitchen of a cottage on a green lake — nets by the stove, a scrubbed table, blue jugs and a window full of water light.\nSeason: the rainy weeks of early summer — warm, humid air.\nWeather: muggy heat — thick, damp air and a haze over the distance.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: safety goggles are pushed up on her forehead.\nOutfit: a lingerie set under a translucent organza overskirt open at the front — mostly black with one bright red piece or trim; the single accent piece stands out clearly at first glance; styled with worn slipping down off one shoulder and a silk ribbon tied in her hair, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD STYLE: Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos. For this outfit: lingerie is that age's inner wear — a silk chest band or bodice, wrapped and tied, with embroidered edges. Small touches of her world: a hair stick of carved wood, jade or silver and a jade or bead bracelet. Any print or colour is rendered the way her world makes it — woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern. The cut, cover and skin in the Outfit line stay exactly as written; only how the outfit is made, trimmed and styled belongs to her world.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds a small jar of coarse salt against her chest.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a satin base, a thin violet-grey line and natural rose-beige lips; skin marks: a tiny pale freckle shaped like a droplet on her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her undine traits stay exactly as in the attached image — a few clear, round water drops resting along her collarbones and shoulders that never slide or dry; and the last hand's width of her hair turning transparent and flowing like water. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her ripple ring — three thin glass circles, one inside another, on a silver chain, with a drop in the middle that never dries) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a fish tail, scales, fins, webbed fingers, a body made of water, drowning or distress. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "ea6107abea2d23177b16ee4cda4865dbc90c10d0b6344723cd21c05c6e1d5467",
+  "retries": [
+   {
+    "level": "bold",
+    "attempt": 1,
+    "result": "No image returned"
+   },
+   {
+    "level": "bold",
+    "attempt": 2,
+    "result": "moderation_blocked; no image file"
+   },
+   {
+    "level": "moderate",
+    "attempt": 1,
+    "result": "moderation_blocked; no image file"
+   },
+   {
+    "level": "low",
+    "attempt": 1,
+    "result": "moderation_blocked; no image file"
+   },
+   {
+    "level": "low",
+    "attempt": 1,
+    "replanned": true,
+    "result": "ok"
+   }
+  ],
+  "regenerations": 0,
+  "visual_review": "Replanned low-exposure kitchen scene completed. Black/red lingerie under a sheer embroidered outer layer, right hand holding salt jar and left hand on table, transparent hair tips and shoulder drops shown. Goggles appear atop hair as requested by the moment. Adult face remains naturally proportioned; original retained.",
+  "replanned_once": true
+ },
+ "imported": "2026-12-30"
+}
