@@ -1,0 +1,47 @@
+{
+ "creature": "jacheong",
+ "ko": "자청비",
+ "world": "solarpunk",
+ "world_ko": "솔라펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt2",
+ "sil": "trench_mini",
+ "hair": "wolf_cut",
+ "bangs": "blunt",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the Jacheongbi, the Jeju heroine who set out in a man's clothes and brought the five grains down from the sky, reimagined as an adult woman — a retired grain-warrior taking her first peaceful day off after bringing the five grains safely home.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined Korean adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: photovoltaic knit, polished algae resin and translucent seed capsules.\n\n2. CHARACTER\nAge: early twenties — an adult face; no facial lines.\nFace: a softly round face with light cheeks and a small rounded chin; large, wide-set amethyst purple eyes, fully open with the iris clearly visible; softly arched brows; a gently sloped nose with a soft, natural tip; plush, heart-shaped soft cherry-pink lips; light honeyed-ivory skin freshened by sea wind, a soft warmth over the nose.\nMakeup: pearl beige lids, faint petal cheeks and soft cherry-pink lips.\nBody and hair: a softly plush, curvy figure — soft round shoulders, a full bust, wide hips and full soft thighs, while her face, neck and waist stay slim, with a smooth, natural line from hip to knee, straight, open shoulders and a light, long-striding stance; thick, springy forest green hair with pale silver strands that stand out like ears of grain, cut in a shaggy, layered wolf cut to the shoulders, with blunt straight bangs, a barley stalk braided into one side.\nSkin marks: a sun-print freckle cluster like scattered seed on her left shoulder — flat on the skin.\nCreature motif, worn rather than grown: a swept-back wide black bio-mesh gat with five barley-ear pendants on its cord; a clean composite belt bearing five differently coloured sealed grain pouches. Her weapon carries the third sign: a bamboo-composite hoe-glaive with a Jeju-hoe hooked blade and five seed inlays. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: quick-spoken, stout-hearted and sure of her own mind; she confesses first and never waits to be chosen.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — SOLARPUNK\nSilhouette: a short belted trench-cut coat dress with a flared hem above the knee and sleek ankle boots.\nDetails: black mycelium leather joined with thick vermilion bio-cord knots, clean resin toggles and five seed-shaped inlays.\nColours: a black base with a single clear vermilion accent.\nExposure (bold): the coat dress open at the collar into a deep neckline with natural cleavage, the flared hem high over bare thighs. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: a cooled volcanic lava plain beside a clean geothermal island settlement, white composite paths threaded between basalt, living barley beds warmed by geothermal channels and planted white towers at ground level.\nPower: the terraces ripen one after another as she walks past them.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand adjusting the cord of her headpiece while her left hand rests on her grounded hoe-glaive; a just-relieved face with a quiet closed mouth.\nLight: clear cold morning sidelight across the basalt and clean white paths.\nComposition: her whole figure from the top of her wide headpiece to both feet inside the frame with clear margins, about four-fifths of the image height, both hands and all equipment completely inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, deer or other animal. No captions, lettering, logo, watermark or frame border. A bright, optimistic near future: engineered, clean and high-tech, grown together with plants — no rustic, peasant, folk, medieval or hand-woven clothing, no neon, grime or dystopian decay.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beard, straw or leaves on her face, a mask, face paint, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "A forest-green-haired retired grain warrior on a peaceful volcanic morning.",
+ "person": {
+  "face_shape": "round",
+  "eyes": "wide_set",
+  "brows": "soft_arch",
+  "nose": "soft_tip",
+  "lips": "heart",
+  "eye_color": "amethyst purple",
+  "lip": "soft cherry-pink",
+  "hair": {
+   "main": "forest green",
+   "accent": "pale silver"
+  }
+ },
+ "makeup": "pearl beige lids, faint petal cheeks and soft cherry-pink lips",
+ "expression": "a just-relieved face with a quiet closed mouth",
+ "file": "jacheong_solarpunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt2",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "e9b00d473971fce4a62e6117813961744d07387f97799e3339f7d34a859b4ef3",
+  "webp": {
+   "quality": 90
+  },
+  "selected_sheet_number": 6,
+  "rules_commit": "60aa42f6cd6f45d610be24f5bff12c29f2774f65",
+  "visual_review": "Headpiece adjustment and grounded hoe-glaive present. Original preserved; no regeneration.",
+  "submitted_prompt_sha256": "4de3a514c9b0bcae675c6b70d28cc5996652d803c49fab27f2cf7de7383abec9"
+ },
+ "imported": "2026-12-30"
+}
