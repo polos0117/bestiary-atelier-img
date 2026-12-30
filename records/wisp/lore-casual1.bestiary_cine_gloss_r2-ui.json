@@ -1,0 +1,104 @@
+{
+ "atelier": "bestiary",
+ "card": "wisp",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "wisp_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "a6eb293c54dd8420e77f6b30a7e3e1e64dcafdb6a95a0235f380a27bac8e2cc5",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "tailored",
+   "acc": "brooch"
+  },
+  "era": "now",
+  "place": "ul_bus_stop_rain",
+  "ofam": "gothic",
+  "item": "go_tiered_lace_ballgown",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "down",
+  "turn": "right",
+  "time": "night_out",
+  "moment": "bubbles_float",
+  "season": "autumn",
+  "cityWeather": "shower",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "lifeMust": true,
+  "expr": "soft_smile",
+  "preset": "kneel_clasp",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "hide": true,
+  "wcol": true,
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a bus stop on a rainy night",
+   "layout": "at the shelter's end",
+   "details": [
+    "a bench",
+    "an umbrella"
+   ]
+  }
+ },
+ "file": "wisp_lore_bestiary_cine_gloss_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — will-o'-the-wisp, the wandering marsh light of English folklore that shows travellers a path or hides it, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bus stop on a rainy night, at the shelter's end — a bench and an umbrella.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a dramatic tiered lace ballgown with a boned bodice, detached bell sleeves and a high lace choker; styled with a close, neatly tailored fit and a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — peat-plum wool, reed-beige, marsh-fire teal cord, dull silver, with small accents of mist white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a dewy bare base, a cool sheen on her lids and a pale rose lip; skin marks: a thin pale crescent like a new moon on her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — she buttons her neckline over the freckles, plaits the bright hair tips inward and walks on the lit side of the street. Her will-o'-the-wisp traits stay tucked away out of sight except one small giveaway: when anyone comes close the glow in her hair fades, and when they step away it quietly returns. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her lamp — a walnut-sized globe of moss-clouded glass on a reed-green cord, a speck of cold blue-green fire drifting inside it) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost, a floating bodiless flame, a carved pumpkin, insect wings, warm orange fire.",
+ "date": "2026-12-30",
+ "record": "records/wisp/lore-casual1.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12357,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "47d216837e0445ea948afeed54ea73b5a1b350d4107657947240816d504d92d6",
+  "ref_sha256": "a6eb293c54dd8420e77f6b30a7e3e1e64dcafdb6a95a0235f380a27bac8e2cc5",
+  "webp": {
+   "quality": 90
+  },
+  "rules_commit": "fa2722bd854f897a086b421c100ca584ad240c35",
+  "original_source": "/workspace/scratch/eb5778b768a0/generated_images/exec-ac0df4ab-2677-4573-a358-2599ffc7ba4e.png",
+  "original_png_sha256": "6d25d414b65c112b390b5e12918af91a9ea2d135595206357e0dfefd8e4b8e35",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "resized_without_crop": true,
+  "actual_reference_sha256": "a6eb293c54dd8420e77f6b30a7e3e1e64dcafdb6a95a0235f380a27bac8e2cc5",
+  "actual_reference_file": "wisp_lore_bestiary_cine_gloss_r2_f.webp",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — will-o'-the-wisp, the wandering marsh light of English folklore that shows travellers a path or hides it, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a bus stop on a rainy night, at the shelter's end — a bench and an umbrella.\nSeason: autumn — cool, clear air and turning leaves.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a dramatic tiered lace ballgown with a boned bodice, detached bell sleeves and a high lace choker; styled with a close, neatly tailored fit and a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — peat-plum wool, reed-beige, marsh-fire teal cord, dull silver, with small accents of mist white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: faint upward pull at the mouth corners, lips together, warmth reaching the lower eyelids.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a dewy bare base, a cool sheen on her lids and a pale rose lip; skin marks: a thin pale crescent like a new moon on her left wrist, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nHIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — she buttons her neckline over the freckles, plaits the bright hair tips inward and walks on the lit side of the street. Her will-o'-the-wisp traits stay tucked away out of sight except one small giveaway: when anyone comes close the glow in her hair fades, and when they step away it quietly returns. The people around her notice nothing.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her lamp — a walnut-sized globe of moss-clouded glass on a reed-green cord, a speck of cold blue-green fire drifting inside it) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost, a floating bodiless flame, a carved pumpkin, insect wings, warm orange fire.",
+  "submitted_prompt_sha256": "72e922bcc512de297f2ba9a0ac4c380b95c7ea15c2701aff270831888429791e",
+  "retries": [],
+  "completed_images_regenerated": 0,
+  "visual_review": {
+   "observations": "Kneeling and bus shelter shown; hair tips are not fully concealed; world lacing motif carries over.",
+   "extra_limbs_observed": false
+  }
+ },
+ "imported": "2026-12-30"
+}

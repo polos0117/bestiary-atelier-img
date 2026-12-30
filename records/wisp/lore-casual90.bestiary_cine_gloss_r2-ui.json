@@ -1,0 +1,88 @@
+{
+ "atelier": "bestiary",
+ "card": "wisp",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "wisp_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "a6eb293c54dd8420e77f6b30a7e3e1e64dcafdb6a95a0235f380a27bac8e2cc5",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "ll_wisp_fen_causeway",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "dawn",
+  "season": "rainy",
+  "own": "lore",
+  "placeText": "a sinking fen causeway — willow posts, black pools, tall bulrushes and a leaning marker stone in the mist",
+  "ownProp": "a horn-paned lantern of blue-green fire",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "sensual",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a fen-guide look fitted to her body — a plum wool bodice laced low over a slipping linen shift, a short tucked-up skirt, a rush belt and ankle shoes",
+  "scene": "she raises a horn-paned lantern high in one hand to show a late traveller where the firm ground begins",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck",
+  "wcol": true
+ },
+ "file": "wisp_lore_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — will-o'-the-wisp, the wandering marsh light of English folklore that shows travellers a path or hides it, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the wet edge of old England — black peat pools, reed beds, willow holts and sinking causeways between small villages, where a light over the bog may be a friend, a joke or both. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a sinking fen causeway — willow posts, black pools, tall bulrushes and a leaning marker stone in the mist.\nSeason: the rainy weeks of early summer — warm, humid air.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a fen-guide look fitted to her body — a plum wool bodice laced low over a slipping linen shift, a short tucked-up skirt, a rush belt and ankle shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — peat-plum wool, reed-beige, marsh-fire teal cord, dull silver, with small accents of mist white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a horn-paned lantern of blue-green fire up beside her face; it is all she holds.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: she raises a horn-paned lantern high in one hand to show a late traveller where the firm ground begins\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a dewy bare base, a cool sheen on her lids and a pale rose lip; skin marks: a thin pale crescent like a new moon on her left wrist, flat on the skin.\n\nBODY: her will-o'-the-wisp traits stay exactly as in the attached image — a scatter of pale light-freckles along her collarbones, some lit and some just going out; and hair tips that shine from afar and dim the nearer one stands. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her lamp — a walnut-sized globe of moss-clouded glass on a reed-green cord, a speck of cold blue-green fire drifting inside it) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost, a floating bodiless flame, a carved pumpkin, insect wings, warm orange fire. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-30",
+ "record": "records/wisp/lore-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "늪길 등불지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "d635966abefa322b2ee1548eec1d6da11d71f59eb965521a295826018e58ed9d",
+  "ref_sha256": "a6eb293c54dd8420e77f6b30a7e3e1e64dcafdb6a95a0235f380a27bac8e2cc5",
+  "webp": {
+   "quality": 90
+  },
+  "rules_commit": "fa2722bd854f897a086b421c100ca584ad240c35",
+  "original_source": "/workspace/scratch/eb5778b768a0/generated_images/exec-e291c390-59d4-465c-a8a1-5bf9ab800b81.png",
+  "original_png_sha256": "c086f5b2a8e83f70592ed25d1f8e9a54f92044f8b2ec929b99c688bcd7e5e7ec",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "registered_size": [
+   1024,
+   1024
+  ],
+  "resized_without_crop": true,
+  "actual_reference_sha256": "a6eb293c54dd8420e77f6b30a7e3e1e64dcafdb6a95a0235f380a27bac8e2cc5",
+  "actual_reference_file": "wisp_lore_bestiary_cine_gloss_r2_f.webp",
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — will-o'-the-wisp, the wandering marsh light of English folklore that shows travellers a path or hides it, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in the land and age of her own legend — the wet edge of old England — black peat pools, reed beds, willow holts and sinking causeways between small villages, where a light over the bog may be a friend, a joke or both. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.\n\nPlace: a sinking fen causeway — willow posts, black pools, tall bulrushes and a leaning marker stone in the mist.\nSeason: the rainy weeks of early summer — warm, humid air.\nTime of day: dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a fen-guide look fitted to her body — a plum wool bodice laced low over a slipping linen shift, a short tucked-up skirt, a rush belt and ankle shoes, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWORLD COLOURS: this everyday outfit wears the same colour combination as her outfit in the attached image — peat-plum wool, reed-beige, marsh-fire teal cord, dull silver, with small accents of mist white. Its dominant colour is the main colour of this outfit, the other colours go on secondary pieces and the accent colour appears only as small accents; only the colours carry over — an everyday outfit, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a horn-paned lantern of blue-green fire up beside her face; it is all she holds.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: she raises a horn-paned lantern high in one hand to show a late traveller where the firm ground begins\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit.\n\nHer own look in this world carries over from the attached image — makeup: a dewy bare base, a cool sheen on her lids and a pale rose lip; skin marks: a thin pale crescent like a new moon on her left wrist, flat on the skin.\n\nBODY: her will-o'-the-wisp traits stay exactly as in the attached image — a scatter of pale light-freckles along her collarbones, some lit and some just going out; and hair tips that shine from afar and dim the nearer one stands. Her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her lamp — a walnut-sized globe of moss-clouded glass on a reed-green cord, a speck of cold blue-green fire drifting inside it) — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a ghost, a floating bodiless flame, a carved pumpkin, insect wings, warm orange fire. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "a38c5694e6c61bc5e953309e7fbaf0b9c8ad8bb5e937c3d5a511abca36a3dd55",
+  "retries": [],
+  "completed_images_regenerated": 0,
+  "visual_review": {
+   "observations": "Raised lantern at dawn shown; nearer to centre than specified left third and eyes more open.",
+   "extra_limbs_observed": false
+  }
+ },
+ "imported": "2026-12-30"
+}
