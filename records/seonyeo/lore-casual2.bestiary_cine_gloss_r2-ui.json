@@ -1,0 +1,90 @@
+{
+ "atelier": "bestiary",
+ "card": "seonyeo",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "seonyeo_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "55e211ebdb764cb408303108dfd6dec71a9bf1853af37ff60ffc8a2a36892469",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "wear": "off_shoulder"
+  },
+  "era": "now",
+  "place": "evening_hotel",
+  "ofam": "lingerie",
+  "item": "lg_holly_garters",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "low",
+  "right": "chin_knee",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "window",
+  "turn": "left",
+  "time": "midday",
+  "moment": "flour_cheek",
+  "season": "autumn",
+  "hair": "pinned_up",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "layered",
+  "view": "foreground",
+  "expr": "confident",
+  "preset": "floor_knee",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "ear",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "seonyeo_lore_bestiary_cine_gloss_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Seonyeo, the weaver of Silla legend whose fine silk brought back the light of the sun and moon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a hotel suite with a city view and an open suitcase.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a light smudge of flour marks her cheek.\nOutfit: an ivy-green demi bra with embroidered holly leaves, high-leg briefs and a narrow garter belt clipped to berry-red stockings; styled with tone-on-tone embroidery and worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand cups her chin, that elbow resting on her raised knee.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a clean satin base, a thin warm brown line and a soft apricot-pink lip; skin marks: a small pale round mark with a thin bright ring, like an eclipse, on her right shoulder, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her seonyeo traits stay exactly as in the attached image — a faint warm gold of sunlight in the fingertips of her right hand and a faint cool silver of moonlight in the fingertips of her left. Her skin is otherwise a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her pin — a coin-sized black disc rimmed with a hair-thin ring of light, like a small eclipse, on a gold-and-silver twisted cord) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a sun or moon goddess crown, Japanese kimono, Joseon hanbok ribbons, a fairy-tale princess costume.",
+ "date": "2026-12-31",
+ "record": "records/seonyeo/lore-casual2.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12405,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "ec8a259fe27d677ecb4a9883f2f016a2de82326d1e70d9e8c1ce6656cee997e0",
+  "ref_sha256": "55e211ebdb764cb408303108dfd6dec71a9bf1853af37ff60ffc8a2a36892469",
+  "webp": {
+   "quality": 90
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Seonyeo, the weaver of Silla legend whose fine silk brought back the light of the sun and moon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: a hotel suite with a city view and an open suitcase.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a light smudge of flour marks her cheek.\nOutfit: an ivy-green demi bra with embroidered holly leaves, high-leg briefs and a narrow garter belt clipped to berry-red stockings; styled with tone-on-tone embroidery and worn slipping down off one shoulder, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand cups her chin, that elbow resting on her raised knee.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: she looks out of the window.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\n\nLeave behind the outfit and the object she holds in the attached image; her hair is styled for the everyday outfit. Those pieces stay behind; only one motif of her outfit returns, as a pattern, the way the WORLD DETAIL line says.\n\nHer own look in this world carries over from the attached image — makeup: a clean satin base, a thin warm brown line and a soft apricot-pink lip; skin marks: a small pale round mark with a thin bright ring, like an eclipse, on her right shoulder, flat on the skin.\n\nWORLD DETAIL: one signature pattern, trim or motif from the clothes she wears in the attached image (not her headpiece, weapon or worn equipment) returns in this everyday outfit as a print, trim, embroidery or small panel — only the motif, never the costume, armour, headpiece or regalia itself.\n\nBODY: her seonyeo traits stay exactly as in the attached image — a faint warm gold of sunlight in the fingertips of her right hand and a faint cool silver of moonlight in the fingertips of her left. Her skin is otherwise a natural human tone and her face stays entirely human.\nSIGNATURE ACCESSORY: one small accessory carries her creature sign (her pin — a coin-sized black disc rimmed with a hair-thin ring of light, like a small eclipse, on a gold-and-silver twisted cord) — a pair of small drop earrings — a few centimetres long, clearly jewellery.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a sun or moon goddess crown, Japanese kimono, Joseon hanbok ribbons, a fairy-tale princess costume.",
+  "submitted_prompt_sha256": "e58ec75f9faf9e7d6c6ac67177d4735ab2c597420fbc1661699adbe774cd8249",
+  "source_png_sha256": "00dd0117a312bb1a67a43688af4e0185ce11fc6d93af985d95d7b60db6dd990e",
+  "actual_reference_png_sha256": "ee299b94b22a6d9a67f2a93c2d2fefc2819a8753279c8d8d5def6f56abbea5b9",
+  "registered_reference_webp_sha256": "55e211ebdb764cb408303108dfd6dec71a9bf1853af37ff60ffc8a2a36892469",
+  "original_size": "1254x1254",
+  "registration_size": "1024x1024",
+  "retries": [],
+  "visual_review": {
+   "completed_original_preserved": true,
+   "regenerated": false,
+   "notes": "Square image downscaled without crop; the planned chin-on-knee seated hotel scene and lingerie outfit are visible."
+  },
+  "resized": {
+   "method": "proportional downscale, no crop",
+   "original": "1254x1254",
+   "registered": "1024x1024"
+  }
+ },
+ "imported": "2026-12-31"
+}

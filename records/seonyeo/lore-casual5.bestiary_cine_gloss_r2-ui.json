@@ -1,0 +1,108 @@
+{
+ "atelier": "bestiary",
+ "card": "seonyeo",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "lore",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "seonyeo_lore_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "55e211ebdb764cb408303108dfd6dec71a9bf1853af37ff60ffc8a2a36892469",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_snack",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__dance_crew",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "reach_high",
+  "left": "ladder_hold",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_pm",
+  "season": "summer",
+  "cityWeather": "shower",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Dazzler",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__dance_crew",
+    "design": "cosplay.idol.dance_crew",
+    "ko": "댄스 크롭 + 카고 미니",
+    "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+    "features": [
+     "act_stage",
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "dance_crew"
+    }
+   }
+  },
+  "expr": "wistful",
+  "preset": "ladder_reach_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "seonyeo_lore_bestiary_cine_gloss_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Seonyeo, the weaver of Silla legend whose fine silk brought back the light of the sun and moon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an amusement-park snack street of striped stalls selling cotton candy, churros and popcorn, little round tables in front.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Dazzler from Marvel Comics, reinterpreted as a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Dazzler's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm reaches up, the hand on the shelf or line above her head; her other hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small pale round mark with a thin bright ring, like an eclipse, on her right shoulder, flat on the skin.\n\nBODY: her seonyeo traits stay exactly as in the attached image — a faint warm gold of sunlight in the fingertips of her right hand and a faint cool silver of moonlight in the fingertips of her left. Her skin is otherwise a natural human tone and her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a sun or moon goddess crown, Japanese kimono, Joseon hanbok ribbons, a fairy-tale princess costume.",
+ "date": "2026-12-31",
+ "record": "records/seonyeo/lore-casual5.bestiary_cine_gloss_r2-ui.json",
+ "read": {
+  "usage": 12405,
+  "otherWorlds": {}
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "7ca66c3f4d7965396cb67d577765b8b0d6ab23b151b3d6f6056dca8aabd28163",
+  "ref_sha256": "55e211ebdb764cb408303108dfd6dec71a9bf1853af37ff60ffc8a2a36892469",
+  "webp": {
+   "quality": 90
+  },
+  "submitted_prompt": "Use the attached image as the reference — her Lore world picture: the same adult woman — Seonyeo, the weaver of Silla legend whose fine silk brought back the light of the sun and moon, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.\n\nPlace: an amusement-park snack street of striped stalls selling cotton candy, churros and popcorn, little round tables in front.\nSeason: high summer — hot air and strong sunlight.\nWeather: a passing rain shower — wet ground shining and the air washed clean.\nTime of day: early evening — the warm low sun sinking into dusk and lamps coming on; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Dazzler from Marvel Comics, reinterpreted as a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Dazzler's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm reaches up, the hand on the shelf or line above her head; her other hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nGAZE: her eyes are lowered.\nEXPRESSION: softened eyes, faint sad smile, inner brows raised.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nHer own look in this world carries over from the attached image — skin marks: a small pale round mark with a thin bright ring, like an eclipse, on her right shoulder, flat on the skin.\n\nBODY: her seonyeo traits stay exactly as in the attached image — a faint warm gold of sunlight in the fingertips of her right hand and a faint cool silver of moonlight in the fingertips of her left. Her skin is otherwise a natural human tone and her face stays entirely human.\nHer own signs stay out of this cosplay: no headpiece, worn equipment or weapon from the attached image, not even as a charm.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a sun or moon goddess crown, Japanese kimono, Joseon hanbok ribbons, a fairy-tale princess costume.",
+  "submitted_prompt_sha256": "f3e8e0c5a18b9bc509c79697437d85fd5d577708b4bfbfaae3debb2d8ab5a109",
+  "source_png_sha256": "5c29a050d9c7cbe72e189fa325de2c9eed4b6dff3906d47efbe953552e94089c",
+  "actual_reference_png_sha256": "ee299b94b22a6d9a67f2a93c2d2fefc2819a8753279c8d8d5def6f56abbea5b9",
+  "registered_reference_webp_sha256": "55e211ebdb764cb408303108dfd6dec71a9bf1853af37ff60ffc8a2a36892469",
+  "original_size": "1024x1536",
+  "registration_size": "1024x1536",
+  "retries": [],
+  "visual_review": {
+   "completed_original_preserved": true,
+   "regenerated": false,
+   "notes": "Dazzler-inspired star motifs and metallic accessories are visible; exact source-cosplay identification is interpretive."
+  },
+  "cosplay": {
+   "source": "anime",
+   "game": "marvel_endgame",
+   "character": "Dazzler",
+   "cut": "idol"
+  }
+ },
+ "imported": "2026-12-31"
+}
