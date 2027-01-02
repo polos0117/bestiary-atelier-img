@@ -1,0 +1,98 @@
+{
+ "atelier": "bestiary",
+ "card": "gnome",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "bestiary_cine_gloss_r2",
+ "ref": "gnome_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "ref_sha256": "2550be138d5381f4314356e8700c148dc10d915c303c2fa86431ba352d681cb2",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "wd_steampunk_observatory",
+  "ofam": "workwear",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "season": "winter",
+  "own": "steampunk",
+  "placeText": "the lamp-room beside a show cave — brass limelight lamps in a row, coils of red rope and a model of the great chamber under glass",
+  "ownProp": "a brass hand-lamp",
+  "view": "foreground",
+  "expr": "candid",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a cave-guide look fitted to her body — a moss-green cropped riding jacket open over a lace bodice, tiny corduroy shorts and tall laced boots",
+  "scene": "she raises a brass hand-lamp high in one hand to start the tour, her weight on her back foot",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "charm": "neck"
+ },
+ "file": "gnome_steampunk_bestiary_cine_gloss_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — gnome, the earth spirit of Paracelsus and of old German miners, who moves through solid ground as others walk through air, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the lamp-room beside a show cave — brass limelight lamps in a row, coils of red rope and a model of the great chamber under glass.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a cave-guide look fitted to her body — a moss-green cropped riding jacket open over a lace bodice, tiny corduroy shorts and tall laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a brass hand-lamp up beside her face; it is all she holds.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\nScene note: she raises a brass hand-lamp high in one hand to start the tour, her weight on her back foot\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: fine charcoal lashes, a pale rose blush and cool mauve-pink lips; skin marks: a small inked cut-gem outline on the inside of her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a short moss-green leather cap, its tip folded back, raw gems and a hinged brass loupe pinned at the brim) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a geode maul) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beard, pointed ears, a big round nose, an old lined face, clown-red cheeks, stone skin on her face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2027-01-02",
+ "record": "records/gnome/steampunk-casual90.bestiary_cine_gloss_r2-ui.json",
+ "own": {
+  "job_ko": "종유굴 안내인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "484180c61bfbae3101075b36af41b8621c75210e2f75bdcf1a47c5e0e9b8cbf0",
+  "ref_sha256": "2550be138d5381f4314356e8700c148dc10d915c303c2fa86431ba352d681cb2",
+  "webp": {
+   "quality": 90
+  },
+  "source_png": "/workspace/scratch/730ea882be8b/generated_images/exec-bf1c0f69-e0f1-44b1-86c4-f9f9834eebdb.png",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "submitted_prompt": "Use the attached image as the reference — her Steampunk world picture: the same adult woman — gnome, the earth spirit of Paracelsus and of old German miners, who moves through solid ground as others walk through air, as a woman — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Cinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in her own world — a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the lamp-room beside a show cave — brass limelight lamps in a row, coils of red rope and a model of the great chamber under glass.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nOutfit: a cave-guide look fitted to her body — a moss-green cropped riding jacket open over a lace bodice, tiny corduroy shorts and tall laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she holds a brass hand-lamp up beside her face; it is all she holds.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\nScene note: she raises a brass hand-lamp high in one hand to start the tour, her weight on her back foot\n\nLeave behind the outfit, armour, equipment and the weapon she wears or holds in the attached image — only her signs named below carry over, each one small; her hair is styled for the everyday outfit.\n\nHer body is fully human — no animal ears, tail, horns, wings or scales grow from her body.\n\nHer own look in this world carries over from the attached image — makeup: fine charcoal lashes, a pale rose blush and cool mauve-pink lips; skin marks: a small inked cut-gem outline on the inside of her left wrist, flat on the skin.\n\nHEAD ORNAMENT: her headpiece from the attached image (a short moss-green leather cap, its tip folded back, raw gems and a hinged brass loupe pinned at the brim) shrinks into one small everyday hair item with the same motif and colours — a slim hair clip, a small comb or a hairpin a few centimetres long — worn in her hair; never the full headpiece itself.\nSIGNATURE ACCESSORY: off duty she carries no weapon — no staff, blade, gun, whip, spear, bow or shield in her hands, on her back or anywhere in the scene. Her weapon (a geode maul) appears only as one small accessory modelled on its shape and colours — a pendant on a fine chain at her neck — a few centimetres long, clearly jewellery and not a usable weapon.\nOWN EQUIPMENT: in this cut her work may show parts of her own equipment from the attached image — her headpiece or a piece of her worn equipment — fitted to the work outfit; her weapon stays a small accessory unless her work names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin, a beard, pointed ears, a big round nose, an old lined face, clown-red cheeks, stone skin on her face, animal ears or a tail on her. Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "submitted_prompt_sha256": "a5771c5a7c567c5c11d73ba8847b70e918f6cc3b6eb17a51348ff28a98a4bdaa",
+  "actual_reference_png": "/workspace/scratch/730ea882be8b/bestiary-atelier/pack/gnome/steampunk-5.png",
+  "actual_reference_sha256": "9784adba40dc0949d2f678fdd53e5eeaa65cce69634d30694acddfd732ba7e26",
+  "registration_png_sha256": "e2dac7d173f6d3e131ba7f656fff6f4779c0eaa7e061291e83d64ace26986d01",
+  "registration_size": [
+   1024,
+   1024
+  ],
+  "rules_commit": "9f492398438d453e9339d18dda07881c50f4274d",
+  "retries": [],
+  "visual_review": {
+   "reviewed": true,
+   "notes": "The guide raises a hand-lamp; she faces more directly forward than the planned three-quarter turn.",
+   "original_preserved": true,
+   "regenerated": false,
+   "exposure_changed": false
+  },
+  "registration_conversion": {
+   "method": "proportional resize without crop",
+   "from": [
+    1254,
+    1254
+   ],
+   "to": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "imported": "2027-01-02"
+}

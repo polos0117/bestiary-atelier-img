@@ -1,0 +1,50 @@
+{
+ "creature": "gnome",
+ "ko": "노움",
+ "world": "steampunk",
+ "world_ko": "스팀펑크",
+ "style": "bestiary_cine_gloss_r2",
+ "size": [
+  1024,
+  1536
+ ],
+ "design": "gpt1",
+ "sil": "alchemist",
+ "hair": "bob",
+ "bangs": "centre",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): the gnome, the earth spirit of Paracelsus and of old German miners, who moves through solid ground as others walk through air, reimagined as an adult woman — a mineral-divination illusionist aboard a steam-driven survey barge, exposing counterfeit gemstones by making their buried seams shine.\n\n1. STYLE\nCinematic semi-realistic fantasy key art, a premium hand-painted illustration with dimensional light and believable, gently idealized adult proportions. A refined German adult woman's face that belongs to her alone: the face outline, eye shape, brows, nose and mouth written in the Face design below are drawn exactly as described and stay clearly recognisable, in natural human proportions — not a generic pretty face, no exaggerated anime proportions. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Retain subtly translucent tones of her own skin, graceful anatomy and fine controlled brushwork. Dramatic but readable cinematic lighting appropriate to the specified world and time of day, luminous rim accents, nuanced reflected light and layered atmospheric depth. Rich restrained color grading grounded in this world's specified palette. Physically convincing materials, selectively sharp details on the face, hands and signature equipment; softer painterly distant scenery. Illustrated fantasy realism, not a photograph or plastic CGI. Generate this image independently from text alone, with no reference image and no imitation of previous generated portraits. Honor all character and world design details below. Each material catches the light in its own way: stitched oiled leather, satin quartz, rough amethyst facets and tarnished brass.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes; clearly a grown woman; no facial lines.\nFace: a slim V-line face with a neat pointed chin; soft, gently downturned slate grey eyes, fully open with the iris clearly visible; brows that lift at the outer ends; a small nose with a delicately pointed tip; soft, medium cool mauve-pink lips; fair skin with a rosy, workbench glow.\nMakeup: fine charcoal lashes, a pale rose blush and cool mauve-pink lips.\nBody and hair: a wasp-waisted figure — a full bust, a very narrow waist and dramatically wide, rounded hips, with a smooth, natural line from hip to knee, a firmly grounded stance and quick, capable hands; thick, springy deep peacock teal hair veined with pale quartz pink strands like ore running through rock, cut into a chin-length bob, parted in the centre with no bangs, a coil of fine watch-spring slipped over one side lock.\nSkin marks: a small inked cut-gem outline on the inside of her left wrist — flat on the skin.\nCreature motif, worn rather than grown: a folded moss leather cap with three asymmetrical raw quartz pins and a brass magnifying lens at its brim; a diagonal leather baldric carrying rough gemstones in hinged brass specimen sockets. Her weapon carries the third sign: a long geode maul with an amethyst-lined split stone head held together by riveted brass jaws. Her body is fully human — no animal ears, tail, horns, wings or scales growing from her body; the creature lives only in her headpiece, her worn equipment and hair, and her weapon.\nPersonality: exacting, stubborn and generous; she cannot keep quiet about anything that sparkles.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — STEAMPUNK\nSilhouette: a long hooded robe of heavy oiled leather slit up the front to the waist, worn over a corset with a belt of vials.\nDetails: patchwork panels of chalk-white oiled leather and pearl cotton, each joined with visible moss-coloured stitching, rough crystal toggles and brass vial rings.\nColours: almost entirely chalk white and pearl white, with one deep moss green patch at the shoulder and small brass fittings.\nExposure (bold): the robe open over a corset cut into a deep neckline with natural cleavage, the front slit showing bare legs to the hip. Everything stays on by design and symmetrical; intimate areas covered.\n\n4. SCENE\nWorld: the broad deck of a steam-driven mineral survey barge: riveted bulwarks, a folded canvas awning, specimen crates, a brass foghorn and a distant line of quarry cliffs beyond the dark water.\nPower: every movement in the room falls into step with her tapping foot.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her right hand extended sideways to point toward an opened specimen crate, her left hand gripping the geode maul low beside her left boot; relief softening her open eyes and her gently closed mouth.\nLight: a magenta dusk sky over the deck casts pink edges on white leather and crystals, while the exposed amethyst stays clearly readable.\nComposition: her whole figure from the top of her folded leather cap to both feet inside the frame with clear margins, about four-fifths of the image height, both hands, the whole maul and both boots kept inside the frame; camera at chest height with natural portrait perspective; her head level, chin neither raised nor tucked.\n\n5. CONSTRAINTS\nOne figure only — no second character, mole, garden statue or bearded dwarf or other animal. No captions, lettering, logo, watermark or frame border. Steam-age materials only — no electronics, screens or neon.\nAvoid: animal ears, real tails, horns, wings or scales growing from her body, a beard, pointed ears, a big round nose, an old lined face, clown-red cheeks, stone skin on her face, photographic rendering, exaggerated anime proportions, harsh skin pores or veins, dark or heavy lipstick, a blue tint around the eyes, oily or plastic-looking skin.",
+ "summary": "석영빛 패치워크 옷의 광물 점술사, 자홍빛 황혼의 조사선 갑판",
+ "person": {
+  "face_shape": "v_line",
+  "eyes": "droopy",
+  "brows": "lifted",
+  "nose": "pointed",
+  "lips": "soft_medium",
+  "eye_color": "slate grey",
+  "lip": "cool mauve-pink",
+  "hair": {
+   "main": "deep peacock teal",
+   "accent": "pale quartz pink"
+  }
+ },
+ "makeup": "fine charcoal lashes, a pale rose blush and cool mauve-pink lips",
+ "expression": "relief softening her open eyes and her gently closed mouth",
+ "file": "gnome_steampunk_bestiary_cine_gloss_r2_f.webp",
+ "generation": {
+  "design": "gpt1",
+  "model": "image_gen",
+  "by": "gpt-session",
+  "png_sha256": "9784adba40dc0949d2f678fdd53e5eeaa65cce69634d30694acddfd732ba7e26",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 5,
+  "rules_commit": "9f492398438d453e9339d18dda07881c50f4274d",
+  "source_png": "/workspace/scratch/730ea882be8b/generated_images/exec-a467dfb7-938a-48f3-8a75-feee0a585e32.png",
+  "submitted_prompt_sha256": "d6cda6e2a795ba8ef0371125687ac66bccfe0df4c63ba930fafcca9d6b396955",
+  "visual_review": {
+   "result": "Original preserved. Human anatomy, teal bob, pale patchwork robe, mineral accessories and dusk survey deck reviewed. No regeneration or exposure adjustment."
+  }
+ },
+ "imported": "2027-01-02"
+}
